@@ -1,0 +1,41 @@
+{
+    "title": "Bank Logos Identification Test",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 4,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which Ethiopian bank is shown in this image?",
+        "imageUrl": "assets/questions/question_images/Commercial Bank of Ethiopia.jpg",
+        "options": ["Awash Bank", "Dashen Bank", "Commercial Bank of Ethiopia", "Bank of Abyssinia"],
+        "correctOptionIndex": 2,
+        "explanation": "This is the logo of Commercial Bank of Ethiopia, the largest bank in Ethiopia."
+      },
+      {
+        "id": "q2", 
+        "text": "Identify the bank from the logo shown:",
+        "imageUrl": "assets/images/bank_logos/Dashen Bank.jpg",
+        "options": ["Dashen Bank", "Wegagen Bank", "Lion Bank", "Nib International Bank"],
+        "correctOptionIndex": 0,
+        "explanation": "Dashen Bank is one of the largest private commercial banks in Ethiopia."
+      },
+      {
+        "id": "q3",
+        "text": "Which mobile banking service is represented by this logo?",
+        "imageUrl": "assets/images/bank_logos/Telebirr.jpg",
+        "options": ["E-Birr", "Telebirr", "M-Pesa", "BirrPay"],
+        "correctOptionIndex": 1,
+        "explanation": "Telebirr is Ethio Telecom's mobile banking service."
+      },
+      {
+      "id": "q4",
+      "text": "Which Ethiopian bank is shown in this image?",
+      "imageUrl": "assets/questions/question_images/Commercial Bank of Ethiopia.jpg",
+      "options": ["Awash Bank", "Dashen Bank", "Commercial Bank of Ethiopia", "Bank of Abyssinia"],
+      "correctOptionIndex": 2,
+      "explanation": "This is the logo of Commercial Bank of Ethiopia...",
+      "explanationImageUrl": "assets/questions/question_images/Commercial Bank of Ethiopia.jpg"
+}
+]
+}

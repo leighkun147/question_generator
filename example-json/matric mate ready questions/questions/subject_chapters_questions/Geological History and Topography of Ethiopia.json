@@ -1,0 +1,162 @@
+{
+    "title": "Geological and Topography of Ethiopia",
+    "duration": 60,
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one is true about geomorphology?",
+        "options": ["Deals with the distribution of plants and animals", "Examines the pattern of climate", "Studies landforms and their distribution", "Studies human influence on the atmosphere"],
+        "correctOptionIndex": 2,
+        "explanation": "Geomorphology studies landforms and their distribution."
+      },
+      {
+        "id": "q2",
+        "text": "Which neighboring country shares the longest boundary line with Ethiopia?",
+        "options": ["Somalia", "Eritrea", "Sudan", "Djibouti"],
+        "correctOptionIndex": 2,
+        "explanation": "Sudan shares the longest boundary line with Ethiopia."
+      },
+      {
+        "id": "q3",
+        "text": "We cannot observe the outcropping basement complex rocks in one of the following areas of Ethiopia:",
+        "options": ["In Central Tigray", "Around Assossa", "In the Abbay gorge", "In Central Shewa"],
+        "correctOptionIndex": 2,
+        "explanation": "We cannot observe the outcropping basement complex rocks in the Abbay gorge."
+      },
+      {
+        "id": "q4",
+        "text": "As Hintalo sandstone is to Jurassic, Upper sandstone is to:",
+        "options": ["Permian", "Cambrian", "Cretaceous", "Triassic"],
+        "correctOptionIndex": 2,
+        "explanation": "Upper sandstone is associated with the Cretaceous period."
+      },
+      {
+        "id": "q5",
+        "text": "The Afar Horst that extends into Djibouti was formed during:",
+        "options": ["Quaternary period", "Tertiary Period", "Triassic period", "Jurassic period"],
+        "correctOptionIndex": 1,
+        "explanation": "The Afar Horst was formed during the Tertiary Period."
+      },
+      {
+        "id": "q6",
+        "text": "One can associate the Mesozoic Era with the formation of:",
+        "options": ["Igneous rock", "Metamorphic rock", "Sedimentary rock", "A and B"],
+        "correctOptionIndex": 2,
+        "explanation": "The Mesozoic Era is associated with the formation of sedimentary rock."
+      },
+      {
+        "id": "q7",
+        "text": "All of the following are drained by the Abbay and its tributaries, except:",
+        "options": ["The Southwestern Highlands", "The North and Western Highlands", "The Central Highlands", "The Southeastern Highlands"],
+        "correctOptionIndex": 3,
+        "explanation": "The Southeastern Highlands are not drained by the Abbay and its tributaries."
+      },
+      {
+        "id": "q8",
+        "text": "The north-central Massif are separated from the plateau of Tigray by the:",
+        "options": ["Mereb River", "The Danakil Lowlands", "Tekezze River", "Abbay River"],
+        "correctOptionIndex": 2,
+        "explanation": "The north-central Massif is separated from the plateau of Tigray by the Tekezze River."
+      },
+      {
+        "id": "q9",
+        "text": "The smallest sub-division of the western highlands is:",
+        "options": ["Shewan plateau", "Tigrean plateau", "North-central massif", "Semein mountain"],
+        "correctOptionIndex": 2,
+        "explanation": "The smallest sub-division of the western highlands is the north-central massif."
+      },
+      {
+        "id": "q10",
+        "text": "During the Triassic period, land subsidence (sinking) began in the _______________ part of Ethiopia and progressed towards the ______________ part of the country.",
+        "options": ["Northern; Southern", "Eastern; Western", "Southern; Northern", "Western; Eastern"],
+        "correctOptionIndex": 0,
+        "explanation": "During the Triassic period, land subsidence began in the northern part of Ethiopia and progressed towards the southern part."
+      },
+      {
+        "id": "q11",
+        "text": "The landforms of Ethiopia are largely the result of the ________________ era.",
+        "options": ["Cenozoic", "Mesozoic", "Paleozoic", "Proterozoic"],
+        "correctOptionIndex": 0,
+        "explanation": "The landforms of Ethiopia are largely the result of the Cenozoic era."
+      },
+      {
+        "id": "q12",
+        "text": "The _______________ era is the oldest and longest geological era.",
+        "options": ["Cenozoic", "Mesozoic", "Paleozoic", "Precambrian"],
+        "correctOptionIndex": 3,
+        "explanation": "The Precambrian era is the oldest and longest geological era."
+      },
+      {
+        "id": "q13",
+        "text": "The ________________ era is known for the predominance of invertebrates.",
+        "options": ["Paleozoic", "Mesozoic", "Cenozoic", "Precambrian"],
+        "correctOptionIndex": 0,
+        "explanation": "The Paleozoic era is known for the predominance of invertebrates."
+      },
+      {
+        "id": "q14",
+        "text": "Who was Eratosthenes? What did he contribute to geography?",
+        "options": ["A mathematician; calculated the Earth’s circumference", "A geographer; created the first maps of the world", "An explorer; discovered new continents", "A historian; wrote about the geography of ancient civilizations"],
+        "correctOptionIndex": 0,
+        "explanation": "Eratosthenes was a mathematician who calculated the Earth’s circumference."
+      },
+      {
+        "id": "q15",
+        "text": "Explain how wide is the scope of geography?",
+        "options": ["It is limited to the study of landforms and climate.", "It involves only the study of human populations.", "It encompasses the study of the Earth’s surface, environment, and human activities.", "It focuses only on the climate and weather patterns of regions."],
+        "correctOptionIndex": 2,
+        "explanation": "The scope of geography encompasses the study of the Earth’s surface, environment, and human activities."
+      },
+      {
+        "id": "q16",
+        "text": "What are the major branches of geography?",
+        "options": ["Geomorphology, climatology, and environmental geography", "Physical geography, human geography, and environmental geography", "Geography of trade, politics, and cultures", "Topography, ecology, and biology"],
+        "correctOptionIndex": 1,
+        "explanation": "The major branches of geography are physical geography, human geography, and environmental geography."
+      },
+      {
+        "id": "q17",
+        "text": "What is the difference between a relative location and an absolute location?",
+        "options": ["Relative location refers to the position of a place in terms of other places, while absolute location refers to its exact coordinates.", "Relative location refers to the climate of a place, while absolute location refers to its population size.", "Relative location is based on landforms, while absolute location is based on human settlements.", "Relative location refers to the size of a place, while absolute location is its distance from the equator."],
+        "correctOptionIndex": 0,
+        "explanation": "Relative location refers to the position of a place in terms of other places, while absolute location refers to its exact coordinates."
+      },
+      {
+        "id": "q18",
+        "text": "What is the distinction between a vicinal location and a geological location?",
+        "options": ["Vicinal location refers to a place’s proximity to others, while geological location refers to its position in terms of landforms and geological features.", "Vicinal location refers to elevation, while geological location refers to climate.", "Vicinal location is based on human settlements, while geological location refers to the physical distance.", "Vicinal location refers to cultural influence, while geological location refers to political boundaries."],
+        "correctOptionIndex": 0,
+        "explanation": "Vicinal location refers to a place’s proximity to others, while geological location refers to its position in terms of landforms and geological features."
+      },
+      {
+        "id": "q19",
+        "text": "What are the advantages of compact shape?",
+        "options": ["It increases transportation costs and time.", "It enables efficient land use and easy governance.", "It creates environmental hazards.", "It isolates a region from neighboring countries."],
+        "correctOptionIndex": 1,
+        "explanation": "Compact shape enables efficient land use and easy governance."
+      },
+      {
+        "id": "q20",
+        "text": "The major geological events that occurred during the Cenozoic era of the Tertiary Period in Ethiopia:",
+        "options": ["The rise of mountain ranges, formation of rift valleys, and volcanic activity.", "Formation of ocean basins, movement of tectonic plates.", "Widespread glaciation and cooling of the Earth.", "Formation of deserts and sand dunes."],
+        "correctOptionIndex": 0,
+        "explanation": "The major geological events during the Cenozoic era of the Tertiary Period in Ethiopia include the rise of mountain ranges, formation of rift valleys, and volcanic activity."
+      },
+      {
+        "id": "q21",
+        "text": "Why are sandstone and limestone seen as surface outcrops in the Plateau of Tigray?",
+        "options": ["They are resistant to weathering and erosion, exposing them on the surface.", "They are formed by volcanic activity.", "They result from ancient glaciation processes.", "They were transported by rivers to the region."],
+        "correctOptionIndex": 0,
+        "explanation": "Sandstone and limestone are seen as surface outcrops in the Plateau of Tigray because they are resistant to weathering and erosion, exposing them on the surface."
+      },
+      {
+        "id": "q22",
+        "text": "Describe the geological era which was significant regarding the formation of the various landforms in Ethiopia:",
+        "options": ["The Paleozoic era, due to its tectonic activity.", "The Mesozoic era, marked by the breakup of continents.", "The Cenozoic era, due to volcanic and rift-related activities.", "The Precambrian era, forming the Earth’s initial structures."],
+        "correctOptionIndex": 2,
+        "explanation": "The Cenozoic era was significant regarding the formation of the various landforms in Ethiopia due to volcanic and rift-related activities."
+      }
+    ]
+  }
+  

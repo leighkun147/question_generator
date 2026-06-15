@@ -1,0 +1,141 @@
+{
+    "title": "Political, Social and Economic Process in Ethiopia",
+    "duration": 60,
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following peoples did not use enset as a staple food?",
+        "options": ["Gamo", "Yem", "Hadya", "Somali"],
+        "correctOptionIndex": 3,
+        "explanation": "The Somali people did not use enset as a staple food."
+      },
+      {
+        "id": "q2",
+        "text": "Which group of people's kings did not use the title of Kati?",
+        "options": ["Zayse", "Dawuro", "Sidama", "Konta"],
+        "correctOptionIndex": 2,
+        "explanation": "The Sidama kings did not use the title of Kati."
+      },
+      {
+        "id": "q3",
+        "text": "The Kingdom of Shewa achieved the highest degree of autonomy during the reign of:",
+        "options": ["Sahile Sellase", "Abiye", "Asfawosen", "Negasi"],
+        "correctOptionIndex": 0,
+        "explanation": "The Kingdom of Shewa achieved the highest degree of autonomy during the reign of Sahile Sellase."
+      },
+      {
+        "id": "q4",
+        "text": "Gondar was established as a permanent capital during the reign of:",
+        "options": ["Fasiledes", "Susenyos", "Iyasu I", "Iyo`as"],
+        "correctOptionIndex": 0,
+        "explanation": "Gondar was established as a permanent capital during the reign of Fasiledes."
+      },
+      {
+        "id": "q5",
+        "text": "The Sera-Woma system:",
+        "options": ["governed societies like the Sidama at the highest level", "was the indigenous system of governance of the Sabat Bet Gurage", "was the indigenous conflict resolution institution of the Omotic peoples", "governed society like Sidama at the village level"],
+        "correctOptionIndex": 3,
+        "explanation": "The Sera-Woma system governed society like Sidama at the village level."
+      },
+      {
+        "id": "q6",
+        "text": "What were the historical developments that led to the beginning of the Zemene Mesafint?",
+        "options": ["The decline of the Aksumite Kingdom", "The weakening of central authority during the Gondarine period", "The rise of the Sultanate of Adal", "The invasion of Ethiopia by the Ottoman Turks"],
+        "correctOptionIndex": 1,
+        "explanation": "The weakening of central authority during the Gondarine period led to the beginning of the Zemene Mesafint."
+      },
+      {
+        "id": "q7",
+        "text": "Why did the Jesuits become unsuccessful in Ethiopia?",
+        "options": ["They were rejected by the Ethiopian Orthodox Church", "They failed to adapt to Ethiopian cultural practices", "They were unable to gain political support from local rulers", "They were overthrown by the Portuguese invaders"],
+        "correctOptionIndex": 0,
+        "explanation": "The Jesuits were rejected by the Ethiopian Orthodox Church."
+      },
+      {
+        "id": "q8",
+        "text": "Mention some features of the cultural revival at Gondar during the 17th and 18th centuries.",
+        "options": ["The introduction of European architecture and art", "The establishment of new educational systems and religious schools", "The flourishing of trade with Asia and Europe", "The construction of impressive royal palaces and churches"],
+        "correctOptionIndex": 3,
+        "explanation": "The cultural revival at Gondar featured the construction of impressive royal palaces and churches."
+      },
+      {
+        "id": "q9",
+        "text": "How did economic interdependence facilitate closer and peaceful interaction among the peoples? Mention some examples.",
+        "options": ["Through religious exchanges between Ethiopia and its neighbors", "By developing military alliances for shared resources", "By establishing trade routes that connected various regions", "Through intermarriage between royal families from different kingdoms"],
+        "correctOptionIndex": 2,
+        "explanation": "Economic interdependence facilitated closer and peaceful interaction among the peoples by establishing trade routes that connected various regions."
+      },
+      {
+        "id": "q10",
+        "text": "Why did the kings of the Christian highland kingdom fail to check the expansion of the Oromo?",
+        "options": ["They lacked military resources and leadership", "The Oromo had superior technology and weapons", "The kings were involved in internal power struggles", "The Oromo had strong alliances with foreign powers"],
+        "correctOptionIndex": 2,
+        "explanation": "The kings of the Christian highland kingdom failed to check the expansion of the Oromo because they were involved in internal power struggles."
+      },
+      {
+        "id": "q11",
+        "text": "What was the motive of European explorers, travelers, and missionaries?",
+        "options": ["To spread Christianity and gain political influence", "To establish trade monopolies with African kingdoms", "To map the interior of Africa and study its resources", "To conquer African lands and establish colonial rule"],
+        "correctOptionIndex": 2,
+        "explanation": "The motive of European explorers, travelers, and missionaries was to map the interior of Africa and study its resources."
+      },
+      {
+        "id": "q12",
+        "text": "What are some of the agreements and treaties signed between Ethiopian rulers and foreigners?",
+        "options": ["Trade agreements with the Portuguese", "The Treaty of Addis Ababa with the Italians", "The agreement with the Ottoman Empire to protect trade routes", "The Treaty of Wuchale with the Egyptians"],
+        "correctOptionIndex": 0,
+        "explanation": "Some of the agreements and treaties signed between Ethiopian rulers and foreigners include trade agreements with the Portuguese."
+      },
+      {
+        "id": "q13",
+        "text": "What was the interest of Ethiopian rulers in agreements and treaties concluded with the Europeans?",
+        "options": ["To obtain military assistance and technology", "To secure financial aid and investments for infrastructure", "To maintain peace and stability in the region", "To ensure the protection of religious freedom"],
+        "correctOptionIndex": 0,
+        "explanation": "The interest of Ethiopian rulers in agreements and treaties concluded with the Europeans was to obtain military assistance and technology."
+      },
+      {
+        "id": "q14",
+        "text": "Who was the founder of the Kingdom of Shewa?",
+        "options": ["Menelik II", "Amda Seyon", "Haile Selassie", "Adama I"],
+        "correctOptionIndex": 3,
+        "explanation": "Adama I was the founder of the Kingdom of Shewa."
+      },
+      {
+        "id": "q15",
+        "text": "Who established Ankober as a capital of the Kingdom of Shewa?",
+        "options": ["Menelik II", "Amda Seyon", "Haile Selassie", "Sahle Selassie"],
+        "correctOptionIndex": 3,
+        "explanation": "Sahle Selassie established Ankober as a capital of the Kingdom of Shewa."
+      },
+      {
+        "id": "q16",
+        "text": "What are the military achievements of the rulers of the Kingdom of Shewa?",
+        "options": ["The successful defense against Portuguese colonization attempts", "Expansion of the kingdom’s borders through military conquests", "Victory in the Battle of Adwa against Italian forces", "Establishment of a strong navy to control Red Sea trade routes"],
+        "correctOptionIndex": 1,
+        "explanation": "The military achievements of the rulers of the Kingdom of Shewa include the expansion of the kingdom’s borders through military conquests."
+      },
+      {
+        "id": "q17",
+        "text": "What historical developments during the Gondarine period led to the beginning of the Zemene Mesafint?",
+        "options": ["The division of the kingdom into multiple autonomous regions", "The rise of the Oromo power in the region", "The shift of the capital from Gondar to Addis Ababa", "The military conquests by the Kingdom of Shewa"],
+        "correctOptionIndex": 0,
+        "explanation": "The division of the kingdom into multiple autonomous regions during the Gondarine period led to the beginning of the Zemene Mesafint."
+      },
+      {
+        "id": "q18",
+        "text": "What were the political standings of the Yejju Oromos during the Zemene Mesafint?",
+        "options": ["They were powerful military leaders controlling northern Ethiopia", "They were the main opposition force to the Solomonic dynasty", "They played a key role in the centralization of power in Gondar", "They were subjugated by the Ethiopian highland kingdom"],
+        "correctOptionIndex": 0,
+        "explanation": "The Yejju Oromos were powerful military leaders controlling northern Ethiopia during the Zemene Mesafint."
+      },
+      {
+        "id": "q19",
+        "text": "Mention some of the major regional divisions of the Zemene Mesafint.",
+        "options": ["Amhara, Tigray, Shewa, and Eritrea", "Gojjam, Tigray, Shewa, and Wollo", "Gondar, Oromia, Tigre, and Addis Ababa", "Wollo, Gojjam, Shewa, and SNNPR"],
+        "correctOptionIndex": 1,
+        "explanation": "The major regional divisions of the Zemene Mesafint include Gojjam, Tigray, Shewa, and Wollo."
+      }
+    ]
+  }
+  

@@ -1,0 +1,146 @@
+{
+    "title": "Market Failure and Consumer Protection",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 23,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following goods or services is non-excludable?",
+        "options": ["Roads", "Primary education", "Police protection", "Streaming music from satellite transmission programs", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Roads are considered non-excludable as they are available for use by everyone without restriction."
+      },
+      {
+        "id": "q2",
+        "text": "An externality is defined as:",
+        "options": ["An additional cost that is imposed by the government on producers.", "A cost or benefit that arises from production and falls on someone other than the producer, or a cost or benefit that arises from consumption and falls on someone other than the consumer.", "An additional gain received by consumers from decisions made by the government.", "The additional amount that consumers have to pay to consume an additional amount of a good or service.", "A marginal social cost."],
+        "correctOptionIndex": 1,
+        "explanation": "An externality refers to costs or benefits that affect third parties not directly involved in a transaction."
+      },
+      {
+        "id": "q3",
+        "text": "Which one of the following goods is excludable?",
+        "options": ["A bridge that does not charge a toll", "A city bus", "Protection from the police force", "The atmosphere", "All of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "A city bus is excludable because access can be restricted based on payment."
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following goods is non-excludable?",
+        "options": ["The atmosphere", "A taxi", "An art museum", "A toll bridge", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The atmosphere is non-excludable as it is available to everyone without restriction."
+      },
+      {
+        "id": "q5",
+        "text": "A common resource is:",
+        "options": ["Non-rival and non-excludable", "Non-rival and excludable", "Rival and non-excludable", "Regulated and excludable", "Rival and excludable"],
+        "correctOptionIndex": 2,
+        "explanation": "A common resource is rival in consumption but non-excludable, meaning one person's use reduces availability for others."
+      },
+      {
+        "id": "q6",
+        "text": "When a city street is congested, it is:",
+        "options": ["A public good", "A common resource", "A private good", "Non-rival and excludable", "Non-rival and non-excludable"],
+        "correctOptionIndex": 1,
+        "explanation": "A congested city street is considered a common resource because it is rival in consumption."
+      },
+      {
+        "id": "q7",
+        "text": "A good that is rival and non-excludable is a:",
+        "options": ["Private good", "Regulated good", "Public good", "Common resource", "Government good"],
+        "correctOptionIndex": 3,
+        "explanation": "A common resource is characterized by being rival in consumption and non-excludable."
+      },
+      {
+        "id": "q8",
+        "text": "Free riding can occur if a good is:",
+        "options": ["A private good", "Excludable and non-rival", "Excludable and rival", "Non-excludable and rival", "Non-excludable and non-rival"],
+        "correctOptionIndex": 4,
+        "explanation": "Free riding occurs with non-excludable and non-rival goods, where individuals can benefit without paying."
+      },
+      {
+        "id": "q9",
+        "text": "If a good is a public good:",
+        "options": ["No one can be excluded from enjoying its benefits.", "Anyone can be excluded from enjoying its benefits.", "Consumers pay a low price.", "Economies of scale exist over the entire range of output for which there is a demand.", "Consumers must pay a high price to enjoy its benefits."],
+        "correctOptionIndex": 0,
+        "explanation": "Public goods are characterized by non-excludability, meaning no one can be excluded from their benefits."
+      },
+      {
+        "id": "q10",
+        "text": "The tragedy of the commons is the absence of incentives to:",
+        "options": ["Discover new common resources.", "Export wool in sixteenth-century England.", "Prevent overuse of common resources.", "Prevent underuse of common resources.", "Reduce marginal cost of common resources."],
+        "correctOptionIndex": 2,
+        "explanation": "The tragedy of the commons refers to the overuse of common resources due to lack of individual incentives to conserve."
+      },
+      {
+        "id": "q11",
+        "text": "Unintended costs or benefits imposed on third parties:",
+        "options": ["Market failure", "Externalities", "Social cost", "Asymmetric information", "Moral hazard", "Adverse selection"],
+        "correctOptionIndex": 1,
+        "explanation": "Externalities are the unintended costs or benefits that affect third parties not involved in a transaction."
+      },
+      {
+        "id": "q12",
+        "text": "Situation in which one side of the market (buyer or seller) has more information than the other side (buyer or seller):",
+        "options": ["Market failure", "Externalities", "Social cost", "Asymmetric information", "Moral hazard", "Adverse selection"],
+        "correctOptionIndex": 3,
+        "explanation": "Asymmetric information occurs when one party in a transaction has more or better information than the other."
+      },
+      {
+        "id": "q13",
+        "text": "The failure of the market to achieve an optimal allocation of the economy’s resources:",
+        "options": ["Market failure", "Externalities", "Social cost", "Asymmetric information", "Moral hazard", "Adverse selection"],
+        "correctOptionIndex": 0,
+        "explanation": "Market failure refers to the situation where the allocation of resources is not efficient."
+      },
+      {
+        "id": "q14",
+        "text": "The cost to society of producing a good, including both the private costs and the externalities costs:",
+        "options": ["Market failure", "Externalities", "Social cost", "Asymmetric information"],
+        "correctOptionIndex": 2,
+        "explanation": "Social cost includes both private costs and external costs associated with the production of a good."
+      },
+      {
+        "id": "q15",
+        "text": "Benefits from these goods are not diminished by consumption and cannot be withheld from anyone:",
+        "options": ["Market failure", "Externalities", "Social cost", "Asymmetric information"],
+        "correctOptionIndex": 1,
+        "explanation": "Externalities can refer to benefits that are not diminished by consumption and cannot be withheld."
+      },
+      {
+        "id": "q16",
+        "text": "What are the two key characteristics of public goods?",
+        "options": ["Non-rivalry and non-excludability", "Rivalry and excludability", "Non-rivalry and excludability", "Rivalry and non-excludability"],
+        "correctOptionIndex": 0,
+        "explanation": "Public goods are characterized by non-rivalry and non-excludability."
+      },
+      {
+        "id": "q17",
+        "text": "Name two public goods and explain why they are public goods.",
+        "options": ["National defense and clean air", "Street lighting and private education", "Healthcare and water supply", "Street lighting and private healthcare"],
+        "correctOptionIndex": 0,
+        "explanation": "National defense and clean air are public goods because they are non-excludable and non-rivalrous."
+      },
+      {
+        "id": "q18",
+        "text": "What is the free rider problem?",
+        "options": ["When the government can’t provide public goods", "When people benefit from a good without paying for it", "When firms don’t cooperate to increase profits", "When consumers prefer to buy private goods"],
+        "correctOptionIndex": 1,
+        "explanation": "The free rider problem occurs when individuals benefit from resources, goods, or services without paying for them."
+      },
+      {
+        "id": "q19",
+        "text": "Explain why the federal government funds national defense.",
+        "options": ["To provide benefits to society that cannot be withheld", "Because it is a private good that people will pay for", "To make sure only certain people can enjoy it", "To sell it for a profit"],
+        "correctOptionIndex": 0,
+        "explanation": "The federal government funds national defense to provide benefits that are non-excludable and non-rivalrous."
+      },
+      {
+        "id": "q20",
+        "text": "Suppose that a producer of commodity Y is located upstream of river Z. The MC of producing Y is given by the function MC = 10 + 0.5Y. In addition to this, there is an external cost of Birr 10 per unit of product Y, which causes damage to the river. The MR from each unit of Y is given by MR = 30 - 0.5Y."
+      }
+    ]
+} 
+ 

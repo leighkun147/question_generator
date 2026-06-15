@@ -1,0 +1,709 @@
+{
+    "title": "History EUEE (ሙከራ)",
+    "duration": 60,
+    "constants": null,
+    "numberOfQuestions": 100,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "With which of the following ideas is capitalism associated?",
+        "options": ["Serfdom", "Equality of Classes", "Controlled Markets", "Making Profit"],
+        "correctOptionIndex": 3,
+        "explanation": "Capitalism is associated with the idea of making profit."
+      },
+      {
+        "id": "q2",
+        "text": "What was the fundamental organizational change that led to the Industrial Revolution?",
+        "options": ["The shift from the dispersed system to factory production", "The replacement of animal and human labor by machines", "The shift from coal to water to generate power", "The development of banks to lend money to enterprises"],
+        "correctOptionIndex": 0,
+        "explanation": "The shift from the dispersed system to factory production was a fundamental change that led to the Industrial Revolution."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following was a consequence of the American Civil War?",
+        "options": ["The end of racial oppression in the USA", "The end of the institution of slavery in the USA", "The economic prosperity of the Southern planter class", "The acquisition of parts of the USA by France"],
+        "correctOptionIndex": 1,
+        "explanation": "The American Civil War led to the end of the institution of slavery in the USA."
+      },
+      {
+        "id": "q4",
+        "text": "What was the major consequence of the Second Balkan War?",
+        "options": ["The deepening of hostility between Austria-Hungary and Serbia over territorial claims", "The forced withdrawal of Ottoman Turkey from all its European territories", "The emergence of conflict between Balkan nationalism and the Ottoman Empire", "The emergence of several countries such as Greece and Macedonia as independent nations"],
+        "correctOptionIndex": 0,
+        "explanation": "The Second Balkan War deepened hostility between Austria-Hungary and Serbia over territorial claims."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following innovations contributed to the success of European imperialism in Africa in the late 19th century?",
+        "options": ["The discovery of cement for building efficient roads", "The development of techniques for exploring minerals", "The numerical superiority of white armies over Africans", "The discovery of medical protection against malaria"],
+        "correctOptionIndex": 1,
+        "explanation": "The development of techniques for exploring minerals contributed to the success of European imperialism in Africa."
+      },
+      {
+        "id": "q6",
+        "text": "What was the main feature of British indirect rule?",
+        "options": ["The exclusion of Africans from the administration of the colonies", "The use of extensive violence to mobilize commodities for export", "The granting of Africans British citizenship with political rights", "The use of Africans in the administration of the colonies"],
+        "correctOptionIndex": 3,
+        "explanation": "British indirect rule involved the use of Africans in the administration of the colonies."
+      },
+      {
+        "id": "q7",
+        "text": "How did long-distance trade facilitate interaction among Ethiopia’s population?",
+        "options": ["By helping introduce Orthodox Christianity to different parts of the region", "By giving rise to markets that served as centers of cultural interaction", "By spreading democratic institutions such as Gada to new areas", "By making use of a common medium of exchange"],
+        "correctOptionIndex": 1,
+        "explanation": "Long-distance trade facilitated interaction by giving rise to markets that served as centers of cultural interaction."
+      },
+      {
+        "id": "q8",
+        "text": "Why did Emperor Tewodros’ modernization attempts fail?",
+        "options": ["He lacked the technology and resources necessary to implement reforms", "He tried to simply copy Western institutions rather than adapt them to local conditions", "He angered the European powers who could have helped him", "The British opposed his reforms, fearing he would create a strong Ethiopian state"],
+        "correctOptionIndex": 1,
+        "explanation": "Emperor Tewodros' modernization attempts failed because he tried to copy Western institutions without adapting them to local conditions."
+      },
+      {
+        "id": "q9",
+        "text": "What was the consequence of the Treaty of Adwa in 1884?",
+        "options": ["Return of Massawa to Ethiopia", "Ethiopian hostility with Mahdist Sudan", "Ethiopian control over Matama", "Continuous Ethiopian war with Egyptians"],
+        "correctOptionIndex": 1,
+        "explanation": "The Treaty of Adwa in 1884 led to Ethiopian hostility with Mahdist Sudan."
+      },
+      {
+        "id": "q10",
+        "text": "What was the significance of the Battle of Segale in 1916 in Ethiopian politics?",
+        "options": ["It ended the political influence of Wollo in national politics", "It led to the victory of progressive groups in court politics", "It marked the end of the influence of Tripartite powers in Ethiopia", "It marked a shift of power from Shewa to Wollo"],
+        "correctOptionIndex": 0,
+        "explanation": "The Battle of Segale in 1916 ended the political influence of Wollo in national politics."
+      },
+      {
+        "id": "q11",
+        "text": "Which one of the following is correct about the importance of history?",
+        "options": ["It enables people to become less spiritual and more secular", "It helps us understand contemporary issues", "It encourages people to focus more on local than global issues", "It deepens extreme nationalism among diverse populations"],
+        "correctOptionIndex": 1,
+        "explanation": "History helps us understand contemporary issues."
+      },
+      {
+        "id": "q12",
+        "text": "Which one of the following is correct according to the scientific story of human evolution?",
+        "options": ["The earliest human species originated in Africa and spread out to other continents", "The major difference among the various hominid species is in terms of height and weight", "It is by the types of iron tools they made that we differentiate among hominids"],
+        "correctOptionIndex": 0,
+        "explanation": "The earliest human species originated in Africa and spread out to other continents."
+      },
+      {
+        "id": "q13",
+        "text": "What was the Ethiopian state that had emerged immediately before Aksum?",
+        "options": ["Damot", "Adulis", "Haulti", "Damat"],
+        "correctOptionIndex": 3,
+        "explanation": "The Ethiopian state that emerged immediately before Aksum was Damat."
+      },
+      {
+        "id": "q14",
+        "text": "To which language superfamily do the Omotic languages belong?",
+        "options": ["Khoisan", "Niger-Congo", "Afro-Asiatic", "Nilo-Saharan"],
+        "correctOptionIndex": 2,
+        "explanation": "The Omotic languages belong to the Afro-Asiatic language superfamily."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following technologies enabled ancient Egyptians to produce large surpluses and maintain an enduring state?",
+        "options": ["Building pyramids", "Inventing hieroglyphics", "Constructing irrigation canals", "The art of mummification"],
+        "correctOptionIndex": 2,
+        "explanation": "Constructing irrigation canals enabled ancient Egyptians to produce large surpluses and maintain an enduring state."
+      },
+      {
+        "id": "q16",
+        "text": "Which one of the following is correct about pre-colonial American civilizations?",
+        "options": ["They all achieved high standards of urban development and city structures", "While the Inca built extensive roads, the Maya developed an accurate calendar", "The development of writing distinguished the Aztec civilization from Mayan and Incan civilizations", "The Inca put up stronger resistance against the Spanish because their tools were made of silver"],
+        "correctOptionIndex": 1,
+        "explanation": "While the Inca built extensive roads, the Maya developed an accurate calendar."
+      },
+      {
+        "id": "q17",
+        "text": "To which power did Aksum eventually lose control over the Red Sea trade?",
+        "options": ["Muslim Arabia", "Ottoman Turkey", "Mamluk Egypt", "Persia"],
+        "correctOptionIndex": 0,
+        "explanation": "Aksum eventually lost control over the Red Sea trade to Muslim Arabia."
+      },
+      {
+        "id": "q18",
+        "text": "What was the major achievement of Muslim Arabs under the immediate successors of the Prophet Muhammad?",
+        "options": ["Moving the center of the empire outside of Arabia and Syria", "The capture of Medina and its selection as the religious center", "The capture of extensive territories from Persia and the Byzantine Empire", "The opening of trade routes connecting Arabia with India"],
+        "correctOptionIndex": 2,
+        "explanation": "The major achievement was the capture of extensive territories from Persia and the Byzantine Empire."
+      },
+      {
+        "id": "q19",
+        "text": "Which one of the following was a cultural failure of the Zagwe dynasty?",
+        "options": ["The continuation of Christianity as the official state religion", "The use of the Agaw language for both court and church functions", "The shift of pilgrimages from the Holy Land to Lalibela", "The development of rules about royal succession"],
+        "correctOptionIndex": 0,
+        "explanation": "The cultural failure was the continuation of Christianity as the official state religion."
+      },
+      {
+        "id": "q20",
+        "text": "Why did the medieval Ethiopian Christian kingdom rely on mobile courts?",
+        "options": ["The tradition of permanent capitals was not familiar before", "A movable capital made it possible to administer a vast empire easily", "Permanent capitals were easy targets for attack by subject populations", "The empire lacked materials to construct permanent settlements"],
+        "correctOptionIndex": 1,
+        "explanation": "A movable capital made it possible to administer a vast empire easily."
+      },
+      {
+        "id": "q21",
+        "text": "What was the major failure of early capitalism in Europe?",
+        "options": ["Greater use of money as capital rather than just income", "The shift in motivation from making profits to humanitarianism", "Decline in international trade due to internal and external wars", "The replacement of human and animal labor with machines in production"],
+        "correctOptionIndex": 1,
+        "explanation": "The major failure was the shift in motivation from making profits to humanitarianism."
+      },
+      {
+        "id": "q22",
+        "text": "Which one of the following is correct about the Aksumite Empire?",
+        "options": ["Its expansion was due to the desire to control trade routes", "It was established by immigrants from South Arabia", "It directly inherited the political institutions of Punt and Damat", "Its rulers ruled their subjects directly"],
+        "correctOptionIndex": 0,
+        "explanation": "Its expansion was due to the desire to control trade routes."
+      },
+      {
+        "id": "q23",
+        "text": "What explains the rise of Zagwe Dynasty to power?",
+        "options": ["Their success in effectively mobilizing the Agaw people", "Their achievement in architecture development", "Their integration into Aksumite economic and politics", "Their success in preserving Christianity elements"],
+        "correctOptionIndex": 2,
+        "explanation": "Their integration into Aksumite economic and politics explains the rise of the Zagwe Dynasty to power."
+      },
+      {
+        "id": "q24",
+        "text": "Which one of the following accounts for the downfall of the Zagwe?",
+        "options": ["Succession struggle", "Economic decline", "Outbreak of plague", "Religion controversy"],
+        "correctOptionIndex": 0,
+        "explanation": "Succession struggle accounts for the downfall of the Zagwe."
+      },
+      {
+        "id": "q25",
+        "text": "Which idea from the Renaissance period became dominant in the modern world?",
+        "options": ["The divine origin of human life", "Recognizability of secular life", "The non-understandability of the universe", "The reason and the possibility of progress"],
+        "correctOptionIndex": 3,
+        "explanation": "The reason and the possibility of progress became dominant in the modern world."
+      },
+      {
+        "id": "q26",
+        "text": "How did Yekuno Amlak restore the so-called 'Solomonic' Dynasty in 1270?",
+        "options": ["By referring to the Zagwe as usurpers and hence eroding its acceptance", "By securing recognition from the Egyptian Coptic Church", "By getting support from the holy land of Jerusalem", "By blocking the Zagwe from being crowned as Emperors at Aksum"],
+        "correctOptionIndex": 0,
+        "explanation": "Yekuno Amlak restored the 'Solomonic' Dynasty by referring to the Zagwe as usurpers."
+      },
+      {
+        "id": "q27",
+        "text": "How did Islam spread into Central and Eastern Ethiopia during the medieval period?",
+        "options": ["Through Islamic holy war of jihads", "Through the immigration of Arab clans", "Through the agency of nomadic pastoralists", "Through the activities of traders and sheikhs"],
+        "correctOptionIndex": 3,
+        "explanation": "Islam spread through the activities of traders and sheikhs."
+      },
+      {
+        "id": "q28",
+        "text": "What was the main factor for the expansion of the Christian kingdom in north and central Ethiopia from the 13th to 16th century?",
+        "options": ["The wish to convert Muslim population to Christianity", "The desire to establish ports on the Red Sea and the Indian Ocean", "The desire to increase the revenue by controlling trade routes", "The wish to acquire new lands for a rapidly growing population"],
+        "correctOptionIndex": 2,
+        "explanation": "The main factor was the desire to increase the revenue by controlling trade routes."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following was a consequence of the wars between the Christian State and Adal under Imam Ahmed al-Ghazi?",
+        "options": ["The decline of the importance of trade roads leading to Zeila", "The partition of the Red Sea between the Portuguese and the Ottoman", "The end of roaming of the Christian state from permanent seat in Shewa", "The adoption of agriculture by many pastoralists in eastern Ethiopia"],
+        "correctOptionIndex": 0,
+        "explanation": "The consequence was the decline of the importance of trade roads leading to Zeila."
+      },
+      {
+        "id": "q30",
+        "text": "What distinguished Imam Ahmed al-Ghazi from his predecessors?",
+        "options": ["His use of cavalry, cannons, and infiltratory force in his wars", "His mobilization of armies from Afar and Somali in his campaigns", "His use of religious animosity to mobilize the Muslim population", "His decision to conquer the Christian kingdom rather than raid it"],
+        "correctOptionIndex": 3,
+        "explanation": "Imam Ahmed al-Ghazi distinguished himself by deciding to conquer the Christian kingdom rather than raid it."
+      },
+      {
+        "id": "q31",
+        "text": "Which one of the following explains why Italian unification became successful?",
+        "options": ["The adoption of mixed strategy by Italians that combined armed uprising and diplomatic pressure", "The decision of Austrian Habsburgs to support Italian unification", "The weakening of the Habsburgs economically and politically", "The mobilization of laborers and conservatives in the Papal state by Piedmont-Sardinia for the cause"],
+        "correctOptionIndex": 3,
+        "explanation": "The mobilization of laborers and conservatives in the Papal state by Piedmont-Sardinia for the cause explains the success of Italian unification."
+      },
+      {
+        "id": "q32",
+        "text": "Which one of the following was a major factor for the colonial occupation in Africa?",
+        "options": ["Collection of ethnographic and geographical information by missionaries and explorers", "Internal divisions within African society and the factional support provided by Europeans", "Europeans' military and technological superiority over the pre-colonial African states", "The absence of centralized state structure among many African populations at the time"],
+        "correctOptionIndex": 2,
+        "explanation": "Europeans' military and technological superiority was a major factor for the colonial occupation in Africa."
+      },
+      {
+        "id": "q33",
+        "text": "Who were the traders that dominated long-distance trade in the southwestern region during the 19th century?",
+        "options": ["Saffare", "Jabarti", "Jallaba", "Afkala"],
+        "correctOptionIndex": 3,
+        "explanation": "Afkala dominated long-distance trade in the southwestern region during the 19th century."
+      },
+      {
+        "id": "q34",
+        "text": "What does the Wuchale Treaty of 1889 reveal about Emperor Yohannes' style of rule?",
+        "options": ["He favored negotiations in power-sharing to build imperial authority", "He was cruel towards his rebels and sought to eliminate them for good", "He lacked consistency in his approach to local rulers", "He was influenced by his religious zeal in his administration"],
+        "correctOptionIndex": 0,
+        "explanation": "Emperor Yohannes favored negotiations in power-sharing to build imperial authority."
+      },
+      {
+        "id": "q35",
+        "text": "Which one of the following was the consequence of the Battle of Adwa?",
+        "options": ["The acquisition of an outlet to the sea for Ethiopia", "The end of Ethiopian encirclement by hostile powers", "The recognition of Ethiopia as an independent country", "The end of Italian colonial aspiration in the Horn of Africa"],
+        "correctOptionIndex": 2,
+        "explanation": "The consequence of the Battle of Adwa was the recognition of Ethiopia as an independent country."
+      },
+      {
+        "id": "q36",
+        "text": "Which of the following was a feature of the period of diarchy in Ethiopian politics?",
+        "options": ["The absence of power struggle within the ruling class", "Struggle for power among groups within the ruling class", "The introduction of major political and constitutional reforms", "Rapid penetration of foreign capital into the country"],
+        "correctOptionIndex": 1,
+        "explanation": "The feature was the struggle for power among groups within the ruling class."
+      },
+      {
+        "id": "q37",
+        "text": "Why did the Shoan nobility remove Itege Tayitu from power in 1910?",
+        "options": ["They disliked her attempt to undermine Shoan dominance", "She favored the Germans over Britain and France in a diplomatic shift", "She began to reverse the modernization steps of Emperor Menelik", "She demonstrated a lack of judgment in making decisions"],
+        "correctOptionIndex": 0,
+        "explanation": "The Shoan nobility removed Itege Tayitu from power because they disliked her attempt to undermine Shoan dominance."
+      },
+      {
+        "id": "q38",
+        "text": "Which one of the following initiatives of Lij Eyasu can be said to have improved the condition of Ethiopian peasantry?",
+        "options": ["The establishment of a modern police force called Terenbulle as the first municipal force", "The requirement that all businesses should be audited periodically to ensure they paid taxes", "The appointment of local administrators on the basis of merit to the central administration office", "The decision that the payment of tithe (asrat) should be based on actual produce"],
+        "correctOptionIndex": 3,
+        "explanation": "The decision that the payment of tithe (asrat) should be based on actual produce improved the condition of Ethiopian peasantry."
+      },
+      {
+        "id": "q39",
+        "text": "In what way did the Constitution of 1931 contribute to the consolidation of Haile Selassie I's autocratic power?",
+        "options": ["It gave the Emperor the right to pardon crimes against the state", "It created a parliament that would debate and approve legislation", "It reduced the power of nobilities not to challenge his power", "It enhanced the image of the Emperor as a progressive leader"],
+        "correctOptionIndex": 2,
+        "explanation": "The Constitution of 1931 reduced the power of nobilities not to challenge Haile Selassie I's power."
+      },
+      {
+        "id": "q40",
+        "text": "Which one of the following African resistance movements was related to colonial cotton plantations?",
+        "options": ["The Ndebele Resistance of Zimbabwe", "The Maji Maji Rebellion in Tanganyika", "The resistance of Ashanti Kingdom", "The resistance of Mandinka Empire"],
+        "correctOptionIndex": 1,
+        "explanation": "The Maji Maji Rebellion in Tanganyika was related to colonial cotton plantations."
+      },
+      {
+        "id": "q41",
+        "text": "Why did Bismarck organize the alliance system?",
+        "options": ["To solve European colonial rivalry in Africa peacefully", "To weaken British dominance in European politics", "To support the Ottoman Empire against Russian expansion", "To secure protection for Germany against French hostility"],
+        "correctOptionIndex": 3,
+        "explanation": "Bismarck organized the alliance system to secure protection for Germany against French hostility."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following was a consequence of the 1917 Revolution in Russia?",
+        "options": ["The restoration of Russia's control over neighboring states such as Ukraine and Poland", "The implementation of Communism as an official ideology in Russia and its influence worldwide", "The withdrawal of Russia from international politics until the beginning of World War I", "A shift of Russian modernization efforts from the cities to the countryside"],
+        "correctOptionIndex": 1,
+        "explanation": "The consequence was the implementation of Communism as an official ideology in Russia and its influence worldwide."
+      },
+      {
+        "id": "q43",
+        "text": "What was the immediate cause for the Second World War?",
+        "options": ["The publication of Axis powers' secret plan to partition the globe", "The withdrawal of Germans' pledge to guarantee the sovereignty of Czechoslovakia", "Britain's decision to occupy the port of Danzig as a pre-emptive action against German invasion", "Germany's invasion of Poland threatened both Britain and France"],
+        "correctOptionIndex": 3,
+        "explanation": "The immediate cause for the Second World War was Germany's invasion of Poland, which threatened both Britain and France."
+      },
+      {
+        "id": "q44",
+        "text": "Which organ of the UN was responsible for facilitating the independence of former mandated territories?",
+        "options": ["The Security Council", "The Trusteeship Council", "The International Court of Justice", "The UN Secretariat"],
+        "correctOptionIndex": 1,
+        "explanation": "The Trusteeship Council was responsible for facilitating the independence of former mandated territories."
+      },
+      {
+        "id": "q45",
+        "text": "Which one of the following was the consequence of the Marshall Plan?",
+        "options": ["The containment of Communism from spreading to Asia and Africa", "The division of Germany between the capitalist West and the communist East", "The extension of American political influence to Latin American countries", "The economic recovery of Western European countries after World War II"],
+        "correctOptionIndex": 3,
+        "explanation": "The consequence of the Marshall Plan was the economic recovery of Western European countries after World War II."
+      },
+      {
+        "id": "q46",
+        "text": "What was the cause of the Cold War?",
+        "options": ["Conflict between the supporters of free market and planned economic system", "Desire of the superpowers to extend their political and strategic influence across the globe", "Differences between the two superpowers on how to partition Africa and Asia", "Rivalry between the superpowers to send the first mission to outer space"],
+        "correctOptionIndex": 1,
+        "explanation": "The cause of the Cold War was the desire of the superpowers to extend their political and strategic influence across the globe."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following countries did not belong to the Warsaw Pact?",
+        "options": ["Romania", "The Soviet Union", "West Germany", "Hungary"],
+        "correctOptionIndex": 2,
+        "explanation": "West Germany did not belong to the Warsaw Pact."
+      },
+      {
+        "id": "q48",
+        "text": "What was the Vietnamese city that was renamed as Ho Chi Minh City following the Communist victory over the US?",
+        "options": ["Saigon", "Beijing", "Dien Bien Phu", "Hanoi"],
+        "correctOptionIndex": 0,
+        "explanation": "Saigon was renamed as Ho Chi Minh City following the Communist victory over the US."
+      },
+      {
+        "id": "q49",
+        "text": "Which of the following was a factor for the collapse of Communism in the late 1980s?",
+        "options": ["The rise of anti-communist movements in Eastern Europe", "Political and economic reforms initiated by Gorbachev", "Rivalry between the Soviet and Chinese forms of communism", "Loss of popular support for the ideology at the global level"],
+        "correctOptionIndex": 1,
+        "explanation": "Political and economic reforms initiated by Gorbachev were a factor for the collapse of Communism in the late 1980s."
+      },
+      {
+        "id": "q50",
+        "text": "Why did the Imperial government fail to carry out a land reform program in the late 1960s and early 1970s?",
+        "options": ["It lacked the technical and financial resources for its realization", "It feared that there would be opposition from the peasantry", "It was preoccupied with peasant rebellions in Gojam and Bale", "It feared that there would be strong opposition from the big landowners"],
+        "correctOptionIndex": 3,
+        "explanation": "The Imperial government failed to carry out a land reform program because it feared strong opposition from the big landowners."
+      },
+      {
+        "id": "q51",
+        "text": "To which of the following is the concept of objectivity related when applied to the study of history?",
+        "options": ["Interpreting events based on one’s subjective experience", "Explaining change in a clear and logical manner", "Avoiding subjectivity on the part of the historian", "Identifying original sources by the historian"],
+        "correctOptionIndex": 2,
+        "explanation": "The concept of objectivity is related to avoiding subjectivity on the part of the historian."
+      },
+      {
+        "id": "q52",
+        "text": "What is the significance of periodization in historical studies?",
+        "options": ["Tracing continuities and changes over time", "Making the work of historians more usable as a source", "Distinguishing professional history from popular history", "Sorting out factual details from fictional narratives"],
+        "correctOptionIndex": 0,
+        "explanation": "Periodization helps in tracing continuities and changes over time."
+      },
+      {
+        "id": "q53",
+        "text": "With which of the following homo species are Acheulean tools associated?",
+        "options": ["Homo africanus", "Homo habilis", "Homo erectus", "Homo sapiens"],
+        "correctOptionIndex": 2,
+        "explanation": "Acheulean tools are associated with Homo erectus."
+      },
+      {
+        "id": "q54",
+        "text": "Which of the following is a characteristic of the Upper Paleolithic?",
+        "options": ["Composite tools made out of stone and bone", "Lack of change in tool-making techniques in Africa", "Tools made out of metals like copper and bronze", "Highly selective breeding of livestock"],
+        "correctOptionIndex": 0,
+        "explanation": "A characteristic of the Upper Paleolithic is composite tools made out of stone and bone."
+      },
+      {
+        "id": "q55",
+        "text": "Which of the following explanations is not correct according to the theories of the emergence of early states?",
+        "options": ["Those who control trade routes become rulers", "Successful military leaders become kings", "Priests established political control in the name of gods", "People who organize religious pilgrimages become leaders"],
+        "correctOptionIndex": 3,
+        "explanation": "The explanation that people who organize religious pilgrimages become leaders is not correct according to the theories of the emergence of early states."
+      },
+      {
+        "id": "q56",
+        "text": "Which of the following was a major achievement of the Indus Valley Civilization?",
+        "options": ["The development of a writing system", "The construction of refined Buddhist temples", "The development of urban planning techniques", "The writing of complex legal codes"],
+        "correctOptionIndex": 2,
+        "explanation": "A major achievement of the Indus Valley Civilization was the development of urban planning techniques."
+      },
+      {
+        "id": "q57",
+        "text": "What was the major contribution of Greek civilization to the Western world?",
+        "options": ["Ideas about direct participation in democracy", "Rejection of slavery as an institution", "The techniques of building roads that last long", "The use of wheeled transport"],
+        "correctOptionIndex": 0,
+        "explanation": "The major contribution of Greek civilization to the Western world was ideas about direct participation in democracy."
+      },
+      {
+        "id": "q58",
+        "text": "What was a common achievement of the civilizations of Egypt and Mesopotamia?",
+        "options": ["The invention of techniques for preserving bodies of the dead", "The development of writing systems for administrative purposes", "The construction of elaborate religious buildings using clay bricks", "The invention of techniques for purifying copper and iron"],
+        "correctOptionIndex": 1,
+        "explanation": "A common achievement of the civilizations of Egypt and Mesopotamia was the development of writing systems for administrative purposes."
+      },
+      {
+        "id": "q59",
+        "text": "Which of the following characterized feudal society in medieval Europe?",
+        "options": ["The revival of patronage for art and architecture", "The establishment of centralized empires", "The existence of large and flourishing trade centers", "The decentralization of state power"],
+        "correctOptionIndex": 3,
+        "explanation": "Feudal society in medieval Europe was characterized by the decentralization of state power."
+      },
+      {
+        "id": "q60",
+        "text": "Which of the following is correct about Byzantine emperors?",
+        "options": ["They were both religious and political leaders", "Their power was checked by the Orthodox Church", "They exercised absolute power over their subjects", "Their rule was based on the model of Athenian politics"],
+        "correctOptionIndex": 2,
+        "explanation": "Byzantine emperors exercised absolute power over their subjects."
+      },
+      {
+        "id": "q61",
+        "text": "Why did the 1916 attempted coup against Emperor Haile Selassie fail?",
+        "options": ["There was disagreement between the coup leaders on what to do with Haile Selassie officials", "The coup leaders failed to secure support from the Army and Air Force", "The coup leaders failed to secure control of the radio station and the Imperial Palace", "The coup leaders did not set up a government immediately after capturing power"],
+        "correctOptionIndex": 1,
+        "explanation": "The 1916 attempted coup against Emperor Haile Selassie failed because the coup leaders failed to secure support from the Army and Air Force."
+      },
+      {
+        "id": "q62",
+        "text": "Which of the following initiatives of the Derg had a major socio-economic consequence for the peasantry?",
+        "options": ["The land reform", "The literacy campaign", "The nationalization of industries", "The confiscation of extra houses"],
+        "correctOptionIndex": 0,
+        "explanation": "The land reform had a major socio-economic consequence for the peasantry."
+      },
+      {
+        "id": "q63",
+        "text": "What was the major factor for the outbreak of the Ethio-Somalian war of 1977/78?",
+        "options": ["Differences over interpreting the teaching of Marxism-Leninism", "Dispute between the two countries over the issue of Djibouti", "Republic of Somalia claimed the Somali-inhabited territories of Eastern Ethiopia", "Personality animosity between Colonel Mengistu and General Siad Barre"],
+        "correctOptionIndex": 2,
+        "explanation": "The major factor for the outbreak of the Ethio-Somalian war of 1977/78 was the Republic of Somalia claiming the Somali-inhabited territories of Eastern Ethiopia."
+      },
+      {
+        "id": "q64",
+        "text": "How did France punish Guinea for voting against continued political association with the former colonial master?",
+        "options": ["Sponsoring a coup against Sekou Toure", "Denying any form of assistance to the country", "Establishing a rival government in France", "Expelling Guinea from the French Union"],
+        "correctOptionIndex": 1,
+        "explanation": "France punished Guinea by denying any form of assistance to the country."
+      },
+      {
+        "id": "q65",
+        "text": "Which of the following shows the continued influence of Western countries over the economies of African countries after independence?",
+        "options": ["The export of primary and industrial products to Western countries", "The dependence on infrastructure built by the West", "The dependence on Western models of education", "The dependence of African countries on Western loans"],
+        "correctOptionIndex": 3,
+        "explanation": "The dependence of African countries on Western loans shows the continued influence of Western countries over their economies after independence."
+      },
+      {
+        "id": "q66",
+        "text": "What was the characteristic of coups in African politics after independence?",
+        "options": ["Although coups were instrumental in removing authoritarian leaders, the regimes that replaced them brought very little change", "Although coups were carried out by the military, the latter proved a revolutionary force of change in many African countries", "Like coups carried out in former French colonies, coups in former British colonies succeeded in bringing change to African politics", "Coups carried out by junior officers were successful in bringing changes that coups led by generals"],
+        "correctOptionIndex": 0,
+        "explanation": "Coups in African politics after independence were characterized by bringing very little change despite removing authoritarian leaders."
+      },
+      {
+        "id": "q67",
+        "text": "What was the major political agenda of the transitional period 1991 to 1994 in Ethiopia?",
+        "options": ["Finding a new foreign partner to help with economic and social recovery after decades of war", "Establishing an Ethiopian Army on the basis of ethnic and regional representation", "Transforming the country from a centralized command economy to one based on the principles of market liberalism", "Developing a constitution that would guarantee both the democratic rights of individuals and groups"],
+        "correctOptionIndex": 3,
+        "explanation": "The major political agenda of the transitional period 1991 to 1994 in Ethiopia was developing a constitution that would guarantee both the democratic rights of individuals and groups."
+      },
+      {
+        "id": "q68",
+        "text": "In which of the following countries did Ethiopia take part in a UN-led peacekeeping mission?",
+        "options": ["Zimbabwe", "Sierra Leone", "Liberia", "Chad"],
+        "correctOptionIndex": 2,
+        "explanation": "Ethiopia took part in a UN-led peacekeeping mission in Liberia."
+      },
+      {
+        "id": "q69",
+        "text": "Which feature of indigenous knowledge has the potential to contribute to the overall development of society?",
+        "options": ["Its sense of superiority", "Its unchanging nature", "Its disregard for morality", "Its holistic nature"],
+        "correctOptionIndex": 3,
+        "explanation": "The holistic nature of indigenous knowledge has the potential to contribute to the overall development of society."
+      },
+      {
+        "id": "q70",
+        "text": "Which one of the following is not an example of cultural heritage?",
+        "options": ["The Palace of Abba Jiffar", "Halala Kello of Dawro", "The Semen National Park", "The Al Nejashi Mosque"],
+        "correctOptionIndex": 1,
+        "explanation": "Halala Kello of Dawro is not an example of cultural heritage."
+      },
+      {
+        "id": "q71",
+        "text": "Why did the Schlieffen Plan in World War I fail?",
+        "options": ["Germany did not receive support from Turkey on time", "Russia mobilized quickly and attacked Germany", "The US refused to send the arms Germany had paid for", "Germany did not have air superiority on the Western Front"],
+        "correctOptionIndex": 1,
+        "explanation": "The Schlieffen Plan failed because Russia mobilized quickly and attacked Germany."
+      },
+      {
+        "id": "q72",
+        "text": "What was the difference between the self-help associations and the political parties that emerged in Africa in the inter-war period?",
+        "options": ["The former supported colonial rule while the latter demanded independence", "The former were led by the educated while the latter were led by traditional leaders", "The former were primarily concerned with economic issues while the latter focused on broader political matters", "The former called for gradual transfer of power to Africans while the latter demanded speedy transfer"],
+        "correctOptionIndex": 2,
+        "explanation": "The self-help associations were primarily concerned with economic issues, while the political parties focused on broader political matters."
+      },
+      {
+        "id": "q73",
+        "text": "Following the Wal-Wal incident of 1934, what action taken by Italy caused the outbreak of war between Ethiopia and Italy?",
+        "options": ["Submission of unacceptable demands to the Ethiopian government", "Decision to take the conflict to the League of Nations", "Deployment of army between Italo-Somaliland and Ethiopia", "Attempt to incite local population in the border areas to rebel"],
+        "correctOptionIndex": 0,
+        "explanation": "The outbreak of war between Ethiopia and Italy was caused by Italy's submission of unacceptable demands to the Ethiopian government."
+      },
+      {
+        "id": "q74",
+        "text": "Why did the US declare war on Japan in the Second World War?",
+        "options": ["The US disliked the prospect of modernizing and rising Japan", "Japan attacked the US bases in the Pacific at Pearl Harbor", "Japan criticized US support for the Allied powers in the Pacific", "The US wanted to take over Japanese colonies in the Far East"],
+        "correctOptionIndex": 1,
+        "explanation": "The US declared war on Japan because Japan attacked the US bases in the Pacific at Pearl Harbor."
+      },
+      {
+        "id": "q75",
+        "text": "What is the connection between the Atlantic Charter and the future UN?",
+        "options": ["The charter underlines that the establishment of an international organization to ensure world peace", "The various bodies of the future United Nations to be functional", "A detailed description of how the United Nations would be run", "The UN would be a failure if the Security Council was dominated by the big five"],
+        "correctOptionIndex": 0,
+        "explanation": "The Atlantic Charter underlines the establishment of an international organization to ensure world peace, which is connected to the future UN."
+      },
+      {
+        "id": "q76",
+        "text": "What was the cause of the first Arab-Israeli War of 1948/49?",
+        "options": ["British decision to take the issue of Palestine to the UN", "The Arab states' refusal to accept the partition of Palestine", "US decision to recognize the establishment of the state of Israel", "The Israeli occupation of Jerusalem and the West Bank"],
+        "correctOptionIndex": 1,
+        "explanation": "The cause of the first Arab-Israeli War of 1948/49 was the Arab states' refusal to accept the partition of Palestine."
+      },
+      {
+        "id": "q77",
+        "text": "Which of the following is common to national liberation movements in Kenya and Algeria?",
+        "options": ["Strong influence of communist ideology", "Strong support from socialist Tanzania", "Resort to armed struggle as a strategy", "Internal power struggle among the leaders"],
+        "correctOptionIndex": 2,
+        "explanation": "National liberation movements in Kenya and Algeria both resorted to armed struggle as a strategy."
+      },
+      {
+        "id": "q78",
+        "text": "Which one of the following African nationalist leaders took part in the 1945 Pan-African Congress that took place at Manchester?",
+        "options": ["Edward Blyden", "Julius Nyerere", "Gamal Abdel Nasser", "Kwame Nkrumah"],
+        "correctOptionIndex": 3,
+        "explanation": "Kwame Nkrumah took part in the 1945 Pan-African Congress that took place at Manchester."
+      },
+      {
+        "id": "q79",
+        "text": "Which one of the following developments characterized the post-liberation period in Ethiopia?",
+        "options": ["Frequent coup attempts", "Suppression of landlordism", "Consolidation of autocracy", "The expansion of education"],
+        "correctOptionIndex": 3,
+        "explanation": "The post-liberation period in Ethiopia was characterized by the expansion of education."
+      },
+      {
+        "id": "q80",
+        "text": "Why did the Ethio-Eritrean Federation fail?",
+        "options": ["The arrangement was subverted by the Italians", "Both unionists and separatists were dissatisfied with it", "The UN did not provide the support it promised to Ethiopia", "The federal representative in Asmara was corrupt and ineffective"],
+        "correctOptionIndex": 1,
+        "explanation": "The Ethio-Eritrean Federation failed because both unionists and separatists were dissatisfied with it."
+      },
+      {
+        "id": "q81",
+        "text": "Which Oromo group settled in the southwestern part of the Ethiopian region?",
+        "options": ["Mecha", "Borana", "Guji", "Ittu"],
+        "correctOptionIndex": 2,
+        "explanation": "The Guji Oromo group settled in the southwestern part of the Ethiopian region."
+      },
+      {
+        "id": "q82",
+        "text": "Why did Emperor Susenyos accept Catholicism?",
+        "options": ["He believed that the Catholic doctrine was superior to the teaching of the Orthodox Church", "He wanted Portuguese military help in securing an outlet through the Red Sea", "He wanted to become rich and powerful by taking over the lands of the Orthodox Church", "He hoped to get military support from Catholic countries against his rivals"],
+        "correctOptionIndex": 3,
+        "explanation": "Emperor Susenyos accepted Catholicism because he hoped to get military support from Catholic countries against his rivals."
+      },
+      {
+        "id": "q83",
+        "text": "With which of the following was the Zemene Mesafint associated?",
+        "options": ["Revival of commerce and crafts", "Consolidation of monarchial power", "Doctrinal controversy in the church", "Improvement of peasant condition"],
+        "correctOptionIndex": 2,
+        "explanation": "The Zemene Mesafint was associated with doctrinal controversy in the church."
+      },
+      {
+        "id": "q84",
+        "text": "What was the consequence of Tokugawa Shogunate’s policy for Japan?",
+        "options": ["It ended Japanese voyages of discovery in Asia and hence the economic benefits that could come from these activities", "It prevented Japan from importing firearms and hence the capacity of the state to consolidate power", "It weakened Christianity in Japan by limiting regular contacts between the Japanese and foreigners", "It limited methods of development of Japanese international trade and hence its capitalist development"],
+        "correctOptionIndex": 3,
+        "explanation": "Tokugawa Shogunate’s policy limited methods of development of Japanese international trade and hence its capitalist development."
+      },
+      {
+        "id": "q85",
+        "text": "What was the statement by John Locke that justified rebellion?",
+        "options": ["That a government cannot ask its people for additional tax without approval by Parliament or representative body", "That a government which cannot protect the natural rights of its people is not a legitimate government", "That in order to govern a government would have to call a parliament into session regularly", "That the legitimacy of a government is dependent on its ability to offer physical security to its citizens"],
+        "correctOptionIndex": 1,
+        "explanation": "John Locke stated that a government which cannot protect the natural rights of its people is not a legitimate government, justifying rebellion."
+      },
+      {
+        "id": "q86",
+        "text": "What explains the involvement of large numbers of ordinary people in the French Revolution between 1788 and early 1789?",
+        "options": ["The introduction of revolutionary ideas from the Americans", "The collapse of state security systems", "The defeat of France in the Seven Years' War", "The food crisis and ensuing economic misery"],
+        "correctOptionIndex": 3,
+        "explanation": "The involvement of large numbers of ordinary people in the French Revolution was explained by the food crisis and ensuing economic misery."
+      },
+      {
+        "id": "q87",
+        "text": "Which of the following was a consequence of the Industrial Revolution?",
+        "options": ["A decline of urban population", "The spread of the factory system", "The improvement of the life of workers", "The abolition of manual labor in manufacturing"],
+        "correctOptionIndex": 1,
+        "explanation": "A consequence of the Industrial Revolution was the spread of the factory system."
+      },
+      {
+        "id": "q88",
+        "text": "How did the Congress of Vienna of 1815 seek to establish peace across Europe?",
+        "options": ["By establishing a balance of power among European powers", "By weakening the economic and military capabilities of France", "By recognizing the democratic and nationalistic aspirations of European populations", "By agreeing to support the reforms of liberalizing European governments"],
+        "correctOptionIndex": 0,
+        "explanation": "The Congress of Vienna of 1815 sought to establish peace across Europe by establishing a balance of power among European powers."
+      },
+      {
+        "id": "q89",
+        "text": "Which one of the following groups was able to establish their own dynasty in Egypt?",
+        "options": ["Funj", "Almohadas", "Abdallabi", "Mamluks"],
+        "correctOptionIndex": 3,
+        "explanation": "The Mamluks were able to establish their own dynasty in Egypt."
+      },
+      {
+        "id": "q90",
+        "text": "Which one of the following was a consequence of the transatlantic slave trade?",
+        "options": ["The overthrow of oppressive regimes by force of arms", "Greater availability of land and hence expansion of economy", "The weakening of indigenous crops and technology due to import of European goods", "The rapid increase of population due to introduction of new food crops and medical technologies"],
+        "correctOptionIndex": 2,
+        "explanation": "A consequence of the transatlantic slave trade was the weakening of indigenous crops and technology due to the import of European goods."
+      },
+      {
+        "id": "q91",
+        "text": "Which of the following Ethiopian states had emerged first?",
+        "options": ["Gojam", "Damot", "Enarya", "Wolayta"],
+        "correctOptionIndex": 1,
+        "explanation": "Damot was the first Ethiopian state to emerge."
+      },
+      {
+        "id": "q92",
+        "text": "Which of the following was an outcome of the formation of the Ottoman Empire?",
+        "options": ["The weakening of the Persian Empire", "The spread of pastoral nomadism across Asia", "The decline of trade between Europe and Asia", "The expansion of Islam in the Balkan Peninsula"],
+        "correctOptionIndex": 3,
+        "explanation": "An outcome of the formation of the Ottoman Empire was the expansion of Islam in the Balkan Peninsula."
+      },
+      {
+        "id": "q93",
+        "text": "Which one of the following was a key feature of early capitalism in Europe?",
+        "options": ["The relocation of manufacturing from the cities to the countryside", "Massive investment in the construction of railways and roads", "The development of banking systems that facilitated long-distance trade", "The decline of power of the bourgeoisie in local and international trade"],
+        "correctOptionIndex": 2,
+        "explanation": "A key feature of early capitalism in Europe was the development of banking systems that facilitated long-distance trade."
+      },
+      {
+        "id": "q94",
+        "text": "What was the motive behind the involvement of the Portuguese and Ottomans in the Ethiopian region in the 16th century?",
+        "options": ["Establishing control over the source of the Abbay", "Spreading their respective religions in the region", "Finding markets for their manufactured goods", "Extending their economic and political influence in the region"],
+        "correctOptionIndex": 3,
+        "explanation": "The motive behind the involvement of the Portuguese and Ottomans in the Ethiopian region in the 16th century was to extend their economic and political influence in the region."
+      },
+      {
+        "id": "q95",
+        "text": "Which one of the following regions was believed to have been an area of Oromo settlement prior to the 16th-century movement?",
+        "options": ["The Ethiopia-Sudan borderlands", "The upper course of the Awash River", "The area between the Juba and Wabi Shebelle", "The area adjoining the upper Genale"],
+        "correctOptionIndex": 2,
+        "explanation": "The area between the Juba and Wabi Shebelle was believed to have been an area of Oromo settlement prior to the 16th-century movement."
+      },
+      {
+        "id": "q96",
+        "text": "Which of the following 19th-century Ethiopian societies shared a similar system of political organization?",
+        "options": ["Kaffa and Hadiya", "Wolayta and Kaffa", "Khomosha and Nuer", "Shewa and Gamo"],
+        "correctOptionIndex": 1,
+        "explanation": "Wolayta and Kaffa shared a similar system of political organization in the 19th century."
+      },
+      {
+        "id": "q97",
+        "text": "With which of the following medieval African states was Timbuktu associated?",
+        "options": ["Mali", "Ghana", "Kanem-Bornu", "Songhai"],
+        "correctOptionIndex": 0,
+        "explanation": "Timbuktu was associated with the medieval African state of Mali."
+      },
+      {
+        "id": "q98",
+        "text": "Why was the second phase of the transatlantic slave trade also known as the Triangular Trade?",
+        "options": ["Merchants involved in this trade transported slaves to the Americas using triangular-shaped ships", "Transportation of slaves to the Americas passed through three distinctive phases", "Trade linked traders and goods from the continents of Africa, Europe, and the Americas", "Slave trade during this period was dominated by Portuguese, Spanish, and Dutch"],
+        "correctOptionIndex": 2,
+        "explanation": "The second phase of the transatlantic slave trade was also known as the Triangular Trade because it linked traders and goods from the continents of Africa, Europe, and the Americas."
+      },
+      {
+        "id": "q99",
+        "text": "Which one of the following was a consequence of the Industrial Revolution?",
+        "options": ["The domination of European society by aristocrats devoted to farming and the manufacturing bourgeoisie", "The widening of income inequality between workers and capitalists", "The improvement of living and working conditions for factory workers", "Increase in unemployment due to the replacement of workers by machines"],
+        "correctOptionIndex": 1,
+        "explanation": "A consequence of the Industrial Revolution was the widening of income inequality between workers and capitalists."
+      },
+      {
+        "id": "q100",
+        "text": "What was the fundamental cause of the American War of Independence?",
+        "options": ["The introduction of different acts by the British government", "The support France gave to the colonists against the British", "The 13 colonies rejected strict rule by the British", "The passage of the Declaration of Independence by the colonists"],
+        "correctOptionIndex": 0,
+        "explanation": "The fundamental cause of the American War of Independence was the introduction of different acts by the British government."
+      }
+    ]
+  }
+  

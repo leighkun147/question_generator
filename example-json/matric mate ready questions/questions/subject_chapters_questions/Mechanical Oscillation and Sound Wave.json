@@ -1,0 +1,129 @@
+{
+    "title": "Motion in a Straight Line",
+    "duration": 30,
+    "constants": {
+      "speed_of_light": 3e8
+    },
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which formula represents a constant for light waves of different frequencies in a vacuum?",
+        "options": [
+          "Amplitude",
+          "Frequency",
+          "Speed",
+          "Wavelength"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The speed of light in a vacuum is constant for all electromagnetic waves, regardless of their frequency or wavelength."
+      },
+      {
+        "id": "q2",
+        "text": "In a vacuum, radio waves and visible light waves must have the same:",
+        "options": [
+          "Frequency",
+          "Wavelength",
+          "Period",
+          "Speed"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All electromagnetic waves, including radio waves and visible light, travel at the same speed in a vacuum (approximately 3 × 10^8 m/s)."
+      },
+      {
+        "id": "q3",
+        "text": "Radio waves and gamma rays traveling in space have the same:",
+        "options": [
+          "Decreases",
+          "Increases",
+          "Remains the same"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "All electromagnetic waves, including radio waves and gamma rays, travel at the same speed in space (vacuum)."
+      },
+      {
+        "id": "q4",
+        "text": "As the wavelength of a visible light beam is increased from violet to red, the speed of the light in a vacuum:",
+        "options": [
+          "Reflection",
+          "Illumination",
+          "Interference",
+          "The photoelectric effect"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "The speed of light in a vacuum remains constant regardless of wavelength. The correct answer should be 'Remains the same', which is not among the given options."
+      },
+      {
+        "id": "q5",
+        "text": "Which phenomenon is best explained by the wave theory?",
+        "options": [
+          "Emission of light from an energy-level transition in a hydrogen atom",
+          "Diffraction of light passing through a narrow opening",
+          "Absorption of light by a black sheet of paper",
+          "Reflection of light from a mirror"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Diffraction is a characteristic behavior of waves and is best explained by wave theory."
+      },
+      {
+        "id": "q6",
+        "text": "A sound wave has a wavelength of 2 meters and a frequency of 100 cycles per second. The speed of the wave is:",
+        "options": [
+          "220m/s",
+          "310m/s",
+          "209M/S",
+          "200M/S"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Speed = Frequency × Wavelength = 100 × 2 = 200 m/s"
+      },
+      {
+        "id": "q7",
+        "text": "Resonance occurs when one vibrating object transfers energy to a second object causing it to vibrate. The energy transfer is most efficient when, compared to the first object, the second object has the same natural:",
+        "options": [
+          "Frequency",
+          "Loudness",
+          "Amplitude",
+          "Speed"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Resonance occurs most efficiently when the natural frequencies of the two objects match."
+      },
+      {
+        "id": "q8",
+        "text": "A student in a band notices that a drum vibrates when another instrument emits a certain frequency note. This phenomenon illustrates:",
+        "options": [
+          "Reflection",
+          "Resonance",
+          "Refraction",
+          "Diffraction"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "This is an example of resonance, where one object vibrates in response to the vibrations of another at a specific frequency."
+      },
+      {
+        "id": "q9",
+        "text": "When air is blown across the top of an open water bottle, air molecules in the bottle vibrate at a particular frequency and sound is produced. This phenomenon is called:",
+        "options": [
+          "Diffraction",
+          "Refraction",
+          "Resonance",
+          "The Doppler effect"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "This is an example of resonance, where the air column in the bottle vibrates at its natural frequency."
+      },
+      {
+        "id": "q10",
+        "text": "What is the frequency of a light wave with a wavelength of 6.0×10−7 meters traveling through space?",
+        "options": [
+          "51014HZ",
+          "8.51014HZ",
+          "2.51014HZ",
+          "9.5 1014"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Use the formula: frequency = speed of light / wavelength = (3 × 10^8 m/s) / (6.0 × 10^-7 m) = 5 × 10^14 Hz. The closest answer is 5 × 10^14 Hz."
+      }
+    ]
+  }

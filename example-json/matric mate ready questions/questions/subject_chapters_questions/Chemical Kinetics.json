@@ -1,0 +1,436 @@
+{
+    "title": "Chemical kinetics",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 56,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The rate of a chemical reaction can be expressed in:",
+        "options": [
+          "grams per mole",
+          "energy consumed per mole",
+          "volume of gas per unit time",
+          "moles formed per litre of solution"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The rate of a chemical reaction is often expressed as moles formed per litre of solution."
+      },
+      {
+        "id": "q2",
+        "text": "Consider the following reaction: Under certain conditions, the rate of decomposition of NO₂ is 3.2 × 10⁻³ mol/s. The rate of formation of O₂ is:",
+        "options": [
+          "1.6 × 10⁻³ mol/s",
+          "3.2 × 10⁻³ mol/s",
+          "4.8 × 10⁻³ mol/s",
+          "6.4 × 10⁻³ mol/s"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "According to stoichiometry, the rate of formation of O₂ is half that of NO₂."
+      },
+      {
+        "id": "q3",
+        "text": "Consider the following reaction: At a certain temperature, the rate of decomposition of N₂O₅ is 2.5 × 10⁻⁶ mol/s. The rate of formation of NO₂ is:",
+        "options": [
+          "1.0 × 10⁻⁵ mol/s",
+          "1.3 × 10⁻⁶ mol/s",
+          "2.5 × 10⁻⁶ mol/s",
+          "5.0 × 10⁻⁶ mol/s"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The rate of formation of NO₂ is equal to the rate of decomposition of N₂O₅."
+      },
+      {
+        "id": "q4",
+        "text": "Consider the following reaction: The rate of formation of NH₃ is 3.0 mL/min. The rate of consumption of H₂ is:",
+        "options": [
+          "1.5 mL/min",
+          "2.0 mL/min",
+          "4.5 mL/min",
+          "9.0 mL/min"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The stoichiometric ratio shows that H₂ is consumed at a rate of 4.5 mL/min."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following units can be used to express the rate of a chemical reaction?",
+        "options": [
+          "mL/g",
+          "mol/L",
+          "g/mol",
+          "mol/min"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The rate of a chemical reaction can be expressed in mol/min."
+      },
+      {
+        "id": "q6",
+        "text": "Consider the following reaction: At a certain temperature, 1.0 mol CH₄ is consumed in 4.0 minutes. The rate of production of H₂O is:",
+        "options": [
+          "0.25 mol/min",
+          "0.50 mol/min",
+          "2.0 mol/min",
+          "8.0 mol/min"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The rate of production of H₂O is 0.50 mol/min based on the stoichiometry."
+      },
+      {
+        "id": "q7",
+        "text": "Consider the graph for the following reaction: The average rate of reaction is greatest in the time interval:",
+        "options": [
+          "0-1 minute",
+          "0-2 minutes",
+          "0-3 minutes",
+          "0-4 minutes"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The average rate of reaction is greatest in the first minute."
+      },
+      {
+        "id": "q8",
+        "text": "Consider the following reaction: Data collected for the above reaction are summarized in the table below: The rate of this reaction can be measured in units of:",
+        "options": [
+          "g/min",
+          "g/mL",
+          "min/mL",
+          "g/(mL)(°C)"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The rate of reaction is often expressed in g/(mL)(°C)."
+      },
+      {
+        "id": "q9",
+        "text": "An 8.00 g piece of magnesium was placed into 6.0 M HCl. After 25 s, 3.50 g of unreacted magnesium remained. The average rate at which magnesium was consumed is:",
+        "options": [
+          "0.14 g/s",
+          "0.18 g/s",
+          "0.32 g/s",
+          "4.50 g/s"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The average rate is calculated based on the mass consumed over time."
+      },
+      {
+        "id": "q10",
+        "text": "Consider the following reaction: Solid zinc was added to 1.0 M HCl. In 20.0 s, the temperature of the container increased by 0.5°C and 25.00 mL of H₂ was produced. The rate of this reaction was:",
+        "options": [
+          "0.5°C/s",
+          "1.0 M HCl/s",
+          "1.25 mL H₂/s",
+          "0.050 mol HCl/s"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The rate is calculated based on the volume of gas produced per time interval."
+      },
+      {
+        "id": "q11",
+        "text": "Consider the following reaction: If the rate of formation of NH₃ is 9.0 × 10⁻⁴ mol/s, then the rate of consumption of N₂ is:",
+        "options": [
+          "4.5 × 10⁻⁴ mol/s",
+          "6.0 × 10⁻⁴ mol/s",
+          "9.0 × 10⁻⁴ mol/s",
+          "1.4 × 10⁻³ mol/s"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The rate of consumption of N₂ is half that of NH₃."
+      },
+      {
+        "id": "q12",
+        "text": "Consider the reaction: A 0.040 mol piece of aluminum reacted completely in 20s. The rate of formation of hydrogen gas is:",
+        "options": [
+          "0.0013 mol/s",
+          "0.0020 mol/s",
+          "0.0030 mol/s",
+          "0.0060 mol/s"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Rate is calculated based on the amount of aluminum and the time."
+      },
+      {
+        "id": "q13",
+        "text": "A 25.0 mL sample of hydrogen peroxide decomposes producing 50.0 mL of oxygen gas in 137 s. The rate of formation of O₂ in mL/min is:",
+        "options": [
+          "0.182 mL/min",
+          "0.365 mL/min",
+          "10.9 mL/min",
+          "21.9 mL/min"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Rate is calculated based on the volume produced over the time."
+      },
+      {
+        "id": "q14",
+        "text": "At 30°C, a 25.0 mL sample of bleach decomposes producing 50.0 mL of oxygen gas in 80 seconds. The rate of oxygen formation can be determined by the expression:",
+        "options": [
+          "50.0 mL/80 s",
+          "50.0 mL/30°C",
+          "25.0 mL/80 s",
+          "25.0 mL/30°C"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Rate is calculated by the volume produced over time."
+      },
+      {
+        "id": "q15",
+        "text": "Consider the reaction: At a certain temperature, 2.50 g Ca reacts completely in 30.0 seconds. The rate of consumption of Ca is:",
+        "options": [
+          "0.00208 mol/min",
+          "0.0833 mol/min",
+          "0.125 mol/min",
+          "5.00 mol/min"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Rate is calculated based on the mass consumed and the time."
+      },
+      {
+        "id": "q16",
+        "text": "Consider the following reaction: The rate of this reaction could be determined by monitoring the change in concentration of:",
+        "options": [
+          "H⁺",
+          "Cl⁻",
+          "Na⁺",
+          "H₂O"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The concentration of H⁺ ions is a key indicator of reaction progress."
+      },
+      {
+        "id": "q17",
+        "text": "Consider the following reaction at constant temperature in an open system: Which of the following properties could be used to determine reaction rate?",
+        "options": [
+          "Mass of the system",
+          "Pressure of the gas",
+          "Concentration of H₂O",
+          "Concentration of MgCO₃"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Pressure changes can indicate reaction rates in gas reactions."
+      },
+      {
+        "id": "q18",
+        "text": "Magnesium metal reacts rapidly with hydrochloric acid in an open beaker to produce aqueous magnesium chloride and hydrogen gas. Which of the following could be used to measure the rate of this reaction?",
+        "options": [
+          "the volume of the solution",
+          "the colour of gas produced",
+          "the concentration of the chloride ion",
+          "the mass of the beaker and its contents"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Measuring mass change can indicate the rate of reaction."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following properties could be used to measure the rate of the following reaction taking place in an open container?",
+        "options": [
+          "mass of Zn",
+          "solubility of HCl",
+          "concentration of Cl⁻",
+          "colour of the solution"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Monitoring the mass of Zn can give insights into the reaction rate."
+      },
+      {
+        "id": "q20",
+        "text": "Consider the following reaction: The rate of this reaction could be increased by:",
+        "options": [
+          "decreasing temperature.",
+          "adding a catalyst.",
+          "increasing the concentration of S(s).",
+          "increasing the concentration of SO₃(g)."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Adding a catalyst increases the reaction rate."
+      },
+      {
+        "id": "q21",
+        "text": "Which combination of factors will affect the rate of the following reaction?",
+        "options": [
+          "temperature and surface area only",
+          "temperature and concentration only",
+          "concentration and surface area only",
+          "temperature, concentration and surface area"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All three factors influence reaction rates."
+      },
+      {
+        "id": "q22",
+        "text": "In general, reaction rates double when the temperature is increased by 10°C. The temperature of a reaction is increased by 40°C. The rate of the reaction will increase by a factor of:",
+        "options": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A 40°C increase results in an 8x increase in rate."
+      },
+      {
+        "id": "q23",
+        "text": "Consider the following reaction: The rate of decomposition of the oxalate ion is increased by:",
+        "options": [
+          "adding NaOH",
+          "removing CO₂",
+          "adding a catalyst",
+          "decreasing the pressure"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Adding a catalyst increases the reaction rate."
+      },
+      {
+        "id": "q24",
+        "text": "Consider the following reaction: To increase the rate of decomposition of CaCO₃, one could:",
+        "options": [
+          "add CO₂",
+          "remove CO₂",
+          "increase the temperature",
+          "decrease the temperature"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Increasing temperature speeds up the reaction."
+      },
+      {
+        "id": "q25",
+        "text": "Consider the following reaction: The rate of reaction is increased by:",
+        "options": [
+          "adding a catalyst",
+          "removing some O₂",
+          "decreasing the temperature",
+          "increasing the volume of the container"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A catalyst accelerates the reaction rate."
+      },
+      {
+        "id": "q26",
+        "text": "An untreated sugar cube does not burn when held over a lighted match. A sugar cube coated with cigarette ash readily ignites and burns. All of the cigarette ash remains after the reaction. The factor that caused this change in rate is the:",
+        "options": [
+          "nature of reactants",
+          "presence of a catalyst",
+          "increase in surface area",
+          "increase in concentration"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The ash acts as a catalyst."
+      },
+      {
+        "id": "q27",
+        "text": "Consider the following factors: I. Concentration of reactants. II. Temperature of reactants. III. Surface area of reactants. The factors that affect the rate of a chemical reaction between two gases are:",
+        "options": [
+          "I and II only",
+          "I and III only",
+          "II and III only",
+          "I, II and III"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All three factors affect reaction rate."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following are necessary for successful collisions to occur?",
+        "options": [
+          "Favourable collision geometry.",
+          "Sufficient kinetic energy.",
+          "Large ∆H."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Both favorable geometry and sufficient kinetic energy are required."
+      },
+      {
+        "id": "q29",
+        "text": "Dust particles suspended in the air inside unheated grain elevators can sometimes react explosively because the dust particles have a:",
+        "options": [
+          "high kinetic energy.",
+          "high activation energy.",
+          "catalytic effect on the reaction.",
+          "large surface area for the reaction."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The large surface area increases the likelihood of explosive reactions."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following factors affects the rate of heterogeneous reactions only?",
+        "options": [
+          "nature of reactants",
+          "temperature of system",
+          "surface area of reactants",
+          "concentration of reactants"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Surface area is a key factor in heterogeneous reactions."
+      },
+      {
+        "id": "q31",
+        "text": "Which of the following factors affect the rates of both homogeneous and heterogeneous reactions?",
+        "options": [
+          "I and IV only",
+          "II and III only",
+          "II, III and IV only",
+          "I, II, III and IV"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All listed factors affect reaction rates."
+      },
+      {
+        "id": "q32",
+        "text": "Consider the following reaction: The diagram which represents the relationship between rate and temperature is:",
+        "options": [
+          "A diagram missing from the question."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct diagram is needed to answer this question."
+      },
+      {
+        "id": "q33",
+        "text": "Increasing the temperature of a reaction increases the reaction rate by:",
+        "options": [
+          "I only.",
+          "I and II only.",
+          "II and III only.",
+          "I, II and III."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All three factors contribute to increased rates at higher temperatures."
+      },
+      {
+        "id": "q34",
+        "text": "Consider the following collisions, each occurring at the same temperature: Which one of the following factors explains why collision one is successful while collision two is not successful?",
+        "options": [
+          "Catalyst",
+          "Geometry",
+          "Concentration",
+          "Kinetic energy"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Collision geometry is crucial for successful reactions."
+      },
+      {
+        "id": "q35",
+        "text": "Consider the following reaction: As the temperature of the above system is increased, the number of collisions:",
+        "options": [
+          "increases but fewer are effective.",
+          "decreases and fewer are effective.",
+          "increases and more are effective.",
+          "decreases but more are effective."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Higher temperatures lead to more effective collisions."
+      },
+      {
+        "id": "q36",
+        "text": "Consider the following factors: I. reactant particles collide. II. sufficient kinetic energy is present. III. a favourable geometry exists. IV. catalysts are present. Which combination of the above factors is required for all successful collisions?",
+        "options": [
+          "I only",
+          "II and III only",
+          "I, II and III only",
+          "I, II, III and IV"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Successful collisions require all three conditions."
+    }
+]
+}

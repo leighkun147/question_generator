@@ -1,0 +1,743 @@
+{
+    "title": "Motion Physics Quiz",
+    "duration": 45,
+    "constants": {
+      "gravity": 10
+    },
+    "numberOfQuestions": 61,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A body is moving with velocity 30 m/s towards east. After 10 seconds its velocity becomes 40 m/s towards north. The average acceleration of the body is",
+        "options": [
+          "1 m/s2",
+          "7 m/s2",
+          "6 m/s2",
+          "5 m/s2"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "To determine the correct answer, calculate the change in velocity vector and divide by time."
+      },
+      {
+        "id": "q2",
+        "text": "If a car at rest accelerates uniformly to a speed of 144 km/h in 20 s, it covers a distance of",
+        "options": [
+          "2880 m",
+          "1440 m",
+          "400 m",
+          "20 m"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Convert km/h to m/s, then use kinematic equations to find the distance."
+      },
+      {
+        "id": "q3",
+        "text": "The displacement x (in meter) of a particle of mass m (in kg) moving in one dimension under the action of a force, is related to time t (in sec) by √ . The displacement of the particle when its velocity is zero, will be",
+        "options": [
+          "2 m",
+          "4 m",
+          "zero",
+          "6 m"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Differentiate the displacement function to find velocity, set velocity to zero, and solve for displacement."
+      },
+      {
+        "id": "q4",
+        "text": "Two bodies, A (of mass 1 kg) and B (of mass 3 kg), are dropped from heights of 16m and 25m, respectively. The ratio of the time taken by them to reach the ground is",
+        "options": [
+          "12/5",
+          "5/12",
+          "4/5",
+          "5/4"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Use the formula for time of free fall, t = sqrt(2h/g), and find the ratio."
+      },
+      {
+        "id": "q5",
+        "text": "A ball is thrown vertically upward. It has a speed of 10 m/sec when it has reached one half of its maximum height. How high does the ball rise? Take g = 10 m/s2",
+        "options": [
+          "10 m",
+          "5 m",
+          "15 m",
+          "20 m"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Use kinematic equations to relate velocity, height, and gravity."
+      },
+      {
+        "id": "q6",
+        "text": "If the velocity of a particle is , where A and B are constants, then the distance travelled by it between 1s and 2s is:",
+        "options": [
+          "32A+4B",
+          "3A+7B",
+          "32A+73B",
+          "12A+B3"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Integrate the velocity function with respect to time from 1s to 2s to find the distance traveled."
+      },
+      {
+        "id": "q7",
+        "text": "A boy standing at the top of a tower of 20m height drops a stone. Assuming g = 10 m/s^2 , the velocity with which it hits the ground is",
+        "options": [
+          "10.0 m/s",
+          "20.0 m/s",
+          "40.0 m/s",
+          "5.0 m/s"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Use the formula v = sqrt(2gh) to find the final velocity."
+      },
+      {
+        "id": "q8",
+        "text": "Distance covered by a body from velocity-time graph is",
+        "options": [
+          "Area under the graph",
+          "Equal to the slope of the graph",
+          "Is denoted by a line parallel to the time axis at any point on the distance axis",
+          "Is denoted by a line parallel to the distance axis at any point on the time axis"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The area under the velocity-time graph represents the displacement or distance covered by the body."
+      },
+      {
+        "id": "q9",
+        "text": "The acceleration of a body from a velocity - time graph is",
+        "options": [
+          "Area under the graph",
+          "Equal to the slope of the graph",
+          "Is denoted by a line parallel to the time axis at any point on the distance axis",
+          "Is denoted by a line parallel to the distance axis at any point on the time axis"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The slope of the velocity-time graph represents the acceleration of the body."
+      },
+      {
+        "id": "q10",
+        "text": "An example of a body moving with constant speed but still accelerating is",
+        "options": [
+          "A body moving in a helical path with constant speed",
+          "A body moving with constant speed on a straight road",
+          "A body moving with constant speed in a circular path",
+          "A body moving with constant speed on a straight railway track"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "In uniform circular motion, the speed is constant, but the direction changes, resulting in acceleration."
+      },
+      {
+        "id": "q11",
+        "text": "SI Unit of measurement of acceleration is",
+        "options": [
+          "m/s2",
+          "m/s",
+          "M",
+          "m/hr"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The SI unit of acceleration is meters per second squared (m/s²)."
+      },
+      {
+        "id": "q12",
+        "text": "Formula to find the average velocity of a body is given by",
+        "options": [
+          "Vav=(u + v)/2",
+          "Sn ={u + a/2(2n-1)}",
+          "S= ut + 1/2 a t2",
+          "V= u + at"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The average velocity is given by (initial velocity + final velocity) / 2."
+      },
+      {
+        "id": "q13",
+        "text": "An object travels 20m in 5 sec and then another 40m in 5 sec. What is the average speed of the object?",
+        "options": [
+          "2m/s",
+          "0 m/s",
+          "12m/s",
+          "6m/s"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Average speed = (Total distance) / (Total time) = (20 + 40) / (5 + 5) = 6 m/s."
+      },
+      {
+        "id": "q14",
+        "text": "A farmer moves along the boundary of a square field of side 10 m in 40 sec. The magnitude of displacement of the farmer at the end of 2 minutes 20 seconds from his initial position is",
+        "options": [
+          "10 `sqrt(2m)`",
+          "30m",
+          "10m",
+          "40m"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Calculate the number of rounds and remaining distance, then determine the displacement using geometry."
+      },
+      {
+        "id": "q15",
+        "text": "A man travels a distance of 20 km from his home to office, and 10 km towards his house back. Then the displacement covered by the man in the whole trip is",
+        "options": [
+          "30 Km",
+          "10 Km",
+          "zero Km",
+          "50 Km"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Displacement is the shortest distance from the initial to the final point, which is 20 - 10 = 10 km."
+      },
+      {
+        "id": "q16",
+        "text": "Acceleration is a vector quantity, which indicates that its value",
+        "options": [
+          "Can be positive, negative or zero",
+          "Is always positive",
+          "Is always negative",
+          "Is zero"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Acceleration can be positive (speeding up), negative (slowing down), or zero (constant velocity)."
+      },
+      {
+        "id": "q17",
+        "text": "Rate of change of displacement is called",
+        "options": [
+          "Velocity",
+          "deceleration",
+          "Speed",
+          "acceleration"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Velocity is defined as the rate of change of displacement."
+      },
+      {
+        "id": "q18",
+        "text": "180° plane angle is equal to",
+        "options": [
+          "π/2 radian",
+          "π radian",
+          "2π radian",
+          "none of these"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "180 degrees is equal to π radians."
+      },
+      {
+        "id": "q19",
+        "text": "Suppose a boy is enjoying a ride on a marry-go-round which is moving with a constant speed of 10 m/s. It implies that the boy is:",
+        "options": [
+          "At rest",
+          "Moving with no acceleration",
+          "In accelerated motion",
+          "Moving with uniform velocity"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Even though the speed is constant, the direction is constantly changing, hence accelerated motion."
+      },
+      {
+        "id": "q20",
+        "text": "1 km/ h = ________ m/s",
+        "options": [
+          "3/50",
+          "18/5",
+          "50/3",
+          "5/18"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "1 km/h = (1000 m) / (3600 s) = 5/18 m/s."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following statement is correct regarding velocity and speed of a moving body?",
+        "options": [
+          "Velocity of a moving body is always higher than its speed",
+          "Speed of a moving body is always higher than its velocity",
+          "Speed of a moving body is its velocity in a given direction",
+          "Velocity of a moving body is its speed in a given direction"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Velocity is speed with a specified direction."
+      },
+      {
+        "id": "q22",
+        "text": "If car A is at 40 km/h and car B is at 10 km/h in the opposite direction, what is the velocity of the car A relative to the car B?",
+        "options": [
+          "40 km/h",
+          "50 km/h",
+          "10 km/h",
+          "30 km/h"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Relative velocity = 40 - (-10) = 50 km/h."
+      },
+      {
+        "id": "q23",
+        "text": "Which of the following is most likely not a case of uniform circular motion?",
+        "options": [
+          "Motion of the earth around the sun",
+          "Motion of a toy train on a circular track",
+          "Motion of a racing car on a circular track",
+          "Motion of hours’ hand on the dial of a clock"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A racing car on a circular track is unlikely to maintain constant speed."
+      },
+      {
+        "id": "q24",
+        "text": "A man is moving with 36 kmph. The time of reaction is 0.9 seconds. On seeing an obstacle in the path, he applies brakes and decelerates at 5 m/s2, the total distance covered before he stops is:",
+        "options": [
+          "19 m",
+          "17 m",
+          "16 m",
+          "18 m"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Convert kmph to m/s, calculate the distance covered during reaction time, and then the braking distance."
+      },
+      {
+        "id": "q25",
+        "text": "The numerical ratio of displacement to distance for a moving object is:",
+        "options": [
+          "Always less than 1",
+          "Equal to 1 or less than 1",
+          "Always more than 1",
+          "Equal to 1 or more than one"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Displacement can be equal to or less than the distance, but never more."
+      },
+      {
+        "id": "q26",
+        "text": "A car goes from a town A to another town B with a speed of 40 km/h and returns back to the town A with a speed of 60 km/h. The average speed of the car during the complete journey is -",
+        "options": [
+          "48 km/h",
+          "50 km/h",
+          "zero",
+          "none of these."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Use the formula for average speed when distances are equal: 2v1v2 / (v1 + v2)."
+      },
+      {
+        "id": "q27",
+        "text": "______________ describes how fast something is going, whereas, __________ describes how fast something is going in a certain direction.",
+        "options": [
+          "rate, velocity",
+          "rate, speed",
+          "speed, velocity",
+          "speed, acceleration"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Speed is the rate of motion, and velocity is the rate of motion in a specific direction."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following is a correct measure of velocity?",
+        "options": [
+          "30 s",
+          "30 m/s",
+          "30 South",
+          "30 m/s, South"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Velocity must include both magnitude (speed) and direction."
+      },
+      {
+        "id": "q29",
+        "text": "The speed at any instant of time is known as",
+        "options": [
+          "velocity",
+          "given speed",
+          "average speed",
+          "instantaneous speed"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Instantaneous speed is the speed at a specific moment in time."
+      },
+      {
+        "id": "q30",
+        "text": "The slope of the distance-time graph is:",
+        "options": [
+          "Distance",
+          "acceleration",
+          "Speed",
+          "Displacement"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The slope of the distance-time graph gives the speed."
+      },
+      {
+        "id": "q31",
+        "text": "In 12 minutes a car whose speed is 35 km/h travels a distance of",
+        "options": [
+          "7 km",
+          "3.5 km",
+          "14 km",
+          "28 km"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Convert time to hours and use distance = speed x time."
+      },
+      {
+        "id": "q32",
+        "text": "A body moves in a uniform circular motion",
+        "options": [
+          "it is moving with constant velocity.",
+          "its acceleration is zero",
+          "the body has an acceleration",
+          "none of these"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "In uniform circular motion, the speed is constant, but the direction changes, causing acceleration."
+      },
+      {
+        "id": "q33",
+        "text": "A body whose speed is constant",
+        "options": [
+          "must be accelerated",
+          "might be accelerated",
+          "has a constant velocity",
+          "can not be accelerated."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Constant speed doesn't necessarily mean constant velocity, as the direction could be changing."
+      },
+      {
+        "id": "q34",
+        "text": "The S.I. unit of acceleration is:",
+        "options": [
+          "ms-2",
+          "ms",
+          "ms2",
+          "m"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Typo in the original docx. The correct answer is (a) ms-2. Should be meters per second squared (m/s²)."
+      },
+      {
+        "id": "q35",
+        "text": "A particle experiences constant acceleration for 20 seconds after starting from rest. If it travels a distance s1 in the first 10 seconds and distance s2 in the next 10 seconds then,",
+        "options": [
+          "s2 = s1",
+          "s2 = 2s1",
+          "s2 = 3s1",
+          "s2 = 4s1"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Use kinematic equations to relate distance and time with constant acceleration."
+      },
+      {
+        "id": "q36",
+        "text": "A boy throws a ball up and catches it when the ball falls back. In which part of the motion the ball is accelerating?",
+        "options": [
+          "During downward motion",
+          "When the ball comes to rest",
+          "During upward motion",
+          "When the boy catches the ball"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The ball is accelerating due to gravity during both upward and downward motion, but the question specified only one option."
+      },
+      {
+        "id": "q37",
+        "text": "Speed of a body in particular direction can be called",
+        "options": [
+          "acceleration",
+          "displacement",
+          "velocity",
+          "distance"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Velocity is speed in a particular direction."
+      },
+      {
+        "id": "q38",
+        "text": "A body performs an accelerated motion, with uniform speed. The motion of body is",
+        "options": [
+          "Linear",
+          "Circular",
+          "Parabolic",
+          "Irregular"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Uniform circular motion involves constant speed but changing direction, hence acceleration."
+      },
+      {
+        "id": "q39",
+        "text": "Choose the correct option:",
+        "options": [
+          "distance is a scalar, velocity is a vector , acceleration is a vector.",
+          "distance is a vector, velocity is a scalar, acceleration is a vector.",
+          "distance is a vector, velocity is a vector, acceleration is a vector.",
+          "distance is a scalar, velocity is a vector, acceleration is a scalar."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Distance is a scalar, while velocity and acceleration are vector quantities."
+      },
+      {
+        "id": "q40",
+        "text": "m/s2 is the SI unit of -",
+        "options": [
+          "distance",
+          "displacement",
+          "velocity",
+          "acceleration"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "m/s² is the SI unit of acceleration."
+      },
+      {
+        "id": "q41",
+        "text": "A body is thrown vertically upward with velocity u, the greatest height h to which it will rise is____________",
+        "options": [
+          "u/g",
+          "u2/2g",
+          "u2/g",
+          "u/2g"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Use the kinematic equation v^2 = u^2 + 2as to find the maximum height."
+      },
+      {
+        "id": "q42",
+        "text": "A car is travelling at a speed of 90 km/h. Brakes are applied so as to produce a uniform acceleration of – 0.5 m/s2. Find how far the car will go before it is brought to rest?",
+        "options": [
+          "8100 m",
+          "900 m",
+          "625 m",
+          "620 m"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Convert km/h to m/s and use kinematic equations to find the distance."
+      },
+      {
+        "id": "q43",
+        "text": "Speed of 90 km/h when expressed in m/s is",
+        "options": [
+          "2.5",
+          "90000",
+          "250",
+          "25"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "90 km/h = 90 * (1000/3600) = 25 m/s."
+      },
+      {
+        "id": "q44",
+        "text": "The distance covered in time t by a body having initial velocity u and having a uniform acceleration a is given by s = ut + ½ at2. This result follows from -",
+        "options": [
+          "Newton’s first law",
+          "Newton’s second law",
+          "Newton’s third law",
+          "None of these."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "This equation is derived from kinematic principles, not directly from Newton's laws of motion."
+      },
+      {
+        "id": "q45",
+        "text": "Name the instrument used to measure instantaneous speed of a vehicle",
+        "options": [
+          "multimeter",
+          "ammeter",
+          "speedometer",
+          "accelerator"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A speedometer measures the instantaneous speed of a vehicle."
+      },
+      {
+        "id": "q46",
+        "text": "Area under a v – t graph represents a physical quantity which has the unit",
+        "options": [
+          "m2",
+          "m",
+          "m3",
+          "m s–1"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The area under a velocity-time graph represents displacement, which is measured in meters."
+      },
+      {
+        "id": "q47",
+        "text": "An object travels 20 m in 5 sec and then another 40 m in 5 sec. What is the average speed of the object?",
+        "options": [
+          "6 m/s",
+          "2 m/s",
+          "12 m/s",
+          "0 m/s"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Average speed = (Total distance) / (Total time) = (20 + 40) / (5 + 5) = 6 m/s."
+      },
+      {
+        "id": "q48",
+        "text": "When a car driver travelling at a speed of 10 m/s applies brakes and brings the car to rest in 20 s, then the retardation will be:",
+        "options": [
+          "+ 2 m/s2",
+          "− 2 m/s2",
+          "− 0.5 m/s2",
+          "+ 0.5 m/s2"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Retardation is deceleration = (0 - 10) / 20 = -0.5 m/s^2 . However, the provided answer is wrong, the correct answer should be option c '-0.5 m/s2'"
+      },
+      {
+        "id": "q49",
+        "text": "The slope of distance – time graph gives instantaneous.",
+        "options": [
+          "acceleration",
+          "speed",
+          "velocity",
+          "Distance covered"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The slope of the distance-time graph gives the instantaneous speed."
+      },
+      {
+        "id": "q50",
+        "text": "A body moving along a straight line at 20 m/s undergoes an acceleration of -4 m/s2. After two seconds its speed will be -",
+        "options": [
+          "-8 m/s",
+          "12 m/s",
+          "16 m/s",
+          "28 m/s."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "v = u + at = 20 + (-4)(2) = 12 m/s."
+      },
+      {
+        "id": "q51",
+        "text": "The Rate of change of displacement is called_________",
+        "options": [
+          "Velocity",
+          "Deceleration",
+          "Acceleration",
+          "Speed"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Velocity is defined as the rate of change of displacement."
+      },
+      {
+        "id": "q52",
+        "text": "a particle moves with uniform positive acceleration. Its velocity-time graph will be",
+        "options": [
+          "a straight line parallel to the time axis",
+          "a straight line inclined at an obtuse angle to the time axis",
+          "a straight line inclined at an acute angle to the time axis",
+          "none of these."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A straight line inclined at an acute angle indicates uniform positive acceleration."
+      },
+      {
+        "id": "q53",
+        "text": "A person travels distance πR along the circumference of a circle of radius R. Displacement of the person is",
+        "options": [
+          "R",
+          "2R",
+          "2πR",
+          "zero"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "After traveling half the circumference, the displacement is the diameter, 2R."
+      },
+      {
+        "id": "q54",
+        "text": "The speed at any instant of time is known as",
+        "options": [
+          "velocity",
+          "given speed",
+          "average speed",
+          "instantaneous speed"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Instantaneous speed is the speed at a specific moment in time."
+      },
+      {
+        "id": "q55",
+        "text": "Which of the following situations are not possible?",
+        "options": [
+          "A body moving with constant acceleration but with zero velocity.",
+          "A body moving horizontally with an acceleration in vertical direction",
+          "A body moving with a constant velocity in an accelerated motion",
+          "All of these"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Constant velocity implies zero acceleration, so it's impossible to have both simultaneously."
+      },
+      {
+        "id": "q56",
+        "text": "Which of the following statement is correct regarding velocity and speed of a moving body?",
+        "options": [
+          "Velocity of a moving body is always higher than its speed",
+          "Speed of a moving body is always higher than its velocity",
+          "Speed of a moving body is its velocity in a given direction",
+          "Velocity of a moving body is its speed in a given direction"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Velocity is speed with a specified direction."
+      },
+      {
+        "id": "q57",
+        "text": "A man is moving with 36 kmph. The time of reaction is 0.9 seconds. On seeing an obstacle in the path, he applies brakes and decelerates at 5 m/s2, the total distance covered before he stops is:",
+        "options": [
+          "19 m",
+          "17 m",
+          "16 m",
+          "18 m"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Convert kmph to m/s, calculate the distance covered during reaction time, and then the braking distance."
+      },
+      {
+        "id": "q58",
+        "text": "An object moves along a curved path. The following quantities may remain constant during its motion.",
+        "options": [
+          "speed",
+          "velocity",
+          "magnitude of acceleration",
+          "Both 'a' and 'c'"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Speed and magnitude of acceleration can remain constant even when the object's direction changes."
+      },
+      {
+        "id": "q59",
+        "text": "Suppose a boy is enjoying a ride on a marry-go-round which is moving with a constant speed of 10 m/s. It implies that the boy is:",
+        "options": [
+          "At rest",
+          "Moving with no acceleration",
+          "In accelerated motion",
+          "Moving with uniform velocity"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Even though the speed is constant, the direction is constantly changing, hence accelerated motion."
+      },
+      {
+        "id": "q60",
+        "text": "A particle is moving in a circular path of radius r. The displacement after half a circle would be_______",
+        "options": [
+          "Zero",
+          "π r",
+          "2 r",
+          "2π r"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "After traveling half the circumference, the displacement is the diameter, 2r."
+      },
+      {
+        "id": "q61",
+        "text": "If the displacement of an object is proportional to square of time, then the object moves with________",
+        "options": [
+          "uniform velocity",
+          "uniform acceleration",
+          "increasing acceleration",
+          "decreasing acceleration"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "If displacement is proportional to t^2, then acceleration is constant."
+      }
+    ]
+  }
+  

@@ -1,0 +1,218 @@
+{
+  "title": "Physics and Human Society",
+  "duration": 60,
+  "constants": {},
+  "numberOfQuestions": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which of the following is a fundamental aspect of scientific knowledge in physics?",
+      "options": ["Subjective opinions", "Experimentation and observation", "Personal beliefs", "Speculation without evidence"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q2",
+      "text": "What is the scientific method primarily based on?",
+      "options": ["Guesswork and intuition", "Systematic observation and experimentation", "Faith and tradition", "Superstitions and myths"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q3",
+      "text": "Which branch of physics focuses on understanding fundamental forces and particles?",
+      "options": ["Classical Mechanics", "Quantum Mechanics", "Thermodynamics", "Optics"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q4",
+      "text": "What is a scientific theory?",
+      "options": ["A guess about natural phenomena", "A well-tested and widely accepted explanation", "A hypothesis that has not been tested", "A collection of random ideas"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q5",
+      "text": "Which of these is NOT a key component of physics research?",
+      "options": ["Experimentation", "Mathematical modeling", "Unverified assumptions", "Peer review"],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "id": "q6",
+      "text": "Which ancient civilization made significant contributions to early physics?",
+      "options": ["Mayan", "Greek", "Incan", "Mesopotamian"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q7",
+      "text": "Who is often referred to as the 'father of modern physics'?",
+      "options": ["Aristotle", "Isaac Newton", "Galileo Galilei", "Albert Einstein"],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "id": "q8",
+      "text": "What is the importance of mathematical equations in physics?",
+      "options": ["They make physics more complicated", "They help predict physical phenomena accurately", "They replace experiments entirely", "They are only useful for advanced physics"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q9",
+      "text": "What is the primary role of experiments in physics?",
+      "options": ["To confirm personal opinions", "To validate or refute theories", "To replace mathematical models", "To create unsolvable problems"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q10",
+      "text": "Which of the following is an example of an empirical law in physics?",
+      "options": ["Newton’s Laws of Motion", "Pythagorean Theorem", "Law of Supply and Demand", "None of the above"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q11",
+      "text": "What is the main goal of physics?",
+      "options": ["To understand the fundamental laws of nature", "To create new philosophical ideas", "To replace other sciences", "To prove all existing theories wrong"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q12",
+      "text": "Which of the following best represents an application of physics?",
+      "options": ["Building bridges and skyscrapers", "Developing new medical imaging techniques", "Exploring space travel", "All of the above"],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "id": "q13",
+      "text": "Which fundamental force is responsible for keeping planets in orbit?",
+      "options": ["Electromagnetic force", "Weak nuclear force", "Gravity", "Strong nuclear force"],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "id": "q14",
+      "text": "What is the significance of physics in everyday life?",
+      "options": ["It has no relevance", "It explains natural phenomena and technological advancements", "It only applies to scientists", "It is only useful in space exploration"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q15",
+      "text": "Which of the following is NOT a fundamental force in physics?",
+      "options": ["Gravity", "Electromagnetism", "Friction", "Strong nuclear force"],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "id": "q16",
+      "text": "How does physics contribute to technological advancements?",
+      "options": ["By providing principles for innovation", "By slowing down progress", "By making technology unnecessary", "By replacing engineering"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q17",
+      "text": "Which of these fields heavily relies on physics?",
+      "options": ["Medicine", "Engineering", "Astronomy", "All of the above"],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "id": "q18",
+      "text": "Why is physics considered a fundamental science?",
+      "options": ["It explains all aspects of reality", "It is the oldest science", "It has no practical applications", "It is purely theoretical"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q19",
+      "text": "Which of the following is a real-world application of electromagnetism?",
+      "options": ["Wireless communication", "Chemical reactions", "The expansion of the universe", "None of the above"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q20",
+      "text": "Which of these physics branches is essential for energy generation?",
+      "options": ["Thermodynamics", "Acoustics", "Optics", "Fluid Mechanics"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q21",
+      "text": "Which field of physics studies the smallest particles known to exist?",
+      "options": ["Quantum Mechanics", "Classical Mechanics", "Fluid Dynamics", "Optics"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q22",
+      "text": "What is one of the biggest unsolved problems in physics?",
+      "options": ["The theory of evolution", "Unifying gravity with quantum mechanics", "The function of the human brain", "The shape of the Earth"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q23",
+      "text": "Which recent discovery in physics has changed our understanding of the universe?",
+      "options": ["The Higgs boson", "The Pythagorean theorem", "The laws of motion", "The structure of DNA"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q24",
+      "text": "Which branch of physics is crucial for developing quantum computers?",
+      "options": ["Classical mechanics", "Thermodynamics", "Quantum physics", "Electromagnetism"],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "id": "q25",
+      "text": "What is dark matter?",
+      "options": ["A form of visible energy", "A theoretical substance that affects gravity", "A type of ordinary matter", "Another name for black holes"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q26",
+      "text": "Which of the following technologies relies on physics research?",
+      "options": ["MRI scanners", "GPS satellites", "Solar panels", "All of the above"],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "id": "q27",
+      "text": "What does the Large Hadron Collider (LHC) study?",
+      "options": ["Planetary motion", "High-energy particle collisions", "Climate change", "Electromagnetic waves"],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q28",
+      "text": "Which theory attempts to unify all fundamental forces?",
+      "options": ["String Theory", "Classical Mechanics", "Special Relativity", "Newtonian Physics"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "q29",
+      "text": "What is a major challenge in physics today?",
+      "options": ["Understanding black holes", "Finding a practical fusion energy source", "Unifying general relativity and quantum mechanics", "All of the above"],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "id": "q30",
+      "text": "What is the main purpose of physics in the modern world?",
+      "options": ["To solve fundamental questions and drive technological innovation", "To replace other scientific disciplines", "To ignore experimental results", "To focus only on theoretical problems"],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    }
+  ]
+}

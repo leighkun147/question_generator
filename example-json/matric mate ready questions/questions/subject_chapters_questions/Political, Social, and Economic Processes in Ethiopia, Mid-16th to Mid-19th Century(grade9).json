@@ -1,0 +1,148 @@
+{
+    "title": "Political, social and Economic Processes Processes",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Who was the Ethiopian king who declared Catholicism as the official religion of the country?",
+        "options": ["Fasilades", "Susenyos", "Gelawdewos", "Lebene Dengel"],
+        "correctOptionIndex": 1,
+        "explanation": "King Susenyos declared Catholicism as the official religion of Ethiopia."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following regions did not engage in the wars of the Zemene-Mesafint?",
+        "options": ["Shewa", "Gondar", "Tigrai", "Gojjam"],
+        "correctOptionIndex": 2,
+        "explanation": "Tigrai did not engage in the wars of the Zemene-Mesafint."
+      },
+      {
+        "id": "q3",
+        "text": "What was the official title of the king of Wolaita?",
+        "options": ["Moti", "Kawo", "Tato", "Nigus"],
+        "correctOptionIndex": 1,
+        "explanation": "The official title of the king of Wolaita was Kawo."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following was not an Oromo state?",
+        "options": ["Jimma", "Limu-Enariya", "Komosha", "Gera"],
+        "correctOptionIndex": 3,
+        "explanation": "Gera was not an Oromo state."
+      },
+      {
+        "id": "q5",
+        "text": "The Emirate of Harar was established by:",
+        "options": ["The Afar chief", "Nur Mujahid", "Ali ibn Dawd", "Emir Abdullahi"],
+        "correctOptionIndex": 1,
+        "explanation": "The Emirate of Harar was established by Nur Mujahid."
+      },
+      {
+        "id": "q6",
+        "text": "What is the period during which political power was decentralized in Ethiopia, and independent polities flourished?",
+        "options": ["15th to 16th century", "Mid-16th to mid-19th century", "17th to 18th century", "16th to 20th century"],
+        "correctOptionIndex": 1,
+        "explanation": "The period of decentralization and flourishing independent polities was from the mid-16th to mid-19th century."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following statements best describes the political organization of the states that emerged after the decline of the Christian Kingdom?",
+        "options": ["Feudal system", "Monarchical", "Democratic republic", "Communal"],
+        "correctOptionIndex": 0,
+        "explanation": "The political organization of the states was characterized by a feudal system."
+      },
+      {
+        "id": "q8",
+        "text": "Which city became the new capital of the Christian Kingdom in 1636, marking the start of the Gondar period?",
+        "options": ["Addis Ababa", "Aksum", "Gondar", "Lalibela"],
+        "correctOptionIndex": 2,
+        "explanation": "Gondar became the new capital of the Christian Kingdom in 1636."
+      },
+      {
+        "id": "q9",
+        "text": "What significant changes occurred during the Gondar period?",
+        "options": ["Decline of trade", "Introduction of cash payment for services", "Increased political anarchy", "Dismantling of churches and palaces"],
+        "correctOptionIndex": 1,
+        "explanation": "The introduction of cash payment for services was a significant change during the Gondar period."
+      },
+      {
+        "id": "q10",
+        "text": "What led to the decline of Gondar in the 18th century?",
+        "options": ["Economic collapse", "Political anarchy in northern Ethiopia", "Foreign invasions", "Decline in religious practice"],
+        "correctOptionIndex": 1,
+        "explanation": "Political anarchy in northern Ethiopia led to the decline of Gondar in the 18th century."
+      },
+      {
+        "id": "q11",
+        "text": "What event marked the beginning of the Zemene-Mesafint period?",
+        "options": ["The reign of Ali in 1786", "The decline of the Shewan kingdom", "The political anarchy in northern Ethiopia", "The construction of Gondar"],
+        "correctOptionIndex": 2,
+        "explanation": "The political anarchy in northern Ethiopia marked the beginning of the Zemene-Mesafint period."
+      },
+      {
+        "id": "q12",
+        "text": "Which dynasty did Ali establish in 1786?",
+        "options": ["The Zagwe dynasty", "The Yejju dynasty", "The Solomonic dynasty", "The Warra Sheh dynasty"],
+        "correctOptionIndex": 1,
+        "explanation": "Ali established the Yejju dynasty in 1786."
+      },
+      {
+        "id": "q13",
+        "text": "What was the role of the Yejju dynasty after 1786?",
+        "options": ["It established new trade routes", "It governed independently without puppet monarchs", "It controlled politics in northern Ethiopia on behalf of puppet monarchs", "It led a rebellion against Gondar"],
+        "correctOptionIndex": 2,
+        "explanation": "The Yejju dynasty controlled politics in northern Ethiopia on behalf of puppet monarchs after 1786."
+      },
+      {
+        "id": "q14",
+        "text": "In what region did the Shewan kingdom grow during the late 17th to 18th century?",
+        "options": ["Northern Ethiopia", "Southern Ethiopia", "Manz region", "Western Ethiopia"],
+        "correctOptionIndex": 1,
+        "explanation": "The Shewan kingdom grew in Southern Ethiopia during the late 17th to 18th century."
+      },
+      {
+        "id": "q15",
+        "text": "Who was the local chief responsible for founding the Shewan kingdom?",
+        "options": ["Abba Sa'a", "Negasi", "Abba-Dula", "Abba Alanga"],
+        "correctOptionIndex": 3,
+        "explanation": "Abba Alanga was the local chief responsible for founding the Shewan kingdom."
+      },
+      {
+        "id": "q16",
+        "text": "Which political system did most of the peoples in southern, western, eastern, and central Ethiopia follow during the period after the decline of the Christian Kingdom?",
+        "options": ["Centralized monarchy", "Military dictatorship", "Traditional political systems", "Oligarchy"],
+        "correctOptionIndex": 2,
+        "explanation": "Most peoples followed traditional political systems after the decline of the Christian Kingdom."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following was NOT a characteristic of the Gondar period?",
+        "options": ["Growth of trade", "Construction of permanent structures", "Introduction of cash payment", "Widespread political unity"],
+        "correctOptionIndex": 3,
+        "explanation": "Widespread political unity was not a characteristic of the Gondar period."
+      },
+      {
+        "id": "q18",
+        "text": "The Yejju dynasty is also referred to by which other name?",
+        "options": ["Solomonic dynasty", "Warra Sheh", "Zagwe dynasty", "Aksumite dynasty"],
+        "correctOptionIndex": 1,
+        "explanation": "The Yejju dynasty is also referred to as Warra Sheh."
+      },
+      {
+        "id": "q19",
+        "text": "What role did doctrinal controversies within the Orthodox Tewahedo Church play during the decline of Gondar?",
+        "options": ["They unified the people under one ruler", "They were a major factor in the political instability", "They promoted trade with European countries", "They encouraged the spread of Protestantism"],
+        "correctOptionIndex": 1,
+        "explanation": "Doctrinal controversies were a major factor in the political instability during the decline of Gondar."
+      },
+      {
+        "id": "q20",
+        "text": "What was the impact of decentralization on political power during the period from the mid-16th to mid-19th centuries in Ethiopia?",
+        "options": ["The rise of a single powerful empire", "The emergence of independent local states", "The unification of the country under one ruler", "The decline of trade and agricultural production"],
+        "correctOptionIndex": 1,
+        "explanation": "Decentralization led to the emergence of independent local states during this period."
+      }
+    ]
+  }

@@ -1,0 +1,653 @@
+{
+    "title": "Solutions",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 95,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The electrolytic decomposition of water gives H2 and O2 in the ratio of",
+        "options": ["2 : 1 by volume", "1 : 2 by volume", "8 : 1 by mass", "1 : 2 by mass"],
+        "correctOptionIndex": 0,
+        "explanation": "The electrolytic decomposition of water produces hydrogen and oxygen in a 2:1 ratio by volume."
+      },
+      {
+        "id": "q2",
+        "text": "Methane on combustion gives",
+        "options": ["both CO2 & H2O", "CO2", "H2O", "neither CO2 nor H2O"],
+        "correctOptionIndex": 0,
+        "explanation": "Methane combustion produces both carbon dioxide and water."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following gases can be used for storage of fresh sample of an oil for a long time?",
+        "options": ["Nitrogen or helium", "Carbon dioxide or oxygen", "Helium or oxygen", "Nitrogen or oxygen"],
+        "correctOptionIndex": 0,
+        "explanation": "Nitrogen or helium are inert gases and can be used to store oil samples without reacting with them."
+      },
+      {
+        "id": "q4",
+        "text": "Both CO2 and H2 gases are",
+        "options": ["Colourless", "Heavier than air", "Acidic in nature", "Soluble in water"],
+        "correctOptionIndex": 0,
+        "explanation": "Both CO2 and H2 are colourless gases."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following are exothermic processes?",
+        "options": ["(i) Evaporation of water (ii) Dilution of an acid (H2SO4) (iii) Reaction of water with quick lime (iv) Sublimation of camphor (crystals)"],
+        "correctOptionIndex": 0,
+        "explanation": "Dilution of an acid and reaction of water with quick lime are exothermic processes."
+      },
+      {
+        "id": "q6",
+        "text": "Chemically rust is:",
+        "options": ["Hydrated ferric oxide", "Hydrated ferrous oxide", "Only ferric oxide", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Rust is chemically hydrated ferric oxide."
+      },
+      {
+        "id": "q7",
+        "text": "Which information is not conveyed by a balanced chemical equation?",
+        "options": ["Physical states of reactants and products", "Symbols and formulae of all the substances involved in a particular reaction.", "Number of atoms/molecules of the reactants and products formed.", "Whether a particular reaction is actually feasible or not."],
+        "correctOptionIndex": 3,
+        "explanation": "A balanced chemical equation does not indicate the feasibility of the reaction."
+      },
+      {
+        "id": "q8",
+        "text": "In the reaction, SO2 (g) + 2H2S (g) -> 2H2(g) + S(s), the reducing agent is",
+        "options": ["H2S", "SO2", "H2O", "S"],
+        "correctOptionIndex": 0,
+        "explanation": "H2S is the reducing agent as it donates electrons."
+      },
+      {
+        "id": "q9",
+        "text": "The chemical formula of lead sulphate is",
+        "options": ["PbSO4", "Pb2SO4", "Pb(SO4)2", "Pb2(SO4)3"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct chemical formula for lead sulphate is PbSO4."
+      },
+      {
+        "id": "q10",
+        "text": "10g of hydrogen is burnt in the presence of excess oxygen. The mass of water formed is",
+        "options": ["18g", "90g", "45g", "10g"],
+        "correctOptionIndex": 0,
+        "explanation": "The combustion of 10g of hydrogen in excess oxygen produces 18g of water."
+      },
+      {
+        "id": "q11",
+        "text": "Identify the following type of reaction 2KClO3 Heat -> Catalyst 2KCl (s) + 3O2(g)",
+        "options": ["It is a decomposition reaction and is endothermic in nature", "It is a combination reaction", "It is a decomposition reaction and is accompanied by release of heat", "It is a photochemical decomposition reaction and exothermic in nature"],
+        "correctOptionIndex": 0,
+        "explanation": "This is a decomposition reaction that absorbs heat (endothermic)."
+      },
+      {
+        "id": "q12",
+        "text": "When carbon dioxide is passed through lime water,",
+        "options": ["White milkiness is noticed", "Calcium hydroxide is formed", "White precipitate of CaO is formed", "Colour of lime water disappears"],
+        "correctOptionIndex": 0,
+        "explanation": "Carbon dioxide reacts with lime water to form a white precipitate of calcium carbonate."
+      },
+      {
+        "id": "q13",
+        "text": "Dilute hydrochloric acid is added to granulated zinc taken in a test tube. The following observations are recorded. Point out the correct observation",
+        "options": ["A colourless and odourless gas is evolved", "The surface of metal becomes shining", "The reaction mixture turns milky", "Odour of a pungent smelling gas is recorded"],
+        "correctOptionIndex": 0,
+        "explanation": "The reaction between zinc and hydrochloric acid produces hydrogen gas, which is colourless and odourless."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following will be required to identify the gas evolved when dilute hydrochloric acid reacts with zinc metal?",
+        "options": ["A burning splinter", "Lime water", "Red litmus paper", "Ph paper"],
+        "correctOptionIndex": 0,
+        "explanation": "A burning splinter will produce a pop sound in the presence of hydrogen gas."
+      },
+      {
+        "id": "q15",
+        "text": "When crystals of lead nitrate are heated strongly in a dry test tube",
+        "options": ["A brown residue is left", "Crystals immediately melt", "White fumes appear in the tube", "A yellow residue is life"],
+        "correctOptionIndex": 0,
+        "explanation": "Heating lead nitrate strongly results in the formation of a brown residue of lead oxide."
+      },
+      {
+        "id": "q16",
+        "text": "Silver article turns black when kept in the open for a few days due to formation of",
+        "options": ["Ag2S", "H2S", "AgS", "AgSO4"],
+        "correctOptionIndex": 0,
+        "explanation": "Silver reacts with sulfur compounds in the air to form silver sulfide (Ag2S), which is black."
+      },
+      {
+        "id": "q17",
+        "text": "We store silver chloride in a dark coloured bottle because it is",
+        "options": ["To avoid action by sunlight", "A white solid", "Undergoes redox reaction", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Silver chloride is photosensitive and decomposes in sunlight."
+      },
+      {
+        "id": "q18",
+        "text": "Fatty foods become rancid due to the process of",
+        "options": ["Oxidation", "Corrosion", "Reduction", "Hydrogenation"],
+        "correctOptionIndex": 0,
+        "explanation": "Fatty foods become rancid due to oxidation, which changes their taste and smell."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following reaction is used in white washing walls?",
+        "options": ["Ca(OH)2 + CO2 ->CaCO3 + H2O", "2Ca + O2 -> 2CaO", "CaO + H2O -> Ca (OH)2", "Ca(OH)2 + CO2 -> CalO3 + H2O"],
+        "correctOptionIndex": 0,
+        "explanation": "The reaction of calcium hydroxide with carbon dioxide forms calcium carbonate, used in whitewashing."
+      },
+      {
+        "id": "q20",
+        "text": "Reddish-brown copper metal forms a black solid on combustion. Which of the following statement is incorrect?",
+        "options": ["Black solid is CuO", "The reaction is a redox reaction", "The reaction is a precipitation reaction", "Copper is being oxidised"],
+        "correctOptionIndex": 2,
+        "explanation": "The reaction is a redox reaction, not a precipitation reaction."
+      },
+      {
+        "id": "q21",
+        "text": "The electrolytic decomposition of water gives H2 and O2 in the ratio of",
+        "options": ["2 : 1 by volume", "1 : 2 by volume", "8 : 1 by mass", "1 : 2 by mass"],
+        "correctOptionIndex": 0,
+        "explanation": "The electrolytic decomposition of water produces hydrogen and oxygen in a 2:1 ratio by volume."
+      },
+      {
+        "id": "q22",
+        "text": "Methane on combustion gives",
+        "options": ["both CO2 & H2O", "CO2", "H2O", "neither CO2 nor H2O"],
+        "correctOptionIndex": 0,
+        "explanation": "Methane combustion produces both carbon dioxide and water."
+      },
+      {
+        "id": "q23",
+        "text": "Which of the following gases can be used for storage of fresh sample of an oil for a long time?",
+        "options": ["Nitrogen or helium", "Carbon dioxide or oxygen", "Helium or oxygen", "Nitrogen or oxygen"],
+        "correctOptionIndex": 0,
+        "explanation": "Nitrogen or helium are inert gases and can be used to store oil samples without reacting with them."
+      },
+      {
+        "id": "q24",
+        "text": "Both CO2 and H2 gases are",
+        "options": ["Colourless", "Heavier than air", "Acidic in nature", "Soluble in water"],
+        "correctOptionIndex": 0,
+        "explanation": "Both CO2 and H2 are colourless gases."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following are exothermic processes?",
+        "options": ["(i) Evaporation of water (ii) Dilution of an acid (H2SO4) (iii) Reaction of water with quick lime (iv) Sublimation of camphor (crystals)"],
+        "correctOptionIndex": 0,
+        "explanation": "Dilution of an acid and reaction of water with quick lime are exothermic processes."
+      },
+      {
+        "id": "q27",
+        "text": "Chemically rust is:",
+        "options": ["Hydrated ferric oxide", "Hydrated ferrous oxide", "Only ferric oxide", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Rust is chemically hydrated ferric oxide."
+      },
+      {
+        "id": "q28",
+        "text": "Which information is not conveyed by a balanced chemical equation?",
+        "options": ["Physical states of reactants and products", "Symbols and formulae of all the substances involved in a particular reaction.", "Number of atoms/molecules of the reactants and products formed.", "Whether a particular reaction is actually feasible or not."],
+        "correctOptionIndex": 3,
+        "explanation": "A balanced chemical equation does not indicate the feasibility of the reaction."
+      },
+      {
+        "id": "q29",
+        "text": "In the reaction, SO2 (g) + 2H2S (g) -> 2H2(g) + S(s), the reducing agent is",
+        "options": ["H2S", "SO2", "H2O", "S"],
+        "correctOptionIndex": 0,
+        "explanation": "H2S is the reducing agent as it donates electrons."
+      },
+      {
+        "id": "q30",
+        "text": "The chemical formula of lead sulphate is",
+        "options": ["PbSO4", "Pb2SO4", "Pb(SO4)2", "Pb2(SO4)3"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct chemical formula for lead sulphate is PbSO4."
+      },
+      {
+        "id": "q31",
+        "text": "10g of hydrogen is burnt in the presence of excess oxygen. The mass of water formed is",
+        "options": ["18g", "90g", "45g", "10g"],
+        "correctOptionIndex": 0,
+        "explanation": "The combustion of 10g of hydrogen in excess oxygen produces 18g of water."
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following solutions has the highest boiling point?",
+        "options": ["5.85% solution of NaCl", "18.0% solution of glucose", "6.0% solution of urea", "All have the same boiling point"],
+        "correctOptionIndex": 0,
+        "explanation": "The solution with the highest concentration of non-volatile solute (NaCl) has the highest boiling point."
+      },
+      {
+        "id": "q33",
+        "text": "Two solutions of NaCl and KCl are prepared separately by dissolving the same amount of solute in water. Which of the following statements is true for these solutions?",
+        "options": ["KCl solution will have a higher boiling point than NaCl solution", "Both solutions have the same boiling point", "KCl and NaCl solutions possess the same vapor pressure"],
+        "correctOptionIndex": 0,
+        "explanation": "KCl solution will have a higher boiling point due to the higher molecular weight of KCl compared to NaCl."
+      },
+      {
+        "id": "q34",
+        "text": "The molarity of pure water is:",
+        "options": ["1", "18", "55.5", "6"],
+        "correctOptionIndex": 2,
+        "explanation": "The molarity of pure water is 55.5 M, calculated as 1000 g/L divided by the molar mass of water (18 g/mol)."
+      },
+      {
+        "id": "q35",
+        "text": "18 g of glucose is dissolved in 90 g of water. The relative lowering of vapor pressure is equal to:",
+        "options": ["20", "5.1", "4", "6"],
+        "correctOptionIndex": 1,
+        "explanation": "The relative lowering of vapor pressure is calculated using the mole fraction of the solute."
+      },
+      {
+        "id": "q36",
+        "text": "The molar boiling point constant is the ratio of the elevation in boiling point to:",
+        "options": ["Molarity", "Molality", "Mole fraction of solvent", "Less than that of water"],
+        "correctOptionIndex": 1,
+        "explanation": "The molar boiling point constant (Kb) is the ratio of the elevation in boiling point to the molality of the solution."
+      },
+      {
+        "id": "q37",
+        "text": "An aqueous solution of methanol in water has vapor pressure:",
+        "options": ["Equal to that of water", "Equal to that of methanol", "More than that of water", "Less than that of water"],
+        "correctOptionIndex": 2,
+        "explanation": "The vapor pressure of an aqueous solution of methanol is higher than that of pure water due to methanol's higher volatility."
+      },
+      {
+        "id": "q38",
+        "text": "An azeotropic mixture of two liquids boils at a lower temperature than either of them when:",
+        "options": ["It is saturated", "It shows a positive deviation from Raoult’s law", "It shows a negative deviation from Raoult’s law", "It is metastable"],
+        "correctOptionIndex": 1,
+        "explanation": "Azeotropic mixtures with positive deviation from Raoult's law boil at a lower temperature than either component."
+      },
+      {
+        "id": "q39",
+        "text": "In an azeotropic mixture showing a positive deviation from Raoult’s law, the volume of the mixture is:",
+        "options": ["Slightly more than the total volume of components", "Slightly less than the total volume of components", "Equal to the total volume of components", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Positive deviation from Raoult's law indicates that the mixture has a slightly greater volume than the sum of its components."
+      },
+      {
+        "id": "q40",
+        "text": "A solution of glucose is 10%. The volume in which 1 g-mole of it is dissolved will be:",
+        "options": ["1 dm³", "1.8 dm³", "200 cm³", "900 cm³"],
+        "correctOptionIndex": 1,
+        "explanation": "The volume can be calculated using the concentration and molar mass of glucose."
+      },
+      {
+        "id": "q41",
+        "text": "Colligative properties are the properties of:",
+        "options": ["Dilute solutions that behave as nearly ideal solutions", "Concentrated solutions that behave as nearly non-ideal solutions", "Both (A) and (B)", "Neither (A) nor (B)"],
+        "correctOptionIndex": 0,
+        "explanation": "Colligative properties depend on the number of solute particles, not their nature, and are exhibited by dilute solutions."
+      },
+      {
+        "id": "q42",
+        "text": "The freezing mixture used in an ice cream machine consists of ice and:",
+        "options": ["NaCl", "CaCl₂", "KNO₃", "Both A & C"],
+        "correctOptionIndex": 3,
+        "explanation": "The freezing mixture in ice cream machines typically includes ice and salts like NaCl and KNO₃."
+      },
+      {
+        "id": "q43",
+        "text": "1 kg of seawater contains 4.96 × 10⁻³ g of dissolved oxygen. The concentration of oxygen in seawater in ppm is:",
+        "options": ["4.96 × 10⁻²", "0.496", "4.96", "49.6"],
+        "correctOptionIndex": 2,
+        "explanation": "The concentration in ppm is calculated as (mass of solute/mass of solution) × 10⁶."
+      },
+      {
+        "id": "q44",
+        "text": "A solution of sucrose is 34.2%. The volume of the solution containing one mole of solute is:",
+        "options": ["500 cm³", "1000 cm³", "342 cm³", "3420 cm³"],
+        "correctOptionIndex": 2,
+        "explanation": "The volume can be calculated using the concentration and molar mass of sucrose."
+      },
+      {
+        "id": "q45",
+        "text": "The salt of a weak acid with a strong base, when dissolved in water, gives:",
+        "options": ["Acidic solution", "Basic solution", "Neutral solution", "None"],
+        "correctOptionIndex": 1,
+        "explanation": "The salt of a weak acid and a strong base hydrolyzes to give a basic solution."
+      },
+      {
+        "id": "q46",
+        "text": "The mole fraction of 10% urea is:",
+        "options": ["0.042", "0.023", "0.032", "0.072"],
+        "correctOptionIndex": 2,
+        "explanation": "The mole fraction is calculated using the molar mass of urea and the concentration."
+      },
+      {
+        "id": "q48",
+        "text": "Which of the following mixtures of liquids shows negative deviation?",
+        "options": ["Ethyl alcohol-ether", "HCl and water", "Phenol–water", "Chlorobenzene–bromobenzene"],
+        "correctOptionIndex": 2,
+        "explanation": "Phenol-water mixtures show negative deviation from Raoult's law due to hydrogen bonding."
+      },
+      {
+        "id": "q49",
+        "text": "The term 'cryoscopy' is used for:",
+        "options": ["Depression of freezing point", "Elevation in boiling point", "Lowering of vapor pressure", "Osmotic pressure"],
+        "correctOptionIndex": 0,
+        "explanation": "Cryoscopy is the study of freezing point depression."
+      },
+      {
+        "id": "q50",
+        "text": "The term 'ebullioscopy' is used for:",
+        "options": ["Depression of freezing point", "Elevation in boiling point", "Lowering of vapor pressure", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Ebullioscopy is the study of boiling point elevation."
+      },
+      {
+        "id": "q51",
+        "text": "An azeotropic mixture:",
+        "options": ["Obeys Henry’s law", "Obeys Raoult’s law", "Does not obey Raoult’s law", "Obeys Dalton’s law"],
+        "correctOptionIndex": 2,
+        "explanation": "Azeotropic mixtures do not obey Raoult's law due to their non-ideal behavior."
+      },
+      {
+        "id": "q52",
+        "text": "The hydrolysis of potassium acetate produces:",
+        "options": ["Acidic solution", "Neutral solution", "Basic solution", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Potassium acetate hydrolyzes to give a basic solution due to the weak acid acetate ion."
+      },
+      {
+        "id": "q53",
+        "text": "Which one of the following salts will not hydrolyze?",
+        "options": ["NaCl", "AlCl₃", "Na₂CO₃", "CH₃COONa"],
+        "correctOptionIndex": 0,
+        "explanation": "NaCl is a salt of a strong acid and a strong base and does not hydrolyze."
+      },
+      {
+        "id": "q54",
+        "text": "The sum of the mole fractions (X) of all components of a solution is equal to:",
+        "options": ["100", "200", "One", "Zero"],
+        "correctOptionIndex": 2,
+        "explanation": "The sum of the mole fractions of all components in a solution is always 1."
+      },
+      {
+        "id": "q55",
+        "text": "Which pair of liquids forms an ideal solution?",
+        "options": ["Nicotine–water", "Chlorobenzene & bromobenzene", "Water–ether", "Water–alcohol"],
+        "correctOptionIndex": 1,
+        "explanation": "Chlorobenzene and bromobenzene form an ideal solution due to their similar molecular interactions."
+      },
+      {
+        "id": "q56",
+        "text": "The vapor pressure of an aqueous sugar solution is:",
+        "options": ["Equal to the vapor pressure of pure water", "More than the vapor pressure of pure water", "Less than the vapor pressure of pure water", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "The vapor pressure of a sugar solution is lower than that of pure water due to the presence of the solute."
+      },
+      {
+        "id": "q57",
+        "text": "When NaCl is dissolved in water:",
+        "options": ["The melting point decreases", "The boiling point decreases", "Both melting and boiling points decrease", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Dissolving NaCl in water lowers the freezing point (melting point depression)."
+      },
+      {
+        "id": "q58",
+        "text": "A solution that distills without a change in composition is called:",
+        "options": ["Unsaturated solution", "Saturated solution", "Zeotropic mixture", "Azeotropic mixture"],
+        "correctOptionIndex": 3,
+        "explanation": "An azeotropic mixture distills without a change in composition."
+      },
+      {
+        "id": "q59",
+        "text": "The solubility curve of Na₂SO₄·10H₂O shows:",
+        "options": ["A constant increase in solubility", "A constant decrease in solubility", "Discontinuous solubility with temperature", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "The solubility curve of Na₂SO₄·10H₂O shows discontinuous solubility with temperature changes."
+      },
+      {
+        "id": "q60",
+        "text": "The use of glycol as an antifreeze in automobiles is an important application of:",
+        "options": ["Colligative properties", "Raoult’s law", "Fractional crystallization", "Hydrolysis"],
+        "correctOptionIndex": 0,
+        "explanation": "Glycol lowers the freezing point of water, a colligative property."
+      },
+      {
+        "id": "q61",
+        "text": "The use of NaCl in ice cream making is an important application of:",
+        "options": ["Constitutive property", "Additive property", "Colligative property", "Raoult’s law"],
+        "correctOptionIndex": 2,
+        "explanation": "NaCl lowers the freezing point of water, a colligative property."
+      },
+      {
+        "id": "q62",
+        "text": "Which one of the following solutions will have a higher vapor pressure than that of water?",
+        "options": ["Aqueous solution of CH₃OH", "Aqueous solution of H₂SO₄", "Aqueous solution of sugar", "Aqueous solution of urea"],
+        "correctOptionIndex": 0,
+        "explanation": "Methanol (CH₃OH) is more volatile than water, increasing the vapor pressure of the solution."
+      },
+      {
+        "id": "q63",
+        "text": "Ethylene glycol is mixed with water as an antifreeze in radiators because:",
+        "options": ["It has low vapor pressure", "It raises the boiling point of water", "It lowers the freezing point of water", "It changes osmotic pressure", "It has all these characteristics"],
+        "correctOptionIndex": 4,
+        "explanation": "Ethylene glycol lowers the freezing point and raises the boiling point of water."
+      },
+      {
+        "id": "q64",
+        "text": "Which one of the following is not soluble in alcohol?",
+        "options": ["KCl", "Urea", "Acetone", "Ether"],
+        "correctOptionIndex": 0,
+        "explanation": "KCl is not soluble in alcohol due to its ionic nature."
+      },
+      {
+        "id": "q65",
+        "text": "A mixture of alcohol and water can be separated by:",
+        "options": ["Solvent extraction", "Crystallization", "Filtration", "Fractional distillation"],
+        "correctOptionIndex": 3,
+        "explanation": "Fractional distillation is used to separate alcohol and water due to their different boiling points."
+      },
+      {
+        "id": "q66",
+        "text": "Which one of the following is not a conjugate solution?",
+        "options": ["Ether + water", "Phenol + water", "Nicotine + water", "Ethanol + water"],
+        "correctOptionIndex": 3,
+        "explanation": "Ethanol and water form a homogeneous mixture, not a conjugate solution."
+      },
+      {
+        "id": "q67",
+        "text": "Which one of the following has a discontinuous solubility curve?",
+        "options": ["NaCl", "KCl", "NaNO₃", "CaCl₂·6H₂O"],
+        "correctOptionIndex": 3,
+        "explanation": "CaCl₂·6H₂O has a discontinuous solubility curve due to changes in hydration states."
+      },
+      {
+        "id": "q68",
+        "text": "Which one of the following has a continuous solubility curve?",
+        "options": ["NaCl", "NaNO₃", "Na₂SO₄·10H₂O", "Both A and B"],
+        "correctOptionIndex": 3,
+        "explanation": "Both NaCl and NaNO₃ have continuous solubility curves."
+      },
+      {
+        "id": "q69",
+        "text": "The solubility of which of the following decreases with an increase in temperature?",
+        "options": ["Ce₂(SO₄)₃", "CaCl₂·6H₂O", "Pb(NO₃)₂", "K₂Cr₂O₇"],
+        "correctOptionIndex": 0,
+        "explanation": "The solubility of Ce₂(SO₄)₃ decreases with increasing temperature."
+      },
+      {
+        "id": "q70",
+        "text": "According to Raoult’s law:",
+        "options": ["The relative lowering of vapor pressure is equal to the mole fraction of the solute", "The lowering of vapor pressure is directly proportional to the mole fraction of the solute", "The vapor pressure of a solvent above a solution is equal to the product of the vapor pressure of the pure solvent and the mole fraction of the solvent in the solution", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Raoult's law describes the relationship between vapor pressure and the mole fraction of components in a solution."
+      },
+      {
+        "id": "q72",
+        "text": "The solution of KCl is:",
+        "options": ["Acidic", "Basic", "Neutral", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "KCl is a neutral salt and does not hydrolyze in water."
+      },
+      {
+        "id": "q73",
+        "text": "Na₂SO₄ solution is:",
+        "options": ["Acidic", "Basic", "Neutral", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "Na₂SO₄ is a neutral salt and does not hydrolyze in water."
+      },
+      {
+        "id": "q74",
+        "text": "The solution of CuSO₄ is:",
+        "options": ["Acidic", "Basic", "Neutral", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "CuSO₄ hydrolyzes in water to form an acidic solution."
+      },
+      {
+        "id": "q75",
+        "text": "The solution of AlCl₃ is:",
+        "options": ["Acidic", "Basic", "Neutral", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "AlCl₃ hydrolyzes in water to form an acidic solution."
+      },
+      {
+        "id": "q76",
+        "text": "The solution of CH₃COONa is:",
+        "options": ["Acidic", "Basic", "Neutral", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "CH₃COONa hydrolyzes in water to form a basic solution."
+      },
+      {
+        "id": "q77",
+        "text": "The solution of CH₃COONa is:",
+        "options": ["Acidic", "Basic", "Neutral", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "CH₃COONa hydrolyzes in water to form a basic solution."
+      },
+      {
+        "id": "q78",
+        "text": "The number of water molecules of crystallization in MgCl₂ is:",
+        "options": ["12", "6", "3", "4"],
+        "correctOptionIndex": 1,
+        "explanation": "MgCl₂ has 6 water molecules of crystallization."
+      },
+      {
+        "id": "q79",
+        "text": "The number of water molecules of crystallization in MgSO₄ is:",
+        "options": ["12", "7", "5", "3"],
+        "correctOptionIndex": 1,
+        "explanation": "MgSO₄ has 7 water molecules of crystallization."
+      },
+      {
+        "id": "q80",
+        "text": "Freezing point depression is measured by:",
+        "options": ["Beckmann’s apparatus", "Land’s Berger’s method", "Antifreeze apparatus", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Beckmann’s apparatus is used to measure freezing point depression."
+      },
+      {
+        "id": "q81",
+        "text": "Elevation of boiling point is measured by:",
+        "options": ["Beckmann’s apparatus", "Land’s Berger’s method", "Antifreeze apparatus", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Land’s Berger’s method is used to measure the elevation of boiling point."
+      },
+      {
+        "id": "q82",
+        "text": "Colligative properties are the properties of a solution that depend on:",
+        "options": ["Nature of molecules", "Quality", "Physical property", "Number of molecules"],
+        "correctOptionIndex": 3,
+        "explanation": "Colligative properties depend on the number of solute particles, not their nature."
+      },
+      {
+        "id": "q83",
+        "text": "An aqueous solution of glucose boils at 100.52°C. The solution contains:",
+        "options": ["180 g glucose in 1 liter of water", "90 g glucose in 1 liter of water", "18 g glucose in 1 liter of water", "3.6 g glucose in 1 liter of water"],
+        "correctOptionIndex": 0,
+        "explanation": "The concentration of glucose can be calculated using the elevation in boiling point."
+      },
+      {
+        "id": "q84",
+        "text": "An aqueous solution of methanol is a zeotropic mixture because:",
+        "options": ["It does not obey Raoult’s law", "The mixture cannot be separated by sublimation", "The mixture can be separated by distillation", "It has a greater volume than the sum of its components"],
+        "correctOptionIndex": 2,
+        "explanation": "A zeotropic mixture can be separated by distillation."
+      },
+      {
+        "id": "q85",
+        "text": "When equal volumes of ether and water are shaken, two layers are formed. The ether layer contains water:",
+        "options": ["5.3%", "6.3%", "1.2%", "2.1%"],
+        "correctOptionIndex": 0,
+        "explanation": "Ether dissolves a small amount of water, forming a separate layer."
+      },
+      {
+        "id": "q86",
+        "text": "What term is associated with the part of a solution that is present in the smallest amount?",
+        "options": ["Ionic compound", "Covalent compound", "Solute", "Solvent"],
+        "correctOptionIndex": 2,
+        "explanation": "The solute is the part of a solution present in the smallest amount."
+      },
+      {
+        "id": "q87",
+        "text": "A solution is saturated at a certain temperature. It is then slowly cooled with no change in the appearance of the liquid. What term would be associated with this solution?",
+        "options": ["Saturated", "Unsaturated", "Supersaturated", "Oversaturated"],
+        "correctOptionIndex": 2,
+        "explanation": "A supersaturated solution contains more solute than a saturated solution at a given temperature."
+      },
+      {
+        "id": "q88",
+        "text": "Ice that contains a small amount of dissolved air is an example of what type of solution?",
+        "options": ["A liquid dissolved in a liquid", "A gas dissolved in a liquid", "A solid dissolved in a gas", "A gas dissolved in a solid"],
+        "correctOptionIndex": 3,
+        "explanation": "Dissolved air in ice is an example of a gas dissolved in a solid."
+      },
+      {
+        "id": "q89",
+        "text": "A saturated solution is made by dissolving 36.8 g of a solid in 200 mL of water. A second solution is made by dissolving 19.1 g of the same solid in 100 mL of water. How would this second solution be classified?",
+        "options": ["Unsaturated", "Saturated", "Supersaturated", "Hypersaturated"],
+        "correctOptionIndex": 0,
+        "explanation": "The second solution is unsaturated as it contains less solute than the saturated solution."
+      },
+      {
+        "id": "q90",
+        "text": "Which of the following tests can be used to distinguish between an ionic solution and most molecular solutions?",
+        "options": ["pH measurement", "Solubility test", "Test for saturation", "Conductivity test"],
+        "correctOptionIndex": 3,
+        "explanation": "Ionic solutions conduct electricity, while most molecular solutions do not."
+      },
+      {
+        "id": "q91",
+        "text": "Which type(s) of molecules are polar solvents more likely to dissolve?",
+        "options": ["Ionic molecules", "Polar molecules", "Polar and ionic molecules", "Ionic, polar, and non-polar molecules"],
+        "correctOptionIndex": 2,
+        "explanation": "Polar solvents dissolve polar and ionic molecules due to similar intermolecular forces."
+      },
+      {
+        "id": "q92",
+        "text": "Which forces affect solubility?",
+        "options": ["Intramolecular forces", "Intermolecular forces", "Hydrogen bonding", "Intramolecular and intermolecular forces"],
+        "correctOptionIndex": 1,
+        "explanation": "Intermolecular forces, including hydrogen bonding, affect solubility."
+      },
+      {
+        "id": "q93",
+        "text": "Which of the following is the least soluble in water?",
+        "options": ["Lead(II) nitrate", "Magnesium sulfide", "Lithium phosphate", "Silver acetate"],
+        "correctOptionIndex": 1,
+        "explanation": "Magnesium sulfide is the least soluble in water among the given options."
+      },
+      {
+        "id": "q94",
+        "text": "What is the ionic equation for the reaction of nitric acid with sodium hydroxide?",
+        "options": ["H⁺ + OH⁻ → H₂O", "Na⁺ + Cl⁻ → NaCl", "HCl + NaOH → NaCl + H₂O", "H₂O → H⁺ + OH⁻"],
+        "correctOptionIndex": 0,
+        "explanation": "The ionic equation for the reaction of nitric acid with sodium hydroxide is H⁺ + OH⁻ → H₂O."
+      },
+      {
+        "id": "q95",
+        "text": "What can be added to a solution containing ions to precipitate them from the solution?",
+        "options": ["Lithium chloride", "Potassium hydroxide", "Sodium acetate", "Two of the above are correct"],
+        "correctOptionIndex": 3,
+        "explanation": "Potassium hydroxide and sodium acetate can precipitate ions from a solution."
+      }
+    ]
+  }
+  

@@ -1,0 +1,205 @@
+{
+    "title": "Structure of the Atom",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 28,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the scientists were able to prove that the atom is no longer non-divisible?",
+        "options": ["Michael Faraday", "Chadwick", "Dalton", "Thomson"],
+        "correctOptionIndex": 0,
+        "explanation": "Michael Faraday was able to prove that the atom is no longer non-divisible."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is never true for cathode rays?",
+        "options": ["They are electromagnetic waves.", "They produce heat.", "They produce mechanical pressure", "They possess kinetic energy."],
+        "correctOptionIndex": 0,
+        "explanation": "Cathode rays are not electromagnetic waves."
+      },
+      {
+        "id": "q3",
+        "text": "Cathode rays are deflected by",
+        "options": ["by both", "an electric field only", "magnetic field only", "by none"],
+        "correctOptionIndex": 0,
+        "explanation": "Cathode rays are deflected by both electric and magnetic fields."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following statements is not correct about the characteristics of cathode rays?",
+        "options": ["Characteristics of cathode rays depend upon the nature of gas present in the cathode ray tube", "Characteristics of cathode rays do not depend upon the material of electrodes in cathode ray tube", "They travel in a straight line in the absence of an external electrical or magnetic field.", "They start from the cathode and move towards the anode."],
+        "correctOptionIndex": 0,
+        "explanation": "The characteristics of cathode rays do not depend upon the nature of gas present in the cathode ray tube."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following statements about the electron is incorrect?",
+        "options": ["The mass of the electron is equal to the mass of the neutron", "It is a basic constituent of all atoms.", "It is a constituent of cathode rays.", "It is a negatively charged particle."],
+        "correctOptionIndex": 0,
+        "explanation": "The mass of the electron is not equal to the mass of the neutron."
+      },
+      {
+        "id": "q6",
+        "text": "While performing cathode ray experiments, it was observed that there was no passage of electric current under normal conditions. Which of the following can account for this observation?",
+        "options": ["Air is a poor conductor of electricity under normal conditions", "Carbon dioxide is present in air", "Dust particles are present in air", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Air is a poor conductor of electricity under normal conditions."
+      },
+      {
+        "id": "q7",
+        "text": "Which is not true with respect to cathode rays?",
+        "options": ["Move with speed same as that of light", "Can be deflected by magnetic fields", "Charged particles", "A stream of electrons"],
+        "correctOptionIndex": 0,
+        "explanation": "Cathode rays do not move with the speed of light."
+      },
+      {
+        "id": "q8",
+        "text": "What is the optimum condition required to study the conduction of electricity through gases?",
+        "options": ["Low pressure and high voltage", "Low pressure and low voltage", "High pressure and high voltage", "High pressure and low voltage"],
+        "correctOptionIndex": 0,
+        "explanation": "The optimum condition required to study the conduction of electricity through gases is low pressure and high voltage."
+      },
+      {
+        "id": "q9",
+        "text": "In a discharge tube experiment, a stream of negatively charged particles travels from",
+        "options": ["cathode to anode", "Electrons do not travel", "anode to cathode", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "In a discharge tube experiment, a stream of negatively charged particles travels from the cathode to the anode."
+      },
+      {
+        "id": "q10",
+        "text": "Millikan performed an experiment method to determine which of the following?",
+        "options": ["Charge of the electron", "Mass of the electron", "e/m ratio of electron", "Both (a) and (b)"],
+        "correctOptionIndex": 0,
+        "explanation": "Millikan performed an experiment to determine the charge of the electron."
+      },
+      {
+        "id": "q11",
+        "text": "Which is the correct statement about a proton?",
+        "options": ["Proton is an ionized hydrogen atom", "Proton is the nucleus of deuterium", "Proton is an ionized hydrogen molecule", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "A proton is an ionized hydrogen atom."
+      },
+      {
+        "id": "q12",
+        "text": "The lightest particle is",
+        "options": ["positron", "neutron", "proton", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The positron is the lightest particle."
+      },
+      {
+        "id": "q13",
+        "text": "When beryllium is bombarded with alpha particles (Chadwick’s experiment), extremely penetrating radiations, which cannot be deflected by electrical or magnetic fields, are given out. These are",
+        "options": ["A beam of neutrons", "Alpha rays", "A beam of neutrons and protons", "A beam of protons"],
+        "correctOptionIndex": 0,
+        "explanation": "When beryllium is bombarded with alpha particles, a beam of neutrons is produced."
+      },
+      {
+        "id": "q14",
+        "text": "The discovery of the neutron became very late because",
+        "options": ["neutrons are chargeless", "neutrons are fundamental particles", "all of the above", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The discovery of the neutron was late because neutrons are chargeless."
+      },
+      {
+        "id": "q15",
+        "text": "The neutron was discovered by",
+        "options": ["Chadwick", "Yukawa", "Rutherford", "Dalton"],
+        "correctOptionIndex": 0,
+        "explanation": "The neutron was discovered by Chadwick."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following properties of the atom could be explained correctly by Thomson's Model of the atom?",
+        "options": ["Overall neutrality of the atom", "Spectra of hydrogen atom", "Position of electrons, protons, and neutrons in the atom", "Stability of the atom"],
+        "correctOptionIndex": 0,
+        "explanation": "Thomson's Model of the atom correctly explained the overall neutrality of the atom."
+      },
+      {
+        "id": "q17",
+        "text": "When atoms are bombarded with alpha particles, only a few in a million suffer deflection, others pass out undeflected. This is because",
+        "options": ["the nucleus occupies a much smaller volume compared to the volume of the atom", "there is only one nucleus and a large number of electrons", "the force of attraction between alpha particles and oppositely charged electrons is very small", "the force of repulsion on the moving alpha particle is small"],
+        "correctOptionIndex": 0,
+        "explanation": "The nucleus occupies a much smaller volume compared to the volume of the atom."
+      },
+      {
+        "id": "q18",
+        "text": "Nucleons are",
+        "options": ["neutrons + protons", "neutrons + protons + electrons", "neutrons + electrons", "only neutrons"],
+        "correctOptionIndex": 0,
+        "explanation": "Nucleons are neutrons and protons."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following may be an incorrect statement regarding a cathode ray discharge tube?",
+        "options": ["Presence of negative charge in cathode rays", "The magnetic field deflects these rays", "It needs high voltage", "Protons are present in cathode rays"],
+        "correctOptionIndex": 3,
+        "explanation": "Protons are not present in cathode rays."
+      },
+      {
+        "id": "q20",
+        "text": "Pick out the electron’s charge to mass ratio’s value from the options.",
+        "options": ["1.758820 × 10^11 C kg^-1", "1.758820 × 10^11 C kg", "1.758823 × 10^11 C kg", "1.708820 × 10^11 C kg"],
+        "correctOptionIndex": 0,
+        "explanation": "The electron’s charge to mass ratio is 1.758820 × 10^11 C kg^-1."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following conditions is suitable for a cathode ray discharge tube?",
+        "options": ["Low pressure, high voltage", "Low pressure, low voltage", "High pressure, low voltage", "High pressure, high voltage"],
+        "correctOptionIndex": 0,
+        "explanation": "The suitable conditions for a cathode ray discharge tube are low pressure and high voltage."
+      },
+      {
+        "id": "q22",
+        "text": "Who did the oil drop experiment?",
+        "options": ["R. A. Millikan", "J. J. Thomson", "Rutherford", "Galileo"],
+        "correctOptionIndex": 0,
+        "explanation": "R. A. Millikan conducted the oil drop experiment."
+      },
+      {
+        "id": "q23",
+        "text": "Thomson discovered that every substance in this universe is made up of ________ from his experiments.",
+        "options": ["neutrons", "protons", "electrons", "mass"],
+        "correctOptionIndex": 2,
+        "explanation": "Thomson discovered that every substance in this universe is made up of electrons from his experiments."
+      },
+      {
+        "id": "q24",
+        "text": "When cathode rays strike zinc sulfide coating, what did it create?",
+        "options": ["bright spot", "blue light", "uv rays", "white light"],
+        "correctOptionIndex": 0,
+        "explanation": "When cathode rays strike zinc sulfide coating, it creates a bright spot."
+      },
+      {
+        "id": "q25",
+        "text": "___________ is the lightest and smallest particle that’s obtained from hydrogen (that is a positive ion).",
+        "options": ["Electron", "Proton", "Neutron", "Particle"],
+        "correctOptionIndex": 1,
+        "explanation": "The proton is the lightest and smallest particle obtained from hydrogen (that is a positive ion)."
+      },
+      {
+        "id": "q26",
+        "text": "What’s the mass of a neutron in terms of an electron’s mass?",
+        "options": ["1838 times of electron’s mass", "1/1838 times of electron’s mass", "1832 times of electron’s mass", "1/1832 times of electron’s mass"],
+        "correctOptionIndex": 0,
+        "explanation": "The mass of a neutron is 1838 times the mass of an electron."
+      },
+      {
+        "id": "q27",
+        "text": "Neutrally charged particles are protons.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "Neutrally charged particles are neutrons, not protons."
+      },
+      {
+        "id": "q28",
+        "text": "The below model of organization of electrons in the atom is given by ___________.",
+        "options": ["R. A. Millikan", "J. J. Thomson", "Rutherford", "Galileo"],
+        "correctOptionIndex": 1,
+        "explanation": "The model of organization of electrons in the atom is given by J. J. Thomson."
+      }
+    ]
+  }
+  

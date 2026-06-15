@@ -1,0 +1,142 @@
+{
+    "title": "Major Economic and Cultural Activities of Africa",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "How many living languages are there in Africa?",
+        "options": ["100", "200", "1000", "2000"],
+        "correctOptionIndex": 3,
+        "explanation": "Africa is home to approximately 2000 living languages, making it the most linguistically diverse continent."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following economic activities is based on knowledge?",
+        "options": ["Primary", "Secondary", "Tertiary", "A and B"],
+        "correctOptionIndex": 2,
+        "explanation": "The tertiary sector is based on knowledge and includes services such as education, healthcare, and finance."
+      },
+      {
+        "id": "q3",
+        "text": "Developing countries (DVCs) are characterized by one of the following:",
+        "options": ["They are the world’s unindustrialized nations", "They are the world’s heavily industrialized nations", "Their economy largely depends on the service sector", "No developing country is found in Africa"],
+        "correctOptionIndex": 0,
+        "explanation": "Developing countries are typically unindustrialized and rely more on primary sectors like agriculture and raw material extraction."
+      },
+      {
+        "id": "q4",
+        "text": "\"Ending all discrimination against women and girls is not only a basic human right, it’s crucial for a sustainable future.\" This goal of SDG is related to one of the following:",
+        "options": ["Reduced inequalities", "Decent work and economic growth", "Gender Equality", "Responsible consumption and production"],
+        "correctOptionIndex": 2,
+        "explanation": "This statement aligns with the Sustainable Development Goal (SDG) of Gender Equality."
+      },
+      {
+        "id": "q5",
+        "text": "What is the primary economic activity that Africa largely engages in?",
+        "options": ["Manufacturing", "Raw material extraction", "Technology development", "Service industry"],
+        "correctOptionIndex": 1,
+        "explanation": "Africa's economy is heavily reliant on the extraction of raw materials such as minerals and oil."
+      },
+      {
+        "id": "q6",
+        "text": "What is one major consequence of overdependence on raw material extraction?",
+        "options": ["Economic diversification", "Stable national income", "Fluctuations in earnings and national income", "Reduction in foreign aid"],
+        "correctOptionIndex": 2,
+        "explanation": "Overdependence on raw material extraction leads to fluctuations in earnings and national income due to volatile commodity prices."
+      },
+      {
+        "id": "q7",
+        "text": "Why do African economies suffer from stagnation?",
+        "options": ["Due to an oversupply of skilled labor", "Because of technological advancements", "Due to over-reliance on foreign aid", "Because of strong industrial policies"],
+        "correctOptionIndex": 2,
+        "explanation": "Over-reliance on foreign aid can lead to economic stagnation and dependency."
+      },
+      {
+        "id": "q8",
+        "text": "How can African countries avoid falling into a poverty trap?",
+        "options": ["By increasing their reliance on international donations", "By heavily taxing their citizens", "By developing sustainable economic initiatives", "By reducing trade with foreign markets"],
+        "correctOptionIndex": 2,
+        "explanation": "Developing sustainable economic initiatives can help African countries avoid the poverty trap."
+      },
+      {
+        "id": "q9",
+        "text": "What is the key factor needed to boost Africa’s manufacturing sector?",
+        "options": ["Increasing agricultural output", "Embracing modern technology", "Reducing foreign investment", "Expanding traditional farming methods"],
+        "correctOptionIndex": 1,
+        "explanation": "Embracing modern technology is crucial for boosting Africa's manufacturing sector."
+      },
+      {
+        "id": "q10",
+        "text": "What is one major disadvantage of importing products that Africa can produce?",
+        "options": ["Reduces foreign exchange reserves", "Increases dependence on local markets", "Improves economic sustainability", "Enhances industrial growth"],
+        "correctOptionIndex": 0,
+        "explanation": "Importing products that Africa can produce reduces foreign exchange reserves and weakens local industries."
+      },
+      {
+        "id": "q11",
+        "text": "How should African economies be structured for growth?",
+        "options": ["Prioritizing traditional farming techniques", "Investing heavily in industrial and manufacturing sectors", "Reducing investments in education", "Limiting access to global trade markets"],
+        "correctOptionIndex": 1,
+        "explanation": "Investing in industrial and manufacturing sectors is essential for economic growth in Africa."
+      },
+      {
+        "id": "q12",
+        "text": "How should Africa's education system change to improve economic participation?",
+        "options": ["By limiting exposure to international markets", "By focusing on local agricultural training", "By equipping students with skills for global market activities", "By reducing technological subjects in schools"],
+        "correctOptionIndex": 2,
+        "explanation": "Equipping students with skills for global market activities will enhance their economic participation."
+      },
+      {
+        "id": "q13",
+        "text": "What is one key strategy to reduce unemployment in Africa?",
+        "options": ["Strengthening the system of assessing unemployment causes", "Increasing reliance on agricultural exports", "Reducing investments in urban infrastructure", "Limiting industrialization efforts"],
+        "correctOptionIndex": 0,
+        "explanation": "Strengthening the system of assessing unemployment causes can help in developing targeted solutions to reduce unemployment."
+      },
+      {
+        "id": "q14",
+        "text": "What is Agenda 2063 primarily aimed at?",
+        "options": ["Strengthening dependence on global economies", "Creating an integrated, prosperous, and peaceful Africa", "Reducing Africa’s influence on the global market", "Promoting isolationist policies within African nations"],
+        "correctOptionIndex": 1,
+        "explanation": "Agenda 2063 aims to create an integrated, prosperous, and peaceful Africa."
+      },
+      {
+        "id": "q15",
+        "text": "How does Agenda 2063 align with the UN’s Agenda 2030?",
+        "options": ["By focusing on exclusive African interests", "By promoting Pan-African isolation", "By integrating Africa into global sustainable development goals", "By restricting economic partnerships"],
+        "correctOptionIndex": 2,
+        "explanation": "Agenda 2063 aligns with the UN’s Agenda 2030 by integrating Africa into global sustainable development goals."
+      },
+      {
+        "id": "q16",
+        "text": "What makes Africa the most linguistically diverse continent?",
+        "options": ["The influence of European colonization", "The existence of more than 2000 living languages", "The widespread use of a single dominant language", "The eradication of indigenous languages"],
+        "correctOptionIndex": 1,
+        "explanation": "Africa's linguistic diversity is due to the existence of more than 2000 living languages."
+      },
+      {
+        "id": "q17",
+        "text": "What is the nature of religious diversity in Africa?",
+        "options": ["Africa follows a single dominant religion", "Africa has a mix of both local and global beliefs", "African nations prohibit religious diversity", "African religious practices are declining"],
+        "correctOptionIndex": 1,
+        "explanation": "Africa has a mix of both local and global religious beliefs, contributing to its religious diversity."
+      },
+      {
+        "id": "q18",
+        "text": "Why is multilingualism a common feature in many African countries?",
+        "options": ["Due to colonial language policies", "Because of limited linguistic diversity", "As a result of mass migration and cultural interaction", "Due to state-imposed language regulations"],
+        "correctOptionIndex": 2,
+        "explanation": "Multilingualism in Africa is a result of mass migration and cultural interaction over centuries."
+      },
+      {
+        "id": "q19",
+        "text": "What is the primary goal of integrating technology into Africa’s economy?",
+        "options": ["To increase raw material exports", "To enhance industrial productivity and reduce imports", "To eliminate the service sector", "To promote manual labor over automation"],
+        "correctOptionIndex": 1,
+        "explanation": "Integrating technology aims to enhance industrial productivity and reduce dependence on imports."
+      }
+    ]
+  }
+  

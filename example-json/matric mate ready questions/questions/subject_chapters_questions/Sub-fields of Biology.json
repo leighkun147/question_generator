@@ -1,0 +1,247 @@
+{
+    "title": "Sub-field of Biology",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 21,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is Biology?",
+        "options": [
+          "Deals with the form and properties of matter and substances.",
+          "Science of life and living organisms.",
+          "Deals with Solar System and Universe.",
+          "Deals with the nature and properties of matter and energy."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Biology is the science of life and living organisms."
+      },
+      {
+        "id": "q2",
+        "text": "Which statement is true regarding biologists?",
+        "options": [
+          "All Biologists don’t look down microscopes in laboratories.",
+          "Some Biologists become astrobiologists.",
+          "Biologists take part in biomedical research.",
+          "Biologists help in the development of new drugs and vaccines.",
+          "All of them"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "All the statements are true regarding biologists."
+      },
+      {
+        "id": "q3",
+        "text": "Paleobiology is a study of _________",
+        "options": [
+          "The biology of fossil animals and plants.",
+          "Human immuno-deficiency virus (HIV)",
+          "Deals with Human Genome.",
+          "None of these."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Paleobiology studies the biology of fossil animals and plants."
+      },
+      {
+        "id": "q4",
+        "text": "How many chromosomes have been found in a human's cell?",
+        "options": ["26", "46", "58", "68"],
+        "correctOptionIndex": 1,
+        "explanation": "Human cells contain 46 chromosomes."
+      },
+      {
+        "id": "q5",
+        "text": "Gregor Mendel Was a ______?",
+        "options": ["physiotherapists", "botanists", "zoologists", "Monk"],
+        "correctOptionIndex": 3,
+        "explanation": "Gregor Mendel was a monk."
+      },
+      {
+        "id": "q6",
+        "text": "What is Gregor Mendel known for?",
+        "options": [
+          "Father of modern genetics",
+          "Father of inheritance.",
+          "Father of Gene.",
+          "All of the above"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Gregor Mendel is known as the father of modern genetics."
+      },
+      {
+        "id": "q7",
+        "text": "Applied science is a study of_________?",
+        "options": [
+          "the process by which scientists approach their work",
+          "experimental science the use of experiments to obtain information",
+          "the use of scientific research to meet certain human needs",
+          "All of the above"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Applied science involves using scientific research to meet human needs."
+      },
+      {
+        "id": "q8",
+        "text": "What is spontaneous generation?",
+        "options": [
+          "the appearance of living organisms from non-living matter.",
+          "the appearance of non-living organisms from living matter.",
+          "the appearance of living organisms from living matter.",
+          "All of the above"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Spontaneous generation refers to the appearance of living organisms from non-living matter."
+      },
+      {
+        "id": "q9",
+        "text": "IV stands for_____",
+        "options": [
+          "Independent Variable",
+          "Intra Variable",
+          "Interdependent Variable",
+          "Inside Variable"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "IV stands for Independent Variable."
+      },
+      {
+        "id": "q10",
+        "text": "DV stands for_____",
+        "options": [
+          "Dependent Variable",
+          "Dependency Variable",
+          "Depend Variable",
+          "Depending Variable"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "DV stands for Dependent Variable."
+      },
+      {
+        "id": "q11",
+        "text": "If you measure the carbon dioxide uptake by wheat plants as the light intensity changes over the day, you cannot control the effect of change in temperature. It could be a___",
+        "options": [
+          "Dependent Variable",
+          "Independent Variable",
+          "Controlled variables.",
+          "Confounding variable Variable"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A confounding variable is a factor that can’t be controlled which may influence the result of the experiment."
+      },
+      {
+        "id": "q12",
+        "text": "Which of these best describes what science is?",
+        "options": [
+          "a body of knowledge",
+          "a way of doing experiments",
+          "a way of looking at and thinking about the natural world",
+          "a series of ideas"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Science is a body of knowledge."
+      },
+      {
+        "id": "q13",
+        "text": "The scientific method involves:",
+        "options": [
+          "putting forward hypotheses in a form that can be tested",
+          "carrying out experiments",
+          "analysing results and drawing conclusions",
+          "all of these"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The scientific method involves all of these steps."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following is NOT a type of biologist?",
+        "options": ["geneticist", "entomologist", "astrophysicist", "doctor"],
+        "correctOptionIndex": 2,
+        "explanation": "Astrophysicist is not a type of biologist."
+      },
+      {
+        "id": "q15",
+        "text": "Scientists often use statistics when drawing conclusions because:",
+        "options": [
+          "statistics are more accurate than human opinion",
+          "statistics are more reliable than human opinion",
+          "statistics are infallible",
+          "None of these"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Statistics help in drawing conclusions that can be reviewed by other scientists."
+      },
+      {
+        "id": "q16",
+        "text": "The independent variable in an experiment is the variable that:",
+        "options": [
+          "is measured by the experimenter",
+          "is controlled by the experimenter",
+          "is changed (manipulated) by the experimenter",
+          "upsets the reliability of the results"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The independent variable is changed by the experimenter."
+      },
+      {
+        "id": "q17",
+        "text": "The dependent variable in an experiment is the variable that:",
+        "options": [
+          "is measured by the experimenter",
+          "is controlled by the experimenter",
+          "is changed (manipulated) by the experimenter",
+          "upsets the reliability of the results"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The dependent variable is measured by the experimenter."
+      },
+      {
+        "id": "q18",
+        "text": "Having a control condition in an investigation:",
+        "options": [
+          "gives a ‘standard’ to compare against",
+          "increases the validity of the experiment",
+          "increases the reliability of the experiment",
+          "both A and B"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A control condition gives a standard to compare against."
+      },
+      {
+        "id": "q19",
+        "text": "Publishing reports of biological investigations in scientific journals is important because:",
+        "options": [
+          "it allows biologists all over the world to understand your reports",
+          "it allows biologists all over the world to repeat your investigations",
+          "it allows biologists all over the world to challenge your results",
+          "all of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Publishing reports allows for understanding, repetition, and challenging of results."
+      },
+      {
+        "id": "q20",
+        "text": "The scientific method is more reliable than opinion based on personal observation because:",
+        "options": [
+          "scientists are more reliable than other people",
+          "the scientific method involves gathering information from controlled experiments to prove or disprove a hypothesis",
+          "observation is not a valid scientific technique",
+          "scientific method always gives the correct answer"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The scientific method involves controlled experiments to prove or disprove a hypothesis."
+      },
+      {
+        "id": "q21",
+        "text": "The reliability of an experiment is increased by:",
+        "options": [
+          "carrying out repeat experiments",
+          "minimising personal judgement",
+          "working as quickly as possible",
+          "using the most appropriate apparatus"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Carrying out repeat experiments increases reliability."
+      }
+    ]
+  }
+  

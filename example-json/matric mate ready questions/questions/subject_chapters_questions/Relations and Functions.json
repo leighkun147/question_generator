@@ -1,0 +1,184 @@
+{
+    "title": "Relation and Function",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "If f(x) = x³ – (1/x³), then f(x) + f(1/x) is equal to",
+        "options": ["2x³", "2/x³", "0", "1"],
+        "correctOptionIndex": 2,
+        "explanation": "Given, f(x) = x³ – (1/x³). Now, f(1/x) = (1/x)³ – 1/(1/x)³ = (1/x³) – x³. Thus, f(x) + f(1/x) = x³ – (1/x³) + (1/x³) – x³ = 0."
+      },
+      {
+        "id": "q2",
+        "text": "Let n(A) = m, and n(B) = n. Then the total number of non-empty relations that can be defined from A to B is",
+        "options": ["mn", "nm – 1", "mn – 1", "2mn – 1"],
+        "correctOptionIndex": 3,
+        "explanation": "Given, n(A) = m and n(B) = n. We know that n(A x B) = n(A). n(B) = mn. Total number of relations from A to B = Number of subsets of A x B = 2mn. So, the total number of non-empty relations from A to B = 2mn – 1."
+      },
+      {
+        "id": "q3",
+        "text": "If f(x) = x² + 2, x ∈ R, then the range of f(x) is",
+        "options": ["[2, ∞)", "(-∞, 2]", "(2, ∞)", "(-∞, 2) U (2, ∞)"],
+        "correctOptionIndex": 0,
+        "explanation": "Given, f(x) = x² + 2. We know that the square of any number is positive, i.e. greater than or equal to 0. So, x² ≥ 0. Adding 2 on both sides, x² + 2 ≥ 0 + 2. f(x) ≥ 2. Therefore, f(x) range is [2, ∞)."
+      },
+      {
+        "id": "q4",
+        "text": "What will be the domain for which the functions f(x) = 2x² – 1 and g(x) = 1 – 3x are equal?",
+        "options": ["{-2, 1}", "{1/2, -2}", "[2, 12]", "(-1, 2)"],
+        "correctOptionIndex": 1,
+        "explanation": "Given, f(x) = 2x² – 1 and g(x) = 1 – 3x. Now, f(x) = g(x) ⇒ 2x² – 1 = 1 – 3x ⇒ 2x² + 3x – 2 = 0 ⇒ 2x² + 4x – x – 2 = 0 ⇒ 2x(x + 2) – 1(x + 2) = 0 ⇒ (2x – 1)(x + 2) = 0. Thus the domain for which the function f(x) = g(x) is {1/2, -2}."
+      },
+      {
+        "id": "q5",
+        "text": "If [x]² – 5[x] + 6 = 0, where [ . ] denotes the greatest integer function, then",
+        "options": ["x ∈ [3, 4]", "x ∈ (2, 3]", "x ∈ [2, 3]", "x ∈ [2, 4)"],
+        "correctOptionIndex": 3,
+        "explanation": "Given, [x]² – 5[x] + 6 = 0, where [ . ] denotes the greatest integer function. [x]² – 5[x] + 6 = 0 ⇒ [x]² – 2[x] – 3[x] + 6 = 0 ⇒ [x]([x – 2) – 3([x] – 2) = 0 ⇒ ([x] – 2)([x] – 3) = 0. When [x] = 2, 2 ≤ x < 3. When [x] = 3, 3 ≤ x < 4. From the above, x ∈ [2, 4)."
+      },
+      {
+        "id": "q6",
+        "text": "If f(x) = ax + b, where a and b are integers, f(-1) = -5 and f(3) = 3, then a and b are equal to",
+        "options": ["a = -3, b = -1", "a = 2, b = -3", "a = 0, b = 2", "a = 2, b = 3"],
+        "correctOptionIndex": 1,
+        "explanation": "Given, f(x) = ax + b. And f(-1) = -5 ⇒ a(-1) + b = -5 ⇒ -a + b = -5. Also, f(3) = 3 ⇒ a(3) + b = 3 ⇒ 3a + b = 3. From these equations, a = 2, b = -3."
+      },
+      {
+        "id": "q7",
+        "text": "The domain of the function f(x) = x/(x² + 3x + 2) is",
+        "options": ["[-2, -1]", "R – {1, 2}", "R – {-1, -2}", "R – {2}"],
+        "correctOptionIndex": 2,
+        "explanation": "Given f(x) is a rational function of the form g(x)/h(x), where g(x) = x and h(x) = x² + 3x + 2. Now h(x) ≠ 0 ⇒ x² + 3x + 2 ≠ 0 ⇒ (x + 1)(x + 2) ≠ 0 ⇒ x ≠ -1, x ≠ -2. Therefore, the domain of the given function is R – {-1, -2}."
+      },
+      {
+        "id": "q8",
+        "text": "The range of f(x) = √(25 – x²) is",
+        "options": ["(0, 5)", "[0, 5]", "(-5, 5)", "[1, 5]"],
+        "correctOptionIndex": 1,
+        "explanation": "Given, f(x) = √(25 – x²). The domain of f(x) is [-5, 5] since the given function is defined only when (25 – x²) ≥ 0. Let y = √(25 – x²). y² = 25 – x². or x² = 25 – y². Since x ∈ [-5, 5], the range of f(x) is [0, 5]."
+      },
+      {
+        "id": "q9",
+        "text": "The domain and range of the real function f defined by f(x) = (4 – x)/(x – 4) is given by",
+        "options": ["Domain = R, Range = {-1, 1}", "Domain = R – {1}, Range = R", "Domain = R – {4}, Range = {-1}", "Domain = R – {-4}, Range = {-1, 1}"],
+        "correctOptionIndex": 2,
+        "explanation": "To find the domain, consider the denominator ≠ 0. (x – 4) ≠ 0 ⇒ x ≠ 4. So, domain = R – {4}. Now, f(x) = (4 – x)/(x – 4) = -1(x – 4)/(x – 4) = -1. Therefore, the range of f(x) = -1."
+      },
+      {
+        "id": "q10",
+        "text": "The domain and range of the function f given by f(x) = 2 – |x – 5| is",
+        "options": ["Domain = R+ , Range = (-∞, 1]", "Domain = R, Range = (-∞, 2]", "Domain = R, Range = (-∞, 2)", "Domain = R+ , Range = (-∞, 2]"],
+        "correctOptionIndex": 1,
+        "explanation": "Given, f(x) = 2 – |x – 5|. Now x is defined for all real numbers. Hence the domain of f is R. To find the range, consider |x – 5| ≥ 0 or -|x – 5| ≤ 0. Adding 2 on both sides, 2 – |x – 5| ≤ 2 ⇒ f(x) ≤ 2. Hence, the range of f(x) is (-∞, 2]."
+      },
+      {
+        "id": "q11",
+        "text": "For an inverse to exist it is necessary that a function should be",
+        "options": ["injection", "bijection", "surjection", "none of the mentioned"],
+        "correctOptionIndex": 1,
+        "explanation": "Inverse exists only for those functions which are one-one and onto."
+      },
+      {
+        "id": "q12",
+        "text": "Let A = {1, 2, 3} and consider the relation R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3), (1, 3)}. Then R is",
+        "options": ["reflexive but not symmetric", "reflexive but not transitive", "symmetric and transitive", "neither symmetric, nor transitive"],
+        "correctOptionIndex": 0,
+        "explanation": "Given, A = {1, 2, 3} and R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3), (1, 3)}. R is reflexive because (1, 1), (2, 2), (3, 3) ∈ R. R is not symmetric because (1, 2), (2, 3), (1, 3) ∈ R but (2, 1), (3, 2), (3, 1) ∉ R. R is transitive because (1, 2) ∈ R and (2, 3) ∈ R ⇒ (1, 3) ∈ R. Therefore, R is reflexive, transitive, but not symmetric."
+      },
+      {
+        "id": "q13",
+        "text": "If f: R → R be defined by f(x) = 3x² – 5 and g: R → R by g(x) = x/(x² + 1), then g o f is",
+        "options": ["(3x² – 5)/(9x⁴ – 30x² + 26)", "(3x² – 5)/(9x⁴ – 6x² + 26)", "3x²/(x⁴ + 2x² – 4)", "3x²/(9x⁴ + 30x² – 2)"],
+        "correctOptionIndex": 0,
+        "explanation": "Given, f(x) = 3x² – 5 and g(x) = x/(x² + 1). g o f = g[f(x)] = g(3x² – 5) = (3x² – 5)/[(3x² – 5)² + 1] = (3x² – 5)/(9x⁴ – 30x² + 25 + 1) = (3x² – 5)/(9x⁴ – 30x² + 26)."
+      },
+      {
+        "id": "q14",
+        "text": "Let f: R → R be given by f(x) = tan x. Then f⁻¹(1) is",
+        "options": ["π/4", "{nπ + π/4 : n ∈ Z}", "does not exist", "none of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Given, f(x) = tan x. Let f(x) = y ⇒ y = tan x ⇒ x = tan⁻¹y ⇒ f⁻¹(y) = tan⁻¹y [since f(x) = y ⇒ x = f⁻¹(y)]. ⇒ f⁻¹(x) = tan⁻¹x. Similarly, f⁻¹(1) = tan⁻¹(1) = tan⁻¹(tan π/4) = π/4."
+      },
+      {
+        "id": "q15",
+        "text": "If f: R → R be given by f(x) = (3 – x³)¹/³, then fof(x) is",
+        "options": ["x¹/³", "x³", "x", "3 – x³"],
+        "correctOptionIndex": 2,
+        "explanation": "Given, f(x) = (3 – x³)¹/³. Then fof(x) = f[(3 – x³)¹/³] = [3 – {(3 – x³)¹/³)}³]¹/³ = [3 – (3 – x³)]¹/³ = [3 – 3 + x³]¹/³ = (x³)¹/³ = x."
+      },
+      {
+        "id": "q16",
+        "text": "Let f: A → B and g: B → C be the bijective functions. Then (g ∘ f)⁻¹ is",
+        "options": ["f⁻¹ ∘ g⁻¹", "f ∘ g", "g⁻¹ ∘ f⁻¹", "g ∘ f"],
+        "correctOptionIndex": 0,
+        "explanation": "Given that f: A → B and g: B → C be the bijective functions. Let us consider three sets such as A = {1,3,4}, B = {2,5,1} and C = {3,4,2}. f: A → B is a bijective function. ∴ f = {(1, 2), (3, 5), (4, 1)}. f⁻¹ = {(2,1),(5,3),(1,4)}. g: B → C is a bijective function. ∴ g = {(2, 3), (5, 4), (1, 2)}. g⁻¹ = {(3,2),(4, 5),(2, 1)}. Now, g∘f(1) = g[f(1)] = g(2) = 3. g∘f(3) = g[f(3)] = g(5) = 4. g∘f(4) = g[f(4)] = g(1) = 2. ∴ g∘f = {(1,3),(3,4),(4,2)}. Then (g∘f)⁻¹ = {(3,1),(4, 3),(2, 4)}. Now, f⁻¹∘g⁻¹(3) = f⁻¹[g⁻¹(3)] = f⁻¹(2) = 1. f⁻¹∘g⁻¹(4) = f⁻¹[g⁻¹(4)] = f⁻¹(5) = 3. f⁻¹∘g⁻¹(2) = f⁻¹[g⁻¹(2)] = f⁻¹(1) = 4. ∴ f⁻¹∘g⁻¹ = {(3, 1), (4, 3), (2, 4)}. From the above, we can conclude that (g ∘ f)⁻¹ = f⁻¹∘g⁻¹."
+      },
+      {
+        "id": "q17",
+        "text": "Let f: R → R be defined by f(x) = {2x; x > 3, x²; 1 < x ≤ 3, 3x; x ≤ 1}. Then f(-1) + f(2) + f(4) is",
+        "options": ["9", "14", "5", "none of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Given, f(x) = {2x; x > 3, x²; 1 < x ≤ 3, 3x; x ≤ 1}. Let us calculate f(-1), f(2) and f(4). f(-1) = 3(-1) = -3 [since -1 < 1 and f(x) = 3x for x ≤ 1]. f(2) = 2² = 4 [since 2 < 3 and f(x) = x² for 1 < x ≤ 3]. f(4) = 2(4) = 8 [since 4 > 3 and f(x) = 2x for x > 3]. Therefore, f(-1) + f(2) + f(4) = -3 + 4 + 8 = 9."
+      },
+      {
+        "id": "q18",
+        "text": "Consider a binary operation * on N defined as a * b = a³ + b³. Choose the correct answer.",
+        "options": ["* is both associative and commutative", "* is commutative but not associative", "* is associative but not commutative", "* is neither commutative nor associative"],
+        "correctOptionIndex": 1,
+        "explanation": "Given that the binary operation * on N is defined as a * b = a³ + b³. Apply the given binary operation on b * a. b * a = b³ + a³ = a³ + b³. It shows that the value of a * b is equal to that of b * a. So, the operation is commutative. Consider different values of the variable as a = 1, b = 2 and c = 3. Apply the given binary operation on (a * b) * c. (a * b) * c = (1 * 2) * 3 = (1³ + 2³) * 3 = 9³ + 3³ = 729 + 27 = 756. Apply the given binary operation on a * (b * c). a * (b * c) = 1 * (2 * 3) = 1 * (2³ + 3³) = 1³ + 35³ = 42876. (a * b) * c ≠ a * (b * c). So the operation is not associative. Therefore, the given operation is commutative but not associative."
+      },
+      {
+        "id": "q19",
+        "text": "Let f: R → R be defined by f(x) = x² + 1. Then, pre-images of 17 and -3, respectively, are",
+        "options": ["φ, {4, -4}", "{3, -3}, φ", "{4, -4}, φ", "{4, -4}, {2, -2}"],
+        "correctOptionIndex": 2,
+        "explanation": "Given, f(x) = x² + 1. Let f⁻¹(17) = x ⇒ f(x) = 17 or x² + 1 = 17 ⇒ x² = 16 ⇒ x = ± 4 or f⁻¹(17) = {4, -4}. Again consider f⁻¹(-3) = x ⇒ f(x) = -3 ⇒ x² + 1 = -3 ⇒ x² = -4. So, f⁻¹(-3) = φ."
+      },
+      {
+        "id": "q20",
+        "text": "Set A has 3 elements, and set B has 4 elements. Then the number of injective mappings that can be defined from A to B is",
+        "options": ["144", "12", "24", "64"],
+        "correctOptionIndex": 2,
+        "explanation": "The total number of injective mappings from the set containing 3 elements into the set containing 4 elements is 4P3 = 4! = 4 × 3 × 2 × 1 = 24."
+      },
+      {
+        "id": "q21",
+        "text": "Let f: R → R be defined by f(x) = 3x – 4. Then f⁻¹(x) is given by",
+        "options": ["(x + 4)/3", "(x/3) – 4", "3x + 4", "none of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Given, f(x) = 3x – 4. Let f(x) = y ⇒ 3x – 4 = y ⇒ 3x = y + 4 ⇒ x = (y + 4)/3. From f(x) = y, we can write as x = f⁻¹(y). So, f⁻¹(y) = (y + 4)/3. Therefore, f⁻¹(x) = (x + 4)/3."
+      },
+      {
+        "id": "q22",
+        "text": "The identity element for the binary operation * defined on Q ~ {0} as a * b = ab/2 ∀ a, b ∈ Q ~ {0} is",
+        "options": ["1", "0", "2", "none of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Given, binary operation * defined on Q ~ {0} as a * b = ab/2 ∀ a, b ∈ Q ~ {0}. Let e be the identity element for * such that a * e = e * a = a. So, a * e = ae/2 ⇒ a = ae/2 [From (1)] ⇒ 2a = ae ⇒ e = 2."
+      },
+      {
+        "id": "q23",
+        "text": "Number of binary operations on the set {a, b} are",
+        "options": ["10", "16", "20", "8"],
+        "correctOptionIndex": 1,
+        "explanation": "Let the given set be A = {a, b}. n(A) = 2. Total number of binary operations = 2(2 × Number of elements in the set) = 2(2 × 2) = 2⁴ = 16. Therefore, the number of binary operations on the set {a, b} is 16."
+      },
+      {
+        "id": "q24",
+        "text": "Let A = {1, 2, 3}. Then the number of relations containing (1, 2) and (1, 3), which are reflexive and symmetric but not transitive is",
+        "options": ["1", "2", "3", "4"],
+        "correctOptionIndex": 0,
+        "explanation": "Relation R is reflexive as (1, 1), (2, 2), (3, 3) ∈ R. Relation R is symmetric since (1, 2), (2, 1) ∈ R and (1, 3), (3, 1) ∈ R. But relation R is not transitive as (3, 1), (1, 2) ∈ R but (3, 2) ∉ R. When we add any one of the two pairs, i.e. (3, 2) and (2, 3) or both, to relation R, it will become transitive. Hence, the total number of desired relations is 1."
+      },
+      {
+        "id": "q25",
+        "text": "Let f, g: R → R be defined by f(x) = 3x + 1 and g(x) = x² – 2, ∀ x ∈ R, respectively. Then, f o g is",
+        "options": ["9x² + 6x – 1", "3x² – 5", "9x² – 6x – 3", "3x²"],
+        "correctOptionIndex": 1,
+        "explanation": "Given, f(x) = 3x + 1 and g(x) = x² – 2. f o g = f[g(x)] = f(x² – 2) = 3(x² – 2) + 1 = 3x² – 6 + 1 = 3x² – 5."
+      }
+    ]
+  }
+  

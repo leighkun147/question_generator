@@ -1,0 +1,186 @@
+{
+    "title": "Theories of Demand and Supply",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 13,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one is the correct definition of demand, ceteris paribus?",
+        "options": [
+          "It is a willingness and ability to buy goods and services.",
+          "It is an individual’s willingness to buy goods and services.",
+          "It is the amount of a product which a producer is willing to sell.",
+          "All"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Demand is the willingness and ability to buy goods and services."
+      },
+      {
+        "id": "q2",
+        "text": "__________ is a place, condition, or mechanism that brings together both buyers and sellers in order to exchange their goods and services.",
+        "options": [
+          "Demand",
+          "Supply",
+          "Market",
+          "Elasticity"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A market is a place, condition, or mechanism that brings together both buyers and sellers to exchange goods and services."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements is true?",
+        "options": [
+          "Individual demand and market demand are all the same.",
+          "The price and quantity demanded of a commodity are positively related.",
+          "At equilibrium, the market demand and supply curves intersect.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "At equilibrium, the market demand and supply curves intersect."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is an incorrect statement?",
+        "options": [
+          "The demand curve is downward sloping.",
+          "The market demand curve is flatter than the individual demand curves.",
+          "The law of demand states the inverse relationship between price and quantity.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All the statements are correct."
+      },
+      {
+        "id": "q5",
+        "text": "Which of these statements is false?",
+        "options": [
+          "The value of the price elasticity of demand is negative.",
+          "The value of the price elasticity of demand between Coca-Cola and Pepsi is positive.",
+          "The price elasticity of demand is inelastic for all commodities.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The price elasticity of demand is not inelastic for all commodities."
+      },
+      {
+        "id": "q6",
+        "text": "Which one of the following factors determines demand?",
+        "options": [
+          "Price of the product itself.",
+          "Consumer’s income.",
+          "Size of the population.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All the factors determine demand."
+      },
+      {
+        "id": "q7",
+        "text": "Suppose the demand for good Z goes up when the price of good Y goes down. We can say that goods Z and Y are:",
+        "options": [
+          "Substitutes.",
+          "Complements.",
+          "Unrelated goods.",
+          "Perfect substitutes."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Goods Z and Y are complements."
+      },
+      {
+        "id": "q8",
+        "text": "The market supply curve is the horizontal sum of the individual supply curves.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The market supply curve is the horizontal sum of the individual supply curves."
+      },
+      {
+        "id": "q9",
+        "text": "Supply is the willingness and ability of producers to make a specific quantity of output available to consumers at a particular price over a given period of time.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Supply is the willingness and ability of producers to make a specific quantity of output available to consumers at a particular price over a given period of time."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is an incorrect statement?",
+        "options": [
+          "When the price elasticity of a good is 1, then demand is unitary elastic.",
+          "When income elasticity of demand is negative, the commodity is luxury.",
+          "When the cross elasticity of demand between two goods is 0, the two goods are unrelated.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "When income elasticity of demand is negative, the commodity is inferior, not luxury."
+      },
+      {
+        "id": "q11",
+        "text": "The law of supply states that:",
+        "options": [
+          "As the price of a good increases, the quantity supplied decreases.",
+          "As the price of a good decreases, the quantity supplied decreases.",
+          "As the price of a good increases, the quantity supplied increases.",
+          "The quantity supplied remains constant regardless of the price."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The law of supply states that as the price of a good increases, the quantity supplied increases."
+      },
+      {
+        "id": "q12",
+        "text": "What is the difference between the causes behind movement along the demand curve and the shift of the demand curve?",
+        "options": [
+          "A movement along the demand curve is caused by a change in price, while a shift in the demand curve is caused by factors other than price.",
+          "A shift in the demand curve is caused by a change in price, while a movement along the demand curve is caused by factors other than price.",
+          "Both are caused by changes in income.",
+          "Both are caused by changes in the price of substitutes."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A movement along the demand curve is caused by a change in price, while a shift in the demand curve is caused by factors other than price."
+      },
+      {
+        "id": "q13",
+        "text": "If the demand and supply functions of a good are given as Q = 250 - 3P and Q = 2P – 50, respectively, determine the equilibrium price and quantity.",
+        "options": [
+          "The equilibrium price is determined when quantity demanded equals quantity supplied. Which of the following represents the equilibrium condition?",
+          "250 - 3P = 2P - 50",
+          "250 + 3P = 2P + 50",
+          "250 - 3P = 50 - 2P",
+          "2P - 50 = 250 - 3P"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The equilibrium condition is represented by 250 - 3P = 2P - 50."
+      },
+      {
+        "id": "q14",
+        "text": "If the demand and supply functions of a good are given as Q = 250 - 3P and Q = 2P – 50, respectively, after determining the equilibrium price, the equilibrium quantity is found by substituting the equilibrium price into either the demand or supply function. What is the equilibrium quantity?",
+        "options": [
+          "100 units",
+          "150 units",
+          "200 units",
+          "250 units"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The equilibrium quantity is 150 units."
+      },
+      {
+        "id": "q15",
+        "text": "If the demand and supply functions of a good are given as Q = 250 - 3P and Q = 2P – 50, respectively, if the government decided the market price to be 75 units, there would be:",
+        "options": [
+          "A shortage",
+          "A surplus",
+          "No shortage or surplus",
+          "An increase in demand"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "If the government sets the market price at 75 units, there would be a surplus."
+      }
+    ]
+  }
+  

@@ -1,0 +1,218 @@
+{
+    "title": "The Middle Ages and Early Modern World",
+    "duration": 60,
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following languages did not evolve from Latin?",
+        "options": ["English", "French", "Italian", "Spanish"],
+        "correctOptionIndex": 0,
+        "explanation": "English did not evolve from Latin."
+      },
+      {
+        "id": "q2",
+        "text": "Who was Empress Theodora?",
+        "options": ["Roman governor of Egypt", "A famous saint of Hagia Sophia", "Justinian's wife, advisor, and co-ruler", "Wife of the last West Roman Emperor"],
+        "correctOptionIndex": 2,
+        "explanation": "Empress Theodora was Justinian's wife, advisor, and co-ruler."
+      },
+      {
+        "id": "q3",
+        "text": "Which Frankish king briefly reunited most of the former West Roman Empire?",
+        "options": ["Charlemagne", "Charles Martel", "Pope Leo III", "Alexius I"],
+        "correctOptionIndex": 0,
+        "explanation": "Charlemagne briefly reunited most of the former West Roman Empire."
+      },
+      {
+        "id": "q4",
+        "text": "Kings, great lords, and lesser lords were tied together in medieval Europe through the system known as:",
+        "options": ["Coloni", "Vassalage", "Chivalry", "Manorialism"],
+        "correctOptionIndex": 1,
+        "explanation": "Vassalage was the system that tied kings, great lords, and lesser lords together in medieval Europe."
+      },
+      {
+        "id": "q5",
+        "text": "Who were the inhabitants of Medina who invited Muhammad the Prophet to their town?",
+        "options": ["Uma", "Sahaba", "Ansar", "Muhajirun"],
+        "correctOptionIndex": 2,
+        "explanation": "The Ansar were the inhabitants of Medina who invited Muhammad the Prophet to their town."
+      },
+      {
+        "id": "q6",
+        "text": "Where is the stronghold of Shi'ism today?",
+        "options": ["Iran", "Egypt", "Libya", "Saudi Arabia"],
+        "correctOptionIndex": 0,
+        "explanation": "The stronghold of Shi'ism today is Iran."
+      },
+      {
+        "id": "q7",
+        "text": "As fiefs were to medieval Europe, so were ________ to the Ottoman Turks.",
+        "options": ["Demesne", "Coloni", "Timars", "Manors"],
+        "correctOptionIndex": 2,
+        "explanation": "Timars were to the Ottoman Turks as fiefs were to medieval Europe."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following developments in late Medieval Europe were important for the emergence of capitalism?",
+        "options": ["The use of water and wind power", "Growth and expansion of towns and cities", "Expansion of long-distance trade", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above developments were important for the emergence of capitalism in late Medieval Europe."
+      },
+      {
+        "id": "q9",
+        "text": "What was the relationship between lords and vassals?",
+        "options": ["Lords provided land and protection to vassals in exchange for military service", "Lords and vassals were equal partners in governing land", "Lords paid taxes to vassals for their loyalty", "Vassals controlled the land and provided protection to the lords"],
+        "correctOptionIndex": 0,
+        "explanation": "Lords provided land and protection to vassals in exchange for military service."
+      },
+      {
+        "id": "q10",
+        "text": "How did the manor system function?",
+        "options": ["It was a system where serfs worked on the land in exchange for protection and land to live on", "It was a form of monarchy where lords controlled the entire estate", "It was a trade system between peasants and the ruling class", "It was a democratic system where everyone had a say in the local government"],
+        "correctOptionIndex": 0,
+        "explanation": "The manor system was a system where serfs worked on the land in exchange for protection and land to live on."
+      },
+      {
+        "id": "q11",
+        "text": "Why did individuals join the Crusades?",
+        "options": ["To escape poverty and oppression", "For religious reasons and the promise of forgiveness of sins", "To seek new territories to conquer", "To gain wealth from trading with the East"],
+        "correctOptionIndex": 1,
+        "explanation": "Individuals joined the Crusades for religious reasons and the promise of forgiveness of sins."
+      },
+      {
+        "id": "q12",
+        "text": "Why was it difficult for Europeans to keep control of Jerusalem?",
+        "options": ["The geographical location made it hard to supply and defend", "The local Muslim population resisted European control", "The climate was harsh and made survival difficult", "There was constant warfare with neighboring kingdoms"],
+        "correctOptionIndex": 1,
+        "explanation": "The local Muslim population resisted European control, making it difficult for Europeans to keep control of Jerusalem."
+      },
+      {
+        "id": "q13",
+        "text": "What were the effects of the Crusades?",
+        "options": ["Strengthening of the Catholic Church’s power", "Decline in trade between East and West", "Isolation of Europe from the rest of the world", "Increased contact between Europe and the East, leading to cultural exchange"],
+        "correctOptionIndex": 3,
+        "explanation": "The Crusades led to increased contact between Europe and the East, resulting in cultural exchange."
+      },
+      {
+        "id": "q14",
+        "text": "Why were guilds important in town life?",
+        "options": ["They helped maintain social order by controlling the economy", "They provided military protection to townspeople", "They were religious organizations that provided social services", "They offered loans to wealthy merchants"],
+        "correctOptionIndex": 0,
+        "explanation": "Guilds were important in town life because they helped maintain social order by controlling the economy."
+      },
+      {
+        "id": "q15",
+        "text": "How was religion central to the art and architecture of the Middle Ages?",
+        "options": ["Art and architecture focused on secular themes", "Religious themes dominated, with churches and cathedrals being central", "Religion had no influence on art and architecture", "Art was mainly used for scientific and educational purposes"],
+        "correctOptionIndex": 1,
+        "explanation": "Religious themes dominated the art and architecture of the Middle Ages, with churches and cathedrals being central."
+      },
+      {
+        "id": "q16",
+        "text": "What achievements in learning, literature, and the arts characterized the High and Late Middle Ages?",
+        "options": ["The development of humanism", "The creation of the first printing press", "The flourishing of Gothic architecture and the rise of universities", "The spread of Islamic knowledge to Europe"],
+        "correctOptionIndex": 2,
+        "explanation": "The High and Late Middle Ages were characterized by the flourishing of Gothic architecture and the rise of universities."
+      },
+      {
+        "id": "q17",
+        "text": "Why did the Quraysh oppose the teachings of Prophet Muhammad?",
+        "options": ["They were afraid of losing their political power", "They believed in different gods and feared the loss of traditional beliefs", "They supported the spread of Christianity", "They wanted to join the Jewish community"],
+        "correctOptionIndex": 1,
+        "explanation": "The Quraysh opposed the teachings of Prophet Muhammad because they believed in different gods and feared the loss of traditional beliefs."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following are the different Islamic sects?",
+        "options": ["Sunni, Shi'a, Sufism, and Kharijites", "Sunni, Catholic, Protestant, and Shi'a", "Sunni, Sufi, and Christian", "Shia, Baptist, Methodist, and Sunni"],
+        "correctOptionIndex": 0,
+        "explanation": "The different Islamic sects are Sunni, Shi'a, Sufism, and Kharijites."
+      },
+      {
+        "id": "q19",
+        "text": "Describe the differences between Sunni and Shi'a Muslims.",
+        "options": ["Sunni believe in the leadership of the Caliph, while Shi'a believe in the leadership of Imam Ali and his descendants", "Sunni do not recognize Muhammad’s prophethood, whereas Shi'a do", "Sunni are mostly located in the Middle East, and Shi'a are in Europe", "There is no difference between Sunni and Shi'a Muslims"],
+        "correctOptionIndex": 0,
+        "explanation": "Sunni believe in the leadership of the Caliph, while Shi'a believe in the leadership of Imam Ali and his descendants."
+      },
+      {
+        "id": "q20",
+        "text": "What achievements did Muslims make in economics, art, architecture, literature, and science?",
+        "options": ["Development of universities, advancements in medicine, algebra, and architecture", "Only religious achievements, with no significant advancements in other areas", "Focused mainly on military advancements", "Only architectural achievements in Europe"],
+        "correctOptionIndex": 0,
+        "explanation": "Muslims made achievements in the development of universities, advancements in medicine, algebra, and architecture."
+      },
+      {
+        "id": "q21",
+        "text": "What technology and techniques enabled the Ottomans to extend their rule?",
+        "options": ["Gunpowder, naval power, and strategic alliances", "Advanced farming techniques and trade routes", "The use of Roman engineering techniques", "Naval invasions and religious conversions"],
+        "correctOptionIndex": 0,
+        "explanation": "Gunpowder, naval power, and strategic alliances enabled the Ottomans to extend their rule."
+      },
+      {
+        "id": "q22",
+        "text": "What made the Ottomans international superpowers in the late 15th and early 16th centuries?",
+        "options": ["Their conquest of North America", "Their control of important trade routes between Europe, Asia, and Africa", "Their use of advanced technologies like the steam engine", "Their strong alliances with European monarchies"],
+        "correctOptionIndex": 1,
+        "explanation": "The Ottomans became international superpowers due to their control of important trade routes between Europe, Asia, and Africa."
+      },
+      {
+        "id": "q23",
+        "text": "At its greatest extent, the Ottoman Empire stretched across three continents. Which are they?",
+        "options": ["Africa, Europe, and North America", "Asia, Europe, and Africa", "Europe, Asia, and Australia", "Asia, Africa, and Antarctica"],
+        "correctOptionIndex": 1,
+        "explanation": "The Ottoman Empire stretched across Asia, Europe, and Africa."
+      },
+      {
+        "id": "q24",
+        "text": "What were the four divisions of Ottoman society?",
+        "options": ["Military, religious, agricultural, and urban", "Ruling elite, peasants, merchants, and scholars", "Military, religious, merchant, and peasant", "Landowners, workers, slaves, and clergy"],
+        "correctOptionIndex": 2,
+        "explanation": "The four divisions of Ottoman society were military, religious, merchant, and peasant."
+      },
+      {
+        "id": "q25",
+        "text": "How did Ibn Khaldun improve the study and writing of history?",
+        "options": ["By introducing the concept of cyclical history and emphasizing social and economic factors", "By focusing only on political leaders and military events", "By writing detailed historical novels", "By emphasizing religious explanations for historical events"],
+        "correctOptionIndex": 0,
+        "explanation": "Ibn Khaldun improved the study and writing of history by introducing the concept of cyclical history and emphasizing social and economic factors."
+      },
+      {
+        "id": "q26",
+        "text": "How did the Umayyad treatment of non-Muslims and non-Arabs affect their empire?",
+        "options": ["It led to the unification of all people under one religious identity", "It caused divisions and resentment, leading to uprisings and revolts", "It led to the prosperity and peaceful coexistence of all groups", "It had no impact on the empire"],
+        "correctOptionIndex": 1,
+        "explanation": "The Umayyad treatment of non-Muslims and non-Arabs caused divisions and resentment, leading to uprisings and revolts."
+      },
+      {
+        "id": "q27",
+        "text": "Why did the empire of the Abbasid caliphate decline and eventually break up?",
+        "options": ["Due to internal corruption, invasions, and the rise of regional powers", "Due to the rise of Christianity", "Due to the spread of Buddhism", "Due to a lack of military resources"],
+        "correctOptionIndex": 0,
+        "explanation": "The empire of the Abbasid caliphate declined due to internal corruption, invasions, and the rise of regional powers."
+      },
+      {
+        "id": "q28",
+        "text": "What is the dynastic cycle?",
+        "options": ["The rise and fall of ruling families in Chinese history", "The process by which new leaders emerge after an empire's collapse", "The succession of monarchs from one family to the next", "The periodic rotation of emperors in Chinese dynasties"],
+        "correctOptionIndex": 0,
+        "explanation": "The dynastic cycle is the rise and fall of ruling families in Chinese history."
+      },
+      {
+        "id": "q29",
+        "text": "What was the Mandate of Heaven? What were the symptoms for the loss of the Mandate of Heaven by a Chinese Dynasty?",
+        "options": ["It was a divine right to rule, and its loss was marked by disasters, corruption, and rebellions", "It was the emperor's permission to govern, and it was lost through military defeat", "It was a religious rite, and its loss caused social unrest", "It was a financial agreement with the people, lost through bad economy"],
+        "correctOptionIndex": 0,
+        "explanation": "The Mandate of Heaven was a divine right to rule, and its loss was marked by disasters, corruption, and rebellions."
+      },
+      {
+        "id": "q30",
+        "text": "What were the major features of Early Capitalism?",
+        "options": ["State control of all economic activity", "The rise of trade, private ownership, and investment", "A reliance on feudal agricultural production", "A focus on non-market economies"],
+        "correctOptionIndex": 1,
+        "explanation": "The major features of Early Capitalism included the rise of trade, private ownership, and investment."
+      }
+    ]
+  }
+  

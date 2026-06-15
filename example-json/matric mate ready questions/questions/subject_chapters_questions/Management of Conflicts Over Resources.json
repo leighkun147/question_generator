@@ -1,0 +1,294 @@
+{
+    "title": "Management of Conflict over Resource",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The social dimension of sustainable development focuses on:",
+        "options": [
+          "Governance-related provision",
+          "Maintaining a stable resource base",
+          "Avoiding overexploitation of non-renewable resources",
+          "Avoidance of extreme sectorial imbalances",
+          "All of the above"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "All of the listed options are part of the social dimension of sustainable development."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following is different from the others?",
+        "options": ["Water", "Coal", "Natural vegetation", "Soil"],
+        "correctOptionIndex": 1,
+        "explanation": "Coal is a fossil fuel, while the others are renewable resources."
+      },
+      {
+        "id": "q3",
+        "text": "One of the following could be the cause of conflict over natural resources:",
+        "options": ["Information", "Interest", "Beliefs", "All"],
+        "correctOptionIndex": 3,
+        "explanation": "All listed factors can contribute to conflicts over natural resources."
+      },
+      {
+        "id": "q4",
+        "text": "One of the following is not among the main drivers of conflict over natural resources?",
+        "options": ["Resource scarcity", "Poor governance", "Transboundary resource", "None"],
+        "correctOptionIndex": 3,
+        "explanation": "All listed options are main drivers of conflict over natural resources."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following is a type of scarcity that occurs when different groups in a society face unequal resource access?",
+        "options": [
+          "Supply-induced scarcity",
+          "Structural scarcity",
+          "Demand-induced scarcity",
+          "All"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Structural scarcity occurs when different groups have unequal access to resources."
+      },
+      {
+        "id": "q6",
+        "text": "Which one of the following is an indicator of good governance of natural resources?",
+        "options": [
+          "Discriminatory policies",
+          "Laws that marginalize specific groups",
+          "Unequal distribution of benefits",
+          "Public participation and transparency"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Public participation and transparency are key indicators of good governance."
+      },
+      {
+        "id": "q7",
+        "text": "What is the role of T’eer in indigenous conflict resolution?",
+        "options": [
+          "Indigenous leaders resolving conflict in Somali",
+          "Indigenous custom leaders in Borena culture",
+          "Conflict resolution laws in Somali",
+          "Customary law in Afar"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "T’eer refers to the role of indigenous leaders in resolving conflicts in Somali culture."
+      },
+      {
+        "id": "q8",
+        "text": "What is the significance of Mada’a in traditional dispute resolution?",
+        "options": [
+          "Indigenous custom leaders in Borena culture",
+          "Conflict resolution laws in Somali",
+          "Customary law in Afar",
+          "Dispute settlement custom in Amhara culture"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Mada’a refers to the dispute settlement customs in Amhara culture."
+      },
+      {
+        "id": "q9",
+        "text": "Ogaz is associated with which indigenous conflict resolution system?",
+        "options": [
+          "Indigenous leaders resolving conflict in Somali",
+          "Customary law in Afar",
+          "Dispute settlement custom in Amhara culture",
+          "Indigenous custom leaders in Borena culture"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Ogaz is associated with the customary law in the Afar region."
+      },
+      {
+        "id": "q10",
+        "text": "Abba Gadda is known for its role in which cultural conflict resolution system?",
+        "options": [
+          "Indigenous leaders resolving conflict in Somali",
+          "Indigenous custom leaders in Borena culture",
+          "Customary law in Afar",
+          "Conflict resolution laws in Somali"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Abba Gadda refers to the indigenous custom leaders in Borena culture."
+      },
+      {
+        "id": "q11",
+        "text": "What are the three main drivers of conflict over natural resources?",
+        "options": [
+          "Economic disparity, political unrest, and climate change",
+          "Competition over scarce resources, poor governance, and transboundary pressures",
+          "Industrialization, deforestation, and water scarcity",
+          "Overpopulation, pollution, and agricultural expansion"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The main drivers of conflict over natural resources include competition for scarce resources, poor governance, and transboundary pressures."
+      },
+      {
+        "id": "q12",
+        "text": "How does poor governance contribute to natural resource conflicts?",
+        "options": [
+          "By ensuring equal distribution of resources",
+          "By promoting environmental sustainability",
+          "By failing to regulate and enforce equitable resource management",
+          "By reducing conflicts over renewable resources"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Poor governance leads to conflicts by failing to regulate and enforce fair resource management practices."
+      },
+      {
+        "id": "q13",
+        "text": "What is the main objective of conflict prevention strategies?",
+        "options": [
+          "To escalate conflicts for political gain",
+          "To avoid, minimize, resolve, and contain conflicts",
+          "To eliminate all forms of natural resource usage",
+          "To centralize decision-making authority"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The main objective is to avoid, minimize, resolve, and contain conflicts."
+      },
+      {
+        "id": "q14",
+        "text": "What does natural resource governance encompass?",
+        "options": [
+          "Military intervention in resource disputes",
+          "The institutions, norms, and processes for managing natural resources",
+          "The privatization of all natural resources",
+          "The elimination of traditional resource management systems"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Natural resource governance includes the institutions, norms, and processes for managing resources."
+      },
+      {
+        "id": "q15",
+        "text": "Which principle is crucial for effective natural resource governance?",
+        "options": [
+          "Centralized decision-making",
+          "Environmental sustainability and cultural integrity recognition",
+          "Exclusion of indigenous communities",
+          "Government monopolization of resources"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Recognizing environmental sustainability and cultural integrity is essential for effective governance."
+      },
+      {
+        "id": "q16",
+        "text": "What is a defining feature of indigenous conflict resolution mechanisms?",
+        "options": [
+          "They require legal professionals and modern courts",
+          "They rely on unwritten laws passed down orally",
+          "They are based on international legal frameworks",
+          "They exclude local community participation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Indigenous conflict resolution mechanisms often rely on unwritten laws that are passed down orally."
+      },
+      {
+        "id": "q17",
+        "text": "How does traditional conflict resolution benefit societies with limited access to justice?",
+        "options": [
+          "By increasing dependence on lawyers",
+          "By providing cost-effective and culturally relevant solutions",
+          "By enforcing legal judgments through courts",
+          "By ignoring community-based conflict resolution"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Traditional conflict resolution offers cost-effective and culturally relevant solutions for communities."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following is NOT an indigenous conflict resolution mechanism in Ethiopia?",
+        "options": [
+          "T’eer of Somali",
+          "Gadaa system of Oromo",
+          "Mada’a of Afar",
+          "Roman legal system"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Roman legal system is not an indigenous conflict resolution mechanism in Ethiopia."
+      },
+      {
+        "id": "q19",
+        "text": "How is the Gadaa system of the Oromo primarily structured?",
+        "options": [
+          "Based on democratic governance and generational leadership",
+          "By imposing strict autocratic rule",
+          "By eliminating community involvement",
+          "By promoting legal centralization"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Gadaa system is structured around democratic governance and generational leadership."
+      },
+      {
+        "id": "q20",
+        "text": "What is a key characteristic of the Mada’a system of Afar?",
+        "options": [
+          "It is a modern court-based system",
+          "It is transmitted orally from generation to generation",
+          "It relies entirely on written legal codes",
+          "It excludes community participation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Mada’a system is characterized by its oral transmission from generation to generation."
+      },
+      {
+        "id": "q21",
+        "text": "What makes the T’eer of Somali a unique indigenous resolution mechanism?",
+        "options": [
+          "It is based on centralized government rule",
+          "It is governed by an unwritten law transmitted orally",
+          "It does not involve local elders",
+          "It follows Western legal traditions"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The T’eer mechanism is unique due to its governance by unwritten laws transmitted orally."
+      },
+      {
+        "id": "q22",
+        "text": "Why are indigenous conflict resolution mechanisms still relevant today?",
+        "options": [
+          "They eliminate all forms of modern governance",
+          "They integrate cultural traditions with practical dispute resolution",
+          "They focus exclusively on economic disputes",
+          "They discourage participation from community members"
+        ],
+        "correctOptionIndex": 1,
+        " explanation": "Indigenous conflict resolution mechanisms remain relevant as they blend cultural traditions with effective dispute resolution practices."
+      },
+      {
+        "id": "q23",
+        "text": "What is a key advantage of indigenous dispute resolution mechanisms?",
+        "options": [
+          "They require expensive legal representation",
+          "They operate independently of social and cultural norms",
+          "They promote community involvement and trust",
+          "They are only applicable in rural areas"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A key advantage is that they foster community involvement and build trust among participants."
+      },
+      {
+        "id": "q24",
+        "text": "How do indigenous mechanisms prevent conflicts from escalating into violence?",
+        "options": [
+          "By utilizing unwritten laws and communal discussions",
+          "By enforcing rigid legal codes with military intervention",
+          "By eliminating all forms of traditional governance",
+          "By relying solely on external arbitration"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Indigenous mechanisms often use unwritten laws and communal discussions to resolve disputes peacefully."
+      },
+      {
+        "id": "q25",
+        "text": "What distinguishes traditional conflict resolution from modern legal systems?",
+        "options": [
+          "Traditional systems rely on written legal codes",
+          "Modern legal systems prioritize cultural customs over formal law",
+          "Indigenous mechanisms are community-driven and rely on oral traditions",
+          "Traditional systems exclude the involvement of elders"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Traditional conflict resolution is characterized by community-driven approaches and reliance on oral traditions."
+      }
+    ]
+  }

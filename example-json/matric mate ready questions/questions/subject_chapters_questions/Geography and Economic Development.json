@@ -1,0 +1,201 @@
+{
+    "title": "Geography and Economic Development",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 16,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following combinations is not correct?",
+        "options": [
+          "Karle Ritter - Possibilism; Lucien Paul Febvre - Geographic determinism",
+          "Paul Vidal de la Blache - Possibilism; Elsworth Huntington - Geographic determinism",
+          "Ellen Churchill Semple - Geographic determinism; Lucien Paul Febvre - Possibilism",
+          "Karle Ritter - Geographic determinism; Paul Vidal de la Blache - Possibilism"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Karle Ritter is associated with Geographic determinism, not Possibilism."
+      },
+      {
+        "id": "q2",
+        "text": "What problems do landlocked countries face in their foreign trade activities?",
+        "options": [
+          "They pay higher transport costs",
+          "Dependency on their transit-neighbors",
+          "Border closures during conflicts",
+          "All",
+          "None"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Landlocked countries face all these challenges in their foreign trade activities."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is incorrect about the intraregional trade of Africa?",
+        "options": [
+          "Most African countries import unprocessed food items and export finished products",
+          "African intraregional trade is dominated by SADC member countries",
+          "Intra-continental exports grow faster than extra-continental exports",
+          "Most countries export unprocessed agricultural products and import processed food items"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Most African countries export unprocessed agricultural products and import processed food items."
+      },
+      {
+        "id": "q4",
+        "text": "Among the following, which one does not form a barrier to the African intra-regional trade?",
+        "options": [
+          "Improper government policy",
+          "Administrative barrier",
+          "Lack of access to improved transportation facilities",
+          "None"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All listed options form barriers to African intra-regional trade."
+      },
+      {
+        "id": "q5",
+        "text": "Why can geographic location never be the sole determinant factor for economic development?",
+        "options": [
+          "Economic policies, infrastructure, and human capital also play key roles",
+          "Only natural resources determine economic growth",
+          "Geographic location solely dictates economic prosperity",
+          "Proximity to the equator determines wealth"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Economic policies, infrastructure, and human capital are also crucial for economic development."
+      },
+      {
+        "id": "q6",
+        "text": "How do climatic extremes affect the livelihood of people in your area?",
+        "options": [
+          "Adversely impact agriculture, health, and infrastructure",
+          "Increase economic prosperity",
+          "Have no effect on people's daily lives",
+          "Improve agricultural productivity"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Climatic extremes can adversely impact agriculture, health, and infrastructure."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is true about landlocked countries in Africa?",
+        "options": [
+          "They face challenges in trade due to lack of direct access to the sea",
+          "They have the best access to international trade routes",
+          "They are all located in West Africa",
+          "They have a stronger economy than coastal nations"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Landlocked countries in Africa face significant challenges in trade due to their lack of direct access to the sea."
+      },
+      {
+        "id": "q8",
+        "text": "What are the factors that influence intra-regional trade in Africa?",
+        "options": [
+          "Infrastructure, trade policies, and economic integration",
+          "Only geographic location",
+          "Political instability alone",
+          "Language barriers are the only factor"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Infrastructure, trade policies, and economic integration are key factors influencing intra-regional trade."
+      },
+      {
+        "id": "q9",
+        "text": "Côte d'Ivoire is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Côte d'Ivoire is a member of the Economic Community of West African States (ECOWAS)."
+      },
+      {
+        "id": "q10",
+        "text": "South Africa is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "South Africa is a member of the Southern African Development Community (SADC)."
+      },
+      {
+        "id": "q11",
+        "text": "Algeria is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Algeria is a member of the Arab Mag hreb Union (AMU)."
+      },
+      {
+        "id": "q12",
+        "text": "Somalia is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Somalia is a member of the Economic Community of West African States (ECOWAS)."
+      },
+      {
+        "id": "q13",
+        "text": "Burundi is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Burundi is a member of the Common Market for Eastern and Southern Africa (COMESA)."
+      },
+      {
+        "id": "q14",
+        "text": "Nigeria is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Nigeria is a member of the Economic Community of West African States (ECOWAS)."
+      },
+      {
+        "id": "q15",
+        "text": "Botswana is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Botswana is a member of the Southern African Development Community (SADC)."
+      },
+      {
+        "id": "q16",
+        "text": "Morocco is a member of which regional organization?",
+        "options": [
+          "ECOWAS",
+          "SADC",
+          "COMESA",
+          "AMU"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Morocco is a member of the Arab Maghreb Union (AMU)."
+      }
+    ]
+  }

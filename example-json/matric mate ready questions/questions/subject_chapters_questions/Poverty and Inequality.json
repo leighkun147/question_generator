@@ -1,0 +1,79 @@
+{
+    "title": "Poverty and Inequality",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which organization defined poverty as 'the pronounced deprivation in wellbeing'?",
+        "options": ["World Bank", "UNESCO", "IMF", "ILO", "C and D"],
+        "correctOptionIndex": 0,
+        "explanation": "The World Bank defined poverty as 'the pronounced deprivation in wellbeing'."
+      },
+      {
+        "id": "q2",
+        "text": "One of the following is among the SDGs:",
+        "options": ["Quality education", "Reduced inequality", "Climate action", "Gender equality", "All of the above"],
+        "correctOptionIndex": 4,
+        "explanation": "All of the options are among the Sustainable Development Goals (SDGs)."
+      },
+      {
+        "id": "q3",
+        "text": "One of the following rightly characterizes absolute poverty:",
+        "options": ["It is the situation of someone being unable or only barely able to meet the subsistence essentials such as food, clothing, and shelter.", "It is the deprivation of basic needs.", "The extent of absolute poverty is expressed as the number of people who are unable to command sufficient resources to satisfy basic needs.", "All of the above.", "None of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options rightly characterize absolute poverty."
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following best describes the situation of global poverty and women?",
+        "options": ["Women make up a substantial majority of the world’s poor.", "Among the poorest communities throughout the developing world, virtually everywhere women and children experience the harshest deprivation.", "Women are more likely to be poor and malnourished and less likely to receive medical services, clean water, sanitation, and other benefits.", "All of the above.", "None of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options describe the situation of global poverty and women."
+      },
+      {
+        "id": "q5",
+        "text": "According to Sen’s Capability Approach:",
+        "options": ["Income and wealth are ends in themselves.", "The capability to function is what really matters for one’s status as a poor or non-poor person.", "The expansion of commodity production is valued not for its own sake, but as a means to human welfare and freedom.", "What matters is not the things a person has but what a person is, or can be, and does, or can do. What matters for wellbeing is not just the characteristics of commodities consumed, as in the utility approach, but what use the consumer can and does make of commodities. For example, a book is of little value to an illiterate person, except perhaps as a cooking fuel.", "B to D"],
+        "correctOptionIndex": 4,
+        "explanation": "Options B to D correctly describe Sen’s Capability Approach."
+      },
+      {
+        "id": "q6",
+        "text": "Summarize the three steps involved in measuring poverty.",
+        "options": ["Identifying the poor, setting a poverty line, and measuring income disparities.", "Identifying income inequality, setting a poverty line, and measuring wealth disparities.", "Determining the level of education, setting a poverty line, and measuring quality of life.", "Identifying the poor, setting a poverty line, and measuring the cost of living."],
+        "correctOptionIndex": 0,
+        "explanation": "The three steps involved in measuring poverty are identifying the poor, setting a poverty line, and measuring income disparities."
+      },
+      {
+        "id": "q7",
+        "text": "Write down the meaning of the Multidimensional Poverty Index (MPI).",
+        "options": ["An index that measures poverty based solely on income levels.", "An index that considers only the access to basic needs such as food, water, and shelter.", "An index that measures poverty by considering multiple deprivations in education, health, and living standards.", "An index that calculates poverty by only measuring the amount of government assistance."],
+        "correctOptionIndex": 2,
+        "explanation": "The Multidimensional Poverty Index (MPI) measures poverty by considering multiple deprivations in education, health, and living standards."
+      },
+      {
+        "id": "q8",
+        "text": "Describe the Lorenz curve.",
+        "options": ["A curve that shows the relationship between income and education levels.", "A curve that represents the distribution of income or wealth within a population.", "A curve that illustrates the distribution of government aid to the poor.", "A curve that measures the effects of poverty on economic growth."],
+        "correctOptionIndex": 1,
+        "explanation": "The Lorenz curve represents the distribution of income or wealth within a population."
+      },
+      {
+        "id": "q9",
+        "text": "Illustrate the relationship between income distribution and the Gini coefficient.",
+        "options": ["The Gini coefficient measures income inequality, with 0 representing perfect equality and 1 representing perfect inequality.", "The Gini coefficient is unrelated to income distribution and focuses on consumption patterns.", "The Gini coefficient measures government spending, with higher numbers indicating higher spending.", "The Gini coefficient shows the ratio of exports to imports in an economy."],
+        "correctOptionIndex": 0,
+        "explanation": "The Gini coefficient measures income inequality, with 0 representing perfect equality and 1 representing perfect inequality."
+      },
+      {
+        "id": "q10",
+        "text": "Describe the roles of indigenous knowledge and institutions in reducing poverty and inequality in Ethiopia.",
+        "options": ["Indigenous knowledge and institutions play no role in poverty reduction and inequality.", "They help to preserve traditional economic systems that limit growth and increase inequality.", "They provide local solutions and culturally relevant approaches that promote sustainable development and social equity.", "They promote foreign investment and reduce reliance on local resources."],
+        "correctOptionIndex": 2,
+        "explanation": "Indigenous knowledge and institutions provide local solutions and culturally relevant approaches that promote sustainable development and social equity."
+      }
+    ]
+  }
+  

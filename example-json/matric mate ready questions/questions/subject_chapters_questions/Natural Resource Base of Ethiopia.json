@@ -1,0 +1,169 @@
+{
+    "title": "Natural Resource Base of Ethiopia",
+    "duration": 60,
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is an example of non-renewable resources?",
+        "options": ["Coal", "Wind", "Water", "Plant"],
+        "correctOptionIndex": 0,
+        "explanation": "Coal is an example of a non-renewable resource."
+      },
+      {
+        "id": "q2",
+        "text": "The deepest lake in Ethiopia is",
+        "options": ["Lake Tana", "Lake Langano", "Lake Hashenge", "Lake Shalla"],
+        "correctOptionIndex": 3,
+        "explanation": "Lake Shalla is the deepest lake in Ethiopia."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following provides the best example of a decomposer?",
+        "options": ["Dead animals", "Fungi", "Dead plants", "Grass plants"],
+        "correctOptionIndex": 1,
+        "explanation": "Fungi are decomposers."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is an example of a biotic component of environment?",
+        "options": ["Water", "Wind", "Plants", "Temperature"],
+        "correctOptionIndex": 2,
+        "explanation": "Plants are a biotic component of the environment."
+      },
+      {
+        "id": "q5",
+        "text": "Fertile soils which develop in seasonally flooded river valleys (plains) of Ethiopia’s major rivers are ___________.",
+        "options": ["Vertisols", "Xerosols", "Andosols", "Luvisols"],
+        "correctOptionIndex": 0,
+        "explanation": "Vertisols are fertile soils that develop in seasonally flooded river valleys."
+      },
+      {
+        "id": "q6",
+        "text": "Based on altitudinal zonation, we can classify the forests of Ethiopia into ___________ and _____________.",
+        "options": ["Lowland and highland forests", "Tropical and temperate forests", "Evergreen and deciduous forests", "Montane and alpine forests"],
+        "correctOptionIndex": 0,
+        "explanation": "The forests of Ethiopia can be classified into lowland and highland forests based on altitudinal zonation."
+      },
+      {
+        "id": "q7",
+        "text": "___________ and ___________ are common wild animals that are found in many parts of Ethiopia.",
+        "options": ["Lions and giraffes", "Zebras and baboons", "Elephants and rhinos", "Leopards and hyenas"],
+        "correctOptionIndex": 1,
+        "explanation": "Zebras and baboons are common wild animals found in many parts of Ethiopia."
+      },
+      {
+        "id": "q8",
+        "text": "__________ are young and shallow soils found in arid and semi-arid regions of Ethiopia.",
+        "options": ["Xerosols", "Ferralsols", "Vertisols", "Andosols"],
+        "correctOptionIndex": 0,
+        "explanation": "Xerosols are young and shallow soils found in arid and semi-arid regions of Ethiopia."
+      },
+      {
+        "id": "q9",
+        "text": "The western drainage system that is made up of ____________, ___________ and ___________ river basins.",
+        "options": ["The Nile, Blue Nile, and Tekeze river basins", "The Genalle, Wabishebelle, and Awash river basins", "The Genalle, Wabishebelle, and Omo-Ghibe river basins", "The Blue Nile, Awash, and Omo river basins"],
+        "correctOptionIndex": 2,
+        "explanation": "The western drainage system is made up of the Genalle, Wabishebelle, and Omo-Ghibe river basins."
+      },
+      {
+        "id": "q10",
+        "text": "The lakes of Ethiopia are classified into ___________ and ____________.",
+        "options": ["Freshwater and saline lakes", "Inland and coastal lakes", "Highland and lowland lakes", "Permanent and temporary lakes"],
+        "correctOptionIndex": 0,
+        "explanation": "The lakes of Ethiopia are classified into freshwater and saline lakes."
+      },
+      {
+        "id": "q11",
+        "text": "___________ are animals that live in water.",
+        "options": ["Carnivores", "Herbivores", "Amphibians", "Aquatic animals"],
+        "correctOptionIndex": 3,
+        "explanation": "Aquatic animals are animals that live in water."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following best describes Vertisols?",
+        "options": ["Comprises the Genalle & the Wabishebelle rivers", "Platinum", "Comprises the Awash & the Omo-Ghibe rivers", "Characterized by high clay content and sufficient nutrients"],
+        "correctOptionIndex": 3,
+        "explanation": "Vertisols are characterized by high clay content and sufficient nutrients."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following is an example of a non-metallic mineral?",
+        "options": ["Potash", "Platinum", "Gold", "Silver"],
+        "correctOptionIndex": 0,
+        "explanation": "Potash is an example of a non-metallic mineral."
+      },
+      {
+        "id": "q14",
+        "text": "Which river basins are part of the Southern drainage system in Ethiopia?",
+        "options": ["Comprises the Genalle & the Wabishebelle rivers", "Comprises the Awash & the Omo-Ghibe rivers", "Comprises the Nile and Tekeze rivers", "Comprises the Ghibe and Abay rivers"],
+        "correctOptionIndex": 1,
+        "explanation": "The Awash and the Omo-Ghibe rivers are part of the Southern drainage system in Ethiopia."
+      },
+      {
+        "id": "q15",
+        "text": "What best characterizes Xerosols?",
+        "options": ["Comprises the Awash & the Omo-Ghibe rivers", "Platinum", "Characterized by high salt content and humus deficiencies", "Characterized by fertile soil with abundant nutrients"],
+        "correctOptionIndex": 2,
+        "explanation": "Xerosols are characterized by high salt content and humus deficiencies."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following is a metallic mineral found in Ethiopia?",
+        "options": ["Potash", "Platinum", "Salt", "Sand"],
+        "correctOptionIndex": 1,
+        "explanation": "Platinum is a metallic mineral found in Ethiopia."
+      },
+      {
+        "id": "q17",
+        "text": "Which river basins are part of the Inland drainage system in Ethiopia?",
+        "options": ["Comprises the Genalle & the Wabishebelle rivers", "Comprises the Awash & the Omo-Ghibe rivers", "Comprises the Nile and Tekeze rivers", "Comprises the Ghibe and Abay rivers"],
+        "correctOptionIndex": 1,
+        "explanation": "The Awash and the Omo-Ghibe rivers are part of the Inland drainage system in Ethiopia."
+      },
+      {
+        "id": "q18",
+        "text": "Discuss the relationship between altitude, soils, vegetation, and wild animals.",
+        "options": ["Higher altitudes result in warmer temperatures and diverse vegetation, which support a variety of wild animals.", "Altitude influences temperature, moisture, and soil types, which determine the types of vegetation and wild animals in an area.", "Vegetation and wild animals are unrelated to altitude, as they depend solely on soil quality.", "Altitude has no effect on the soil, vegetation, or wild animals in an area."],
+        "correctOptionIndex": 1,
+        "explanation": "Altitude influences temperature, moisture, and soil types, which determine the types of vegetation and wild animals in an area."
+      },
+      {
+        "id": "q19",
+        "text": "Identify the dominant factors that determine the drainage systems in Ethiopia.",
+        "options": ["Topography, rainfall, and human intervention", "Climate and vegetation", "Topography, rainfall, and the presence of rivers", "Soil quality and vegetation types"],
+        "correctOptionIndex": 2,
+        "explanation": "Topography, rainfall, and the presence of rivers are the dominant factors that determine the drainage systems in Ethiopia."
+      },
+      {
+        "id": "q20",
+        "text": "Which soil classes in Ethiopia are very productive? What are the reasons for this productivity?",
+        "options": ["Xerosols, due to their high salt content", "Andosols, because they have high clay content and support moisture retention", "Vertisols, due to their high clay content and nutrient-rich properties", "Ferralsols, because of their abundant organic material"],
+        "correctOptionIndex": 2,
+        "explanation": "Vertisols are very productive due to their high clay content and nutrient-rich properties."
+      },
+      {
+        "id": "q21",
+        "text": "Which type of vegetation is often known as high mountain vegetation?",
+        "options": ["Desert vegetation", "Tropical forest vegetation", "Alpine vegetation", "Savannah vegetation"],
+        "correctOptionIndex": 2,
+        "explanation": "Alpine vegetation is often known as high mountain vegetation."
+      },
+      {
+        "id": "q22",
+        "text": "Name five endemic wild animals of Ethiopia.",
+        "options": ["African buffalo, giraffe, zebra, lion, and rhinoceros", "Ethiopian wolf, gelada baboon, mountain nyala, Walia ibex, and Menelik's bushbuck", "Leopard, hyena, elephant, crocodile, and giraffe", "Hippopotamus, crocodile, giraffe, zebra, and gazelle"],
+        "correctOptionIndex": 1,
+        "explanation": "The Ethiopian wolf, gelada baboon, mountain nyala, Walia ibex, and Menelik's bushbuck are endemic wild animals of Ethiopia."
+      },
+      {
+        "id": "q23",
+        "text": "Explain the difference between carnivores and herbivores and their dependability.",
+        "options": ["Carnivores eat plants and depend on vegetation, while herbivores eat meat and depend on other animals.", "Carnivores depend on meat, while herbivores depend on plants for their survival.", "Both carnivores and herbivores depend on plants for food.", "Carnivores and herbivores have the same ecological role and dietary requirements."],
+        "correctOptionIndex": 1,
+        "explanation": "Carnivores depend on meat, while herbivores depend on plants for their survival."
+      }
+    ]
+  }
+  

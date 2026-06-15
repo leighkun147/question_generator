@@ -1,0 +1,127 @@
+{
+    "title": "The Age of Revolutions, 1789 to 1815",
+    "duration": 60,
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Was Napoleon Bonaparte considered an enlightened despot?",
+        "options": ["Yes, he implemented reforms and upheld individual rights while maintaining absolute control.", "No, he focused only on military conquest and had little interest in reforming France.", "Yes, he centralized power but was opposed to democratic reforms.", "No, he rejected Enlightenment ideas and restored monarchial rule."],
+        "correctOptionIndex": 0,
+        "explanation": "Napoleon Bonaparte was considered an enlightened despot because he implemented reforms and upheld individual rights while maintaining absolute control."
+      },
+      {
+        "id": "q2",
+        "text": "How did Napoleon’s defeat affect the balance of world power?",
+        "options": ["It weakened Europe, leaving the U.S. as the leading world power.", "It shifted power to Britain and marked the rise of the U.S. and Prussia.", "It led to the collapse of empires and the rise of democratic republics in Europe.", "It caused the dominance of Russia and Austria in European affairs."],
+        "correctOptionIndex": 1,
+        "explanation": "Napoleon’s defeat shifted power to Britain and marked the rise of the U.S. and Prussia."
+      },
+      {
+        "id": "q3",
+        "text": "What are the Islands of Elba and St. Helena?",
+        "options": ["Locations where Napoleon was exiled after his defeats.", "Strategic islands for British naval control.", "Sites of famous battles during Napoleon's reign.", "Destinations for Napoleon’s allies after his fall."],
+        "correctOptionIndex": 0,
+        "explanation": "The Islands of Elba and St. Helena are locations where Napoleon was exiled after his defeats."
+      },
+      {
+        "id": "q4",
+        "text": "What were the important decisions made at the Congress of Vienna?",
+        "options": ["Establishing new boundaries and restoring monarchies in Europe.", "The creation of a European Union for economic cooperation.", "The division of Africa among European powers.", "The establishment of the United Nations."],
+        "correctOptionIndex": 0,
+        "explanation": "The Congress of Vienna made important decisions such as establishing new boundaries and restoring monarchies in Europe."
+      },
+      {
+        "id": "q5",
+        "text": "Which reforms of Napoleon do you appreciate the most and why?",
+        "options": ["The Napoleonic Code, for standardizing laws and promoting equality.", "His military strategies, for creating a strong French empire.", "His educational reforms, for promoting public schooling.", "His social policies, for protecting the privileges of the aristocracy."],
+        "correctOptionIndex": 0,
+        "explanation": "The Napoleonic Code is appreciated for standardizing laws and promoting equality."
+      },
+      {
+        "id": "q6",
+        "text": "What social class did the First, Second, and Third Estates represent?",
+        "options": ["First Estate: Nobility; Second Estate: Clergy; Third Estate: Commoners.", "First Estate: Clergy; Second Estate: Commoners; Third Estate: Nobility.", "First Estate: Commoners; Second Estate: Nobility; Third Estate: Clergy.", "First Estate: Commoners; Second Estate: Nobility; Third Estate: Wealthy Merchants."],
+        "correctOptionIndex": 0,
+        "explanation": "The First Estate represented the nobility, the Second Estate represented the clergy, and the Third Estate represented the commoners."
+      },
+      {
+        "id": "q7",
+        "text": "What do the following represent: Bastille, Guillotine machine, Jacobins, Girondins, and the Marseillaise?",
+        "options": ["Symbols and tools of the French Revolution.", "Names of French kings during the Revolution.", "Political parties supporting Napoleon’s reign.", "Revolutionary weapons used by the French army."],
+        "correctOptionIndex": 0,
+        "explanation": "The Bastille, Guillotine machine, Jacobins, Girondins, and the Marseillaise are symbols and tools of the French Revolution."
+      },
+      {
+        "id": "q8",
+        "text": "Why did the monarchs of Europe oppose the republic and the revolutionaries?",
+        "options": ["They feared the spread of revolutionary ideals to their own countries.", "They wanted to expand their empires and saw revolution as a threat.", "They sought to limit the influence of France in Europe.", "They supported Napoleon’s empire and opposed republican ideals."],
+        "correctOptionIndex": 0,
+        "explanation": "The monarchs of Europe opposed the republic and the revolutionaries because they feared the spread of revolutionary ideals to their own countries."
+      },
+      {
+        "id": "q9",
+        "text": "What did the Stamp Act require from the colonies?",
+        "options": ["A tax on paper goods and documents, to raise revenue for Britain.", "A ban on colonial exports to Britain.", "The establishment of military presence in the colonies.", "The regulation of colonial trade with France."],
+        "correctOptionIndex": 0,
+        "explanation": "The Stamp Act required a tax on paper goods and documents to raise revenue for Britain."
+      },
+      {
+        "id": "q10",
+        "text": "Why did the French support the American colonies?",
+        "options": ["They wanted to weaken Britain and support the American quest for independence.", "They sought economic benefits from the colonies.", "They had religious ties to the American colonists.", "They wished to establish a French colony in America."],
+        "correctOptionIndex": 0,
+        "explanation": "The French supported the American colonies because they wanted to weaken Britain and support the American quest for independence."
+      },
+      {
+        "id": "q11",
+        "text": "Who were the following: Patriots, Loyalists, George Washington, and Thomas Jefferson?",
+        "options": ["Patriots: American rebels; Loyalists: Pro-British supporters; Washington: Revolutionary leader; Jefferson: Author of the Declaration of Independence.", "Patriots: Loyalists in Britain; Loyalists: French revolutionaries; Washington: British general; Jefferson: British monarch.", "Patriots: French allies; Loyalists: American rebels; Washington: British supporter; Jefferson: Colonial governor.", "Patriots: Spanish revolutionaries; Loyalists: Colonists in Britain; Washington: French ally; Jefferson: Colonial general."],
+        "correctOptionIndex": 0,
+        "explanation": "Patriots were American rebels, Loyalists were pro-British supporters, George Washington was a revolutionary leader, and Thomas Jefferson was the author of the Declaration of Independence."
+      },
+      {
+        "id": "q12",
+        "text": "What important decisions were made at the first and second Continental Congress?",
+        "options": ["To declare independence from Britain and establish the Continental Army.", "To negotiate peace with Britain and seek autonomy.", "To establish alliances with European powers for trade.", "To limit colonial representation in British Parliament."],
+        "correctOptionIndex": 0,
+        "explanation": "The first and second Continental Congress made important decisions to declare independence from Britain and establish the Continental Army."
+      },
+      {
+        "id": "q13",
+        "text": "Where did the Continental Congress meet?",
+        "options": ["New York", "Virginia", "Boston", "Philadelphia"],
+        "correctOptionIndex": 3,
+        "explanation": "The Continental Congress met in Philadelphia."
+      },
+      {
+        "id": "q14",
+        "text": "Who was the author of the Declaration of Independence?",
+        "options": ["Thomas Jefferson", "Abraham Lincoln", "Jefferson Davis", "George Washington"],
+        "correctOptionIndex": 0,
+        "explanation": "Thomas Jefferson was the author of the Declaration of Independence."
+      },
+      {
+        "id": "q15",
+        "text": "Where did the Third Estate take an oath not to dissolve until France had a constitution?",
+        "options": ["Bastille", "Paris", "Versailles", "Tennis Court"],
+        "correctOptionIndex": 3,
+        "explanation": "The Third Estate took an oath not to dissolve until France had a constitution at the Tennis Court."
+      },
+      {
+        "id": "q16",
+        "text": "The controlling body of the Reign of Terror from 1793 to 1794 was:",
+        "options": ["The National Guard", "The Committee of Public Safety", "The Jacobins", "The Estates General"],
+        "correctOptionIndex": 1,
+        "explanation": "The controlling body of the Reign of Terror from 1793 to 1794 was the Committee of Public Safety."
+      },
+      {
+        "id": "q17",
+        "text": "Which treaty turned France back to its pre-1790 borders?",
+        "options": ["Congress of Vienna", "Congress of Paris", "Versailles", "Treaty of Rome"],
+        "correctOptionIndex": 0,
+        "explanation": "The Congress of Vienna turned France back to its pre-1790 borders."
+      }
+    ]
+  }
+  

@@ -1,0 +1,187 @@
+{
+    "title": "History, Historiography, and Human Evolution",
+    "duration": 60,
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is the key difference between 'history' and 'prehistory'?",
+        "options": [
+          "History refers to events that happened before writing systems, while prehistory refers to written records",
+          "History refers to events documented through writing, while prehistory refers to the time before writing was developed",
+          "History and prehistory are the same",
+          "History is about written documents, while prehistory is based on oral traditions"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "History refers to events documented through writing, while prehistory refers to the time before writing was developed."
+      },
+      {
+        "id": "q2",
+        "text": "What primary sources can be used in your locality to write the history of a church, mosque, or other institution?",
+        "options": [
+          "Written documents like books and archives",
+          "Oral accounts from community members",
+          "Archaeological discoveries such as ruins or artifacts",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above sources can provide valuable information for writing the history of local institutions."
+      },
+      {
+        "id": "q3",
+        "text": "Where have Homo erectus fossils been discovered on a map of Ethiopia?",
+        "options": [
+          "Addis Ababa",
+          "Awash Valley, Omo Valley, and Herto",
+          "Lalibela",
+          "Tigray"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Homo erectus fossils have been discovered in the Awash Valley, Omo Valley, and Herto in Ethiopia."
+      },
+      {
+        "id": "q4",
+        "text": "What is the primary difference between Oldowan and Acheulean tools?",
+        "options": [
+          "Oldowan tools were simpler and more primitive, while Acheulean tools were more advanced and symmetrical",
+          "Oldowan tools were made from bone, while Acheulean tools were made from stone",
+          "Oldowan tools were used by Homo sapiens, while Acheulean tools were used by Neanderthals",
+          "There are no major differences between Oldowan and Acheulean tools"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Oldowan tools were simpler and more primitive, while Acheulean tools were more advanced and symmetrical."
+      },
+      {
+        "id": "q5",
+        "text": "What were the major changes during the Neolithic Revolution?",
+        "options": [
+          "The discovery of fire and the development of language",
+          "The shift from hunting-gathering to agriculture and the domestication of animals",
+          "The invention of the wheel and the development of writing",
+          "The development of metallurgy and urbanization"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Neolithic Revolution marked the shift from hunting-gathering to agriculture and the domestication of animals."
+      },
+      {
+        "id": "q6",
+        "text": "What does the term 'historiography' refer to?",
+        "options": [
+          "The study of historical events",
+          "The writing of history",
+          "The analysis of ancient artifacts",
+          "The study of prehistoric cultures"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Historiography refers to the writing of history and the methods used to interpret historical events."
+      },
+      {
+        "id": "q7",
+        "text": "What does objectivity in history refer to?",
+        "options": [
+          "The historian’s personal opinions",
+          "The unbiased presentation of facts",
+          "The use of fictional stories to explain history",
+          "The subjective interpretation of past events"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Objectivity in history refers to the unbiased presentation of facts."
+      },
+      {
+        "id": "q8",
+        "text": "The 'change and continuity' concept in history emphasizes:",
+        "options": [
+          "The complete transformation of societies over time",
+          "The unchanging nature of all societies",
+          "The balance between changes and things that have stayed the same in societies",
+          "The focus only on historical events that led to significant change"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The 'change and continuity' concept emphasizes the balance between changes and things that have remained the same in societies."
+      },
+      {
+        "id": "q 9",
+        "text": "How is the Neolithic Revolution best described?",
+        "options": [
+          "The invention of written language",
+          "The transition from hunting-gathering to farming and settlement",
+          "The development of stone tools",
+          "The rise of ancient empires in Mesopotamia"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Neolithic Revolution is best described as the transition from hunting-gathering to farming and settlement."
+      },
+      {
+        "id": "q10",
+        "text": "What is bipedalism?",
+        "options": [
+          "Living in water",
+          "Walking on two legs",
+          "Using tools",
+          "Communicating using sounds"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Bipedalism refers to the ability to walk on two legs."
+      },
+      {
+        "id": "q11",
+        "text": "Hominids are classified as:",
+        "options": [
+          "The first animals to use fire",
+          "The family of primates that includes humans and their ancestors",
+          "The first humans to invent language",
+          "A type of ancient tool used by early humans"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Hominids are classified as the family of primates that includes humans and their ancestors."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is a feature of the Neolithic Revolution?",
+        "options": [
+          "The development of agriculture and permanent settlements",
+          "The discovery of fire",
+          "The rise of the first cities in Africa",
+          "The spread of iron tools"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A key feature of the Neolithic Revolution is the development of agriculture and permanent settlements."
+      },
+      {
+        "id": "q13",
+        "text": "The study of 'change and continuity' in historiography helps historians:",
+        "options": [
+          "Focus only on revolutionary changes",
+          "Examine how societies evolve and adapt over time",
+          "Ignore the effects of long-term developments",
+          "Emphasize the study of material culture over written sources"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "This study helps historians examine how societies evolve and adapt over time."
+      },
+      {
+        "id": "q14",
+        "text": "What does 'objectivity' in historical writing mean?",
+        "options": [
+          "Writing history from a single person’s perspective",
+          "Ignoring contradictory evidence",
+          "Presenting facts without personal bias or influence",
+          "Focusing only on political events"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "'Objectivity' in historical writing means presenting facts without personal bias or influence."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following is a significant impact of bipedalism on human evolution?",
+        "options": [
+          "Development of larger brains",
+          "The ability to use tools more effectively",
+          "Easier mobility across different terrains",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above are significant impacts of bipedalism on human evolution."
+      }
+    ]
+  }

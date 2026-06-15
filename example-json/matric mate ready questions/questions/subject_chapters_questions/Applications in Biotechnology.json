@@ -1,0 +1,667 @@
+{
+    "title": "Application of Biotechnology",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 98,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following Microorganism are photosynthetic organisms?",
+        "options": ["Fungi", "Helminths", "Algae", "Virus"],
+        "correctOptionIndex": 2,
+        "explanation": "Algae are photosynthetic organisms that extract energy from the sun and release oxygen and carbohydrates into their environment."
+      },
+      {
+        "id": "q2",
+        "text": "Which Microorganism has just one prokaryotic cell?",
+        "options": ["Bacteria", "Helminth", "Protozoan", "Mould"],
+        "correctOptionIndex": 0,
+        "explanation": "Bacteria have prokaryotic cells. In prokaryotic cells, there is no true nucleus separated from the rest of the cell by a membrane. Instead, the DNA of the bacterium forms a continuous loop that is intermingled with the cytoplasm."
+      },
+      {
+        "id": "q3",
+        "text": "Bacilli refer to",
+        "options": ["Size of a Virus", "Shape of Various", "Size of a Bacteria", "Shape of Bacteria"],
+        "correctOptionIndex": 3,
+        "explanation": "Bacilli (Singular, bacillus) — rod-shaped bacteria."
+      },
+      {
+        "id": "q4",
+        "text": "What is the Meaning of spirochaetes?",
+        "options": ["spherical bacteria", "rod-shaped bacteria", "corkscrew-shaped bacteria", "spiral or corkscrew-shaped bacteria"],
+        "correctOptionIndex": 3,
+        "explanation": "Spirochaetes — spiral or corkscrew-shaped bacteria."
+      },
+      {
+        "id": "q8",
+        "text": "Which of come under rod-shaped bacteria?",
+        "options": ["singular", "cocci", "bacilli", "spirochaetes"],
+        "correctOptionIndex": 2,
+        "explanation": "Bacilli (Singular, bacillus) — rod-shaped bacteria."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is a type of fungal microorganism?",
+        "options": ["Bacterium", "Protozoan", "alga", "yeast"],
+        "correctOptionIndex": 3,
+        "explanation": "Yeast is single-celled fungi and a type of fungal microorganism."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is a type of fungal microorganism?",
+        "options": ["Bacterium", "Protozoan", "alga", "yeast"],
+        "correctOptionIndex": 3,
+        "explanation": "Yeast is single-celled fungi and a type of fungal microorganism."
+      },
+      {
+        "id": "q11",
+        "text": "Gram’s staining technique used which purpose?",
+        "options": ["Classifying bacteria", "Classifying Protozoan", "Classifying alga", "Classifying yeast"],
+        "correctOptionIndex": 0,
+        "explanation": "Classifying bacteria (named after Hans Christian Gram, who developed the technique in 1884)."
+      },
+      {
+        "id": "q12",
+        "text": "Protozoa are:",
+        "options": ["multicellular organisms", "one-celled animals", "Members Of the group Protoctista", "Unicellular"],
+        "correctOptionIndex": 3,
+        "explanation": "Protozoa is an informal term for single-celled eukaryotes."
+      },
+      {
+        "id": "q13",
+        "text": "Viruses are sometimes not considered as living organisms because:",
+        "options": ["they do not have any organelles found in cells", "they are incapable Of independent reproduction", "they cannot out any metabolic processes", "all Of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "They cannot out any metabolic processes."
+      },
+      {
+        "id": "q14",
+        "text": "Gram’s stain called a differential stain because of",
+        "options": ["it Stains bacterial cells, but not fungi", "it stains some bacteria purple and other pink", "it Stains viruses, but no Other organisms’;", "it Stains some fungal cells purple ah4 Others pink"],
+        "correctOptionIndex": 0,
+        "explanation": "It stains bacterial cells, but not fungi."
+      },
+      {
+        "id": "q15",
+        "text": "Compared with Gram-positive bacteria, Gram-negative bacteria.",
+        "options": ["have an extra membrane outside the cell wall", "are more resistant to antibiotics", "produce more dangerous endotoxins", "all of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q16",
+        "text": "Viruses can parasites",
+        "options": ["Only Animal cells", "Only Plant cells", "Only bacterial cells", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q17",
+        "text": "Is true to say of bacterial cells that:",
+        "options": ["none can photosynthesise", "only some can respire", "none contain ribosomes", "none contain chloroplasts"],
+        "correctOptionIndex": 3,
+        "explanation": "Bacteria do not contain the chloroplast organelle."
+      },
+      {
+        "id": "q18",
+        "text": "Membrane-bound organelles include:",
+        "options": ["the nucleus", "chloroplasts", "mitochondria", "all Of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The nucleus."
+      },
+      {
+        "id": "q19",
+        "text": "Sources of infectious organisms that spread to infect Others are called:",
+        "options": ["hosts Of infection", "sources Of infection", "reservoirs Of infection", "sites of infection"],
+        "correctOptionIndex": 2,
+        "explanation": "Reservoirs of infection."
+      },
+      {
+        "id": "q20",
+        "text": "Disease-causing bacteria can be transmitted by:",
+        "options": ["Sexual intercourse", "Droplet infection", "Eating contaminated food", "All Of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following is not an infectious disease",
+        "options": ["Tuberculosis", "AIDS", "Coronary heart disease", "the common cold"],
+        "correctOptionIndex": 2,
+        "explanation": "Coronary heart disease is not an infectious disease."
+      },
+      {
+        "id": "q22",
+        "text": "In the sulphur cycle, the main source of sulphur of plants is",
+        "options": ["sulphur in rocks", "sulphates in the air", "sulphur in water", "sulphates in soil"],
+        "correctOptionIndex": 0,
+        "explanation": "Sulphur in rocks."
+      },
+      {
+        "id": "q23",
+        "text": "DNA can be transferred into maize using:",
+        "options": ["Plasmids", "The gene gun", "Agro bacterium", "Viruses"],
+        "correctOptionIndex": 1,
+        "explanation": "The gene gun."
+      },
+      {
+        "id": "q24",
+        "text": "Bacteria are important because they",
+        "options": ["cause diseases", "are used in many industrial processes", "recycle mineral elements such as carbon, nitrogen and sulphur through ecosystems", "all of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q25",
+        "text": "Which of the following theories says that infectious diseases are caused by microorganisms?",
+        "options": ["Germ theory", "Pathogen theory", "Infectious disease theory", "all of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Germ theory."
+      },
+      {
+        "id": "q26",
+        "text": "Organisms that cause disease are called ______",
+        "options": ["Germ", "Pathogen", "Infectious disease", "Virus"],
+        "correctOptionIndex": 1,
+        "explanation": "Pathogen."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following is/are a type of microorganism?",
+        "options": ["Bacteria", "Viruses", "Fungi", "Protozoa"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q29",
+        "text": "The origin of microorganisms that infect other people is called the _____",
+        "options": ["Reserve of infection", "Recursive of infection", "Reservoir of infection", "Reservoir of infection"],
+        "correctOptionIndex": 2,
+        "explanation": "Reservoir of infection."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following may include Reservoirs of infection?",
+        "options": ["human beings", "soil", "water", "food"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q31",
+        "text": "Which of the following can be manufacture by using Bacteria?",
+        "options": ["bread", "alcohol", "irgo or yoghurt", "vinegar"],
+        "correctOptionIndex": 2,
+        "explanation": "Yogurt or yoghurt."
+      },
+      {
+        "id": "q32",
+        "text": "Genes can be transferred into other cells using",
+        "options": ["Plasmids", "The gene gun", "Agro bacterium", "Vectors"],
+        "correctOptionIndex": 3,
+        "explanation": "Vectors."
+      },
+      {
+        "id": "q33",
+        "text": "Genetic modification of plants can be done using ____ technique.",
+        "options": ["Agrobacterium", "Crispr", "Agro bacterium", "Plant cell technique."],
+        "correctOptionIndex": 0,
+        "explanation": "Agrobacterium."
+      },
+      {
+        "id": "q34",
+        "text": "Which of the following is the feature of all organisms in kingdom Monera? They are all:",
+        "options": ["Multicellular", "Unicellular", "Autotrophic", "Parasitic"],
+        "correctOptionIndex": 1,
+        "explanation": "Unicellular."
+      },
+      {
+        "id": "q35",
+        "text": "Microbiology is the study about all except:",
+        "options": ["Plants", "Protozoa", "Helminths", "Fungi"],
+        "correctOptionIndex": 0,
+        "explanation": "Plants."
+      },
+      {
+        "id": "q36",
+        "text": "Which of the following is not correct about bacteria and eukaryotes?",
+        "options": ["Eukaryotes generally are larger than bacteria", "Both types of organisms reproduce by mitosis", "Bacteria lack internal compartmentalization", "Bacteria are fundamentally single-celled"],
+        "correctOptionIndex": 1,
+        "explanation": "Both types of organisms reproduce by mitosis."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following is not the structure of a prokaryotic cell?",
+        "options": ["Ribosome", "Slime capsule", "Nucleoid", "Nucleolus"],
+        "correctOptionIndex": 3,
+        "explanation": "Nucleolus."
+      },
+      {
+        "id": "q38",
+        "text": "Differences between eukaryotic and prokaryotic cells include all of the following except:",
+        "options": ["Eukaryotic cells have mitochondria", "Eukaryotic cells have cilia and flagella with complex structures", "Prokaryotic cells have more complex cell walls", "Prokaryotic cells have no genetic material"],
+        "correctOptionIndex": 3,
+        "explanation": "Prokaryotic cells have no genetic material."
+      },
+      {
+        "id": "q39",
+        "text": "Rod-shaped bacteria are called:",
+        "options": ["Streptococci", "Bacilli", "Cocci", "Staphylobacilli"],
+        "correctOptionIndex": 1,
+        "explanation": "Bacilli."
+      },
+      {
+        "id": "q40",
+        "text": "The outer covering in some bacteria that protects them from phagocytosis by host cells is:",
+        "options": ["Capsule", "Cell wall", "Flagellum", "Peptidoglycan"],
+        "correctOptionIndex": 0,
+        "explanation": "Capsule."
+      },
+      {
+        "id": "q41",
+        "text": "The main constituent of a Gram-positive cell wall is:",
+        "options": ["Peptidoglycan", "Glycocalyx", "Flagella", "Fimbriae"],
+        "correctOptionIndex": 0,
+        "explanation": "Peptidoglycan."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following is classified as a cell envelope in prokaryotic organisms?",
+        "options": ["Capsomere", "Cell membrane", "Cell inclusion", "Appendage"],
+        "correctOptionIndex": 1,
+        "explanation": "Cell membrane."
+      },
+      {
+        "id": "q43",
+        "text": "Bacteria normally contain their genome in a/an:",
+        "options": ["Nucleoid", "Endospore", "Plasmid", "Pilus"],
+        "correctOptionIndex": 0,
+        "explanation": "Nucleoid."
+      },
+      {
+        "id": "q44",
+        "text": "Which of the following statements about bacterial structure is not correct?",
+        "options": ["The flagella allow substances in and out of the bacteria", "Plasmid is a piece of extra chromosomal DNA", "Bacteria are best measured in micrometers", "Bacteria are omnipresent organisms"],
+        "correctOptionIndex": 0,
+        "explanation": "The flagella allow substances in and out of the bacteria."
+      },
+      {
+        "id": "q45",
+        "text": "The iodine used in Gram staining serves as:",
+        "options": ["Mordant", "Cofactor", "Decolorizer", "Fixer"],
+        "correctOptionIndex": 0,
+        "explanation": "Mordant."
+      },
+      {
+        "id": "q46",
+        "text": "Which of the following is acellular?",
+        "options": ["Archaea", "Viroid", "Yeast", "Bacteria"],
+        "correctOptionIndex": 1,
+        "explanation": "Viroid."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following eukaryotic cellular organelles resemble bacteria?",
+        "options": ["Lysosome", "Ribosome", "Mitochondria", "Plastids"],
+        "correctOptionIndex": 2,
+        "explanation": "Mitochondria."
+      },
+      {
+        "id": "q48",
+        "text": "Which of the following is not a technique of exchanging genetic material?",
+        "options": ["Conjugation", "Transduction", "Conduction", "Transformation"],
+        "correctOptionIndex": 2,
+        "explanation": "Conduction."
+      },
+      {
+        "id": "q49",
+        "text": "Which of the following prokaryotic structures is not correctly paired with its function?",
+        "options": ["Mesosome → site where large DNA molecules are condensed", "Flagellum → specialized appendage that provides motility", "Glycocalyx → coating layer that provides adhesive and receptor function", "Pilus → hollow appendage used in the transfer of DNA to another cell"],
+        "correctOptionIndex": 0,
+        "explanation": "Mesosome → site where large DNA molecules are condensed."
+      },
+      {
+        "id": "q50",
+        "text": "Which of the following is not a distinct feature of prokaryotes?",
+        "options": ["They lack membrane-enclosed genetic material", "Their cell is chemically simple", "They lack histone-associated proteins", "They often reproduce by binary fission"],
+        "correctOptionIndex": 1,
+        "explanation": "Their cell is chemically simple."
+      },
+      {
+        "id": "q51",
+        "text": "Which of the following is the component of the cell wall of Gram-negative bacteria?",
+        "options": ["Peptidoglycan", "Teichoic acid", "Lipoteichoic acid", "Lipopolysaccharide"],
+        "correctOptionIndex": 3,
+        "explanation": "Lipopolysaccharide."
+      },
+      {
+        "id": "q52",
+        "text": "Genetic recombination occurs in bacteria through the transfer of:",
+        "options": ["Plasmid", "Capsid", "Pilus", "Nucleoid"],
+        "correctOptionIndex": 2,
+        "explanation": "Pilus."
+      },
+      {
+        "id": "q53",
+        "text": "Which of the following is not true about the cell wall of Gram-positive bacteria?",
+        "options": ["The cell wall is thicker than the associated Gram-negative bacteria", "Cell wall comprises many layers", "Cell wall comprises teichoic acids", "Cell wall consists of a thin layer of peptidoglycan"],
+        "correctOptionIndex": 3,
+        "explanation": "Cell wall consists of a thin layer of peptidoglycan."
+      },
+      {
+        "id": "q54",
+        "text": "An organism that uses methane as a carbon source to derive energy is termed as:",
+        "options": ["Chemolithoautotroph", "Photoheterotroph", "Photoautotroph", "Photolithoautotroph"],
+        "correctOptionIndex": 0,
+        "explanation": "Chemolithoautotroph."
+      },
+      {
+        "id": "q55",
+        "text": "Chemoorganoheterotrophs are organisms that:",
+        "options": ["Harvest energy from inorganic chemicals", "Use reduced organic compounds as a source of energy", "Oxidize reduced inorganic compounds to derive both energy and electrons for biosynthesis", "Obtain energy from sunlight and fix carbon dioxide"],
+        "correctOptionIndex": 1,
+        "explanation": "Use reduced organic compounds as a source of energy."
+      },
+      {
+        "id": "q56",
+        "text": "If a disease is transmitted from a non-human animal to a human, it is termed as:",
+        "options": ["Hereditary disease", "Infectious disease", "Zoonotic disease", "Non-infectious disease"],
+        "correctOptionIndex": 2,
+        "explanation": "Zoonotic disease."
+      },
+      {
+        "id": "q57",
+        "text": "Identify the correct mechanism of bacterial reproduction by conjugation:",
+        "options": ["The recipient bacteria use their pili to pull the donor bacteria during plasmid transfer", "A pair of bacteria come together and exchange their plasmid", "Bacteria take up genetic material of dead organisms and integrate it into their plasmid", "Mitotic spindles are produced to separate bacterial DNA into two equal parts"],
+        "correctOptionIndex": 1,
+        "explanation": "A pair of bacteria come together and exchange their plasmid."
+      },
+      {
+        "id": "q58",
+        "text": "Which of the following diseases cannot be transmitted through droplet contact?",
+        "options": ["Influenza", "Common cold", "AIDS", "Ebola"],
+        "correctOptionIndex": 2,
+        "explanation": "AIDS."
+      },
+      {
+        "id": "q59",
+        "text": "Which of the following is a bacterial disease?",
+        "options": ["Leprosy", "Amoebiasis", "Measles", "Thrush"],
+        "correctOptionIndex": 0,
+        "explanation": "Leprosy."
+      },
+      {
+        "id": "q60",
+        "text": "Which of the following diseases are all examples of fungal diseases?",
+        "options": ["Shigellosis, Aspergillosis, Salmonellosis, Listeriosis, Ringworm, Syphilis", "Histoplasmosis, Blastomycosis, Pneumocystis pneumonia, Coccidioidomycosis", "Leishmaniasis, Toxoplasmosis, Trypanosomiasis, Chagas disease", "Chicken pox, Measles, Mumps, Pneumonia, Influenza, Yellow fever"],
+        "correctOptionIndex": 1,
+        "explanation": "Histoplasmosis, Blastomycosis, Pneumocystis pneumonia, Coccidioidomycosis."
+      },
+      {
+        "id": "q61",
+        "text": "Which one of the following is NOT a characteristic feature of fungi?",
+        "options": ["Reproduce asexually through spore production", "Exhibit apical growth of networked hyphae", "Are either autotrophic, parasitic, or saprophytic", "Have haploid nuclei and multinucleate hyphae"],
+        "correctOptionIndex": 2,
+        "explanation": "Are either autotrophic, parasitic, or saprophytic."
+      },
+      {
+        "id": "q62",
+        "text": "Which of the following is the clinical feature of malaria?",
+        "options": ["Skin ulcer, visceral diseases", "Fever, shivering, and pain in the joints", "Blindness and mental retardation", "Myocarditis, edema, and nasal discharge"],
+        "correctOptionIndex": 1,
+        "explanation": "Fever, shivering, and pain in the joints."
+      },
+      {
+        "id": "q63",
+        "text": "All are bacteria that fix nitrogen except:",
+        "options": ["Rhizobium", "Azotobacter", "Cyanobacteria", "Pseudomonas"],
+        "correctOptionIndex": 3,
+        "explanation": "Pseudomonas."
+      },
+      {
+        "id": "q64",
+        "text": "Nitrites are oxidized to nitrates by a microorganism:",
+        "options": ["Nitrosococcus", "Nitrobacter", "Azotobacter", "Nitrosomonas"],
+        "correctOptionIndex": 1,
+        "explanation": "Nitrobacter."
+      },
+      {
+        "id": "q65",
+        "text": "Bacteria which strictly need oxygen for growth are called:",
+        "options": ["Obligate aerobes", "Obligate anaerobes", "Facultative aerobes", "Microaerophilic bacteria"],
+        "correctOptionIndex": 0,
+        "explanation": "Obligate aerobes."
+      },
+      {
+        "id": "q66",
+        "text": "Bacteria reproduce vegetatively by:",
+        "options": ["Binary Fission only", "Fragmentation and budding only", "Fission, Fragmentation, and Budding", "Conjugation, Transformation, and Transduction"],
+        "correctOptionIndex": 2,
+        "explanation": "Fission, Fragmentation, and Budding."
+      },
+      {
+        "id": "q67",
+        "text": "Binary fission in bacteria involves all except:",
+        "options": ["Spindle fiber formation", "Cytokinesis", "DNA replication", "Cell elongation"],
+        "correctOptionIndex": 0,
+        "explanation": "Spindle fiber formation."
+      },
+      {
+        "id": "q68",
+        "text": "The transfer of genetic material from one bacterium to another via a virus is termed as:",
+        "options": ["Transformation", "Conjugation", "Transduction", "Transfection"],
+        "correctOptionIndex": 2,
+        "explanation": "Transduction."
+      },
+      {
+        "id": "q69",
+        "text": "The uptake of antibiotic resistance gene from the surroundings by a bacterium is termed as:",
+        "options": ["Recombination", "Conjugation", "Transduction", "Transformation"],
+        "correctOptionIndex": 3,
+        "explanation": "Transformation."
+      },
+      {
+        "id": "q70",
+        "text": "Conjugation between F+ and F- cells results in:",
+        "options": ["Two F- cells", "F- cell becomes F+", "F- cell remains with little DNA from F+ cell", "Remains the same without any changes"],
+        "correctOptionIndex": 1,
+        "explanation": "F- cell becomes F+."
+      },
+      {
+        "id": "q71",
+        "text": "Which of the following organisms is not abundant in a hostile environment?",
+        "options": ["Methanogen", "Thermophile", "Halophile", "Lactobacillus"],
+        "correctOptionIndex": 3,
+        "explanation": "Lactobacillus."
+      },
+      {
+        "id": "q72",
+        "text": "Bacteria that reproduce at an optimum temperature of 15°C are termed as:",
+        "options": ["Thermophiles", "Psychrophiles", "Halophiles", "Hyperthermophiles"],
+        "correctOptionIndex": 1,
+        "explanation": "Psychrophiles."
+      },
+      {
+        "id": "q73",
+        "text": "The scientific discipline devoted to fungi is called:",
+        "options": ["Mycology", "Ethology", "Phycology", "Mycoses"],
+        "correctOptionIndex": 0,
+        "explanation": "Mycology."
+      },
+      {
+        "id": "q74",
+        "text": "Unlike eubacteria, Archaebacteria:",
+        "options": ["Lack plasmid in their genetic material", "Are non-pathogens", "Contain ether linkage on the plasma membrane", "Have both introns and exons"],
+        "correctOptionIndex": 2,
+        "explanation": "Contain ether linkage on the plasma membrane."
+      },
+      {
+        "id": "q75",
+        "text": "Which of the following is not correct about the feature of fungi? All fungi are:",
+        "options": ["Eukaryotic", "Chemoheterotrophic", "Achlorophyllous", "Multicellular"],
+        "correctOptionIndex": 3,
+        "explanation": "Multicellular."
+      },
+      {
+        "id": "q76",
+        "text": "Mycorrhizal fungi are grouped into phylum:",
+        "options": ["Glomeromycota", "Zygomycota", "Ascomycota", "Basidiomycota"],
+        "correctOptionIndex": 0,
+        "explanation": "Glomeromycota."
+      },
+      {
+        "id": "q77",
+        "text": "Which of the following fungal species is commonly used in the fermentation of food?",
+        "options": ["Saccharomyces cerevisiae", "Ascomycetes", "Fusarium notatum", "Aspergillus flavus"],
+        "correctOptionIndex": 0,
+        "explanation": "Saccharomyces cerevisiae."
+      },
+      {
+        "id": "q78",
+        "text": "The cell wall of fungi contains:",
+        "options": ["Cellulose, Peptidoglycan, and Glycan", "Glycogen, Glucose, and Murin", "Murin, Lipopolysaccharide, and Pectin", "Chitin, Glucan, and Glycoprotein"],
+        "correctOptionIndex": 3,
+        "explanation": "Chitin, Glucan, and Glycoprotein."
+      },
+      {
+        "id": "q79",
+        "text": "A motile asexual spore that uses a flagellum for locomotion in water bodies is:",
+        "options": ["Zoospore", "Arthrospores", "Ascospore", "Basidiospore"],
+        "correctOptionIndex": 0,
+        "explanation": "Zoospore."
+      },
+      {
+        "id": "q80",
+        "text": "A symbiotic association between a fungus and a plant is:",
+        "options": ["Mycorrhiza", "Lichens", "Mushroom", "Cyanobacterium"],
+        "correctOptionIndex": 0,
+        "explanation": "Mycorrhiza."
+      },
+      {
+        "id": "q81",
+        "text": "The causative agent of Thrush or Candidiasis is:",
+        "options": ["Aspergillus fumigatus", "Candida albicans", "Microsporum", "Claviceps purpurea"],
+        "correctOptionIndex": 1,
+        "explanation": "Candida albicans."
+      },
+      {
+        "id": "q82",
+        "text": "Which one of the following forms of sexual reproduction is exhibited by protista?",
+        "options": ["Fission", "Budding", "Schizogony", "Syngamy"],
+        "correctOptionIndex": 3,
+        "explanation": "Syngamy."
+      },
+      {
+        "id": "q83",
+        "text": "Which of the following diseases is not correctly paired with its symptoms?",
+        "options": ["Thrush – white flecks on mucous membrane", "Aspergillosis – Bloody cough and shortness of breath", "Candidiasis – bloody diarrheal fluid", "Dermatophytosis – Blister-like lesions"],
+        "correctOptionIndex": 2,
+        "explanation": "Candidiasis – bloody diarrheal fluid."
+      },
+      {
+        "id": "q84",
+        "text": "Which one of the following diseases and their mode of transmission is correctly matched?",
+        "options": ["Candidiasis – droplet infection", "Chicken pox – fecal-oral-route", "Common cold – direct contact", "Salmonellosis – contaminated food"],
+        "correctOptionIndex": 3,
+        "explanation": "Salmonellosis – contaminated food."
+      },
+      {
+        "id": "q85",
+        "text": "Which of the following diseases is usually spread through water?",
+        "options": ["Pneumonia", "Giardiasis", "Salmonellosis", "Candidiasis"],
+        "correctOptionIndex": 1,
+        "explanation": "Giardiasis."
+      },
+      {
+        "id": "q86",
+        "text": "Which of the following is not correctly matched with the organism and site it infects?",
+        "options": ["Ringworm – skin", "Cholera – intestine", "Pneumonia – lungs", "Athlete’s foot – sex organ"],
+        "correctOptionIndex": 3,
+        "explanation": "Athlete’s foot – sex organ."
+      },
+      {
+        "id": "q87",
+        "text": "Which of the following diseases is not transmitted by animal vectors?",
+        "options": ["Elephantiasis", "Leishmaniasis", "Trypanosomiasis", "Trichomoniasis"],
+        "correctOptionIndex": 3,
+        "explanation": "Trichomoniasis."
+      },
+      {
+        "id": "q88",
+        "text": "Which of the following fungal species is responsible for the production of aflatoxin?",
+        "options": ["Aspergillus fumigatus", "Aspergillus flavus", "Claviceps purpurea", "Tinea unguium"],
+        "correctOptionIndex": 1,
+        "explanation": "Aspergillus flavus."
+      },
+      {
+        "id": "q89",
+        "text": "Which of the following genera of fungi is not responsible for causing ringworms?",
+        "options": ["Trichophyton", "Fusarium", "Microsporum", "Epidermophyton"],
+        "correctOptionIndex": 1,
+        "explanation": "Fusarium."
+      },
+      {
+        "id": "q90",
+        "text": "Which of the following is an asexual and sexual method of reproduction in ciliated protozoa respectively?",
+        "options": ["Transverse fission and conjugation", "Longitudinal cell division and binary fission", "Conjugation and Budding", "Multiple fission and Cyst formation"],
+        "correctOptionIndex": 0,
+        "explanation": "Transverse fission and conjugation."
+      },
+      {
+        "id": "q91",
+        "text": "Which of the following is not a way in which protozoa obtain food?",
+        "options": ["Ingestion", "Absorption", "Phagocytosis", "Exocytosis"],
+        "correctOptionIndex": 3,
+        "explanation": "Exocytosis."
+      },
+      {
+        "id": "q92",
+        "text": "Unlike fungi, protozoa lack:",
+        "options": ["True nucleus", "Cell wall", "Chlorophyll", "Mitochondria"],
+        "correctOptionIndex": 1,
+        "explanation": "Cell wall."
+      },
+      {
+        "id": "q93",
+        "text": "Fungi that obtain nutrients from dead organic matter are termed as:",
+        "options": ["Photoautotrophic", "Saprophytic", "Parasitic", "Symbiotic"],
+        "correctOptionIndex": 1,
+        "explanation": "Saprophytic."
+      },
+      {
+        "id": "q94",
+        "text": "Which of the following protozoan parasites reproduce almost asexually in their life cycle?",
+        "options": ["Ciliated Protozoa", "Flagellated Protozoa", "Sporozoan", "Amoeboid"],
+        "correctOptionIndex": 2,
+        "explanation": "Sporozoan."
+      },
+      {
+        "id": "q95",
+        "text": "Which of the following processes decreases the availability of phosphate in the soil?",
+        "options": ["Desorption", "Dissolution", "Mineralization", "Immobilization"],
+        "correctOptionIndex": 3,
+        "explanation": "Immobilization."
+      },
+      {
+        "id": "q96",
+        "text": "Sterilization is:",
+        "options": ["The process by which a surface is freed of all living organisms either in the vegetative or spore state", "Cleansing technique that mechanically removes microbes to reduce the level of contaminants", "The removal or count reduction of microorganisms contaminating an object", "The process taken to prevent microbe-caused spoilage of susceptible products like foods"],
+        "correctOptionIndex": 0,
+        "explanation": "The process by which a surface is freed of all living organisms either in the vegetative or spore state."
+      },
+      {
+        "id": "q97",
+        "text": "Which of the following techniques of sterilization is used to sterilize scientific equipment that are less sensitive to high temperature?",
+        "options": ["Dry heat sterilization", "High temperature pasteurization", "Intermittent sterilization", "Disinfection"],
+        "correctOptionIndex": 0,
+        "explanation": "Dry heat sterilization."
+      },
+      {
+        "id": "q98",
+        "text": "Dry heat sterilization includes all except?",
+        "options": ["Tyndallization", "Flamming", "Incineration", "Hot air oven"],
+        "correctOptionIndex": 0,
+        "explanation": "Tyndallization."
+      }
+    ]
+  }
+  

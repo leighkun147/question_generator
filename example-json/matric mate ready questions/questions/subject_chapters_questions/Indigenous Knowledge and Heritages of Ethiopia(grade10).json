@@ -1,0 +1,198 @@
+{
+    "title": "Indigenous Knowledge and Heritage of Ethiopia",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is an example of intangible heritage?",
+        "options": ["Stele of Aksum", "Palace of Jimma Abba Jifar II", "Jugol of Harar", "Fiche-Chamballala"],
+        "correctOptionIndex": 3,
+        "explanation": "Fiche-Chamballala is an example of intangible heritage."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is not correct about indigenous knowledge?",
+        "options": ["Transmitted orally from generation to generation", "Provides problem-solving strategies for local communities", "Generated within a community in location and culture", "Expressed in universal languages"],
+        "correctOptionIndex": 3,
+        "explanation": "Indigenous knowledge is not expressed in universal languages."
+      },
+      {
+        "id": "q3",
+        "text": "Among the following, the one which represents the role of women in defending their rights is:",
+        "options": ["Siinqee institution", "Bayito", "Dagu", "Ashenda"],
+        "correctOptionIndex": 0,
+        "explanation": "The Siinqee institution represents the role of women in defending their rights."
+      },
+      {
+        "id": "q4",
+        "text": "The most important function of the Dagu of Afar is:",
+        "options": ["To settle conflicts among the community", "To strengthen economic support and aid", "To exchange information", "To perform annual festivals"],
+        "correctOptionIndex": 0,
+        "explanation": "The most important function of the Dagu of Afar is to settle conflicts among the community."
+      },
+      {
+        "id": "q5",
+        "text": "Tangible heritages include all, except:",
+        "options": ["Buildings", "Handicrafts", "Paintings", "Songs"],
+        "correctOptionIndex": 3,
+        "explanation": "Songs are not considered tangible heritage."
+      },
+      {
+        "id": "q6",
+        "text": "The indigenous democratic socio-political system of the Oromo people is known as:",
+        "options": ["Sinqee", "Irrecha", "Gadaa", "Heera"],
+        "correctOptionIndex": 2,
+        "explanation": "The Gadaa system is the indigenous democratic socio-political system of the Oromo people."
+      },
+      {
+        "id": "q7",
+        "text": "Which one of the following has been inscribed on the representative list of the intangible cultural heritage of humanity by UNESCO?",
+        "options": ["Jugol of Harar", "Dagu", "Tiya", "Gadaa"],
+        "correctOptionIndex": 3,
+        "explanation": "The Gadaa system has been inscribed on the representative list of the intangible cultural heritage of humanity by UNESCO."
+      },
+      {
+        "id": "q8",
+        "text": "What does the Stelae of Axum primarily symbolize?",
+        "options": ["The artistic achievements of the Aksumite civilization", "The political expansion of the Aksumite Empire", "The wealth and importance of the Aksumite Kingdom", "The influence of Christianity on Aksumite architecture"],
+        "correctOptionIndex": 2,
+        "explanation": "The Stelae of Axum primarily symbolize the wealth and importance of the Aksumite Kingdom."
+      },
+      {
+        "id": "q9",
+        "text": "In which year were the archaeological sites of Axum included in the UNESCO World Heritage List?",
+        "options": ["1975", "1980", "1990", "2000"],
+        "correctOptionIndex": 2,
+        "explanation": "The archaeological sites of Axum were included in the UNESCO World Heritage List in 1980."
+      },
+      {
+        "id": "q10",
+        "text": "What is the distinguishing feature of the Rock-hewn Churches of Lalibela?",
+        "options": ["They were constructed using only wood and stone", "They were built on separate hills with different architectural designs", "They were carved out of a single rock", "They contain the oldest Ethiopian Orthodox manuscripts"],
+        "correctOptionIndex": 2,
+        "explanation": "The Rock-hewn Churches of Lalibela were carved out of a single rock."
+      },
+      {
+        "id": "q11",
+        "text": "Which Ethiopian historical site was the first to be listed by UNESCO in 1978?",
+        "options": ["Fasil Ghebbi", "Simien Mountains National Park", "Harar Jugol", "Tiya"],
+        "correctOptionIndex": 1,
+        "explanation": "Simien Mountains National Park was the first Ethiopian historical site to be listed by UNESCO in 1978."
+      },
+      {
+        "id": "q12",
+        "text": "What is the primary significance of the Fasil Ghebbi in Gondar?",
+        "options": ["It is a religious site for Ethiopian Orthodox Christianity", "It served as an administrative center for the Derg regime", "It showcases architectural beauty influenced by Ethiopian civilization", "It was the first Ethiopian castle built by European architects"],
+        "correctOptionIndex": 2,
+        "explanation": "Fasil Ghebbi showcases architectural beauty influenced by Ethiopian civilization."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following rare animals is NOT native to Simien Mountains National Park?",
+        "options": ["Walia ibex", "Simien fox", "Gelada baboon", "Ethiopian wolf"],
+        "correctOptionIndex": 3,
+        "explanation": "The Ethiopian wolf is not native to Simien Mountains National Park."
+      },
+      {
+        "id": "q14",
+        "text": "The Lower Valley of Awash is well-known for which of the following discoveries?",
+        "options": ["Fossils of early human ancestors", "Gold mines from ancient civilizations", "The earliest written inscriptions in Ethiopia", "Rare Ethiopian Orthodox Christian relics"],
+        "correctOptionIndex": 0,
+        "explanation": "The Lower Valley of Awash is well-known for fossils of early human ancestors."
+      },
+      {
+        "id": "q15",
+        "text": "Which Ethiopian World Heritage site is associated with early human evolution?",
+        "options": ["Harar Jugol", "The Lower Valley of Omo", "Simien Mountains National Park", "Fasil Ghebbi"],
+        "correctOptionIndex": 1,
+        "explanation": "The Lower Valley of Omo is associated with early human evolution."
+      },
+      {
+        "id": "q16",
+        "text": "What distinguishes the archaeological site of Tiya from other Ethiopian heritage sites?",
+        "options": ["It contains 36 monuments, including 32 carved stelae", "It was once the capital of an ancient Ethiopian kingdom", "It features early Islamic inscriptions", "It served as a major trading center in medieval Ethiopia"],
+        "correctOptionIndex": 0,
+        "explanation": "Tiya contains 36 monuments, including 32 carved stelae."
+      },
+      {
+        "id": "q17",
+        "text": "The historic walled town of Harar Jugol was built during the reign of which leader?",
+        "options": ["King Ezana", "Ahmed Gran", "Emir Nur Ibn Mujahid", "Emperor Haile Selassie"],
+        "correctOptionIndex": 2,
+        "explanation": "Harar Jugol was built during the reign of Emir Nur Ibn Mujahid."
+      },
+      {
+        "id": "q18",
+        "text": "What is unique about the Konso Cultural Landscape?",
+        "options": ["It contains one of the earliest mosques in Ethiopia", "It features stone-walled terraces and fortified settlements", "It is a prehistoric cave with ancient rock paintings", "It is the burial site of Ethiopian emperors"],
+        "correctOptionIndex": 1,
+        "explanation": "The Konso Cultural Landscape features stone-walled terraces and fortified settlements."
+      },
+      {
+        "id": "q19",
+        "text": "The Meskel Demera ceremony commemorates which historical event?",
+        "options": ["The discovery of the Holy Grail", "The finding of the True Holy Cross of Christ", "The baptism of Jesus in the Jordan River", "The conversion of Ethiopia to Christianity"],
+        "correctOptionIndex": 1,
+        "explanation": "The Meskel Demera ceremony commemorates the finding of the True Holy Cross of Christ."
+      },
+      {
+        "id": "q20",
+        "text": "The Gadaa system is a socio-political tradition of which Ethiopian ethnic group?",
+        "options": ["Amhara", "Oromo", "Sidama", "Somali"],
+        "correctOptionIndex": 1,
+        "explanation": "The Gadaa system is a socio-political tradition of the Oromo ethnic group."
+      },
+      {
+        "id": "q21",
+        "text": "In which year was the Gadaa system inscribed as an intangible cultural heritage by UNESCO?",
+        "options": ["2010", "2013", "2015", "2016"],
+        "correctOptionIndex": 3,
+        "explanation": "The Gadaa system was inscribed as an intangible cultural heritage by UNESCO in 2016."
+      },
+      {
+        "id": "q22",
+        "text": "Fichee-Chambalaalla is an important New Year celebration for which Ethiopian ethnic group?",
+        "options": ["Gurage", "Sidama", "Afar", "Tigray"],
+        "correctOptionIndex": 1,
+        "explanation": "Fichee-Chambalaalla is an important New Year celebration for the Sidama ethnic group."
+      },
+      {
+        "id": "q23",
+        "text": "What is the primary significance of Timket, or Ethiopian Epiphany?",
+        "options": ["It marks the anniversary of Ethiopia’s adoption of Christianity", "It celebrates the baptism of Jesus in the Jordan River", "It commemorates the death of Emperor Menelik II", "It marks the beginning of the Ethiopian Orthodox calendar year"],
+        "correctOptionIndex": 1,
+        "explanation": "Timket celebrates the baptism of Jesus in the Jordan River."
+      },
+      {
+        "id": "q24",
+        "text": "Which Ethiopian heritage site was most recently added to the UNESCO World Heritage List?",
+        "options": ["Konso Cultural Landscape", "Timket (Ethiopian Epiphany)", "Harar Jugol", "Fasil Ghebbi"],
+        "correctOptionIndex": 0,
+        "explanation": "The Konso Cultural Landscape was most recently added to the UNESCO World Heritage List."
+      },
+      {
+        "id": "q25",
+        "text": "Why was the Rock-hewn Churches of Lalibela considered an artistic achievement?",
+        "options": ["They were built without the influence of foreign architects", "Their size, variety, and boldness of form set them apart", "They were constructed using advanced modern tools", "They contained the earliest Christian scriptures in Africa"],
+        "correctOptionIndex": 1,
+        "explanation": "The Rock-hewn Churches of Lalibela were considered an artistic achievement due to their size, variety, and boldness of form."
+      },
+      {
+        "id": "q26",
+        "text": "The Tiya site is mainly known for its:",
+        "options": ["Ancient monastery ruins", "Unique carved stelae covered with symbols", "Large underground burial tombs", "Early Christian fresco paintings"],
+        "correctOptionIndex": 1,
+        "explanation": "The Tiya site is mainly known for its unique carved stelae covered with symbols."
+      },
+      {
+        "id": "q27",
+        "text": "Which Ethiopian heritage site is best known for its Paleo-anthropological discoveries?",
+        "options": ["The Lower Valley of Awash", "The Rock-hewn Churches of Lalibela", "Fasil Ghebbi", "Simien Mountains National Park"],
+        "correctOptionIndex": 0,
+        "explanation": "The Lower Valley of Awash is best known for its Paleo-anthropological discoveries."
+      }
+    ]
+  }
+  

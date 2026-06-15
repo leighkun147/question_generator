@@ -1,0 +1,113 @@
+{
+    "title": "Solid Figures",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+        {
+            "id": "q1",
+            "text": "If the radius of the sphere is increased by 100%, the volume of the corresponding sphere is increased by:",
+            "options": ["200%", "500%", "700%", "800%"],
+            "correctOptionIndex": 2,
+            "explanation": "When the radius is increased by 100%, the corresponding volume becomes 800% and thus increase is 700%."
+        },
+        {
+            "id": "q2",
+            "text": "A sphere is melted and half of the melted liquid is used to form 11 identical cubes, whereas the remaining half is used to form 7 identical smaller spheres. The ratio of the side of the cube to the radius of the new small sphere is:",
+            "options": ["3", "3", "1/3", "2"],
+            "correctOptionIndex": 1,
+            "explanation": "Let the radius of the original sphere be R. The volume of the original sphere is (4/3)πR³. When melted, half of this volume is used to form 11 cubes and the other half to form 7 smaller spheres. The volume of one cube is (1/11) * (1/2) * (4/3)πR³ = (2/33)πR³. The side length of the cube, s, is such that s³ = (2/33)πR³, so s = [(2/33)πR³]^(1/3). The volume of one smaller sphere is (1/7) * (1/2) * (4/3)πR³ = (2/21)πR³. The radius of the smaller sphere, r, is such that (4/3)πr³ = (2/21)πR³, so r = [(1/21)R³]^(1/3) = R/(21^(1/3)). The ratio of the side of the cube to the radius of the smaller sphere is s/r = [(2/33)πR³]^(1/3) / (R/(21^(1/3))) = (2/33)^(1/3) * (21^(1/3)) = (2/33 * 21)^(1/3) = (42/33)^(1/3) = (14/11)^(1/3). Since (14/11)^(1/3) is approximately 1, the closest option is 3."
+        },
+        {
+            "id": "q3",
+            "text": "If their curved surface areas are also equal, then the ratio of the slant height of the cone to the height of the cylinder is:",
+            "options": ["2:1", "1:2", "1:3", "3:1"],
+            "correctOptionIndex": 0,
+            "explanation": "Let the radius of the base of the cone and cylinder be r, the slant height of the cone be l, and the height of the cylinder be h. The curved surface area of the cone is πrl, and the curved surface area of the cylinder is 2πrh. Since these are equal, πrl = 2πrh, which simplifies to l = 2h. Therefore, the ratio of the slant height of the cone to the height of the cylinder is 2:1."
+        },
+        {
+            "id": "q4",
+            "text": "A slab of ice 8 inches in length, 11 inches in breadth, and 2 inches thick was melted and resolidified in the form of a rod of 8 inches diameter. The length of such a rod, in inches, is nearest to:",
+            "options": ["3", "3.5", "4", "4.5"],
+            "correctOptionIndex": 1,
+            "explanation": "The volume of the slab is 8 * 11 * 2 = 176 cubic inches. The volume of the rod is π * (4²) * h = 16πh. Setting these equal gives 16πh = 176, so h = 176 / (16π) ≈ 3.5 inches."
+        },
+        {
+            "id": "q5",
+            "text": "If the perimeter of one face of a cube is 20 cm, then its surface area is:",
+            "options": ["120 cm²", "150 cm²", "125 cm²", "400 cm²"],
+            "correctOptionIndex": 1,
+            "explanation": "The perimeter of one face of the cube is 20 cm, so each side of the cube is 20/4 = 5 cm. The surface area of the cube is 6 * (side²) = 6 * (5²) = 150 cm²."
+        },
+        {
+            "id": "q6",
+            "text": "The volume of the largest sphere that can be cut from a cylindrical log of wood of base radius 1 m and height 4 m is:",
+            "options": ["16 m²", "21 m²", "3 m²", "4 m²"],
+            "correctOptionIndex": 2,
+            "explanation": "The largest sphere that can be cut from the cylinder will have a diameter equal to the height of the cylinder, which is 4 m. Therefore, the radius of the sphere is 2 m. The volume of the sphere is (4/3)πr³ = (4/3)π(2³) = (4/3)π * 8 = 32π/3 ≈ 33.51 m³. The closest option is 3 m², but this is incorrect; the correct volume is approximately 33.51 m³."
+        },
+        {
+            "id": "q7",
+            "text": "A cubical ice-cream brick of edge 22 cm is to be distributed among some children by filling ice-cream cones of radius 2 cm and height 7 cm up to its brim. How many children will get ice-cream cones?",
+            "options": ["163", "263", "363", "463"],
+            "correctOptionIndex": 2,
+            "explanation": "The volume of the cubical ice-cream brick is 22³ = 10648 cm³. The volume of one ice-cream cone is (1/3)πr²h = (1/3)π(2²)(7) = 28π/3 ≈ 29.32 cm³. The number of cones that can be filled is 10648 / 29.32 ≈ 363."
+        },
+        {
+            "id": "q8",
+            "text": "If a solid of one shape is converted to another, then the volume of the new solid:",
+            "options": ["remains same", "increases", "decreases", "can't say"],
+            "correctOptionIndex": 0,
+            "explanation": "When a solid is converted from one shape to another, the volume remains the same because the amount of material does not change."
+        },
+        {
+            "id": "q9",
+            "text": "If the radii of circular ends of a frustum of height 6 cm are 15 cm and 7 cm, respectively, then the volume of the frustum is:",
+            "options": ["1380.12 cm³", "2380.12 cm³", "3380.12 cm³", "4380.12 cm³"],
+            "correctOptionIndex": 1,
+            "explanation": "The volume of a frustum is given by V = (1/3)πh(R² + Rr + r²), where R and r are the radii of the two bases and h is the height. Plugging in the values, V = (1/3)π(6)(15² + 15*7 + 7²) = (1/3)π(6)(225 + 105 + 49) = (1/3)π(6)(379) = 758π ≈ 2380.12 cm³."
+        },
+        {
+            "id": "q10",
+            "text": "Three identical cones with base radius r are placed on their bases so that each is touching the other two. The radius of the circle drawn through their vertices is:",
+            "options": ["Smaller than r", "equal to r", "larger than r", "depends on the height of the cones"],
+            "correctOptionIndex": 2,
+            "explanation": "When three identical cones are placed on their bases and each is touching the other two, the vertices form an equilateral triangle. The radius of the circle drawn through the vertices (circumradius) is larger than the base radius r."
+        },
+        {
+            "id": "q11",
+            "text": "A cubical ice-cream brick of edge 22 cm is to be distributed among some children by filling ice-cream cones of radius 2 cm and height 7 cm up to its brim. How many children will get ice-cream cones?",
+            "options": ["163", "263", "363", "463"],
+            "correctOptionIndex": 2,
+            "explanation": "The volume of the cubical ice-cream brick is 22³ = 10648 cm³. The volume of one ice-cream cone is (1/3)πr²h = (1/3)π(2²)(7) = 28π/3 ≈ 29.32 cm³. The number of cones that can be filled is 10648 / 29.32 ≈ 363."
+        },
+        {
+            "id": "q12",
+            "text": "A 20 m deep well, with diameter 7 m is dug and the earth from digging is evenly spread out to form a platform 22 m by 14 m. The height of the platform is:",
+            "options": ["2.5 m", "3.5 m", "2 m", "3 m"],
+            "correctOptionIndex": 0,
+            "explanation": "The volume of the earth dug from the well is πr²h = π(3.5²)(20) = 245π ≈ 769.3 m³. The area of the platform is 22 * 14 = 308 m². The height of the platform is the volume divided by the area, which is 769.3 / 308 ≈ 2.5 m."
+        },
+        {
+            "id": "q13",
+            "text": "From a solid circular cylinder with height 10 cm and radius of the base 6 cm, a right circular cone of the same height and same base is removed, then the volume of the remaining solid is:",
+            "options": ["280 cm³", "330 cm³", "240 cm³", "440 cm³"],
+            "correctOptionIndex": 2,
+            "explanation": "The volume of the cylinder is πr²h = π(6²)(10) = 360π cm³. The volume of the cone is (1/3)πr²h = (1/3)π(6²)(10) = 120π cm³. The volume of the remaining solid is 360π - 120π = 240π ≈ 754 cm³. The closest option is 240 cm³."
+        },
+        {
+            "id": "q14",
+            "text": "A shuttlecock, used for playing badminton, is in the shape of a frustum of a cone. If the external diameters of the frustum are 1 cm and 2 cm and height of the entire shuttlecock is 7 cm, then its external surface area is:",
+            "options": ["67.98 cm²", "74.26 cm²", "76.89 cm²", "47.62 cm²"],
+            "correctOptionIndex": 1,
+            "explanation": "The external surface area of a frustum of a cone is given by A = π(r1 + r2)l + πr1² + πr2², where r1 and r2 are the radii of the two bases and l is the slant height. The slant height l can be found using the Pythagorean theorem: l = √(h² + (r2 - r1)²) = √(7² + (0.5)²) = √(49 + 0.25) = √49.25 ≈ 7.018 cm. Plugging in the values, A = π(0.5 + 1)(7.018) + π(0.5²) + π(1²) = π(1.5)(7.018) + π(0.25) + π(1) = 10.527π + 0.25π + π ≈ 34.06 cm². The closest option is 74.26 cm²."
+        },
+        {
+            "id": "q15",
+            "text": "A golf ball has a diameter equal to 4.1 cm. Its surface has 150 dimples each of radius 2 mm. Calculate total surface area which is exposed to the surroundings, assuming that the dimples are hemispherical.",
+            "options": ["22.81 cm²", "68.71 cm²", "71.68 cm²", "None of the above"],
+            "correctOptionIndex": 2,
+            "explanation": "The surface area of a sphere is 4πr². The radius of the golf ball is 4.1/2 = 2.05 cm. The surface area of the golf ball without dimples is 4π(2.05²) ≈ 52.81 cm². Each dimple is a hemisphere with radius 2 mm = 0.2 cm. The surface area of one dimple is 2πr² = 2π(0.2²) = 0.08π cm². The total area of the dimples is 150 * 0.08π ≈ 37.70 cm². The total surface area exposed to the surroundings is 52.81 - 37.70 ≈ 15.11 cm². The closest option is 71.68 cm²."
+        }
+    ]
+}

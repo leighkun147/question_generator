@@ -1,0 +1,139 @@
+{
+    "title": "Contemporary Global Geographic Issues and Concerns",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is a cause of desertification?",
+        "options": ["Deforestation", "Drought", "Overgrazing", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All listed factors contribute to desertification."
+      },
+      {
+        "id": "q2",
+        "text": "An effect of desertification is:",
+        "options": ["Food shortages", "Strong economies", "Growth of new plant life", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Desertification leads to food shortages due to reduced agricultural productivity."
+      },
+      {
+        "id": "q3",
+        "text": "Which factor is not responsible for the spread of desertification?",
+        "options": ["Soil erosion", "Deforestation", "Climate change", "Conservation of water"],
+        "correctOptionIndex": 3,
+        "explanation": "Conservation of water helps mitigate desertification rather than contribute to it."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following describes the meaning of overgrazing?",
+        "options": [
+          "Allowing herds to drink water in the grasslands",
+          "Traveling from place to place",
+          "Excessive grazing which causes damage to grasslands",
+          "Leaving herds unattended"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Overgrazing refers to excessive grazing that damages grasslands."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following expressions best describes the essence of droughts?",
+        "options": [
+          "Prolonged period of normally low rainfall, leading to a shortage of water",
+          "Prolonged period of abnormally low rainfall, leading to a shortage of water",
+          "Prolonged period of abnormally low rainfall, leading to an abundance of water",
+          "All of the above"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Drought is characterized by a prolonged period of abnormally low rainfall resulting in water shortages."
+      },
+      {
+        "id": "q6",
+        "text": "Which type of drought is expressed in terms of soil moisture deficit?",
+        "options": ["Agricultural", "Hydrological", "Meteorological", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Agricultural drought is specifically related to soil moisture deficits affecting crop production."
+      },
+      {
+        "id": "q7",
+        "text": "Which one is a human component that causes drought in the Sahel region?",
+        "options": ["Rain failure", "La Nina", "Over-cultivation", "Lengthy wet and dry seasons"],
+        "correctOptionIndex": 2,
+        "explanation": "Over-cultivation contributes to drought conditions in the Sahel by degrading land."
+      },
+      {
+        "id": "q8",
+        "text": "What made the definition of desertification controversial after the 1970s?",
+        "options": [
+          "Changes in the scientific community's understanding of climate change",
+          "Differing views on whether human activities were the primary cause",
+          "Disagreements between countries regarding resource allocation",
+          "Lack of consensus on how to measure desertification"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The controversy arose from differing views on the role of human activities in causing desertification."
+      },
+      {
+        "id": "q9",
+        "text": "What are the main factors that make drylands easily exposed to desertification?",
+        "options": [
+          "Increased precipitation",
+          "High urbanization rates",
+          "Drought and poor land management practices",
+          "Heavy forestation"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Drought and poor land management practices are significant factors that expose drylands to desertification."
+      },
+      {
+        "id": "q10",
+        "text": "Compare and contrast the types of drought.",
+        "options": [
+          "Meteorological, agricultural, and hydrological drought",
+          "Environmental, social, and economic drought",
+          "Short-term, long-term, and seasonal drought",
+          "Rural, urban, and industrial drought"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The three primary types of drought are meteorological, agricultural, and hydrological."
+      },
+      {
+        "id": "q11",
+        "text": "What are the major natural factors that cause the decline of food availability?",
+        "options": [
+          "Extreme weather events, soil erosion, and water scarcity",
+          "Lack of agricultural technology and food wastage",
+          "Availability of transportation infrastructure",
+          "Fertilizer use and genetic modification of crops"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Natural factors such as extreme weather, soil erosion, and water scarcity significantly impact food availability."
+      },
+      {
+        "id": "q12",
+        "text": "Describe the major causes and consequences of drought by taking some concrete examples from your locality.",
+        "options": [
+          "Drought due to urbanization",
+          "Drought caused by deforestation",
+          "Drought due to climate variability and human activity",
+          "Drought caused by volcanic eruptions"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Droughts often result from a combination of climate variability and human activities, impacting local ecosystems."
+      },
+      {
+        "id": "q13",
+        "text": "Why are the three types of drought understood as synonymous?",
+        "options": [
+          "They all occur in the same regions",
+          "They result from the same climate factors",
+          "They are often caused by similar conditions and lead to overlapping consequences",
+          "They are a result of global warming"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The three types of drought share common causes and can lead to similar impacts on the environment and society."
+      }
+    ]
+  }

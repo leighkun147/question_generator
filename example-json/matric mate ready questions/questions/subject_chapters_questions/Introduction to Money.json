@@ -1,0 +1,141 @@
+{
+    "title": "Money",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "For a commodity to be accepted as money, it must meet certain criteria.",
+        "options": [
+          "Standardization",
+          "Divisibility",
+          "Portability",
+          "All"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "For a commodity to be accepted as money, it must meet all the criteria: standardization, divisibility, and portability."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following refers to anything that is generally accepted as payment for goods and services?",
+        "options": [
+          "Checks",
+          "Money",
+          "Checking account deposits",
+          "All"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options are generally accepted as payment for goods and services."
+      },
+      {
+        "id": "q3",
+        "text": "The major drawbacks of paper currency and coins are",
+        "options": [
+          "They are easily stolen.",
+          "They can be expensive to transport.",
+          "They have a problem with a common measure of value.",
+          "Both A and B"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The major drawbacks of paper currency and coins are that they are easily stolen and can be expensive to transport."
+      },
+      {
+        "id": "q4",
+        "text": "Examples of e-money include:",
+        "options": [
+          "Visa card",
+          "Credit card",
+          "Mobile banking",
+          "All"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options are examples of e-money."
+      },
+      {
+        "id": "q5",
+        "text": "For a commodity to be accepted as money, it must meet the following criteria.",
+        "options": [
+          "Unit of account",
+          "Standardization",
+          "Measure of value",
+          "Deferred payment"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Standardization is a key criterion for a commodity to be accepted as money."
+      },
+      {
+        "id": "q6",
+        "text": "How was the barter system used before the advent of money?",
+        "options": [
+          "People exchanged goods and services directly without a standard medium of exchange.",
+          "Goods were only traded for gold and silver.",
+          "A single global currency was used.",
+          "Trade was conducted only within specific communities."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Before the advent of money, people exchanged goods and services directly without a standard medium of exchange."
+      },
+      {
+        "id": "q7",
+        "text": "What money is.",
+        "options": [
+          "A medium of exchange that facilitates transactions for goods and services.",
+          "A form of government-issued debt.",
+          "Any valuable commodity that cannot be traded.",
+          "A digital asset used only for online transactions."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Money is a medium of exchange that facilitates transactions for goods and services."
+      },
+      {
+        "id": "q8",
+        "text": "What are the major drawbacks to paper currency and coins?",
+        "options": [
+          "Susceptibility to counterfeiting, inflation, and limited durability.",
+          "They have unlimited purchasing power.",
+          "They increase in value over time.",
+          "They are only used in rural areas."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The major drawbacks to paper currency and coins are susceptibility to counterfeiting, inflation, and limited durability."
+      },
+      {
+        "id": "q9",
+        "text": "What criteria must be met for a commodity to be accepted as money?",
+        "options": [
+          "Durability, divisibility, portability, stability, acceptability, and uniformity.",
+          "Being made of gold or silver.",
+          "Being issued by private businesses.",
+          "Having artistic value."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "For a commodity to be accepted as money, it must meet the criteria of durability, divisibility, portability, stability, acceptability, and uniformity."
+      },
+      {
+        "id": "q10",
+        "text": "Explain the three main motives for holding money.",
+        "options": [
+          "Transaction motive, precautionary motive, and speculative motive.",
+          "Investment motive, luxury motive, and inflationary motive.",
+          "Hoarding motive, deflationary motive, and social status motive.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The three main motives for holding money are the transaction motive, precautionary motive, and speculative motive."
+      },
+      {
+        "id": "q11",
+        "text": "What constitutes the supply of money?",
+        "options": [
+          "Currency in circulation and demand deposits held by financial institutions.",
+          "Only the total gold reserves of a country.",
+          "Only the physical cash issued by the government.",
+          "Cryptocurrencies and digital assets exclusively."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The supply of money constitutes currency in circulation and demand deposits held by financial institutions."
+      }
+    ]
+  }
+  

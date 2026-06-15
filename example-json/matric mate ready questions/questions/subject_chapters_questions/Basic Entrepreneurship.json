@@ -1,0 +1,129 @@
+{
+    "title": "Basic Entrepreneurship",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What type of innovation involves the creation of a new product, service, or process?",
+        "options": [
+          "Invention",
+          "Extension",
+          "Duplication",
+          "Synthesis"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Invention involves the creation of a new product, service, or process."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is a critical component of business success?",
+        "options": [
+          "Cooperation",
+          "Work independently",
+          "Team working",
+          "Both A and C"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Both cooperation and team working are critical components of business success."
+      },
+      {
+        "id": "q3",
+        "text": "Where should entrepreneurs first look for start-up capital?",
+        "options": [
+          "Friends and relatives",
+          "Personal savings",
+          "Partners",
+          "Angels"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Entrepreneurs should first look for start-up capital in their personal savings."
+      },
+      {
+        "id": "q4",
+        "text": "What skill involves the ability to use spoken and written language to express ideas and inform others?",
+        "options": [
+          "Motivation Skills",
+          "Delegation Skills",
+          "Communication Skills",
+          "Delegation Skills"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Communication skills involve the ability to use spoken and written language to express ideas and inform others."
+      },
+      {
+        "id": "q5",
+        "text": "What are two definitions for entrepreneurship and two for 'entrepreneur'?",
+        "options": [
+          "Entrepreneurship is the process of designing, launching, and running a new business.",
+          "Entrepreneurship refers to taking financial risks in the hope of profit.",
+          "An entrepreneur is someone who starts and manages a business.",
+          "An entrepreneur is a person who takes risks to innovate and create value."
+        ],
+        "correctOptionIndex": [0, 1, 2, 3],
+        "explanation": "Entrepreneurship is the process of designing, launching, and running a new business and refers to taking financial risks in the hope of profit. An entrepreneur is someone who starts and manages a business and a person who takes risks to innovate and create value."
+      },
+      {
+        "id": "q6",
+        "text": "Who are the potential candidates for entrepreneurship?",
+        "options": [
+          "Individuals with a strong desire to create and innovate.",
+          "Only people with formal business education.",
+          "Anyone willing to take financial risks and identify opportunities.",
+          "Only government officials."
+        ],
+        "correctOptionIndex": [0, 2],
+        "explanation": "Potential candidates for entrepreneurship include individuals with a strong desire to create and innovate and anyone willing to take financial risks and identify opportunities."
+      },
+      {
+        "id": "q7",
+        "text": "Which five characteristics define a successful entrepreneur?",
+        "options": [
+          "Creativity, perseverance, risk-taking, leadership, and adaptability.",
+          "Laziness, indecisiveness, and lack of motivation.",
+          "Only financial knowledge.",
+          "Dependence on others for decision-making."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A successful entrepreneur is defined by creativity, perseverance, risk-taking, leadership, and adaptability."
+      },
+      {
+        "id": "q8",
+        "text": "What are the basic steps in the creativity process?",
+        "options": [
+          "Preparation, incubation, illumination, and verification.",
+          "Only brainstorming new ideas.",
+          "Imitating existing businesses.",
+          "Waiting for inspiration without taking action."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The basic steps in the creativity process are preparation, incubation, illumination, and verification."
+      },
+      {
+        "id": "q9",
+        "text": "What are the four distinct types of innovation?",
+        "options": [
+          "Product innovation, process innovation, marketing innovation, and organizational innovation.",
+          "Copying existing products.",
+          "Avoiding risks and new ideas.",
+          "Focusing only on traditional business models."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The four distinct types of innovation are product innovation, process innovation, marketing innovation, and organizational innovation."
+      },
+      {
+        "id": "q10",
+        "text": "What are the basic methods for finding new business opportunities?",
+        "options": [
+          "Market research, observing trends, problem-solving, and networking.",
+          "Waiting for opportunities to come naturally.",
+          "Following only traditional business ideas.",
+          "Avoiding any market changes."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The basic methods for finding new business opportunities include market research, observing trends, problem-solving, and networking."
+      }
+    ]
+  }
+  

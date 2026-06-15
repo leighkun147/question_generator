@@ -1,0 +1,86 @@
+{
+    "title": "Post 1991 Development in Ethiopia",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 12,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What was Ethiopia's role in UN peacekeeping operations?",
+        "options": ["Ethiopia refused to participate in any UN missions", "Ethiopia contributed troops to multiple UN peacekeeping missions", "Ethiopia only provided financial support to UN missions", "Ethiopia participated but did not contribute any troops"],
+        "correctOptionIndex": 1,
+        "explanation": "Ethiopia contributed troops to multiple UN peacekeeping missions."
+      },
+      {
+        "id": "q2",
+        "text": "How has Ethiopia contributed to UN humanitarian missions?",
+        "options": ["By providing food and medical assistance in conflict zones", "By refusing to assist any humanitarian crises", "By focusing solely on national issues without international involvement", "By limiting its role to peace talks without field operations"],
+        "correctOptionIndex": 0,
+        "explanation": "Ethiopia contributed to UN humanitarian missions by providing food and medical assistance in conflict zones."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following best describes Ethiopia’s peacekeeping missions in history?",
+        "options": ["Ineffective and insignificant", "Recognized for efficiency and commitment", "Focused only on its neighboring countries", "Conducted without international cooperation"],
+        "correctOptionIndex": 1,
+        "explanation": "Ethiopia’s peacekeeping missions in history are recognized for efficiency and commitment."
+      },
+      {
+        "id": "q4",
+        "text": "What was one of the causes of the Ethio-Eritrean war in the 1990s?",
+        "options": ["A border dispute between the two nations", "Religious differences", "A civil war within Ethiopia", "Economic sanctions by the UN"],
+        "correctOptionIndex": 0,
+        "explanation": "One of the causes of the Ethio-Eritrean war in the 1990s was a border dispute between the two nations."
+      },
+      {
+        "id": "q5",
+        "text": "What was one consequence of the Ethio-Eritrean war?",
+        "options": ["Strengthened economic ties between the two countries", "Thousands of casualties and displacement of civilians", "A permanent peace agreement was signed immediately", "Eritrea became a federal state of Ethiopia"],
+        "correctOptionIndex": 1,
+        "explanation": "One consequence of the Ethio-Eritrean war was thousands of casualties and displacement of civilians."
+      },
+      {
+        "id": "q6",
+        "text": "Why did Ethiopia and Eritrea fail to establish friendly relations after the Algiers Agreement?",
+        "options": ["Both countries fully accepted the Boundary Commission’s decision", "Eritrea refused to implement the border ruling", "Ethiopia immediately withdrew from contested areas", "Ethiopia and Eritrea joined forces for regional stability"],
+        "correctOptionIndex": 1,
+        "explanation": "Ethiopia and Eritrea failed to establish friendly relations after the Algiers Agreement because Eritrea refused to implement the border ruling."
+      },
+      {
+        "id": "q7",
+        "text": "What makes the 1995 Constitution different from previous Ethiopian constitutions?",
+        "options": ["It granted the right to secession to regional states", "It abolished federalism", "It declared Ethiopia a monarchy", "It centralized all power to the national government"],
+        "correctOptionIndex": 0,
+        "explanation": "The 1995 Constitution is different from previous Ethiopian constitutions because it granted the right to secession to regional states."
+      },
+      {
+        "id": "q8",
+        "text": "What is one fundamental principle of the 1995 Constitution?",
+        "options": ["The establishment of an ethnic-based federal system", "The elimination of regional governance", "The restriction of individual rights", "The adoption of a one-party state system"],
+        "correctOptionIndex": 0,
+        "explanation": "One fundamental principle of the 1995 Constitution is the establishment of an ethnic-based federal system."
+      },
+      {
+        "id": "q9",
+        "text": "Why did the EPRDF armed groups defeat the professional Ethiopian army under the Derg?",
+        "options": ["EPRDF had more advanced military equipment", "The Derg government lacked popular support", "The EPRDF had no international backing", "The Derg had stronger military leadership"],
+        "correctOptionIndex": 1,
+        "explanation": "The EPRDF armed groups defeated the professional Ethiopian army under the Derg because the Derg government lacked popular support."
+      },
+      {
+        "id": "q10",
+        "text": "What regions were established by the Transitional Government of Ethiopia in 1991?",
+        "options": ["Ethnic-based regional states", "Provinces based on colonial boundaries", "A single centralized administrative region", "Military-controlled zones"],
+        "correctOptionIndex": 0,
+        "explanation": "The Transitional Government of Ethiopia established ethnic-based regional states in 1991."
+      },
+      {
+        "id": "q11",
+        "text": "The President of the Transitional Government of Ethiopia is ____________________",
+        "options": ["Meles Zenawi", "Dr. Hailemariam Desalegn", "Dr. Gebisa Ejeta", "Dr. Negasso Gidada"],
+        "correctOptionIndex": 0,
+        "explanation": "The President of the Transitional Government of Ethiopia is Meles Zenawi."
+      }
+    ]
+  }
+  

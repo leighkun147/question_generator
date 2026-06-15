@@ -1,0 +1,191 @@
+{
+    "title": "Application of Biology",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Who gave the definition of Biotechnology?",
+        "options": ["The European Federation of Biotechnology (EFB)", "National Center for Biotechnology Information (NCBI)", "National Institutes of Health (NIH)", "National Centre for Cell Science (NCCS)"],
+        "correctOptionIndex": 0,
+        "explanation": "The European Federation of Biotechnology (EFB) has given a definition of biotechnology as ‘The integration of natural science and organisms, cells, parts thereof, and molecular analogues for products and services’."
+      },
+      {
+        "id": "q2",
+        "text": "What are the two views does the definition of Biotechnology encompass?",
+        "options": ["Medical biotechnology and Agricultural biotechnology", "Traditional biotechnology and Modern molecular biotechnology", "Blue biotechnology and Red biotechnology", "Green biotechnology and Animal biotechnology"],
+        "correctOptionIndex": 1,
+        "explanation": "The European Federation of Biotechnology (EFB) has given a definition of biotechnology that encompasses both traditional view and modern molecular biotechnology."
+      },
+      {
+        "id": "q3",
+        "text": "The two core techniques that enabled the birth of modern biotechnology are _____",
+        "options": ["red biotechnology and green biotechnology", "classical and traditional biotechnology", "genetics and mathematics", "genetic engineering and maintenance of a sterile environment"],
+        "correctOptionIndex": 3,
+        "explanation": "Genetic engineering and maintenance of a sterile environment are the two core techniques that gave birth to modern biotechnology."
+      },
+      {
+        "id": "q4",
+        "text": "_____ is a product of biotechnology.",
+        "options": ["Bacteria", "Skin", "Vaccine", "Plants"],
+        "correctOptionIndex": 2,
+        "explanation": "Vaccine is a product of biotechnology."
+      },
+      {
+        "id": "q5",
+        "text": "The techniques of _______ overcome the limitation of traditional hybridization procedures.",
+        "options": ["immunology", "modern hybridization", "genetic engineering", "cell biology"],
+        "correctOptionIndex": 2,
+        "explanation": "The techniques of genetic engineering such as recombinant DNA, use of gene cloning and gene transfer overcome the limitation of traditional hybridization procedures."
+      },
+      {
+        "id": "q6",
+        "text": "What initiates the replication in DNA?",
+        "options": ["DNA ligase", "Origin of replication", "Termination sequences", "Histone proteins"],
+        "correctOptionIndex": 1,
+        "explanation": "In a chromosome, there is a specific DNA sequence called the origin of replication, which is responsible for initiating replication."
+      },
+      {
+        "id": "q7",
+        "text": "_____ is an autonomously replicating circular extrachromosomal DNA.",
+        "options": ["Bacteria", "Nitrogenous base", "RNA", "Plasmid"],
+        "correctOptionIndex": 3,
+        "explanation": "Plasmid is typically a small circular DNA strand in the cytoplasm of a bacterium or protozoan."
+      },
+      {
+        "id": "q8",
+        "text": "Restriction enzymes are _______",
+        "options": ["ligases", "sticky ends", "molecular scissors", "vectors"],
+        "correctOptionIndex": 2,
+        "explanation": "Restriction enzymes are molecular scissors."
+      },
+      {
+        "id": "q9",
+        "text": "Plasmid DNA acts as _____ to transfer the piece of DNA attached to it into the host organism.",
+        "options": ["protein", "carrier", "vector", "antibody"],
+        "correctOptionIndex": 2,
+        "explanation": "A vector is a DNA molecule used as a vehicle to artificially carry foreign genetic material into another cell."
+      },
+      {
+        "id": "q10",
+        "text": "Making multiple copies of the desired DNA template is called ______",
+        "options": ["cloning", "transferring", "r-DNA technology", "genetic engineering"],
+        "correctOptionIndex": 0,
+        "explanation": "The term cloning means making multiple copies of the desired DNA template which are genetically identical."
+      },
+      {
+        "id": "q11",
+        "text": "_____ organism’s plasmid was used for the construction of first recombinant DNA.",
+        "options": ["Cyanobacteria", "Bacillus subtilis", "Saccharomyces cerevisiae", "Salmonella typhimurium"],
+        "correctOptionIndex": 3,
+        "explanation": "The first recombinant DNA was constructed by linking a gene encoding antibiotic resistance with a native plasmid of Salmonella typhimurium."
+      },
+      {
+        "id": "q12",
+        "text": "What is an important reason for the conservation of natural resources?",
+        "options": ["Disturb the ecological balance", "Preserve the biological diversity", "Disruption of quality of the environment", "Hampering the biological species"],
+        "correctOptionIndex": 1,
+        "explanation": "The conservation of natural resources is important for the preservation of natural, biological diversity."
+      },
+      {
+        "id": "q13",
+        "text": "For what reason is the conservation of natural resources important?",
+        "options": ["Maintaining the ecological processes", "Disturbing the ecological balance", "Extinction of biological species", "Disruption of quality of the environment"],
+        "correctOptionIndex": 0,
+        "explanation": "The conservation of natural resources is important for the preservation of biological diversity and maintaining ecological processes."
+      },
+      {
+        "id": "q14",
+        "text": "What is the correct full form of IUCN?",
+        "options": ["International Union for Conservation of Nuts", "International Union for Conservation of Nature", "International Union for Conservation of Natural habitat", "International Union for Conservation of Numbers"],
+        "correctOptionIndex": 1,
+        "explanation": "International Union for Conservation of Nature (IUCN) was founded on 5 October 1948 in France by Julian Huxley."
+      },
+      {
+        "id": "q15",
+        "text": "What are the species called whose number of individuals is greatly reduced to a critical level?",
+        "options": ["Indeterminate", "Rare", "Vulnerable", "Endangered"],
+        "correctOptionIndex": 3,
+        "explanation": "Those species whose number of individuals is greatly reduced to a critical level and are at a high risk of extinction in the wild are known as endangered species."
+      },
+      {
+        "id": "q16",
+        "text": "What are the species called whose number of individuals is greatly reduced recently and is decreasing continuously?",
+        "options": ["Endangered", "Rare", "Vulnerable", "Indeterminate"],
+        "correctOptionIndex": 2,
+        "explanation": "Those species whose number of individuals is greatly reduced recently and is decreasing continuously and are at a high risk of endangerment in the wild are known as vulnerable species."
+      },
+      {
+        "id": "q17",
+        "text": "What are the species called whose members are few and live in a small geographical area called?",
+        "options": ["Endangered", "Rare", "Indeterminate", "Vulnerable"],
+        "correctOptionIndex": 1,
+        "explanation": "Those species whose members are few and live in a small geographical area and are very uncommon, scarce, or infrequently encountered are known as rare species."
+      },
+      {
+        "id": "q18",
+        "text": "What are the species called whose members are in danger of extinction but the reason is unknown called?",
+        "options": ["Endangered", "Vulnerable", "Rare", "Indeterminate"],
+        "correctOptionIndex": 3,
+        "explanation": "The species whose members are in danger of extinction but the reason is unknown, no enough information is available to decide their true nature are called indeterminate species."
+      },
+      {
+        "id": "q19",
+        "text": "Which utilitarian states that humans derive countless direct economic benefits from nature?",
+        "options": ["Big utilitarian", "Broadly utilitarian", "Narrowly utilitarian", "Small utilitarian"],
+        "correctOptionIndex": 2,
+        "explanation": "The narrowly utilitarian argument states that humans derive countless direct economic benefits from nature."
+      },
+      {
+        "id": "q20",
+        "text": "How many species of plants contribute to the traditional medicines used by native peoples around the world?",
+        "options": ["2,500", "2,000", "5,000", "25,000"],
+        "correctOptionIndex": 3,
+        "explanation": "The species of plants contribute to the traditional medicines used by native peoples around the world are approximately 25,000."
+      },
+      {
+        "id": "q21",
+        "text": "How many species of plants are used for the production of the drugs currently sold in the market worldwide?",
+        "options": ["2 %", "35 %", "25 %", "5 %"],
+        "correctOptionIndex": 2,
+        "explanation": "Almost 25 percent of plant species are used for the production of the drugs currently sold in the market worldwide."
+      },
+      {
+        "id": "q22",
+        "text": "Which utilitarian states that biodiversity is important for many ecosystem services that nature provides?",
+        "options": ["Narrowly utilitarian", "Broadly utilitarian", "Big utilitarian", "Small utilitarian"],
+        "correctOptionIndex": 1,
+        "explanation": "The broadly utilitarian argument states that biodiversity is important for many ecosystem services that nature provides."
+      },
+      {
+        "id": "q23",
+        "text": "What is exploring molecular, genetic, and species-level diversity for products of economic importance called?",
+        "options": ["Biopiracy", "Biofuel", "Bioprospecting", "Biodiversity"],
+        "correctOptionIndex": 2,
+        "explanation": "Bioprospecting is the exploration of molecular, genetic, and species-level diversity for products of economic importance."
+      },
+      {
+        "id": "q24",
+        "text": "What percent of the total oxygen in the Earth’s atmosphere is released by the Amazon forest?",
+        "options": ["50 %", "20 %", "40 %", "2 %"],
+        "correctOptionIndex": 1,
+        "explanation": "Approximately 20 percent of the total oxygen in the Earth’s atmosphere is released by the Amazon forest by the process of photosynthesis."
+      },
+      {
+        "id": "q25",
+        "text": "Which one of the following is an example of conservation?",
+        "options": ["No use of natural resources", "The wise use of natural resources", "Excess use of natural resources", "Complete use of natural resources"],
+        "correctOptionIndex": 3,
+        "explanation": "The materials or substances occurring in nature that exist without the actions of humankind are known as natural resources."
+      },
+      {
+        "id": "q26",
+        "text": "_______________ is an organism suitable for studying a specific trait.",
+        "options": ["A microorganism", "transgenic organism", "oviparous organism", "model organism"],
+        "correctOptionIndex": 3,
+        "explanation": "A model organism is a non-human species that is extensively studied to understand particular biological phenomena."
+      }
+    ]
+  }
+  

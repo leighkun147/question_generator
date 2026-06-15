@@ -1,0 +1,232 @@
+{
+    "title": "Physics Quiz 2023",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "An object moves in the +x direction with an acceleration of +2.0 m/s². What does this indicate?",
+        "options": [
+          "The object travels 2.0 m every second.",
+          "The object is traveling at 2.0 m/s.",
+          "The object is decreasing its velocity by 2.0 m/s every second.",
+          "The object is increasing its velocity by 2.0 m/s every second."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The object is increasing its velocity by 2.0 m/s every second."
+      },
+      {
+        "id": "q2",
+        "text": "Under which condition is the average velocity equal to the average of the object's initial and final velocity?",
+        "options": [
+          "Only if there is no acceleration.",
+          "When the acceleration is constant.",
+          "Only when the velocity is zero.",
+          "When the acceleration is constantly increasing.",
+          "When the acceleration is constantly decreasing."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "When the acceleration is constant."
+      },
+      {
+        "id": "q3",
+        "text": "A racing car accelerates uniformly from rest on a straight track. It reaches 140 km/h at marker 2. Where was it traveling at 70 km/h?",
+        "options": [
+          "Before marker 1",
+          "At marker 1",
+          "Between marker 1 and marker 2"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "At marker 1."
+      },
+      {
+        "id": "q4",
+        "text": "A ball is thrown straight up without air resistance. What is its acceleration at the highest point?",
+        "options": [
+          "Upward",
+          "Downward",
+          "Zero",
+          "Reverses from upward to downward",
+          "Reverses from downward to upward"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Downward."
+      },
+      {
+        "id": "q5",
+        "text": "Two rocks (10 kg and 20 kg) are dropped from the same height with no air resistance. If the 20-kg rock takes time T to reach the ground, how long will it take the 10-kg rock?",
+        "options": [
+          "4T",
+          "2T",
+          "T",
+          "T/2",
+          "T/4"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "T."
+      },
+      {
+        "id": "q6",
+        "text": "Two objects are dropped from a bridge 1.0 s apart with negligible air resistance. As they continue to fall, their separation:",
+        "options": [
+          "Increases",
+          "Decreases",
+          "Stays constant",
+          "Increases at first, then stays constant",
+          "Decreases at first, then stays constant"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Increases."
+      },
+      {
+        "id": "q7",
+        "text": "Ball A is dropped from a building. One second later, ball B is also dropped. Over time, the speed difference between them:",
+        "options": [
+          "Increases",
+          "Remains constant",
+          "Decreases",
+          "Cannot be determined"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Remains constant."
+      },
+      {
+        "id": "q8",
+        "text": "An object moves with constant acceleration in the +x direction. What is the shape of its position vs. time graph?",
+        "options": [
+          "A horizontal straight line",
+          "A vertical straight line",
+          "A straight line at an angle with the time axis",
+          "A parabolic curve"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A parabolic curve."
+      },
+      {
+        "id": "q9",
+        "text": "An object moves with constant acceleration in the +x direction. What is the shape of its velocity vs. time graph?",
+        "options": [
+          "A horizontal straight line",
+          "A vertical straight line",
+          "A straight line at an angle with the time axis",
+          "A parabolic curve"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A straight line at an angle with the time axis."
+      },
+      {
+        "id": "q10",
+        "text": "If an object's velocity vs. time graph is a horizontal line, the object is:",
+        "options": [
+          "Moving with zero acceleration",
+          "Moving with constant nonzero acceleration",
+          "At rest",
+          "Moving with increasing speed"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Moving with zero acceleration."
+      },
+      {
+        "id": "q11",
+        "text": "A car traveling at 26.0 m/s applies the brakes and stops in 120 m. How fast was it moving after traveling 60.0 m?",
+        "options": [
+          "22.5 m/s",
+          "18.4 m/s",
+          "15.0 m/s",
+          "12.1 m/s",
+          "9.20 m/s"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "18.4 m/s."
+      },
+      {
+        "id": "q12",
+        "text": "A stone is thrown upward at 7.0 m/s. What is its velocity after 0.50 s? (Neglect air resistance.)",
+        "options": [
+          "2.1 m/s",
+          "4.9 m/s",
+          "-2.1 m/s",
+          "-4.9 m/s",
+          "0.00 m/s"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "-4.9 m/s."
+      },
+      {
+        "id": "q13",
+        "text": "A ball is thrown up at 12 m/s on a planet with gravity 1.5 m/s². What is its maximum height?",
+        "options": [
+          "8.0 m",
+          "18 m",
+          "48 m",
+          "144 m"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "18 m."
+      },
+      {
+        "id": "q14",
+        "text": "If a friend drops a ruler and your reaction time is 0.10 s, how far does the ruler fall? (Neglect air resistance.)",
+        "options": [
+          "At least 3.0 cm",
+          "At least 4.9 cm",
+          "At least 6.8 cm",
+          "At least 9.8 cm"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "At least 4.9 cm."
+      },
+      {
+        "id": "q15",
+        "text": "A bullet shot straight up returns in 10 s. What was its initial speed? (Neglect air resistance.)",
+        "options": [
+          "9.8 m/s",
+          "25 m/s",
+          "49 m/s",
+          "98 m/s"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "98 m/s."
+      },
+      {
+        "id": "q16",
+        "text": "A ball is thrown downward from a building at 25 m/s and strikes the ground in 2.0 s. What is the height of the building?",
+        "options": [
+          "20 m",
+          "30 m",
+          "50 m",
+          "70 m"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "70 m."
+      },
+      {
+        "id": "q17",
+        "text": "A ball is projected from a 90-m-high roof. It falls, missing the roof, and hits the ground. What is its velocity just before impact?",
+        "options": [
+          "-81 m/s",
+          "-64 m/s",
+          "-48 m/s",
+          "-32 m/s",
+          "-97 m/s"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "-64 m/s."
+      },
+      {
+        "id": "q18",
+        "text": "A toy rocket is launched vertically. It reaches 49.0 m before engine burnout and continues rising. What is its maximum height?",
+        "options": [
+          "233 m",
+          "221 m",
+          "209 m",
+          "244 m",
+          "256 m"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "221 m."
+      }
+    ]
+  }
+  

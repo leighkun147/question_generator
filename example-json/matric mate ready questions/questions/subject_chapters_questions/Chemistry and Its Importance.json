@@ -1,0 +1,184 @@
+{
+    "title": "chemistry and Its Importance",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is chemistry?",
+        "options": ["The study of living organisms", "The study of matter and its interactions", "The study of planets and stars", "The study of physical movement"],
+        "correctOptionIndex": 1,
+        "explanation": "Chemistry is the study of matter and its interactions."
+      },
+      {
+        "id": "q2",
+        "text": "Who is known as the 'Father of Modern Chemistry'?",
+        "options": ["Isaac Newton", "Antoine Lavoisier", "Albert Einstein", "John Dalton"],
+        "correctOptionIndex": 1,
+        "explanation": "Antoine Lavoisier is known as the 'Father of Modern Chemistry'."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is NOT a branch of chemistry?",
+        "options": ["Organic chemistry", "Inorganic chemistry", "Biochemistry", "Astronomy"],
+        "correctOptionIndex": 3,
+        "explanation": "Astronomy is not a branch of chemistry."
+      },
+      {
+        "id": "q4",
+        "text": "The smallest unit of an element that retains its chemical properties is called:",
+        "options": ["A molecule", "An ion", "An atom", "A compound"],
+        "correctOptionIndex": 2,
+        "explanation": "The smallest unit of an element that retains its chemical properties is an atom."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is a physical change?",
+        "options": ["Rusting of iron", "Burning of paper", "Boiling of water", "Digestion of food"],
+        "correctOptionIndex": 2,
+        "explanation": "Boiling of water is a physical change."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following is a chemical property?",
+        "options": ["Melting point", "Density", "Flammability", "Boiling point"],
+        "correctOptionIndex": 2,
+        "explanation": "Flammability is a chemical property."
+      },
+      {
+        "id": "q7",
+        "text": "What is the most abundant element in the Earth's crust?",
+        "options": ["Oxygen", "Carbon", "Iron", "Nitrogen"],
+        "correctOptionIndex": 0,
+        "explanation": "Oxygen is the most abundant element in the Earth's crust."
+      },
+      {
+        "id": "q8",
+        "text": "The process of a liquid changing into gas at a temperature below its boiling point is called:",
+        "options": ["Condensation", "Evaporation", "Freezing", "Sublimation"],
+        "correctOptionIndex": 1,
+        "explanation": "Evaporation is the process of a liquid changing into gas at a temperature below its boiling point."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is NOT an example of a chemical reaction?",
+        "options": ["Burning of wood", "Melting of ice", "Rusting of iron", "Cooking of food"],
+        "correctOptionIndex": 1,
+        "explanation": "Melting of ice is not a chemical reaction."
+      },
+      {
+        "id": "q10",
+        "text": "The pH scale measures the:",
+        "options": ["Color of a substance", "Acidity or basicity of a solution", "Temperature of a solution", "Density of a solution"],
+        "correctOptionIndex": 1,
+        "explanation": "The pH scale measures the acidity or basicity of a solution."
+      },
+      {
+        "id": "q11",
+        "text": "What is the role of chemistry in medicine?",
+        "options": ["It helps in the formation of stars", "It helps in the production of medicines and vaccines", "It has no role in medicine", "It only studies elements"],
+        "correctOptionIndex": 1,
+        "explanation": "Chemistry helps in the production of medicines and vaccines."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is a chemical used for food preservation?",
+        "options": ["Water", "Salt", "Oxygen", "Paper"],
+        "correctOptionIndex": 1,
+        "explanation": "Salt is a chemical used for food preservation."
+      },
+      {
+        "id": "q13",
+        "text": "Which gas is essential for human respiration?",
+        "options": ["Nitrogen", "Oxygen", "Carbon dioxide", "Hydrogen"],
+        "correctOptionIndex": 1,
+        "explanation": "Oxygen is essential for human respiration."
+      },
+      {
+        "id": "q14",
+        "text": "What chemical is commonly used in toothpaste to prevent cavities?",
+        "options": ["Sodium chloride", "Fluoride", "Sulfur", "Ammonia"],
+        "correctOptionIndex": 1,
+        "explanation": "Fluoride is commonly used in toothpaste to prevent cavities."
+      },
+      {
+        "id": "q15",
+        "text": "What branch of chemistry is involved in the study of living organisms and biological processes?",
+        "options": ["Organic chemistry", "Biochemistry", "Physical chemistry", "Analytical chemistry"],
+        "correctOptionIndex": 1,
+        "explanation": "Biochemistry is involved in the study of living organisms and biological processes."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following is NOT an application of chemistry in agriculture?",
+        "options": ["Fertilizer production", "Pesticides", "Solar energy production", "Soil testing"],
+        "correctOptionIndex": 2,
+        "explanation": "Solar energy production is not an application of chemistry in agriculture."
+      },
+      {
+        "id": "q17",
+        "text": "Which chemical is used to purify drinking water?",
+        "options": ["Sodium chloride", "Chlorine", "Oxygen", "Carbon dioxide"],
+        "correctOptionIndex": 1,
+        "explanation": "Chlorine is used to purify drinking water."
+      },
+      {
+        "id": "q18",
+        "text": "Chemistry helps in environmental protection by:",
+        "options": ["Developing eco-friendly products", "Increasing pollution", "Stopping all chemical reactions", "Producing only plastic materials"],
+        "correctOptionIndex": 0,
+        "explanation": "Chemistry helps in environmental protection by developing eco-friendly products."
+      },
+      {
+        "id": "q19",
+        "text": "What is the chemical formula for table salt?",
+        "options": ["H₂O", "NaCl", "CO₂", "O₂"],
+        "correctOptionIndex": 1,
+        "explanation": "The chemical formula for table salt is NaCl."
+      },
+      {
+        "id": "q20",
+        "text": "In which of the following industries is chemistry most useful?",
+        "options": ["Textile", "Pharmaceutical", "Food processing", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Chemistry is most useful in all of the above industries."
+      },
+      {
+        "id": "q21",
+        "text": "Which element is essential for plant growth and found in fertilizers?",
+        "options": ["Iron", "Phosphorus", "Gold", "Sulfur"],
+        "correctOptionIndex": 1,
+        "explanation": "Phosphorus is essential for plant growth and found in fertilizers."
+      },
+      {
+        "id": "q22",
+        "text": "What is the study of the rates of chemical reactions called?",
+        "options": ["Thermodynamics", "Kinetics", "Electrochemistry", "Organic chemistry"],
+        "correctOptionIndex": 1,
+        "explanation": "The study of the rates of chemical reactions is called kinetics."
+      },
+      {
+        "id": "q23",
+        "text": "Which gas is known as the 'lifeline of plants'?",
+        "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+        "correctOptionIndex": 1,
+        "explanation": "Carbon dioxide is known as the 'lifeline of plants'."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following fuels is considered environmentally friendly?",
+        "options": ["Coal", "Petroleum", "Hydrogen fuel", "Diesel"],
+        "correctOptionIndex": 2,
+        "explanation": "Hydrogen fuel is considered environmentally friendly."
+      },
+      {
+        "id": "q25",
+        "text": "Why is chemistry called the 'central science'?",
+        "options": ["Because it connects physical sciences with life sciences", "Because it is the most difficult subject", "Because it studies only chemicals", "Because it was discovered first"],
+        "correctOptionIndex": 0,
+        "explanation": "Chemistry is called the 'central science' because it connects physical sciences with life sciences."
+      }
+    ]
+  }
+  

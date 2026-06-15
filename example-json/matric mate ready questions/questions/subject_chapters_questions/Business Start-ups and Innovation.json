@@ -1,0 +1,153 @@
+{
+    "title": "Business Startups and Innovation",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 12,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following actions by an entrepreneur is most likely to contribute to creative destruction?",
+        "options": [
+          "Development of a new product",
+          "Take-over of a competitor",
+          "Issuing shares",
+          "Reducing prices"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The development of a new product is most likely to contribute to creative destruction."
+      },
+      {
+        "id": "q2",
+        "text": "An advantage of the small firm in the innovation process?",
+        "options": [
+          "Ability to carry out R&D",
+          "Ability to raise finance",
+          "Ability of the entrepreneur to carry out multiple tasks",
+          "Ability of the entrepreneur to act on new ideas or product development"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "An advantage of the small firm in the innovation process is the ability of the entrepreneur to act on new ideas or product development."
+      },
+      {
+        "id": "q3",
+        "text": "External links may provide incentives to:",
+        "options": [
+          "Raise finance",
+          "Introduce new working practices",
+          "Introduce improvements to products",
+          "Attend business exhibitions"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "External links may provide incentives to introduce improvements to products."
+      },
+      {
+        "id": "q4",
+        "text": "Firms located on science parks compared to those located off science parks are:",
+        "options": [
+          "More innovative",
+          "Less innovative",
+          "No more or less innovative",
+          "More growth-orientated"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Firms located on science parks are more innovative compared to those located off science parks."
+      },
+      {
+        "id": "q5",
+        "text": "Innovative small firms are more likely in:",
+        "options": [
+          "Knowledge-based sectors",
+          "Biotechnology",
+          "Automobile manufacture",
+          "Aerospace manufacture"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Innovative small firms are more likely in knowledge-based sectors."
+      },
+      {
+        "id": "q6",
+        "text": "Schumpeter considered that innovative entrepreneurs would:",
+        "options": [
+          "Thrive",
+          "Disappear",
+          "Be absorbed within large innovative firms",
+          "Be absorbed within non-innovative firms"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Schumpeter considered that innovative entrepreneurs would be absorbed within large innovative firms."
+      },
+      {
+        "id": "q7",
+        "text": "Innovative entrepreneurs face special issues in raising:",
+        "options": [
+          "Development capital",
+          "Structured capital",
+          "Human capital",
+          "Seed capital"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Innovative entrepreneurs face special issues in raising seed capital."
+      },
+      {
+        "id": "q8",
+        "text": "Innovative entrepreneurs may have to pay high insurance premiums due to the:",
+        "options": [
+          "The need to protect patents",
+          "Greater employee liability",
+          "Greater customer liability",
+          "Greater trading risks"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Innovative entrepreneurs may have to pay high insurance premiums due to greater trading risks."
+      },
+      {
+        "id": "q9",
+        "text": "Networking by innovative entrepreneurs may be most encouraged by?",
+        "options": [
+          "Science parks",
+          "Business incubators",
+          "Chambers of Commerce",
+          "Business associations"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Networking by innovative entrepreneurs may be most encouraged by business incubators."
+      },
+      {
+        "id": "q10",
+        "text": "The most likely problem encountered by innovative entrepreneurs in raising finance is:",
+        "options": [
+          "Limited security since R&D is an intangible asset",
+          "The costs of the patenting system",
+          "The exhaustion of personal equity in R&D",
+          "Inability of potential external funders to understand technology"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The most likely problem encountered by innovative entrepreneurs in raising finance is limited security since R&D is an intangible asset."
+      },
+      {
+        "id": "q11",
+        "text": "Innovation has two elements: _________________ and ____________________.",
+        "options": [
+          "Creativity and implementation",
+          "Research and development",
+          "Design and marketing",
+          "Invention and commercialization"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Innovation has two elements: creativity and implementation."
+      },
+      {
+        "id": "q12",
+        "text": "Business types one individual, two individuals, and many individuals are _____________, __________________ and ______________________.",
+        "options": [
+          "Sole proprietorship, partnership, corporation",
+          "Limited liability, joint venture, corporation",
+          "Franchise, partnership, corporation",
+          "Sole proprietorship, limited partnership, public company"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Business types for one individual, two individuals, and many individuals are sole proprietorship, partnership, and corporation."
+      }
+    ]
+  }
+  

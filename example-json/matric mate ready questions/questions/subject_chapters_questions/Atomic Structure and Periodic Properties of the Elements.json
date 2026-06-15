@@ -1,0 +1,204 @@
+{
+    "title": "Atomic Structure and Properties of the Elements",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 28,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Dalton’s atomic theory successfully explained which of the following laws?",
+        "options": ["Law of conservation of mass", "Law of constant composition", "Law of radioactivity", "Law of multiple proportion"],
+        "correctOptionIndex": 3,
+        "explanation": "Dalton’s atomic theory explains the law of multiple proportion."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following statements about Rutherford’s model of the atom are correct?",
+        "options": ["Considered the nucleus as positively charged and can be compared to the solar system.", "Established that the alpha (∝) particles are four times as heavy as a hydrogen atom and can be compared to the solar system.", "Considered the nucleus as positively charged and was in agreement with Thomson’s model.", "Only considered the nucleus as positively charged."],
+        "correctOptionIndex": 0,
+        "explanation": "Rutherford’s atomic model has a central positively charged nucleus, with electrons revolving around it, similar to the solar system."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements is NOT correct about the characteristics of cathode rays?",
+        "options": ["They start from the cathode and move towards the anode.", "They travel in a straight line in the absence of an external electrical or magnetic field.", "Characteristics of cathode rays do not depend upon the material of electrodes in the cathode ray tube.", "Characteristics of cathode rays depend upon the nature of the gas present in the cathode ray tube."],
+        "correctOptionIndex": 3,
+        "explanation": "Characteristics of cathode rays do not depend upon the nature of the gas present in the cathode ray tube."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following statements about the electron is incorrect?",
+        "options": ["It is a negatively charged particle.", "The mass of an electron is equal to the mass of a neutron.", "It is a basic constituent of all atoms.", "It is a constituent of cathode rays."],
+        "correctOptionIndex": 1,
+        "explanation": "The mass of an electron is not equal to the mass of a neutron."
+      },
+      {
+        "id": "q5",
+        "text": "What is the atomic weight of a hypothetical element consisting of two isotopes, one with mass = 64.23 amu (26.0%), and one with mass = 65.32 amu?",
+        "options": ["65.3 amu", "64.4 amu", "64.9 amu", "65.0 amu", "64.8 amu"],
+        "correctOptionIndex": 1,
+        "explanation": "The atomic weight can be calculated using the formula: (64.23 * 0.26) + (65.32 * 0.74) = 64.4 amu."
+      },
+      {
+        "id": "q6",
+        "text": "Naturally occurring rubidium consists of just two isotopes. One of the isotopes consists of atoms having a mass of 84.912 amu; the other of 86.901 amu. What is the percent natural abundance of the heavier isotope?",
+        "options": ["15%", "28%", "37%", "72%", "85%"],
+        "correctOptionIndex": 3,
+        "explanation": "The percent natural abundance of the heavier isotope can be calculated using the weighted average formula."
+      },
+      {
+        "id": "q7",
+        "text": "What is the frequency of light having a wavelength of 4.50 x 10⁻⁶ cm?",
+        "options": ["2.84 x 10⁻¹² s⁻¹", "2.10 x 10⁴ s⁻¹", "4.29 x 10¹⁴ s⁻¹", "1.06 x 10²² s⁻¹", "6.67 x 10¹⁵ s⁻¹"],
+        "correctOptionIndex": 2,
+        "explanation": "Frequency (ν) = speed of light (c) / wavelength (λ)."
+      },
+      {
+        "id": "q8",
+        "text": "The emission spectrum of gold shows a line of wavelength 2.676 x 10⁻⁷ m. How much energy is emitted as the excited electron falls to the lower energy level?",
+        "options": ["7.43 x 10⁻¹⁹ J", "5.30 x 10⁻²⁰ J", "6.05 x 10⁻¹⁹ J", "3.60 x 10⁻²⁰ J", "5.16 x 10⁻²⁰ J"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy (E) = hc / λ, where h is Planck's constant, c is the speed of light, and λ is the wavelength."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the responses contains all the statements that are consistent with the Bohr theory of the atom (and no others)?",
+        "options": [[1, 2, 3], [2], [3], [1, 2], [2, 3]],
+        "correctOptionIndex": 4,
+        "explanation": "Statements 2 and 3 are consistent with Bohr's theory."
+      },
+      {
+        "id": "q10",
+        "text": "The Heisenberg Principle states that _____________.",
+        "options": ["no two electrons in the same atom can have the same set of four quantum numbers.", "two atoms of the same element must have the same number of protons.", "it is impossible to determine accurately both the position and momentum of an electron simultaneously.", "electrons of atoms in their ground states enter energetically equivalent sets of orbitals singly before they pair up in any orbital of the set.", "charged atoms (ions) must generate a magnetic field when they are in motion."],
+        "correctOptionIndex": 2,
+        "explanation": "The Heisenberg Principle states that it is impossible to determine accurately both the position and momentum of an electron simultaneously."
+      },
+      {
+        "id": "q11",
+        "text": "Which statement about the four quantum numbers which describe electrons in atoms is incorrect?",
+        "options": ["n = principal quantum number, n = 1, 2, 3, ......", "l = subsidiary (or azimuthal) quantum number, l = 1, 2, 3, ... , (n+1)", "ml = magnetic quantum number, ml = (-l), .... , 0, .... , (+l)", "ms = spin quantum number, ms = +1/2 or -1/2.", "The magnetic quantum number is related to the orientation of atomic orbitals in space."],
+        "correctOptionIndex": 1,
+        "explanation": "The correct range for l is from 0 to (n-1)."
+      },
+      {
+        "id": "q12",
+        "text": "Which atomic orbital is spherical in shape?",
+        "options": ["2s", "3p", "3d", "4f", "they are all spherical"],
+        "correctOptionIndex": 0,
+        "explanation": "The 's' orbital is spherical in shape."
+      },
+      {
+        "id": "q13",
+        "text": "The maximum number of electrons that can be accommodated in a sublevel for which l = 3 is:",
+        "options": ["2", "10", "6", "14", "8"],
+        "correctOptionIndex": 3,
+        "explanation": "The maximum number of electrons in a sublevel with l = 3 (f sublevel) is 14."
+      },
+      {
+        "id": "q14",
+        "text": "The ground state electron configuration for arsenic is:",
+        "options": ["[Ar] 4s² 4p¹³", "[Kr] 4s² 4p¹", "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹² 4s² 4p¹", "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁸ 4p⁵", "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p³"],
+        "correctOptionIndex": 4,
+        "explanation": "The ground state electron configuration for arsenic (As) is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p³."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following electron configurations is correct for nickel?",
+        "options": ["[Ar] 4s¹ 3d⁸", "[Kr] 4s¹ 4d⁸", "[Kr] 4s¹ 3d⁸", "[Kr] 4s² 3d⁸", "[Ar] 4s² 3d⁸"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct electron configuration for nickel (Ni) is [Kr] 4s² 3d⁸."
+      },
+      {
+        "id": "q16",
+        "text": "The outer electronic configuration ns²np⁴ corresponds to which one of the following elements in its ground state?",
+        "options": ["As", "Ca", "Cr", "Br", "S"],
+        "correctOptionIndex": 4,
+        "explanation": "The outer electronic configuration ns²np⁴ corresponds to sulfur (S) in its ground state."
+      },
+      {
+        "id": "q17",
+        "text": "In the ground state of a cobalt atom there are _____ unpaired electrons and the atom is _____.",
+        "options": ["3, paramagnetic", "5, paramagnetic", "2, diamagnetic", "0, diamagnetic", "2, paramagnetic"],
+        "correctOptionIndex": 0,
+        "explanation": "In the ground state of a cobalt atom, there are 3 unpaired electrons, and the atom is paramagnetic."
+      },
+      {
+        "id": "q18",
+        "text": "Which one of the following sets of quantum numbers could be those of the distinguishing (last) electron of Mo?",
+        "options": ["n = 4, l = 0, ml = 0, ms = +1/2", "n = 5, l = 1, ml = 9, ms = -1/2", "n = 4, l = 2, ml = -1, ms = +1/2", "n = 5, l = 2, ml = +2, ms = -1/2", "n = 3, l = 2, ml = 0, ms = +½"],
+        "correctOptionIndex": 2,
+        "explanation": "The set of quantum numbers n = 4, l = 2, ml = -1, ms = +1/2 could be those of the distinguishing electron of Mo."
+      },
+      {
+        "id": "q19",
+        "text": "Atomic spectra is also known as",
+        "options": ["continuous spectra", "line spectra", "Spectra of absorption", "The emission spectrum"],
+        "correctOptionIndex": 1,
+        "explanation": "Atomic spectra is also known as line spectra."
+      },
+      {
+        "id": "q20",
+        "text": "The atomic spectrum of Li2+ should be similar to that of",
+        "options": ["He+", "Na", "He", "H"],
+        "correctOptionIndex": 0,
+        "explanation": "The atomic spectrum of Li2+ should be similar to that of He+."
+      },
+      {
+        "id": "q21",
+        "text": "The energy of an electron in a hydrogenic atom with nuclear charge Z varies as",
+        "options": ["Z", "Z2", "1/Z", "1/Z2"],
+        "correctOptionIndex": 1,
+        "explanation": "The energy of an electron in a hydrogenic atom with nuclear charge Z varies as Z2."
+      },
+      {
+        "id": "q22",
+        "text": "The potassium salts are placed in a Bunsen flame to obtain the line spectrum, the colour of the light emitted is",
+        "options": ["yellow", "violet", "green", "white"],
+        "correctOptionIndex": 1,
+        "explanation": "Potassium salts emit violet light in a Bunsen flame."
+      },
+      {
+        "id": "q23",
+        "text": "Name the gas that is used in the discharge tube to obtain the hydrogen absorption spectrum.",
+        "answer": "H2 gas",
+        "explanation": "H2 gas is used in the discharge tube to obtain the hydrogen absorption spectrum."
+      },
+      {
+        "id": "q24",
+        "text": "A 𝛼- line of Balmer series corresponds to",
+        "options": ["shortest wavelength with n2=2", "longest wavelength with n2=2", "longest wavelength with n2=3", "shortest wavelength with n2=3"],
+        "correctOptionIndex": 2,
+        "explanation": "A 𝛼- line of Balmer series corresponds to the longest wavelength with n2=3."
+      },
+      {
+        "id": "q25",
+        "text": "The wavelength of Lyman series lies in the",
+        "options": ["Visible region", "Radio Waves region", "Ultraviolet region", "Infrared region"],
+        "correctOptionIndex": 2,
+        "explanation": "The wavelength of Lyman series lies in the ultraviolet region."
+      },
+      {
+        "id": "q26",
+        "text": "What is the name of the equipment used to analyse sunlight by splitting it into its various colours?",
+        "options": ["monochromator", "spitter", "spectrometer", "spectrograph"],
+        "correctOptionIndex": [2, 3],
+        "explanation": "A spectrometer or spectrograph is used to analyze sunlight by splitting it into its various colors."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following is an example of line absorption spectrum?",
+        "options": ["Mercury vapour lamp", "Sunlight Spectrum", "Spectrum of oil flame", "Solar spectrum"],
+        "correctOptionIndex": 1,
+        "explanation": "Sunlight Spectrum is an example of line absorption spectrum."
+      },
+      {
+        "id": "q28",
+        "text": "The correct order of Bohr radius is",
+        "options": ["r1>r2>r3>r4", "r1<r2<r3<r4", "r1=r2=r3=r4", "r1<r2>r3<r4"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct order of Bohr radius is r1<r2<r3<r4."
+      }
+    ]
+  }
+  

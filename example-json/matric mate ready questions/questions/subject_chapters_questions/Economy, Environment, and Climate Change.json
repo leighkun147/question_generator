@@ -1,0 +1,144 @@
+{
+    "title": "Economy, Environment and Climate Change",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following statements describes the situation of environmental resources globally?",
+        "options": [
+          "They face rising pressures with severe consequences for future growth potential and the quality of life.",
+          "The global ecosystem is a flow of raw materials and energy from the planetary sources, which then go through the economy, to the planetary sinks, receiving the wastes of the economic system.",
+          "Underlying the pressure on the sources and sinks is the growth of the world population and industrial production.",
+          "All of the above.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All the statements describe the situation of environmental resources globally."
+      },
+      {
+        "id": "q2",
+        "text": "Awareness about the environment goes back to:",
+        "options": [
+          "The 1950s with the growing concern over the Great Smog of London in 1952.",
+          "The publication of Rachel Carson’s Silent Spring in 1962.",
+          "The publication of the Limits to Growth report of 1972.",
+          "The concern that perpetual economic growth entails severe consequences for the environment.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "All the options mark significant events in environmental awareness."
+      },
+      {
+        "id": "q3",
+        "text": "The primary greenhouse gases in the earth’s atmosphere are:",
+        "options": [
+          "Carbon dioxide (CO₂)",
+          "Nitrous oxide (N₂O)",
+          "Methane (CH₄)",
+          "Ozone (O₃)",
+          "All of the above"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "All the listed gases are primary greenhouse gases."
+      },
+      {
+        "id": "q4",
+        "text": "Climate change:",
+        "options": [
+          "Denotes a variation in the mean state of the climate persisting for an extended period and resulting from anthropogenic greenhouse gas emissions.",
+          "Refers to significant and persistent change in the mean state of the climate system that alters the composition of the global atmosphere observed over long periods.",
+          "Includes such changes as average temperatures, precipitation, humidity, wind conditions, and all other aspects of the earth’s climate.",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All the statements describe climate change."
+      },
+      {
+        "id": "q5",
+        "text": "Taking action on mitigation and adaptation to climate change is the responsibility of:",
+        "options": [
+          "Developed countries.",
+          "Developing countries.",
+          "Least developed countries.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All countries share the responsibility for climate action."
+      },
+      {
+        "id": "q6",
+        "text": "What is rural development and how does it affect the environment?",
+        "options": [
+          "Rural development focuses on improving rural livelihoods through industrialization, which leads to environmental degradation.",
+          "Rural development aims at improving agriculture and infrastructure, which may reduce environmental harm.",
+          "Rural development focuses on urbanization, leading to better environmental practices in rural areas.",
+          "Rural development has no significant impact on the environment as it is mainly concerned with economic growth."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Rural development aims to improve agriculture and infrastructure, potentially reducing environmental harm."
+      },
+      {
+        "id": "q7",
+        "text": "What is urban development and how does it affect the environment?",
+        "options": [
+          "Urban development leads to higher pollution levels, deforestation, and increased waste generation.",
+          "Urban development leads to improved environmental conditions, less pollution, and better waste management.",
+          "Urban development only affects the economy and does not influence the environment.",
+          "Urban development focuses solely on economic growth with minimal environmental impact."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Urban development often leads to higher pollution levels, deforestation, and increased waste generation."
+      },
+      {
+        "id": "q8",
+        "text": "What are the causes of climate change?",
+        "options": [
+          "Climate change is caused by human activities, such as deforestation, burning fossil fuels, and industrial processes.",
+          "Climate change occurs naturally due to changes in the Earth's orbit and solar radiation.",
+          "Climate change is solely caused by volcanic eruptions and ocean currents.",
+          "Climate change is an outcome of technological advancements and increased urbanization."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Human activities are the primary causes of climate change."
+      },
+      {
+        "id": "q9",
+        "text": "Describe the two main ways to address the problems of climate change.",
+        "options": [
+          "Mitigation and adaptation: Mitigation involves reducing emissions, while adaptation involves adjusting to climate impacts.",
+          "Regulation and taxation: Regulation involves limiting emissions, while taxation involves imposing penalties on polluters.",
+          "Innovation and technology: Innovation leads to new methods of reducing pollution, while technology focuses on economic solutions.",
+          "Awareness and education: Raising awareness and educating the public about the dangers of climate change."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Mitigation and adaptation are the two main ways to address climate change."
+      },
+      {
+        "id": "q10",
+        "text": "What does it take for environmental policies to succeed in countries like Ethiopia?",
+        "options": [
+          "Strong government regulations, efficient enforcement, and active participation from local communities.",
+          "Reliance on international aid and minimal involvement of local stakeholders.",
+          "Focus on economic growth without consideration of environmental consequences.",
+          "Increased urbanization and the expansion of industrial sectors."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Successful environmental policies require strong regulations, enforcement, and community participation."
+      },
+      {
+        "id": "q11",
+        "text": "Explain briefly Ethiopia’s Climate Resilient Green Economy strategy.",
+        "options": [
+          "It focuses on building a green economy through sustainable energy production, agriculture, and infrastructure, while reducing carbon emissions.",
+          "It focuses primarily on increasing industrial output and urban expansion.",
+          "It emphasizes deforestation and increasing reliance on fossil fuels for energy.",
+          "It involves no environmental focus, but instead centers on economic growth through mining and industrialization."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Ethiopia’s strategy focuses on sustainable energy, agriculture, and infrastructure while reducing carbon emissions."
+      }
+    ]
+  }
+  

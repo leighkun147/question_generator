@@ -1,0 +1,149 @@
+{
+    "title": "vectors in Two Dimension",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 22,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "If a and b are the vectors forming consecutive sides of a regular hexagon ABCDEF, then the vector representing the side CD is:",
+        "options": ["(a) a + b", "(b) a - b", "(c) b - a", "(d) -a + b"],
+        "correctOptionIndex": 1,
+        "explanation": "The vector representing the side CD is (b) a - b."
+      },
+      {
+        "id": "q2",
+        "text": "The vector i^cos⁡θ + j^cos⁡θ + k^sin⁡θ is a:",
+        "options": ["(a) Null vector", "(b) Unit vector", "(c) Constant vector", "(d) None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The vector is (b) a unit vector."
+      },
+      {
+        "id": "q3",
+        "text": "The vector in the direction of the vector i^+j^ that has a magnitude of 9 is:",
+        "options": ["(a) i^+j^​", "(b) 12(i^+j^)", "(c) 32(i^+j^)", "(d) 92(i^+j^)"],
+        "correctOptionIndex": 1,
+        "explanation": "The vector is (b) 12(i^+j^)."
+      },
+      {
+        "id": "q4",
+        "text": "The projection of the vector a^=3i^+2j^​ on b^=2i^+3j^​ is:",
+        "options": ["(a) 14 units", "(b) 14 2 units", "(c) 14 units", "(d) 7 units"],
+        "correctOptionIndex": 2,
+        "explanation": "The projection is (c) 14 units."
+      },
+      {
+        "id": "q5",
+        "text": "The position vectors of points A, B, and C are 2i^+3j^2​, 2i^+4j^2​, and 3i^+4j^3, respectively. These points:",
+        "options": ["(a) Form an isosceles triangle", "(b) Form a right triangle", "(c) Are collinear", "(d) Form a scalene triangle"],
+        "correctOptionIndex": 2,
+        "explanation": "The points are (c) collinear."
+      },
+      {
+        "id": "q6",
+        "text": "The position vectors of points A, B, and C are i^+xj^+k^, i^+yj^+3k^, and 2i^+5j^+7k^, respectively. If these points are collinear, then x and y are:",
+        "options": ["(a) 2, 3", "(b) 2, 3", "(c) 2, 3", "(d) 2, 3"],
+        "correctOptionIndex": 0,
+        "explanation": "The values are (a) 2, 3."
+      },
+      {
+        "id": "q7",
+        "text": "If a=3i^+j^​ and b=2k^, then f{a}ka lies in the interval:",
+        "options": ["(a) 0,6", "(b) 3,6", "(c) 3,6", "(d) 1,2"],
+        "correctOptionIndex": 1,
+        "explanation": "The interval is (b) 3,6."
+      },
+      {
+        "id": "q8",
+        "text": "If a=i^ and b=j^ are two vectors such that a⋅b=1, then the angle between a and b is:",
+        "options": ["(a) π/3", "(b) π/4", "(c) 2π/3", "(d) None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The angle is (b) π/4."
+      },
+      {
+        "id": "q9",
+        "text": "If a^=2i^+3j^ and b^=3i^+2j^+2k^, then the angle between a and b is:",
+        "options": ["(a) π/3", "(b) π/4", "(c) π/2​", "(d) 2π/3"],
+        "correctOptionIndex": 2,
+        "explanation": "The angle is (c) π/2​."
+      },
+      {
+        "id": "q11",
+        "text": "If a^, b^, and c^ are mutually perpendicular unit vectors, then the value of a^⋅b^⋅c^ is:",
+        "options": ["(a) 1", "(b) 2", "(c) 3", "(d) 2"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 1."
+      },
+      {
+        "id": "q12",
+        "text": "If a^⋅b^⋅c^=0, and a^⋅b^=3, c^⋅a^=5, c^⋅b^=7, then the angle between a^ and b^ is:",
+        "options": ["(a) π/6", "(b) π/2", "(c) 5π/3", "(d) π/3"],
+        "correctOptionIndex": 1,
+        "explanation": "The angle is (b) π/2."
+      },
+      {
+        "id": "q13",
+        "text": "Let a^ and b^ be two unit vectors and θ be the angle between them. Then a^⋅b^ is a unit vector, if:",
+        "options": ["(a) 4/3", "(b) 3/2", "(c) 2/3", "(d) 2/3​"],
+        "correctOptionIndex": 2,
+        "explanation": "The value is (c) 2/3."
+      },
+      {
+        "id": "q14",
+        "text": "If the position vectors of points P and Q are 3i^+7j^​ and 5i^+2j^+4k^, respectively, the cosine of the angle between PQ and the y-axis is:",
+        "options": ["(a) 51/62", "(b) 41/62", "(c) 111/62​", "(d) 51/62​"],
+        "correctOptionIndex": 0,
+        "explanation": "The cosine is (a) 51/62."
+      },
+      {
+        "id": "q15",
+        "text": "If a^ and b^ are unit vectors, then which of the following values of a^⋅b^ is not possible?",
+        "options": ["(a) 3", "(b) 3/2​", "(c) 1", "(d) 1/2"],
+        "correctOptionIndex": 0,
+        "explanation": "The value (a) 3 is not possible."
+      },
+      {
+        "id": "q17",
+        "text": "If the angle between the vectors x^i^+j^+k^ and 3i^+7j^+4k^ is acute, then x lies in the interval:",
+        "options": ["(a) 4,1", "(b) 4,7", "(c) R 4,7", "(d) R 4,1"],
+        "correctOptionIndex": 2,
+        "explanation": "The interval is (c) R 4,7."
+      },
+      {
+        "id": "q18",
+        "text": "If a^=2i^+3j^​, b^=2i^+4j^, and c^=k^, then a^⋅(b^×c^) is:",
+        "options": ["(a) 74", "(b) 74", "(c) 52", "(d) 52"],
+        "correctOptionIndex": 1,
+        "explanation": "The value is (b) 74."
+      },
+      {
+        "id": "q19",
+        "text": "The vector b^=3i^+4k^ is to be written as the sum of a vector parallel to a^=2i^+j^​ and a vector perpendicular to a^. Then the component parallel to a^ is:",
+        "options": ["(a) 32i^+23j^", "(b) 2i^+3j^2​", "(c) i^+2j^​", "(d) i^+3j^"],
+        "correctOptionIndex": 0,
+        "explanation": "The component is (a) 32i^+23j^."
+      },
+      {
+        "id": "q20",
+        "text": "If a^=2i^+2j^​, b^=2i^, and c^=2j^​, then the unit vector normal to vectors a^ and b^ is:",
+        "options": ["(a) i^", "(b) j^​", "(c) k^", "(d) None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "The unit vector is (c) k^."
+      },
+      {
+        "id": "q21",
+        "text": "If a^⋅b^=4, then a⋅b:",
+        "options": ["(a) 6", "(b) 2", "(c) 20", "(d) 8"],
+        "correctOptionIndex": 1,
+        "explanation": "The value is (b) 2."
+      },
+      {
+        "id": "q22",
+        "text": "If θ is the angle between any two vectors a and b, then a⋅b is:",
+        "options": ["(a) 0", "(b) π/4", "(c) π/2", "(d)"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 0."
+      }
+    ]
+  }
+  

@@ -1,0 +1,99 @@
+{
+    "title": "Human-Natural Environment Interaction In Ethiopia",
+    "duration": 60,
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Can human beings survive by isolating themselves completely from the natural environment?",
+        "options": ["True", "False", "Sometimes", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Human beings cannot survive by isolating themselves completely from the natural environment."
+      },
+      {
+        "id": "q2",
+        "text": "Is an optimum population the most desirable for economic development?",
+        "options": ["True", "False", "Sometimes", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "An optimum population is the most desirable for economic development."
+      },
+      {
+        "id": "q3",
+        "text": "Is relative overpopulation more common than absolute overpopulation?",
+        "options": ["True", "False", "Sometimes", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Relative overpopulation is more common than absolute overpopulation."
+      },
+      {
+        "id": "q4",
+        "text": "Is deforestation in Ethiopia a direct consequence of rapid population growth?",
+        "options": ["True", "False", "Sometimes", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Deforestation in Ethiopia is a direct consequence of rapid population growth."
+      },
+      {
+        "id": "q5",
+        "text": "Is a high birth rate a reason for underpopulation?",
+        "options": ["True", "False", "Sometimes", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "A high birth rate is not a reason for underpopulation."
+      },
+      {
+        "id": "q6",
+        "text": "What term describes a population size greater than the available resource consumption?",
+        "options": ["Optimum Population", "Population Explosion", "Over Population", "Under Population"],
+        "correctOptionIndex": 2,
+        "explanation": "Overpopulation describes a population size greater than the available resource consumption."
+      },
+      {
+        "id": "q7",
+        "text": "What term describes a situation where the amount of resources exceeds the existing population size?",
+        "options": ["Optimum Population", "Population Explosion", "Over Population", "Under Population"],
+        "correctOptionIndex": 3,
+        "explanation": "Underpopulation describes a situation where the amount of resources exceeds the existing population size."
+      },
+      {
+        "id": "q8",
+        "text": "What term refers to a balanced relationship between population and resource usage?",
+        "options": ["Optimum Population", "Population Explosion", "Over Population", "Under Population"],
+        "correctOptionIndex": 0,
+        "explanation": "Optimum population refers to a balanced relationship between population and resource usage."
+      },
+      {
+        "id": "q9",
+        "text": "What term refers to the removal of trees?",
+        "options": ["Optimum Population", "Population Explosion", "Deforestation", "Under Population"],
+        "correctOptionIndex": 2,
+        "explanation": "Deforestation refers to the removal of trees."
+      },
+      {
+        "id": "q10",
+        "text": "What term describes an unexpected increase in population?",
+        "options": ["Optimum Population", "Population Explosion", "Over Population", "Mortality"],
+        "correctOptionIndex": 1,
+        "explanation": "Population explosion describes an unexpected increase in population."
+      },
+      {
+        "id": "q11",
+        "text": "What is the importance of natural resources?",
+        "options": ["They support economic development.", "They provide essential raw materials for production.", "They contribute to human survival.", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Natural resources are important because they support economic development, provide essential raw materials for production, and contribute to human survival."
+      },
+      {
+        "id": "q12",
+        "text": "How do human beings make use of the natural environment?",
+        "options": ["Agriculture", "Industrial production", "Extraction of natural resources", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Human beings make use of the natural environment through agriculture, industrial production, and the extraction of natural resources."
+      },
+      {
+        "id": "q13",
+        "text": "What are the impacts of rapid population growth on resource use in Ethiopia?",
+        "options": ["Over-exploitation of resources", "Deforestation", "Depletion of water resources", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The impacts of rapid population growth on resource use in Ethiopia include over-exploitation of resources, deforestation, and depletion of water resources."
+      }
+    ]
+  }
+  

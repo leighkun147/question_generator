@@ -1,0 +1,269 @@
+{
+    "title": "Chemical Bonding",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 35,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is the valency of iron in FeCO3?",
+        "options": ["1", "2", "3", "4"],
+        "correctOptionIndex": 1,
+        "explanation": "The valency of iron in FeCO3 is 2."
+      },
+      {
+        "id": "q2",
+        "text": "A species (X) contains 9 protons, 10 electrons, and 11 neutrons. It is -",
+        "options": ["a neutral atom.", "an isotope.", "a cation.", "an anion."],
+        "correctOptionIndex": 3,
+        "explanation": "The species is an anion because it has more electrons than protons."
+      },
+      {
+        "id": "q3",
+        "text": "A symbol not only represents the name of the element but also its-",
+        "options": ["Atomic mass.", "Atomic number.", "Atomicity.", "Atomic volume."],
+        "correctOptionIndex": 0,
+        "explanation": "A symbol represents the atomic mass of the element."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following elements will become stable after losing an electron?",
+        "options": ["Helium", "Iodine", "Sodium", "Oxygen"],
+        "correctOptionIndex": 2,
+        "explanation": "Sodium will become stable after losing an electron."
+      },
+      {
+        "id": "q5",
+        "text": "A coordination bond is formed by-",
+        "options": ["By exchange of electrons.", "By equal sharing of electrons.", "By one-way sharing of electrons.", "None of these."],
+        "correctOptionIndex": 2,
+        "explanation": "A coordination bond is formed by one-way sharing of electrons."
+      },
+      {
+        "id": "q6",
+        "text": "A polar solvent is -",
+        "options": ["Carbon tetrachloride", "Water", "Benzene", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "Water is a polar solvent."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is not true for covalent compounds?",
+        "options": [
+          "Weak van der Waals’ forces are present between the molecules of covalent compounds.",
+          "They have high b.p. and m.p.",
+          "They are insulators of electricity.",
+          "They are soluble in non-polar solvents."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Covalent compounds generally have low boiling and melting points."
+      },
+      {
+        "id": "q8",
+        "text": "In which of the following molecules is a coordination bond present?",
+        "options": ["F2", "O3", "O2", "P4"],
+        "correctOptionIndex": 1,
+        "explanation": "O3 has a coordination bond."
+      },
+      {
+        "id": "q9",
+        "text": "An ionic compound is -",
+        "options": ["NaCl", "H2O", "CO2", "NH3"],
+        "correctOptionIndex": 0,
+        "explanation": "NaCl is an ionic compound."
+      },
+      {
+        "id": "q10",
+        "text": "The reason for bonding in ionic compounds is -",
+        "options": ["Sharing of electrons", "Repulsion force", "Attraction force", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Ionic bonding is due to the attraction force between oppositely charged ions."
+      },
+      {
+        "id": "q11",
+        "text": "The element capable of gaining as well as losing an electron is -",
+        "options": ["Hg", "Ca", "Ag", "H"],
+        "correctOptionIndex": 3,
+        "explanation": "Hydrogen can both gain and lose electrons."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following compounds is covalent?",
+        "options": ["H2", "CaO", "KCl", "Na2S"],
+        "correctOptionIndex": 0,
+        "explanation": "H2 is a covalent compound."
+      },
+      {
+        "id": "q13",
+        "text": "Valence electrons in the outermost shell of X and Y atoms are 2 and 6 respectively. The compound formed by the combination of X and Y has the formula -",
+        "options": ["XY2", "Y2X6", "YX2", "XY"],
+        "correctOptionIndex": 3,
+        "explanation": "The compound formed will have the formula XY."
+      },
+      {
+        "id": "q14",
+        "text": "In which of the following molecules are the atomic orbitals used in the formation of bonds sp2 hybridized?",
+        "options": ["H2S", "BCl3", "PCl3", "All the above"],
+        "correctOptionIndex": 1,
+        "explanation": "BCl3 has sp2 hybridized orbitals."
+      },
+      {
+        "id": "q15",
+        "text": "In which of the following compounds are 8 valence electrons present in every atom?",
+        "options": ["IF5", "C2H4", "SiF4", "KH"],
+        "correctOptionIndex": 2,
+        "explanation": "SiF4 has 8 valence electrons around each atom."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following has a covalent bond?",
+        "options": ["Na2S", "AlCl3", "NaH", "MgCl2"],
+        "correctOptionIndex": 1,
+        "explanation": "AlCl3 has covalent bonds."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following contains both covalent and ionic bonds?",
+        "options": ["CCI4", "CaCl2", "NH4Cl", "H2O"],
+        "correctOptionIndex": 2,
+        "explanation": "NH4Cl contains both covalent and ionic bonds."
+      },
+      {
+        "id": "q18",
+        "text": "The bond between two identical non-metal atoms has a pair of electrons -",
+        "options": [
+          "unequally shared between the two.",
+          "transferred fully from one to the another.",
+          "with identical spins.",
+          "equally shared between the two."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The electrons are equally shared between the two atoms."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following contains both ionic and covalent bonds?",
+        "options": ["NaCl", "KCN", "C2", "CH3COOH"],
+        "correctOptionIndex": 1,
+        "explanation": "KCN contains both ionic and covalent bonds."
+      },
+      {
+        "id": "q20",
+        "text": "The bond that exists between NH3 and BF3 is called -",
+        "options": ["Electrovalent", "Covalent", "Coordinate", "Hydrogen"],
+        "correctOptionIndex": 2,
+        "explanation": "The bond between NH3 and BF3 is a coordinate bond."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following contains both ionic and covalent bonds?",
+        "options": ["NaCl", "KCN", "C2", "CH3COOH"],
+        "correctOptionIndex": 1,
+        "explanation": "KCN contains both ionic and covalent bonds."
+      },
+      {
+        "id": "q22",
+        "text": "The bond that exists between NH3 and BF3 is called -",
+        "options": ["Electrovalent", "Covalent", "Coordinate", "Hydrogen"],
+        "correctOptionIndex": 2,
+        "explanation": "The bond between NH3 and BF3 is a coordinate bond."
+      },
+      {
+        "id": "q23",
+        "text": "In which of the following are multiple bonds present?",
+        "options": ["Cl2", "N2", "CH4", "H2"],
+        "correctOptionIndex": 1,
+        "explanation": "N2 has multiple bonds."
+      },
+      {
+        "id": "q24",
+        "text": "The total number of electrons in one molecule of CO2 is -",
+        "options": ["22", "44", "66", "88"],
+        "correctOptionIndex": 0,
+        "explanation": "CO2 has a total of 22 electrons."
+      },
+      {
+        "id": "q25",
+        "text": "What is the empirical formula of vanadium oxide if 2.74 g of metal oxide contains 1.53 g of metal? [Atomic weight of V = 52]",
+        "options": ["V2O3", "VO", "V2O5", "V2O7"],
+        "correctOptionIndex": 2,
+        "explanation": "The empirical formula of vanadium oxide is V2O5."
+      },
+      {
+        "id": "q26",
+        "text": "The simplest formula of a compound containing 50% X (atomic mass 10 u) and 50% Y (atomic mass 20 u) is -",
+        "options": ["XY2", "X2Y", "X2Y3", "XY"],
+        "correctOptionIndex": 1,
+        "explanation": "The simplest formula is X2Y."
+      },
+      {
+        "id": "q27",
+        "text": "A sulphide of iron contains 46.5% of Fe by weight. The empirical formula of the sulphide is -",
+        "options": ["FeS", "Fe2S", "FeS2", "Fe2S3"],
+        "correctOptionIndex": 2,
+        "explanation": "The empirical formula is FeS2."
+      },
+      {
+        "id": "q28",
+        "text": "An iron compound yielded C = 64.4%, H = 5.5%, and Fe = 29.9%. The simple formula of the compound is -",
+        "options": ["C10H10Fe", "C9H10Fe", "C10H9Fe", "C9H9Fe"],
+        "correctOptionIndex": 0,
+        "explanation": "The simple formula is C10H10Fe."
+      },
+      {
+        "id": "q29",
+        "text": "Butyric acid contains only C, H, and O. 4.24 mg sample of butyric acid on burning completely gives 8.45 mg of CO2 and 3.46 mg of H2O. If the molecular mass of butyric acid is 88 u, then its molecular formula is -",
+        "options": ["C2H8O2", "C2H4O", "C4H8O2", "C4H8O4"],
+        "correctOptionIndex": 2,
+        "explanation": "The molecular formula of butyric acid is C4H8O2."
+      },
+      {
+        "id": "q30",
+        "text": "Two oxides of a metal contain 30.0% and 27.6% of oxygen respectively. If the formula of the first oxide is M2O3, the formula of the second oxide is -",
+        "options": ["M3O4", "M4O3", "M2O3", "M3O2"],
+        "correctOptionIndex": 0,
+        "explanation": "The formula of the second oxide is M3O4."
+      },
+      {
+        "id": "q31",
+        "text": "A compound has an empirical formula C2H4O. An analysis gave a value of 132.16 for its molecular mass. The correct molecular formula of the compound is -",
+        "options": ["C4H4O5", "C4H8O5", "C6H10O3", "C6H12O3"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct molecular formula is C4H8O5."
+      },
+      {
+        "id": "q32",
+        "text": "An organic compound contains 49.3% carbon, 6.84% hydrogen, and its vapor density is 73. The molecular formula of the compound is-",
+        "options": ["C3H8O2", "C6H10O4", "C6H19O", "C4H10O2"],
+        "correctOptionIndex": 1,
+        "explanation": "The molecular formula is C6H10O4."
+      },
+      {
+        "id": "q33",
+        "text": "Expansion of the octet rule is observed in-",
+        "options": ["BF3", "PCI5", "AlCl3", "H2O"],
+        "correctOptionIndex": 1,
+        "explanation": "PCI5 shows the expansion of the octet rule."
+      },
+      {
+        "id": "q34",
+        "text": "Both ionic and covalent bonds are present in -",
+        "options": ["NaOH", "SO2", "CH4", "KCl"],
+        "correctOptionIndex": 0,
+        "explanation": "NaOH contains both ionic and covalent bonds."
+      },
+      {
+        "id": "q35",
+        "text": "The most favorable conditions for ionic bonding are -",
+        "options": [
+          "Low ionization potential of one atom and high electron affinity of the other atom.",
+          "High ionization potential of one atom and high electron affinity of the other atom.",
+          "Low ionization potential of one atom and low electron affinity of the other atom.",
+          "High ionization potential of one atom and low electron affinity of the other atom."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Low ionization potential of one atom and high electron affinity of the other atom favor ionic bonding."
+      }
+    ]
+  }
+  

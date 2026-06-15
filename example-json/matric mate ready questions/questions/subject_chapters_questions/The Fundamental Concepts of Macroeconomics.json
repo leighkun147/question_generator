@@ -1,0 +1,92 @@
+{
+    "title": "The Fundamental Concept of  Macroeconomics",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 12,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is not a macroeconomic question?",
+        "options": ["What determines the level of economic activity in a society?", "What determines how many goods and services a nation produces?", "What determines how many jobs are available in an economy?", "What causes a firm to grow?"],
+        "correctOptionIndex": 3,
+        "explanation": "The question about what causes a firm to grow is more microeconomic in nature."
+      },
+      {
+        "id": "q2",
+        "text": "Technological change has the greatest impact on which type of unemployment?",
+        "options": ["Frictional unemployment", "Cyclical unemployment", "Structural unemployment", "All of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "Technological change primarily affects structural unemployment by altering the skills required for jobs."
+      },
+      {
+        "id": "q3",
+        "text": "If a national economy is closed, meaning a country has no interaction with the rest of the world, then:",
+        "options": ["GNP > GDP", "GNP < GDP", "GNP = GDP", "All"],
+        "correctOptionIndex": 2,
+        "explanation": "In a closed economy, GNP equals GDP because there are no international income flows."
+      },
+      {
+        "id": "q4",
+        "text": "What term refers to the recurring fluctuations in the level of economic activity?",
+        "options": ["Economic boom", "Economic trough", "Unemployment", "Business cycle"],
+        "correctOptionIndex": 3,
+        "explanation": "The business cycle refers to the fluctuations in economic activity over time."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is NOT true about the evolution and recent development of macroeconomics?",
+        "options": ["The classical view was the predominant economic philosophy until the Great Depression.", "Keynesian economics is more useful for analyzing macroeconomics in the short run.", "The most recent wave of new Keynesian economics is more micro-based.", "Monetarists argued that fiscal policy, not monetary policy, addresses macroeconomic problems."],
+        "correctOptionIndex": 3,
+        "explanation": "Monetarists emphasize the importance of monetary policy in addressing macroeconomic issues."
+      },
+      {
+        "id": "q6",
+        "text": "What is economic growth?",
+        "options": ["A decrease in a country's total output over time.", "An increase in a country's overall production of goods and services.", "A rise in the standard of living in a country without an increase in production.", "A stable level of economic activity over a long period."],
+        "correctOptionIndex": 1,
+        "explanation": "Economic growth is defined as an increase in the overall production of goods and services in a country."
+      },
+      {
+        "id": "q7",
+        "text": "What is the key difference between GDP and GNP?",
+        "options": ["GDP measures the total value of goods and services produced by citizens of a country, while GNP measures the value produced within a country's borders.", "GDP measures the total value of goods and services produced within a country’s borders, while GNP measures the total value of goods and services produced by the citizens of a country, regardless of location.", "GDP includes government expenditures while GNP excludes them.", "There is no difference between GDP and GNP."],
+        "correctOptionIndex": 1,
+        "explanation": "GDP measures domestic production, while GNP includes income earned by residents from abroad."
+      },
+      {
+        "id": "q8",
+        "text": "What is inflation?",
+        "options": ["A general decrease in the price level of goods and services.", "An increase in the supply of money in an economy.", "A sustained increase in the general price level of goods and services over time.", "A decrease in unemployment rates."],
+        "correctOptionIndex": 2,
+        "explanation": "Inflation is defined as a sustained increase in the general price level of goods and services."
+      },
+      {
+        "id": "q9",
+        "text": "What are the different types of unemployment and their causes?",
+        "options": ["Frictional unemployment – workers transitioning between jobs.", "Seasonal unemployment – due to economic downturns.", "Structural unemployment – due to temporary economic conditions.", "Cyclical unemployment – caused by workers being out of work during seasonal demand."],
+        "correctOptionIndex": 0,
+        "explanation": "Frictional unemployment occurs when workers are between jobs, while the other options do not accurately describe their respective types of unemployment."
+      },
+      {
+        "id": "q10",
+        "text": "What is a business cycle and what are its phases?",
+        "options": ["A cyclical pattern of expansion and contraction in an economy.", "The long-term trend of economic stability.", "The process by which economic growth is maintained at a constant rate.", "The periodic fluctuations in the stock market."],
+        "correctOptionIndex": 0,
+        "explanation": "A business cycle describes the cyclical pattern of expansion and contraction in economic activity."
+      },
+      {
+        "id": "q11",
+        "text": "What is the difference between the balance of trade and the balance of payments?",
+        "options": ["The balance of trade includes only exports and imports of goods, while the balance of payments also includes capital flows and foreign investment.", "The balance of trade is concerned only with the services sector, while the balance of payments covers all sectors of the economy.", "The balance of trade includes exports of capital, while the balance of payments only includes exports of goods.", "There is no difference between the two."],
+        "correctOptionIndex": 0,
+        "explanation": "The balance of trade focuses on goods, while the balance of payments includes all economic transactions, including capital flows."
+      },
+      {
+        "id": "q12",
+        "text": "What are the different schools of thought in macroeconomics?",
+        "options": ["Monetarism, which focuses on the role of money supply in determining inflation.", "Rational Expectations Theory, which claims that the economy always adjusts to full employment automatically.", "Keynesian economics, which emphasizes the role of government intervention during economic downturns.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the listed options represent different schools of thought in macroeconomics."
+      }
+    ]
+  }

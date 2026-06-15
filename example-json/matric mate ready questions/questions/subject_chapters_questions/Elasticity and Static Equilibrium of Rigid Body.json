@@ -1,0 +1,155 @@
+{
+    "title": "Elasticity and Static Equilibrium of rigid body",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 21,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The materials which have the same elastic properties in all directions are called __________",
+        "options": ["Isotropic", "Brittle", "Homogeneous", "Hard"],
+        "correctOptionIndex": 0,
+        "explanation": "Same elastic properties in all direction is called the homogeneity of a material."
+      },
+      {
+        "id": "q2",
+        "text": "A member which does not regain its original shape after removal of the load producing deformation is said __________",
+        "options": ["Plastic", "Elastic", "Rigid", "None of the mentioned"],
+        "correctOptionIndex": 0,
+        "explanation": "A plastic material does not regain its original shape after removal of load. An elastic material regains its original shape after removal of load."
+      },
+      {
+        "id": "q3",
+        "text": "The body will regain its previous shape and size only when the deformation caused by the external forces is within a certain limit. What is that limit?",
+        "options": ["Plastic limit", "Elastic limit", "Deformation limit", "None of the mentioned"],
+        "correctOptionIndex": 1,
+        "explanation": "The body only regains its previous shape and size only up to its elastic limit."
+      },
+      {
+        "id": "q4",
+        "text": "The materials which have the same elastic properties in all directions are called __________",
+        "options": ["Isotropic", "Brittle", "Homogeneous", "Hard"],
+        "correctOptionIndex": 0,
+        "explanation": "Isotropic materials have the same elastic properties in all directions."
+      },
+      {
+        "id": "q5",
+        "text": "As the elastic limit reaches, tensile strain __________",
+        "options": ["Increases more rapidly", "Decreases more rapidly", "Increases in proportion to the stress", "Decreases in proportion to the stress"],
+        "correctOptionIndex": 0,
+        "explanation": "On reaching the tensile stress to the elastic limit after the proportionality limit, the stress is no longer proportional to the strain. Then the value of strain rapidly increases."
+      },
+      {
+        "id": "q6",
+        "text": "What kind of elastic materials are derived from a strain energy density function?",
+        "options": ["Cauchy elastic materials", "Hypo elastic materials", "Hyper elastic materials", "None of the mentioned"],
+        "correctOptionIndex": 2,
+        "explanation": "The hyper elastic materials are derived from a strain energy density function."
+      },
+      {
+        "id": "q7",
+        "text": "What is the number that measures an object’s resistance to being deformed elastically when stress is applied to it?",
+        "options": ["Elastic modulus", "Plastic modulus", "Poisson’s ratio", "Stress modulus"],
+        "correctOptionIndex": 0,
+        "explanation": "The elastic modulus is the ratio of stress to strain."
+      },
+      {
+        "id": "q8",
+        "text": "Stress in a solid body is defined as ___________ per unit area.",
+        "options": ["external force applied", "strain", "pressure", "internal forces developed due to externally applied forces"],
+        "correctOptionIndex": 3,
+        "explanation": "When a force is applied on a solid body, internal forces develop inside it."
+      },
+      {
+        "id": "q9",
+        "text": "Stress, like pressure, is always perpendicular to a plane. True or False?",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "Stress can act along any direction to a plane."
+      },
+      {
+        "id": "q10",
+        "text": "A wire with a radius of 5mm is hung freely from the ceiling. A load of 5N is applied to its free end. Find the elongation in the wire if its volume is 7.85*10-5m3 & young’s modulus is 1011N/m2.",
+        "options": ["6.21*10-7m", "7.00*10-7m", "6.36*10-7m", "8.00*10-9m"],
+        "correctOptionIndex": 2,
+        "explanation": "The elongation is calculated using the formula Δl = F/A * l/Y."
+      },
+      {
+        "id": "q11",
+        "text": "A wire has a young’s modulus of 105N/m2, length 1m & radius 3mm. Assuming a uniform cross-sectional area, find the radius of wire after it is under a force of 1N from both ends.",
+        "options": ["2.58m", "2.30m", "3.54m", "2.24m"],
+        "correctOptionIndex": 0,
+        "explanation": "The radius is calculated based on the force applied and the change in length."
+      },
+      {
+        "id": "q12",
+        "text": "Strain can be negative. True or False?",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Strain can be negative when length or volume decreases."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following quantities have the same S.I. unit as that of modulus of elasticity?",
+        "options": ["Energy per unit volume", "Force per unit length", "Energy", "Change in length"],
+        "correctOptionIndex": 0,
+        "explanation": "Modulus of elasticity has the unit N/m², which is the same as energy per unit volume."
+      },
+      {
+        "id": "q14",
+        "text": "A small body having mass 1kg is rotating in a circle of radius 10cm. It is connected to the centre with the help of a string having young’s modulus = 1011N/m2. Find change in length of wire while the mass is rotating with constant speed of 2m/s. The cross-sectional area of string is 1cm².",
+        "options": ["0.4μm", "4μm", "40μm", "0.4m"],
+        "correctOptionIndex": 0,
+        "explanation": "The change in length is calculated using the tension in the string and the Young's modulus."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following represents volumetric strain?",
+        "options": ["-ΔV/V", "ΔV/V", "Pressure/Volume", "-P / (ΔV/V)"],
+        "correctOptionIndex": 1,
+        "explanation": "Volumetric strain is defined as the ratio of change in volume to original volume."
+      },
+      {
+        "id": "q16",
+        "text": "Bulk modulus is defined as -P / (ΔV/V). Therefore it can be negative. True or False?",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "Bulk modulus is always positive as it is defined as the ratio of volumetric stress to volumetric strain."
+      },
+      {
+        "id": "q17",
+        "text": "A 10N force is uniformly distributed over the surface of a sphere of radius 20cm. The force at each point acts inward along the normal at that point. Find the fractional change in volume if the compressibility of the sphere is 10-11m²/N.",
+        "options": ["3*10-10", "1.5*10-11", "1.98*10-10", "2*10-11"],
+        "correctOptionIndex": 2,
+        "explanation": "The fractional change in volume is calculated using the bulk modulus and the pressure applied."
+      },
+      {
+        "id": "q18",
+        "text": "Select the correct option. B is bulk modulus.",
+        "options": ["Bgas > Bliquid > Bsolid", "Bliquid > Bgas > Bsolid", "Bsolid > Bliquid > Bgas", "Bliquid > Bgas > Bsolid"],
+        "correctOptionIndex": 2,
+        "explanation": "Bulk modulus is the inverse of compressibility, with solids being the least compressible."
+      },
+      {
+        "id": "q19",
+        "text": "A lake has a depth of 500m. The bulk modulus of water is 2*10⁹N/m². Calculate the fractional compression, ΔV/V, of water at the bottom of the lake.",
+        "options": ["2.5*10-3", "7*10-3", "3.5*10-3", "5*10-3"],
+        "correctOptionIndex": 0,
+        "explanation": "The fractional compression is calculated using the pressure at the bottom of the lake and the bulk modulus."
+      },
+      {
+        "id": "q20",
+        "text": "The shear force applied has a magnitude of 1N. The box given below was initially a cube of 50cm side. Find the value of A * 10¹⁰. Shear Modulus ‘G’ = 10¹⁰N/m².",
+        "options": ["4 radians", "4 degrees", "2 radians", "2 degrees"],
+        "correctOptionIndex": 0,
+        "explanation": "The value of A is calculated using the shear modulus and the applied force."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following stresses causes change in density, as long as force acts on the body?",
+        "options": ["Shear stress", "Compressive Stress", "Tensile stress", "Volumetric stress"],
+        "correctOptionIndex": 3,
+        "explanation": "Volumetric stress causes a change in volume and thus a change in density."
+      }
+    ]
+  }

@@ -1,0 +1,142 @@
+{
+    "title": "Climate of Africa",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is not among the common classifications of world broad climatic conditions?",
+        "options": ["Hot climates", "Warm climates", "Cool climates", "Cold climates", "None of the above"],
+        "correctOptionIndex": 4,
+        "explanation": "The common classifications of world broad climatic conditions include hot, warm, cool, and cold climates."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following factors most affects the climate of East Africa?",
+        "options": ["Distance from the sea", "Latitude", "Altitude", "Ocean currents", "Winds"],
+        "correctOptionIndex": 2,
+        "explanation": "Altitude significantly affects the climate of East Africa due to the presence of highlands."
+      },
+      {
+        "id": "q3",
+        "text": "Of all the climatic regions of Africa, the one with the highest rainfall variability is:",
+        "options": ["Highland climatic region", "Mediterranean climatic region", "Warm temperate continental climate", "Desert climatic region", "Equatorial climatic region"],
+        "correctOptionIndex": 3,
+        "explanation": "The desert climatic region experiences the highest variability in rainfall."
+      },
+      {
+        "id": "q4",
+        "text": "One of the following statements about Africa is not true. Which one is it?",
+        "options": ["Nearly two-thirds of Africa lies within the tropics.", "Africa gets much of its rainfall in the winter season.", "The Mediterranean climatic region has mild, wet winters.", "Eastern Africa is characterized by the Great Rift Valley system.", "Africa has a short, smooth coastline, which contributes to the fact that its shape is compact."],
+        "correctOptionIndex": 1,
+        "explanation": "Africa primarily receives rainfall during the summer season, not the winter season."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following ocean currents along the coast of Africa tends to create rich fishing grounds?",
+        "options": ["Warm Mozambique current", "Cool Benguela current", "Warm Guinea current", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The cool Benguela current creates rich fishing grounds due to the upwelling of nutrients."
+      },
+      {
+        "id": "q6",
+        "text": "What is the climatic region found along the southeast coast of Africa?",
+        "options": ["Desert Climate", "Tropical Monsoon Climate", "Mediterranean Climate", "Savanna Climate"],
+        "correctOptionIndex": 2,
+        "explanation": "The southeast coast of Africa has a Mediterranean climate."
+      },
+      {
+        "id": "q7",
+        "text": "What is the wettest climatic region in Africa?",
+        "options": ["Tropical Desert", "Equatorial Climate", "Mediterranean Climate", "Semi-Arid Climate"],
+        "correctOptionIndex": 1,
+        "explanation": "The equatorial climate region receives the most rainfall in Africa."
+      },
+      {
+        "id": "q8",
+        "text": "In March, where is the ITCZ located?",
+        "options": ["Over the Sahara Desert", "Near the Equator", "Over the Kalahari Desert", "Over the Mediterranean region"],
+        "correctOptionIndex": 1,
+        "explanation": "The Intertropical Convergence Zone (ITCZ) is typically located near the Equator in March."
+      },
+      {
+        "id": "q9",
+        "text": "Rainfall in the Mediterranean climatic region is brought by which winds?",
+        "options": ["Trade Winds", "Westerlies", "Monsoon Winds", "Harmattan Winds"],
+        "correctOptionIndex": 1,
+        "explanation": "Westerlies bring rainfall to the Mediterranean climatic region."
+      },
+      {
+        "id": "q10",
+        "text": "The climate of the equatorial and tropical highlands of Africa is highly dominated by what?",
+        "options": ["Ocean Currents", "Altitude", "Wind Patterns", "Proximity to the Equator"],
+        "correctOptionIndex": 1,
+        "explanation": "Altitude significantly influences the climate of the equatorial and tropical highlands."
+      },
+      {
+        "id": "q11",
+        "text": "What is the most dominant type of rainfall in equatorial Africa?",
+        "options": ["Convectional Rainfall", "Cyclonic Rainfall", "Orographic Rainfall", "Frontal Rainfall"],
+        "correctOptionIndex": 0,
+        "explanation": "Convectional rainfall is the most dominant type in equatorial Africa."
+      },
+      {
+        "id": "q12",
+        "text": "The Mediterranean type of climate is located in which parts of Africa?",
+        "options": ["Northern and Eastern Africa", "Western and Central Africa", "Northern and Southern Africa", "Southern and Eastern Africa"],
+        "correctOptionIndex": 3,
+        "explanation": "The Mediterranean climate is found in southern and eastern Africa."
+      },
+      {
+        "id": "q13",
+        "text": "What characteristics are used to differentiate between one climatic zone and another?",
+        "options": ["Temperature and Precipitation", "Soil Type and Vegetation", "Elevation and Wind Speed", "Humidity and Ocean Currents"],
+        "correctOptionIndex": 0,
+        "explanation": "Temperature and precipitation are key characteristics used to differentiate climatic zones."
+      },
+      {
+        "id": "q14",
+        "text": "Why is Africa regarded as “a mirror image of each hemisphere” with regard to climate zones?",
+        "options": ["It has identical climates on both sides of the Equator", "It has a uniform desert climate throughout", "It experiences only tropical climates", "It has more rainfall in the northern hemisphere"],
+        "correctOptionIndex": 0,
+        "explanation": "Africa has identical climates on both sides of the Equator, making it a mirror image of each hemisphere."
+      },
+      {
+        "id": "q15",
+        "text": "Which three major ocean currents affect the shores of the African continent and influence the local climate system?",
+        "options": ["Canary Current, Benguela Current, Agulhas Current", "Gulf Stream, California Current, Brazil Current", "Kuroshio Current, Labrador Current, North Equatorial Current", "East Australian Current, West Australian Current, Humboldt Current"],
+        "correctOptionIndex": 0,
+        "explanation": "The Canary Current, Benguela Current, and Agulhas Current affect the shores of Africa."
+      },
+      {
+        "id": "q16",
+        "text": "What is the ITCZ and how does it govern the climate types and zones in Africa?",
+        "options": ["It is a wind system that brings rainfall to Africa", "It is a tropical cyclone that affects African weather", "It is a desertification process in Africa", "It is a tectonic movement affecting African climate"],
+        "correctOptionIndex": 0,
+        "explanation": "The Intertropical Convergence Zone (ITCZ) is a wind system that brings rainfall to Africa."
+      },
+      {
+        "id": "q17",
+        "text": "Which area of Africa is most affected by drought?",
+        "options": ["The Sahel", "The Congo Basin", "The Kalahari Desert", "The Ethiopian Highlands"],
+        "correctOptionIndex": 0,
+        "explanation": "The Sahel region is most affected by drought in Africa."
+      },
+      {
+        "id": "q18",
+        "text": "What characterizes a tropical desert climate?",
+        "options": ["High humidity and low temperatures", "Low mean annual temperature and high diurnal range of temperature", "Constant rainfall throughout the year", "Frequent hurricanes and monsoons"],
+        "correctOptionIndex": 1,
+        "explanation": "Tropical desert climates are characterized by low mean annual temperatures and high diurnal temperature ranges."
+      },
+      {
+        "id": "q19",
+        "text": "How does climate influence human activities?",
+        "options": ["It only has positive effects on agriculture", "It affects settlement patterns and economic activities", "It does not impact human life significantly", "It only has negative effects on trade"],
+        "correctOptionIndex": 1,
+        "explanation": "Climate influences settlement patterns and various economic activities."
+      }
+    ]
+  }
+  

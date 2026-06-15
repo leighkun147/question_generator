@@ -1,0 +1,583 @@
+{
+    "title": "Energy Changes and Electrochemistry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 82,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following statements is correct?",
+        "options": ["Ecell and ΔrG of cell reaction both are extensive properties.", "Ecell and ΔrG of cell reaction both are intensive properties.", "Ecell is an intensive property while ΔrG of cell reaction is an extensive property.", "Ecell is an extensive property while ΔrG of cell reaction is an intensive property."],
+        "correctOptionIndex": 2,
+        "explanation": "Ecell is an intensive property, while ΔrG of a cell reaction is an extensive property."
+      },
+      {
+        "id": "q2",
+        "text": "The difference between the electrode potentials of two electrodes when no current is drawn through the cell is called:",
+        "options": ["Cell potential", "Cell emf", "Potential difference", "Cell voltage"],
+        "correctOptionIndex": 1,
+        "explanation": "The difference in electrode potentials when no current is drawn is called cell emf."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements is NOT correct about an inert electrode in a cell?",
+        "options": ["It does not participate in the cell reaction.", "It provides a surface either for oxidation or for reduction reaction.", "It provides a surface for conduction of electrons.", "It provides a surface for a redox reaction."],
+        "correctOptionIndex": 3,
+        "explanation": "An inert electrode does not participate in the cell reaction but provides a surface for oxidation or reduction."
+      },
+      {
+        "id": "q4",
+        "text": "An electrochemical cell can behave like an electrolytic cell when:",
+        "options": ["Ecell = 0", "Ecell > Eext", "Eext > Ecell", "Ecell = Eext"],
+        "correctOptionIndex": 2,
+        "explanation": "When an external voltage greater than the cell potential is applied, the electrochemical cell behaves like an electrolytic cell."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the statements about solutions of electrolytes is NOT correct?",
+        "options": ["Conductivity of solution depends upon the size of ions.", "Conductivity depends upon the viscosity of the solution.", "Conductivity does not depend upon solvation of ions present in solution.", "Conductivity of solution increases with temperature."],
+        "correctOptionIndex": 2,
+        "explanation": "Conductivity of a solution depends on the solvation of ions."
+      },
+      {
+        "id": "q6",
+        "text": "Using the data given below, find out the strongest reducing agent:",
+        "options": ["Cr2/Cr E° = +1.33V", "Cl2/Cl− E° = +1.36V", "MnO4−/Mn2+ E° = +1.51V", "Cr3+/Cr E° = −0.74V"],
+        "correctOptionIndex": 3,
+        "explanation": "The species with the most negative reduction potential is the strongest reducing agent."
+      },
+      {
+        "id": "q7",
+        "text": "Using the data from Q6, find out the strongest oxidizing agent:",
+        "options": ["Cl−", "Mn2+", "MnO4−", "Cr3+"],
+        "correctOptionIndex": 2,
+        "explanation": "The species with the most positive reduction potential is the strongest oxidizing agent."
+      },
+      {
+        "id": "q8",
+        "text": "Using the data from Q6, which option shows the correct order of reducing power?",
+        "options": ["Cr3+ < Cl− < Mn2+ < Cr", "Mn2+ < Cl− < Cr3+ < Cr", "Cr3+ < Cl− < Cr2O72− < MnO4", "Mn2+ < Cr3+ < Cl− < Cr"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct order of reducing power is determined by the reduction potentials."
+      },
+      {
+        "id": "q9",
+        "text": "Using the data from Q6, find out the most stable ion in its reduced form:",
+        "options": ["Cl−", "Cr3+", "Cr", "Mn2+"],
+        "correctOptionIndex": 0,
+        "explanation": "The most stable reduced form is the one with the most negative reduction potential."
+      },
+      {
+        "id": "q10",
+        "text": "Using the data from Q6, find out the most stable oxidized species:",
+        "options": ["Cr3+", "MnO4−", "Cr2O72−", "Mn2+"],
+        "correctOptionIndex": 1,
+        "explanation": "The most stable oxidized species is the one with the most positive reduction potential."
+      },
+      {
+        "id": "q11",
+        "text": "The quantity of charge required to obtain one mole of aluminium from Al2O3 is:",
+        "options": ["1F", "6F", "3F", "2F"],
+        "correctOptionIndex": 2,
+        "explanation": "3 moles of electrons are required to reduce one mole of Al3+ to Al."
+      },
+      {
+        "id": "q12",
+        "text": "The cell constant of a conductivity cell:",
+        "options": ["Changes with a change in the electrolyte.", "Changes with a change in the concentration of the electrolyte.", "Changes with the temperature of the electrolyte.", "Remains constant for a cell."],
+        "correctOptionIndex": 3,
+        "explanation": "The cell constant is a characteristic of the cell and remains constant."
+      },
+      {
+        "id": "q13",
+        "text": "While charging the lead storage battery:",
+        "options": ["PbSO4 anode is reduced to Pb.", "PbSO4 cathode is reduced to Pb.", "PbSO4 cathode is oxidized to Pb.", "PbSO4 anode is oxidized to PbO2."],
+        "correctOptionIndex": 3,
+        "explanation": "During charging, PbSO4 at the anode is oxidized to PbO2."
+      },
+      {
+        "id": "q14",
+        "text": "Λm0(NH4OH) is equal to:",
+        "options": ["Λm0(NH4Cl) + Λm0(HCl) − Λm0(NH4OH)", "Λm0(NH4Cl) + Λm0(NaOH) − Λm0(NaCl)", "Λm0(NH4Cl) + Λm0(NaCl) − Λm0(NaOH)", "Λm0(NaOH) + Λm0(NaCl) − Λm0(NH4Cl)"],
+        "correctOptionIndex": 1,
+        "explanation": "The molar conductivity of NH4OH can be calculated using Kohlrausch's Law."
+      },
+      {
+        "id": "q15",
+        "text": "In the electrolysis of an aqueous sodium chloride solution, which of the half-cell reactions will occur at the anode?",
+        "options": ["Na+(aq) + e− → Na(s), E° = −2.71V", "2H2O(l) → O2(g) + 4H+(aq) + 4e−, E° = +1.23V", "H+(aq) + e− → ½H2(g), E° = 0.00V", "Cl−(aq) → ½Cl2(g) + e−, E° = +1.36V"],
+        "correctOptionIndex": 3,
+        "explanation": "At the anode, chloride ions are oxidized to chlorine gas."
+      },
+      {
+        "id": "q16",
+        "text": "In electrolysis of dilute H2SO4 using platinum electrodes",
+        "options": ["H2 is evolved at cathode", "NH2 is produced at anode", "Cl2 is obtained at cathode", "O2 is produced"],
+        "correctOptionIndex": 0,
+        "explanation": "Hydrogen gas is evolved at the cathode during the electrolysis of dilute H2SO4."
+      },
+      {
+        "id": "q17",
+        "text": "On the basis of the following E° values, the strongest oxidizing agent is :",
+        "options": ["[Fe(CN)6]4– +[Fe(CN)6]3– + e– ; E° = – 0.35 V", "Fe2+ → Fe3+ + e–; E° = – 0.77 V", "Fe3+", "[Fe(CN)6]3–"],
+        "correctOptionIndex": 2,
+        "explanation": "The species with the most positive reduction potential is the strongest oxidizing agent."
+      },
+      {
+        "id": "q18",
+        "text": "For the galvanic cell Zn | Zn2+ (0.1M) || Cu2+ (1.0M)|Cu the cell potential increase if:",
+        "options": ["[Zn2+] is increased", "[Cu2+] is increased", "[Cu2+] is decreased", "surface area of anode is increased"],
+        "correctOptionIndex": 1,
+        "explanation": "Increasing the concentration of Cu2+ increases the cell potential."
+      },
+      {
+        "id": "q19",
+        "text": "Through a solution of CuSO4 a current of 3 amperes was passed for 2 hours. At cathode 3 g of Cu2+ions were discharged. The current efficiency is [At. wt. of Cu = 63.5]",
+        "options": ["33.3%", "42.2%", "48.7%", "54.4%"],
+        "correctOptionIndex": 1,
+        "explanation": "Current efficiency is calculated as the ratio of actual to theoretical yield."
+      },
+      {
+        "id": "q20",
+        "text": "Time required to deposit one millimole of aluminium metal by the passage of 9.65 amperes through aqueous solution of aluminium ion is",
+        "options": ["30 s", "10 s", "30,000 s", "10,000 s"],
+        "correctOptionIndex": 0,
+        "explanation": "Time is calculated using Faraday's laws of electrolysis."
+      },
+      {
+        "id": "q21",
+        "text": "What flows in the internal circuit of a galvanic cell?",
+        "options": ["Ions", "Electrons", "Electricity", "Atoms"],
+        "correctOptionIndex": 0,
+        "explanation": "Ions flow in the internal circuit of a galvanic cell."
+      },
+      {
+        "id": "q22",
+        "text": "The volume of oxygen gas liberated at NTP by passing a current of 9650 coulombs through acidified water is",
+        "options": ["1.12 litre", "2.24 litre", "11.2 litre", "22.4 litre"],
+        "correctOptionIndex": 1,
+        "explanation": "Volume of oxygen gas liberated is calculated using Faraday's laws."
+      },
+      {
+        "id": "q23",
+        "text": "The standard hydrogen electrode potential is zero, because",
+        "options": ["hydrogen oxidized easily", "electrode potential is considered as zero", "hydrogen atom has only one electron", "hydrogen is a very light element"],
+        "correctOptionIndex": 1,
+        "explanation": "The standard hydrogen electrode is defined to have a potential of zero."
+      },
+      {
+        "id": "q24",
+        "text": "A button cell used in watches functions as following Zn(s) + Ag2O(s) + H2O(l) → 2Ag(s) + Zn2+(aq) + 2OH–(aq). If half cell potentials are: Zn2+(aq) + 2e– → Zn(s); Eo = – 0.76 V Ag2O(s) + H2O (l) + 2e– → 2Ag(s) + 2OH–(aq); Eo = 0.34 V The cell potential will be :",
+        "options": ["0.42 V", "0.84 V", "1.34 V", "1.10 V"],
+        "correctOptionIndex": 3,
+        "explanation": "Cell potential is calculated as the difference between the reduction potentials of the cathode and anode."
+      },
+      {
+        "id": "q25",
+        "text": "Molar ionic conductivities of a two-bivalent electrolytes x2+ and y2- are 57 and 73 respectively. The molar conductivity of the solution formed by them will be",
+        "options": ["130 S cm2 mol–1", "65 S cm2 mol–1", "260 S cm2 mol–1", "187 S cm2 mol–1"],
+        "correctOptionIndex": 0,
+        "explanation": "Molar conductivity is the sum of the ionic conductivities."
+      },
+      {
+        "id": "q26",
+        "text": "When 9650 coulombs of electricity is passed through a solution of copper sulphate, the amount of copper deposited is (given at. wt. of Cu = 63.6)",
+        "options": ["0318g", "3.18 g", "31.8g", "63.6g"],
+        "correctOptionIndex": 1,
+        "explanation": "The amount of copper deposited is calculated using Faraday's laws."
+      },
+      {
+        "id": "q27",
+        "text": "Specific conductance of a 0.1 N KCl solution at 23ºC is 0.012 ohm–1cm–1. Resistance of cell containing the solution at same temperature was found to be 55 ohm. The cell constant is",
+        "options": ["0.0616 cm–1", "0.66 cm–1", "6.60 cm–1", "660 cm–1"],
+        "correctOptionIndex": 1,
+        "explanation": "Cell constant is calculated as the product of specific conductance and resistance."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following solutions of KCl will have the highest value of specific conductance?",
+        "options": ["1.0 N", "0.1 N", "1.0 ×10–2N", "1.0 ×10–3N"],
+        "correctOptionIndex": 0,
+        "explanation": "Specific conductance increases with concentration."
+      },
+      {
+        "id": "q29",
+        "text": "Metal having negative reduction potential when dipped in the solution of its own ions, has a tendency :",
+        "options": ["to pass into the solution", "to be deposited from the solution", "to become electrically positive", "to remain neutral"],
+        "correctOptionIndex": 0,
+        "explanation": "A metal with a negative reduction potential tends to oxidize and pass into solution."
+      },
+      {
+        "id": "q30",
+        "text": "The electric charge for electrode deposition of one gram equivalent of a substance is",
+        "options": ["One ampere per second", "96.500 coulombs per second", "One on one mole of electrons", "Charge on one mole of electrons"],
+        "correctOptionIndex": 3,
+        "explanation": "One mole of electrons is required to deposit one gram equivalent of a substance."
+      },
+      {
+        "id": "q31",
+        "text": "Which shows electrical conductance?",
+        "options": ["Sodium", "Diamond", "Potassium", "Graphite"],
+        "correctOptionIndex": 3,
+        "explanation": "Graphite shows electrical conductance."
+      },
+      {
+        "id": "q32",
+        "text": "A 0.5 M NaOH solution offers a resistance of 31.6 ohm in a conductivity cell at room temperature. What shall be the approximate molar conductance of this NaOH solution if cell constant of the cell is 0.367 cm–1.",
+        "options": ["234 S cm2 mole–1", "23.2 S cm2 mole–1", "4645 S cm2 mole–1", "5464 S cm2 mole–1"],
+        "correctOptionIndex": 3,
+        "explanation": "Molar conductance is calculated using the formula: Λm = κ/C."
+      },
+      {
+        "id": "q33",
+        "text": "In which of the following conditions salt bridge is not required in a galvanic cell?",
+        "options": ["When galvanic cell is used in geyser.", "When distance between oxidation half cell and reduction half cell is negligible.", "Electrolytic solutions used in both the half cells are of same concentration.", "When both the electrodes are dipped in the same electrolytic solution."],
+        "correctOptionIndex": 3,
+        "explanation": "A salt bridge is not required when both electrodes are in the same electrolytic solution."
+      },
+      {
+        "id": "q34",
+        "text": "The electric charge for electrode decomposition of one gram equivalent of a substance is",
+        "options": ["one ampere per second", "96500 coulombs per second", "one ampere for one hour", "charge on one mole of electrons"],
+        "correctOptionIndex": 3,
+        "explanation": "One mole of electrons is required to decompose one gram equivalent of a substance."
+      },
+      {
+        "id": "q35",
+        "text": "Without losing its concentration ZnCl2 solution cannot be kept in contact with",
+        "options": ["Au", "Al", "Pb", "Ag"],
+        "correctOptionIndex": 1,
+        "explanation": "Aluminum will reduce Zn2+ to Zn, decreasing the concentration of ZnCl2."
+      },
+      {
+        "id": "q36",
+        "text": "The oxidation potentials of A and B are +2.37 and +1.66 V respectively. In chemical reactions",
+        "options": ["A will be replaced by B", "A will replace B", "A will not replace B", "A and B will not replace each other"],
+        "correctOptionIndex": 1,
+        "explanation": "The species with the higher oxidation potential will be reduced by the species with the lower oxidation potential."
+      },
+      {
+        "id": "q37",
+        "text": "The standard e.m.f. of a galvanic cell involving cell reaction with n = 2 is found to be 0.295 V at 25°C. The equilibrium constant of the reaction would be (Given F = 96500 C mol–1; R = 8.314JK–1mol–1)",
+        "options": ["2.0x1011", "4.0x1012", "1.0x102", "1.0x1010"],
+        "correctOptionIndex": 3,
+        "explanation": "The equilibrium constant is calculated using the Nernst equation."
+      },
+      {
+        "id": "q38",
+        "text": "Which of the following is the use of electrolysis?",
+        "options": ["Electrorefining", "Electroplating", "Both a) & b)", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Electrolysis is used for both electrorefining and electroplating."
+      },
+      {
+        "id": "q39",
+        "text": "If 0.01 M solution of an electrolyte has a resistance of 40 ohms in a cell having a cell constant of 0.4 cm–1, then its molar conductance in ohm–1 cm2 mol–1 is",
+        "options": ["102", "104", "10", "103"],
+        "correctOptionIndex": 3,
+        "explanation": "Molar conductance is calculated using the formula: Λm = κ/C."
+      },
+      {
+        "id": "q40",
+        "text": "The unit of specific conductivity is",
+        "options": ["ohm cm–1", "ohm cm–2", "ohm–1 cm", "ohm–1 cm–1"],
+        "correctOptionIndex": 3,
+        "explanation": "The unit of specific conductivity is ohm–1 cm–1."
+      },
+      {
+        "id": "q41",
+        "text": "A hydrogen electrode is immersed in a solution with pH = 0 (HCl). By how much will the potential (reduction) change if an equivalent amount of NaOH is added to the solution. (Take H2 p = 1 atm), T = 298 K.",
+        "options": ["increase by 0.41 V", "increase by 59 mV", "decrease by 0.41 V", "decrease by 59 mV"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential will increase due to the addition of NaOH, which increases the pH."
+      },
+      {
+        "id": "q42",
+        "text": "When a lead storage battery is discharged",
+        "options": ["SO2", "Lead is formed", "Lead sulphate is consumed", "Sulphuric acid is consumed"],
+        "correctOptionIndex": 3,
+        "explanation": "Sulphuric acid is consumed during the discharge of a lead storage battery."
+      },
+      {
+        "id": "q43",
+        "text": "Effect of dilution on conductivity of solution:",
+        "options": ["Increases", "Decreases", "Unchanged", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Dilution increases the conductivity of a solution due to increased ion mobility."
+      },
+      {
+        "id": "q44",
+        "text": "Which of the following statements about galvanic cell is incorrect",
+        "options": ["anode is positive", "oxidation occurs at the electrode with lower reduction potential", "cathode is positive", "reduction occurs at cathode"],
+        "correctOptionIndex": 0,
+        "explanation": "In a galvanic cell, the anode is negative and the cathode is positive."
+      },
+      {
+        "id": "q45",
+        "text": "Faraday’s laws of electrolysis will fail when",
+        "options": ["temperature is increased", "inert electrodes are used", "a mixture of electrolytes is used", "None of these cases"],
+        "correctOptionIndex": 3,
+        "explanation": "Faraday's laws of electrolysis are generally applicable under standard conditions."
+      },
+      {
+        "id": "q46",
+        "text": "The reference electrode is made by using",
+        "options": ["ZnCl2", "CuSO4", "HgCl2", "Hg2Cl2"],
+        "correctOptionIndex": 3,
+        "explanation": "The reference electrode is typically made using Hg2Cl2 (calomel electrode)."
+      },
+      {
+        "id": "q47",
+        "text": "Standard reduction potentials of the half reactions are given below : F2(g) + 2e– → 2F– (aq); E° = + 2.85 V Cl2(g) + 2e– → 2Cl–(aq); E° = + 1.36 V Br2(l) + 2e– → 2Br–(aq); E° = + 1.06 V I2(s) + 2e– → 2I–(aq); E° = + 0.53 V The strongest oxidising and reducing agents respectively are",
+        "options": ["F2 and I–", "Br2 and Cl–", "Cl2 and Br–", "Cl2 and I2"],
+        "correctOptionIndex": 0,
+        "explanation": "The strongest oxidizing agent is F2, and the strongest reducing agent is I–."
+      },
+      {
+        "id": "q48",
+        "text": "On electrolysis of dilute sulphuric acid using platinum electrodes, the product obtained at the anode will be",
+        "options": ["hydrogen", "oxygen", "hydrogen sulphide", "Sulphur dioxide"],
+        "correctOptionIndex": 1,
+        "explanation": "Oxygen gas is produced at the anode during the electrolysis of dilute sulphuric acid."
+      },
+      {
+        "id": "q49",
+        "text": "An electrolytic cell contains a solution of Ag2SO4 and has platinum electrodes. A current is passed until 1.6 gm of O2 has been liberated at anode. The amount of silver deposited at cathode would be",
+        "options": ["107.88 gm", "1.6 gm", "0.8 gm", "21.60 gm"],
+        "correctOptionIndex": 3,
+        "explanation": "The amount of silver deposited is calculated using Faraday's laws."
+      },
+      {
+        "id": "q50",
+        "text": "The amount of electricity that can deposit 108 g of Ag from AgNO3 solution is:",
+        "options": ["1 F", "2 A", "1 C", "1 A"],
+        "correctOptionIndex": 0,
+        "explanation": "One faraday of electricity deposits one gram equivalent of a substance."
+      },
+      {
+        "id": "q51",
+        "text": "The specific conductance of a 0.1 N KCl solution at 23°C is 0.012 ohm–1cm–1. The resistance of cell containing the solution at the same temperature was found to be 55 ohm. The cell constant will be",
+        "options": ["0.142 cm–1", "0.66 cm–1", "0.918 cm–1", "1.12 cm–1"],
+        "correctOptionIndex": 1,
+        "explanation": "Cell constant is calculated as the product of specific conductance and resistance."
+      },
+      {
+        "id": "q52",
+        "text": "In the electrolytic cell, flow of electrons if from",
+        "options": ["Cathode to anode in solution", "Cathode to anode through external supply", "Cathode to anode through internal supply", "Anode to cathode through internal supply"],
+        "correctOptionIndex": 2,
+        "explanation": "Electrons flow from the cathode to the anode through the internal circuit."
+      },
+      {
+        "id": "q53",
+        "text": "The products formed when an aqueous solution of NaBr is electrolysed in a cell having inert electrodes are:",
+        "options": ["Na and Br2", "Na and O2", "H2 ,Br2 and NaOH", "H2 and O2"],
+        "correctOptionIndex": 2,
+        "explanation": "Electrolysis of NaBr produces H2, Br2, and NaOH."
+      },
+      {
+        "id": "q54",
+        "text": "Which device converts chemical energy of a spontaneous redox reaction into electrical energy?",
+        "options": ["Galvanic cell", "Electrolytic cell", "Daniell cell", "Both a) and c)"],
+        "correctOptionIndex": 3,
+        "explanation": "A galvanic cell converts chemical energy into electrical energy."
+      },
+      {
+        "id": "q55",
+        "text": "Which of the following pair(s) is/are incorrectly matched? (i) R (resistance) – ohm (Ω) (ii)  (resistivity) – ohm metre (Ωm) (iii) G (conductance) – seimens or ohm (S) (iv)  (conductivity) – seimens metre–1 (Sm–1)",
+        "options": ["(i), (ii) and (iii)", "(ii) and (iii)", "(i), (ii) and (iv)", "(iii) only"],
+        "correctOptionIndex": 2,
+        "explanation": "The correct units are: R (resistance) – ohm (Ω), ρ (resistivity) – ohm meter (Ωm), G (conductance) – siemens (S), κ (conductivity) – siemens per meter (Sm–1)."
+      },
+      {
+        "id": "q56",
+        "text": "A smuggler could not carry gold by depositing iron on the gold surface since",
+        "options": ["gold is denser", "iron rusts", "gold has higher reduction potential than iron", "gold has lower reduction potential than iron"],
+        "correctOptionIndex": 1,
+        "explanation": "Iron rusts, making it unsuitable for coating gold."
+      },
+      {
+        "id": "q57",
+        "text": "The standard emf of a cell, involving one electron change is found to be 0.591 V at 25°C. The equilibrium constant of the reaction is (F = 96500 C mol–1)",
+        "options": ["1.0 × 101", "1.0 × 105", "1.0 × 1010", "1.0 ×1030"],
+        "correctOptionIndex": 2,
+        "explanation": "The equilibrium constant is calculated using the Nernst equation."
+      },
+      {
+        "id": "q58",
+        "text": "The unit of equivalent conductivity is",
+        "options": ["ohm cm", "ohm–1 cm2 (g equivalent)–1", "ohm cm2 (g equivalent)", "S cm–2"],
+        "correctOptionIndex": 1,
+        "explanation": "The unit of equivalent conductivity is ohm–1 cm2 (g equivalent)–1."
+      },
+      {
+        "id": "q59",
+        "text": "The standard reduction potential at 298K for the following half cells are given: Which is the strongest reducing agent?",
+        "options": ["Zn(s)", "Cr(s)", "Both", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Zn(s) is the strongest reducing agent based on the given reduction potentials."
+      },
+      {
+        "id": "q60",
+        "text": "In electroplating the article to be electroplated is made :",
+        "options": ["cathode", "anode", "either cathode or anode", "simply suspended in the electrolytic bath."],
+        "correctOptionIndex": 0,
+        "explanation": "In electroplating, the article to be plated is made the cathode."
+      },
+      {
+        "id": "q61",
+        "text": "To deposit one equivalent weight of silver at cathode, the charge required will be",
+        "options": ["9.65 × 104 C", "9.65 × 103 C", "9.65 × 105 C", "9.65 × 107 C"],
+        "correctOptionIndex": 0,
+        "explanation": "One faraday (9.65 × 104 C) of electricity deposits one equivalent weight of a substance."
+      },
+      {
+        "id": "q62",
+        "text": "Standard electrode potential of three metals X, Y and Z are – 1.2 V, + 0.5 V and – 3.0 V, respectively. The reducing power of these metals will be :",
+        "options": ["Y > Z > X", "X > Y > Z", "Z > X > Y", "X > Y > Z"],
+        "correctOptionIndex": 2,
+        "explanation": "The reducing power increases with more negative reduction potentials."
+      },
+      {
+        "id": "q63",
+        "text": "In the electrochemical reaction 2Fe3+  + Zn→Zn2+ + 2Fe2+ , on increasing the concentration of Fe2+",
+        "options": ["increases cell emf", "increases the current flow", "decreases the cell emf", "alters the pH of the solution"],
+        "correctOptionIndex": 2,
+        "explanation": "Increasing the concentration of Fe2+ decreases the cell emf according to the Nernst equation."
+      },
+      {
+        "id": "q64",
+        "text": "The number of coulombs required to reduce 12.3 g of nitrobenzene to aniline is :",
+        "options": ["115800 C", "5790 C", "28950 C", "57900 C"],
+        "correctOptionIndex": 3,
+        "explanation": "The number of coulombs is calculated using Faraday's laws."
+      },
+      {
+        "id": "q65",
+        "text": "Faraday’s laws of electrolysis are related to the",
+        "options": ["Atomic number of the cation", "Atomic number of the anion", "Equivalent weight of the electrolyte", "Speed of the cation"],
+        "correctOptionIndex": 2,
+        "explanation": "Faraday's laws relate the amount of substance liberated to the quantity of electricity passed."
+      },
+      {
+        "id": "q66",
+        "text": "For a cell reaction involving two electron change, the standard EMF of the cell is 0.295 V at 2°C. The equilibrium constant of the reaction at 25°C will be",
+        "options": ["29.5 × 10–2", "10", "1 × 1010", "2.95 × 10–10"],
+        "correctOptionIndex": 2,
+        "explanation": "The equilibrium constant is calculated using the Nernst equation."
+      },
+      {
+        "id": "q67",
+        "text": "The difference between the electrode potentials of two electrodes when no current is drawn through the cell is called _________.",
+        "options": ["Cell potentials", "Cell emf", "Potential difference", "Cell voltage"],
+        "correctOptionIndex": 1,
+        "explanation": "The difference in electrode potentials when no current is drawn is called cell emf."
+      },
+      {
+        "id": "q68",
+        "text": "If 0.5 amp current is passed through acidified silver nitrate solution for 100 minutes. The mass of silver deposited on cathode, is (eq.wt.of silver nitrate = 108)",
+        "options": ["2.3523 g", "3.3575 g", "5.3578 g", "6.3575 g"],
+        "correctOptionIndex": 1,
+        "explanation": "The mass of silver deposited is calculated using Faraday's laws."
+      },
+      {
+        "id": "q69",
+        "text": "Specific conductance of 0.1 M HNO3 is 6.3×10–2 ohm–1 cm–1. The molar conductance of the solution is",
+        "options": ["100 ohm–1 cm2", "515 ohm–1 cm2", "630 ohm–1 cm2", "6300 ohm–1 cm2"],
+        "correctOptionIndex": 2,
+        "explanation": "Molar conductance is calculated using the formula: Λm = κ/C."
+      },
+      {
+        "id": "q70",
+        "text": "During the electrolysis of fused NaCl, the reaction that occurs at the anode is :",
+        "options": ["Chloride ions are oxidized", "Chloride ions are reduced", "Sodium ions are oxidized", "Sodium ions are reduced"],
+        "correctOptionIndex": 0,
+        "explanation": "Chloride ions are oxidized to chlorine gas at the anode."
+      },
+      {
+        "id": "q71",
+        "text": "Which of the following statements is incorrect regarding electrochemistry?",
+        "options": ["It is the study of production of electricity from energy released during spontaneous chemical reactions.", "NaOH, Cl2, alkali and alkaline earth metals are prepared by electrochemical methods.", "The demerit associated with electrochemical methods is that they are more polluting. Thus they are ecodestructive.", "Electrochemical reactions are more energy efficient and less polluting."],
+        "correctOptionIndex": 2,
+        "explanation": "Electrochemical methods are generally more energy-efficient and less polluting."
+      },
+      {
+        "id": "q72",
+        "text": "Standard electrode potential for Sn4+ / Sn2+ couple is + 0.15 V and that for the Cr3+ / Cr couple is – 0.74 V. These two couples in their standard state are connected to make a cell. The cell potential will be",
+        "options": ["+ 1.19 V", "+ 0.89 V", "+ 0.18 V", "+ 1.83 V"],
+        "correctOptionIndex": 1,
+        "explanation": "Cell potential is calculated as the difference between the reduction potentials of the cathode and anode."
+      },
+      {
+        "id": "q73",
+        "text": "A silver cup is plated with silver by passing 965 coulombs of electricity. The amount of Ag deposited is :",
+        "options": ["107.89 g", "9.89 g", "1.0002 g", "1.08 g"],
+        "correctOptionIndex": 3,
+        "explanation": "The amount of silver deposited is calculated using Faraday's laws."
+      },
+      {
+        "id": "q74",
+        "text": "Which of the following statement is wrong about galvanic cell ?",
+        "options": ["cathode is positive charged", "anode is negatively charged", "reduction takes place at the anode", "reduction takes place at the cathode"],
+        "correctOptionIndex": 2,
+        "explanation": "In a galvanic cell, reduction takes place at the cathode."
+      },
+      {
+        "id": "q75",
+        "text": "Reaction that takes place at graphite anode in dry cell is",
+        "options": ["Zn2+ + 2e+ →Zn(s)", "Zn(s)→Zn2+ + 2e-", "Mn2+ + 2e- →Mn(s)", "Mn(s)→Mn- + e- +1.5V"],
+        "correctOptionIndex": 1,
+        "explanation": "Zinc is oxidized to Zn2+ at the anode in a dry cell."
+      },
+      {
+        "id": "q76",
+        "text": "Which cell will measure standard electrode potential of copper electrode ?",
+        "options": ["Pt (s) |H2 (g, 0.1 bar) |H+ (aq., 1 M) ||Cu2+ (aq., 1 M) | Cu", "Pt (s) |H2 (g, 1 bar) |H+ (aq., 1 M) ||Cu2+ (aq., 2 M) | Cu", "Pt (s) |H2 (g, 1 bar) |H+ (aq., 1 M) ||Cu2+ (aq., 1 M) | Cu", "Pt (s) |H2 (g, 1 bar) |H+ (aq., 0.1 M) ||Cu2+ (aq., 1 M) | Cu"],
+        "correctOptionIndex": 2,
+        "explanation": "The standard electrode potential is measured using a standard hydrogen electrode with 1 M concentrations."
+      },
+      {
+        "id": "q77",
+        "text": "The cell constant of a conductivity cell ___________.",
+        "options": ["changes with change of electrolyte.", "changes with change of concentration of electrolyte.", "changes with temperature of electrolyte.", "remains constant for a cell."],
+        "correctOptionIndex": 3,
+        "explanation": "The cell constant is a characteristic of the cell and remains constant."
+      },
+      {
+        "id": "q78",
+        "text": "Equivalent conductance of an electrolyte containing NaF at infinite dilution is 90.1 Ohm–1cm2. If NaF is replaced by KF what is the value of equivalent conductance?",
+        "options": ["90.1 Ohm–1cm2", "111.2 Ohm–1cm2", "0", "222.4 Ohm–1cm2"],
+        "correctOptionIndex": 0,
+        "explanation": "The equivalent conductance of NaF and KF at infinite dilution is the same."
+      },
+      {
+        "id": "q79",
+        "text": "Which of the following statement is not correct about an inert electrode in a cell ?",
+        "options": ["It does not participate in the cell reaction.", "It provides surface either for oxidation or for reduction reaction.", "It provides surface for conduction of electrons", "It provides surface for redox reaction."],
+        "correctOptionIndex": 3,
+        "explanation": "An inert electrode does not participate in the cell reaction but provides a surface for oxidation or reduction."
+      },
+      {
+        "id": "q80",
+        "text": "The resistance of 0.01 N solution of an electrolyte was found to be 220 ohm at 298 K using a conductivity cell with a cell constant of 0.88cm–1. The value of equivalent conductance of solution is –",
+        "options": ["400 mho cm2 g eq–1", "295 mho cm2 g eq–1", "419 mho cm2 g eq–1", "425 mho cm2 g eq–1"],
+        "correctOptionIndex": 0,
+        "explanation": "Equivalent conductance is calculated using the formula: Λ = κ/C."
+      },
+      {
+        "id": "q81",
+        "text": "Three faradays electricity was passed through an aqueous solution of iron (II) bromide. The weight of iron metal (at. wt = 65) deposited at the cathode (in gm) is",
+        "options": ["56", "84", "112", "168"],
+        "correctOptionIndex": 1,
+        "explanation": "The weight of iron deposited is calculated using Faraday's laws."
+      },
+      {
+        "id": "q82",
+        "text": "Find the charge in coulombs required to convert 0.2 mole VO3 –2 into VO4 –3 –",
+        "options": ["1.93 × 104", "9.65 × 104", "1.93 × 105", "9.65 × 105"],
+        "correctOptionIndex": 0,
+        "explanation": "The charge required is calculated using Faraday's laws."
+      }
+    ]
+  }
+  

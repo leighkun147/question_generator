@@ -1,0 +1,285 @@
+{
+    "title": "Geo-Spatial Information and Data Processing",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 23,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What are the main functions of ArcCatalog in ArcMap?",
+        "options": [
+          "Managing spatial data and metadata",
+          "Creating 3D models",
+          "Editing raster images",
+          "Running statistical analyses"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "ArcCatalog is used for managing spatial data and metadata."
+      },
+      {
+        "id": "q2",
+        "text": "How do you differentiate between Table of Contents, Data View, and ArcCatalog windows?",
+        "options": [
+          "Table of Contents organizes layers, Data View displays maps, and ArcCatalog manages spatial data",
+          "They all perform the same function",
+          "ArcCatalog edits features, Data View stores metadata, Table of Contents runs analysis",
+          "Data View is only for 3D modeling"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Table of Contents organizes layers, Data View displays maps, and ArcCatalog manages spatial data."
+      },
+      {
+        "id": "q3",
+        "text": "What is the difference between vector and raster data?",
+        "options": [
+          "Vector data consists of points, lines, and polygons, while raster data consists of a grid of pixels",
+          "Raster data is always more accurate than vector data",
+          "Vector data is only used for elevation models",
+          "Raster data consists of coordinate points"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Vector data consists of points, lines, and polygons, while raster data consists of a grid of pixels."
+      },
+      {
+        "id": "q4",
+        "text": "What is the similarity between spatial data and attribute data?",
+        "options": [
+          "Both describe geographic features but in different ways",
+          "They are identical in function",
+          "Attribute data includes only images, while spatial data includes only numbers",
+          "Spatial data does not require attributes"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Both describe geographic features but in different ways."
+      },
+      {
+        "id": "q5",
+        "text": "How do contour and hachure methods differ in representing relief features?",
+        "options": [
+          "Contours use continuous lines for elevation, while hachures use short lines to show slope",
+          "Hachures are always more accurate than contours",
+          "Contours only show depressions, while hachures show mountains",
+          "They represent the same method"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Contours use continuous lines for elevation, while hachures use short lines to show slope."
+      },
+      {
+        "id": "q6",
+        "text": "What are the general properties of contours?",
+        "options": [
+          "Contour lines never intersect, represent constant elevation, and show terrain shape",
+          "Contour lines intersect at multiple points",
+          "Contour lines are only used for city maps",
+          "Contours always form closed loops on flat terrain"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Contour lines never intersect, represent constant elevation, and show terrain shape."
+      },
+      {
+        "id": "q7",
+        "text": "How do you identify different slopes on contour maps?",
+        "options": [
+          "Closely spaced contour lines indicate steep slopes, while widely spaced lines indicate gentle slopes",
+          "Contour lines do not indicate slopes",
+          "Gentle slopes have no contour lines",
+          "Steep slopes have random contour placement"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Closely spaced contour lines indicate steep slopes, while widely spaced lines indicate gentle slopes."
+      },
+      {
+        "id": "q8",
+        "text": "What does relief refer to in geographical terms?",
+        "options": [
+          "The height difference between landform features",
+          "The flatness of a geographical area",
+          "The color variation on maps",
+          "The temperature difference in a region"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Relief refers to the height difference between landform features."
+      },
+      {
+        "id": "q9",
+        "text": "How are escarpments represented on topographic maps?",
+        "options": [
+          "By using hachure lines across contours",
+          "By drawing only concentric circles",
+          "By labeling high and low points",
+          "By shading regions of elevation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Escarpments are represented by using hachure lines across contours."
+      },
+      {
+        "id": "q10",
+        "text": "What does a closed contour with elongated shapes and increasing values toward the center represent?",
+        "options": [
+          "A mountain range",
+          "A valley",
+          "A plateau",
+          "A depression"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A closed contour with elongated shapes and increasing values toward the center represents a mountain range."
+      },
+      {
+        "id": "q11",
+        "text": "What is a ridge represented by on a topographic map?",
+        "options": [
+          "An elliptical contour line with multiple peaks",
+          "A single closed contour line",
+          "A straight line with no elevation markers",
+          "A filled-in black area"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A ridge is represented by an elliptical contour line with multiple peaks."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following statements is true about depressions on contour maps?",
+        "options": [
+          "They are represented by closed contours with tick marks pointing towards the low ground",
+          "They always have the same shape as hills",
+          "Their contours increase in elevation towards the center",
+          "They are shown as blank spaces without any lines"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Depressions are represented by closed contours with tick marks pointing towards the low ground."
+      },
+      {
+        "id": "q13",
+        "text": "What does a 'V'-shaped contour line indicate on a map?",
+        "options": [
+          "A valley",
+          "A plateau",
+          "A ridge",
+          "A cliff"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A 'V'-shaped contour line indicates a valley."
+      },
+      {
+        "id": "q14",
+        "text": "Which feature is represented by 'U or V'-shaped contour lines that bend downward?",
+        "options": [
+          "A spur",
+          "A valley",
+          "A mountain peak",
+          "A basin"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A valley is represented by 'U or V'-shaped contour lines that bend downward."
+      },
+      {
+        "id": "q15",
+        "text": "How is a cliff represented on a contour map?",
+        "options": [
+          "Contour lines that merge or are very close together",
+          "An absence of contour lines",
+          "Only by using hachure marks",
+          "A mix of 'V' and 'U' shaped contour lines"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A cliff is represented by contour lines that merge or are very close together."
+      },
+      {
+        "id": "q16",
+        "text": "What is the function of GIS?",
+        "options": [
+          "Capturing, analyzing, and displaying geospatial data",
+          "Predicting future climate patterns",
+          "Measuring atmospheric pressure changes",
+          "Recording only demographic data"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "GIS is used for capturing, analyzing, and displaying geospatial data."
+      },
+      {
+        "id": "q17",
+        "text": "What is ArcMap used for in GIS applications?",
+        "options": [
+          "Adding data, making maps, and performing spatial analysis",
+          "Printing and sharing hardcopy maps only",
+          "Editing photographs and satellite images exclusively",
+          "Viewing non-spatial data without analysis"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "ArcMap is used for adding data, making maps, and performing spatial analysis."
+      },
+      {
+        "id": "q18",
+        "text": "How do you access the ArcMap application?",
+        "options": [
+          "By clicking the ArcMap icon in the Start Menu",
+          "By opening a Word document",
+          "By logging into a remote server",
+          "By inserting a CD-ROM"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "You access the ArcMap application by clicking the ArcMap icon in the Start Menu."
+      },
+      {
+        "id": "q19",
+        "text": "What is the purpose of ArcToolbox in ArcMap?",
+        "options": [
+          "Providing geoprocessing tools for spatial analysis",
+          "Displaying a list of all maps",
+          "Acting as a storage unit for GIS files",
+          "Editing tabular data only"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "ArcToolbox provides geoprocessing tools for spatial analysis."
+      },
+      {
+        "id": "q20",
+        "text": "What does the Layout View in ArcMap allow?",
+        "options": [
+          "Working with map layout elements like titles, scale bars, and north arrows",
+          "Editing attribute tables directly",
+          "Digitizing new spatial features",
+          "Analyzing geospatial statistics"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Layout View allows working with map layout elements like titles, scale bars, and north arrows."
+      },
+      {
+        "id": "q21",
+        "text": "What happens when GIS data is added to ArcMap?",
+        "options": [
+          "It is displayed in the Data View window",
+          "It automatically creates a printable map",
+          "It gets stored in ArcToolbox",
+          "It disappears from the file system"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "GIS data is displayed in the Data View window when added to ArcMap."
+      },
+      {
+        "id": "q22",
+        "text": "Which element is NOT commonly used in map layouts?",
+        "options": [
+          "Sound wave indicators",
+          "North arrows",
+          "Scale bars",
+          "Titles"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Sound wave indicators are not commonly used in map layouts."
+      },
+      {
+        "id": "q23",
+        "text": "How does ArcMap integrate GPS field data?",
+        "options": [
+          "By allowing users to import GPS data for spatial analysis",
+          "By generating real-time navigation routes",
+          "By automatically connecting to satellites",
+          "By using only raster-based maps"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "ArcMap integrates GPS field data by allowing users to import GPS data for spatial analysis."
+      }
+    ]
+  }
+  

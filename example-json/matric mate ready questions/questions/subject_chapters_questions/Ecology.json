@@ -1,0 +1,366 @@
+{
+    "title": "Ecology",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 51,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The pairs of processes that return carbon dioxide to the atmosphere are:",
+        "options": ["Decomposition and respiration", "Photosynthesis and respiration", "Evaporation and respiration", "Decomposition and photosynthesis"],
+        "correctOptionIndex": 0,
+        "explanation": "Decomposition and respiration both release carbon dioxide into the atmosphere."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following organisms are consumers?",
+        "options": ["Chemosynthetic bacteria", "Scavengers", "Photosynthetic bacteria", "Green plants"],
+        "correctOptionIndex": 1,
+        "explanation": "Scavengers are consumers as they feed on dead organic matter."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is a correct food chain in an aquatic habitat?",
+        "options": ["Phytoplankton → fish → zooplankton → tadpole", "Phytoplankton → zooplankton → tadpole → fish", "Tadpole → phytoplankton → zooplankton → fish", "Tadpole → fish → phytoplankton → zooplankton"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sequence of a food chain in an aquatic habitat is Phytoplankton → zooplankton → tadpole → fish."
+      },
+      {
+        "id": "q4",
+        "text": "Lichen is the result of a symbiotic association between:",
+        "options": ["Algae and fungi", "Fungi and bacteria", "Algae and bacteria", "Algae and protozoa"],
+        "correctOptionIndex": 0,
+        "explanation": "Lichen is formed by the symbiotic relationship between algae and fungi."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following groups of organisms act upon dead organic materials and complete the nutrient cycle?",
+        "options": ["Producers", "Parasites", "Consumers", "Decomposers"],
+        "correctOptionIndex": 3,
+        "explanation": "Decomposers break down dead organic materials and return nutrients to the soil."
+      },
+      {
+        "id": "q6",
+        "text": "Which is an ecological model of the relationships that form a network of complex interactions among organisms in a community, from producers to decomposers?",
+        "options": ["Food chain", "A population", "Food web", "An ecosystem"],
+        "correctOptionIndex": 2,
+        "explanation": "A food web represents the complex feeding relationships in an ecosystem."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following organisms are pioneers in the succession of communities?",
+        "options": ["Lichens", "Ferns", "Conifers", "Flowering plants"],
+        "correctOptionIndex": 0,
+        "explanation": "Lichens are often the first organisms to colonize bare rock in primary succession."
+      },
+      {
+        "id": "q8",
+        "text": "Mutualism is a relationship between two species in which:",
+        "options": ["One species benefits at the expense of another", "One species benefits without affecting the other", "Neither species benefits", "Both species benefit"],
+        "correctOptionIndex": 3,
+        "explanation": "In mutualism, both species involved benefit from the relationship."
+      },
+      {
+        "id": "q9",
+        "text": "In the pyramid of biomass, which of the following trophic levels has the highest biomass?",
+        "options": ["Carnivores", "Producers", "Herbivores", "Secondary carnivores"],
+        "correctOptionIndex": 1,
+        "explanation": "Producers, such as plants, have the highest biomass in an ecosystem."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following represents the replacement of one community by another until a climax stage is reached?",
+        "options": ["Predation", "Succession", "Adaptation", "Co-operation"],
+        "correctOptionIndex": 1,
+        "explanation": "Succession is the process by which one community of species is replaced by another over time."
+      },
+      {
+        "id": "q11",
+        "text": "The physical location of an ecosystem in which a given species lives is called a:",
+        "options": ["Habitat", "Food zone", "Trophic level", "Community"],
+        "correctOptionIndex": 0,
+        "explanation": "A habitat is the natural environment where an organism lives."
+      },
+      {
+        "id": "q12",
+        "text": "A natural community interacting with its abiotic environment makes a(an):",
+        "options": ["Ecosystem", "Population", "Organ-system", "Organism"],
+        "correctOptionIndex": 0,
+        "explanation": "An ecosystem consists of a community of organisms and their physical environment."
+      },
+      {
+        "id": "q13",
+        "text": "Covering soil with materials such as leaves, stems, and grass cuttings to protect against soil erosion is known as:",
+        "options": ["Terracing", "Reforestation", "Strip cropping", "Mulching"],
+        "correctOptionIndex": 3,
+        "explanation": "Mulching involves covering soil with organic materials to prevent erosion and retain moisture."
+      },
+      {
+        "id": "q14",
+        "text": "In primary succession, the pioneer community does not include trees because the place:",
+        "options": ["Is without soil", "Does not get enough rain", "Does not get enough sunlight", "Is too cold for trees to grow"],
+        "correctOptionIndex": 0,
+        "explanation": "Primary succession begins on bare rock or soil, where trees cannot initially grow."
+      },
+      {
+        "id": "q15",
+        "text": "Ecology is a biological science that deals with all the following except:",
+        "options": ["An organism", "Community", "Ecosystem", "Population"],
+        "correctOptionIndex": 0,
+        "explanation": "Ecology studies the relationships between organisms and their environment, not individual organisms."
+      },
+      {
+        "id": "q16",
+        "text": "In tropical rain forests, epiphytes grow on the branches of large trees. This is an example of:",
+        "options": ["Parasitism", "Protocooperation", "Commensalism", "Mutualism"],
+        "correctOptionIndex": 2,
+        "explanation": "Epiphytes benefit from the support of the tree without harming it, which is commensalism."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following gases results in global warming when accumulated in the atmosphere?",
+        "options": ["Nitrogen", "Hydrogen", "Oxygen", "Carbon dioxide"],
+        "correctOptionIndex": 3,
+        "explanation": "Carbon dioxide is a greenhouse gas that contributes to global warming."
+      },
+      {
+        "id": "q18",
+        "text": "In a simple food chain, secondary consumers occupy:",
+        "options": ["2nd trophic level", "3rd trophic level", "1st trophic level", "4th trophic level"],
+        "correctOptionIndex": 1,
+        "explanation": "Secondary consumers feed on primary consumers, placing them in the 3rd trophic level."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following activities increases the biodiversity of our country?",
+        "options": ["Burning of fossil fuels", "Cutting trees", "Cultivation of a single crop", "Replanting of trees"],
+        "correctOptionIndex": 3,
+        "explanation": "Replanting trees helps restore habitats and increases biodiversity."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following organisms has autotrophic nutrition? Organisms that:",
+        "options": ["Live on plant bodies", "Feed on small organisms", "Grow on decayed matter", "Use light to prepare food"],
+        "correctOptionIndex": 3,
+        "explanation": "Autotrophs produce their own food using light energy through photosynthesis."
+      },
+      {
+        "id": "q21",
+        "text": "Which relationship best describes the interaction between lettuce and a rabbit?",
+        "options": ["Predator-prey", "Parasite-host", "Decomposer-scavenger", "Producer-consumer"],
+        "correctOptionIndex": 3,
+        "explanation": "Lettuce is a producer, and the rabbit is a consumer that eats the lettuce."
+      },
+      {
+        "id": "q22",
+        "text": "Which human activity will have the most direct impact on the oxygen-carbon dioxide cycle?",
+        "options": ["Destroying large forest areas", "Decreasing the use of water", "Enforcing laws to prevent the use of leaded gasoline", "Reducing the rate of ecological succession"],
+        "correctOptionIndex": 0,
+        "explanation": "Destroying forests reduces the number of trees that absorb CO₂ and release O₂."
+      },
+      {
+        "id": "q23",
+        "text": "An ecological unit that is self-sufficient in its energy and nutrient requirements is a(n):",
+        "options": ["Community", "Individual", "Ecosystem", "Population"],
+        "correctOptionIndex": 2,
+        "explanation": "An ecosystem is a self-sustaining unit that includes both biotic and abiotic components."
+      },
+      {
+        "id": "q24",
+        "text": "What is the role of nitrifying bacteria in the nitrogen cycle?",
+        "options": ["Decompose dead bodies of plants and animals", "Release free nitrogen into the atmosphere", "Produce nitrates for use by plants", "Build free nitrogen in their bodies"],
+        "correctOptionIndex": 2,
+        "explanation": "Nitrifying bacteria convert ammonia into nitrates, which plants can use."
+      },
+      {
+        "id": "q25",
+        "text": "Organisms that get energy from the breakdown of inorganic substances are called:",
+        "options": ["Autotrophs", "Chemoautotrophs", "Heterotrophs", "Omnivores"],
+        "correctOptionIndex": 1,
+        "explanation": "Chemoautotrophs obtain energy by oxidizing inorganic substances."
+      },
+      {
+        "id": "q26",
+        "text": "If you are assigned as a group leader of a tree-growing project in your locality, what should be your first task to complete the project successfully?",
+        "options": ["Design a fundraising program for the project", "Tell the society the importance of tree planting", "Discuss the way how to continue the project with group members", "Start preparation of the land where the trees are going to be planted"],
+        "correctOptionIndex": 3,
+        "explanation": "Preparing the land is crucial for the successful planting and growth of trees."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following food chains is correct?",
+        "options": ["Grasshopper → Leopard → Rodent", "Corn → Grouper → Parrot fish", "Algae → Parrot fish → Grouper", "Algae → Corn → Parrot fish"],
+        "correctOptionIndex": 2,
+        "explanation": "The correct food chain is Algae → Parrot fish → Grouper."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following statements is correct about the nitrogen cycle?",
+        "options": ["Bacteria in the soil are not helpful in the nitrogen cycle", "Denitrifying bacteria in the soil convert nitrogen into nitrates", "Green plants absorb nitrogen in the form of ammonia", "Nitrogen-fixing bacteria in the soil convert nitrogen into ammonia"],
+        "correctOptionIndex": 3,
+        "explanation": "Nitrogen-fixing bacteria convert atmospheric nitrogen into ammonia, which can be used by plants."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following adaptation mechanisms is used by animals in cold climates? They have:",
+        "options": ["Small body size", "Small ears", "Dark color", "Thin fur coat"],
+        "correctOptionIndex": 1,
+        "explanation": "Small ears help reduce heat loss in cold climates."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following is an adaptive mechanism for animals in cold climates?",
+        "options": ["They have a thin layer of fat", "They have thin skin", "They have a small surface area to volume ratio", "They are small in size"],
+        "correctOptionIndex": 2,
+        "explanation": "A small surface area to volume ratio helps retain body heat."
+      },
+      {
+        "id": "q31",
+        "text": "If a cow eats 10kg of grass per day, it does not increase its biomass. What is the most probable reason for this?",
+        "options": ["The digestive system of the cow is less efficient", "The grass has little nutrients to be converted to biomass", "Much of the ingested grass is used as an energy source", "The cow might have many parasites in its stomach"],
+        "correctOptionIndex": 2,
+        "explanation": "Most of the ingested grass is used for energy rather than biomass production."
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following is correct about a diversified terrestrial ecosystem?",
+        "options": ["The second trophic level is occupied by herbivores and omnivores", "Herbivores and carnivores occupy the third trophic level", "The first trophic level is occupied by herbivores and producers", "Carnivores and omnivores occupy the second trophic level"],
+        "correctOptionIndex": 0,
+        "explanation": "Herbivores and omnivores typically occupy the second trophic level in a diversified ecosystem."
+      },
+      {
+        "id": "q33",
+        "text": "Which of the following biomass is used as an energy gain for the organism?",
+        "options": ["Biomass lost in feces and urine", "Biomass ingested as food", "Biomass lost as heat during respiration", "Biomass used to provide energy for movement"],
+        "correctOptionIndex": 1,
+        "explanation": "Ingested food provides the energy needed for an organism's activities."
+      },
+      {
+        "id": "q34",
+        "text": "In an aquatic ecosystem, the biomass of zooplankton exceeds that of phytoplankton. So, how does the food chain remain stable?",
+        "options": ["Under such conditions, the phytoplankton feed on zooplankton", "Such a food chain does not exist in reality", "The number of phytoplankton should exceed that of zooplankton", "The energy contained in phytoplankton is more than that of zooplankton"],
+        "correctOptionIndex": 3,
+        "explanation": "Phytoplankton have higher energy content, supporting the food chain despite lower biomass."
+      },
+      {
+        "id": "q35",
+        "text": "Which of the following is true about the nitrogen cycle?",
+        "options": ["Pea and beans are legume plants and have nitrogen-fixing bacteria", "All bacteria in the soil can fix atmospheric nitrogen", "All green plants absorb nitrogen gas from the atmosphere", "Decomposers break down plant and animal remains and produce nitrogen"],
+        "correctOptionIndex": 0,
+        "explanation": "Legumes like peas and beans have nitrogen-fixing bacteria in their root nodules."
+      },
+      {
+        "id": "q36",
+        "text": "In the tropical rainforest, epiphytes grow on the branches of large trees. This is an example of:",
+        "options": ["Parasitism", "Protocooperation", "Commensalism", "Mutualism"],
+        "correctOptionIndex": 2,
+        "explanation": "Epiphytes benefit from the support of the tree without harming it, which is commensalism."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following plants is correctly matched with its adaptation features to survive in an extremely dry environment?",
+        "options": ["Cactus → Stores water in its spiny leaves", "Lobelia → Uses its roots to collect much water", "Coconut → Uses its succulent stem to store water", "Tumbleweeds → Scatter their seeds as far away as possible"],
+        "correctOptionIndex": 3,
+        "explanation": "Tumbleweeds scatter seeds widely to find suitable growing conditions."
+      },
+      {
+        "id": "q38",
+        "text": "Planting and growing trees is important to:",
+        "options": ["Increase global warming", "Reduce soil fertility", "Reduce global warming", "Increase soil erosion"],
+        "correctOptionIndex": 2,
+        "explanation": "Trees absorb CO₂, helping to mitigate global warming."
+      },
+      {
+        "id": "q39",
+        "text": "Which of the following processes removes carbon dioxide from the air?",
+        "options": ["Denitrification", "Fermentation", "Photosynthesis", "Respiration"],
+        "correctOptionIndex": 2,
+        "explanation": "Photosynthesis removes CO₂ from the air and releases oxygen."
+      },
+      {
+        "id": "q40",
+        "text": "Which structure of a leaf prevents excessive loss of water from leaf surfaces?",
+        "options": ["Spongy layer", "Palisade layer", "Air spaces", "Cuticle"],
+        "correctOptionIndex": 3,
+        "explanation": "The cuticle is a waxy layer that prevents water loss from leaves."
+      },
+      {
+        "id": "q41",
+        "text": "In the food chain, which of the following animals can be classified as a third-order consumer?",
+        "options": ["Rabbit", "Fern", "Hawk", "Lizard"],
+        "correctOptionIndex": 2,
+        "explanation": "A hawk is a third-order consumer as it feeds on secondary consumers like snakes."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following groups of plants live in symbiosis with nitrogen-fixing bacteria?",
+        "options": ["Mosses", "Grasses", "Conifers", "Legumes"],
+        "correctOptionIndex": 3,
+        "explanation": "Legumes have nitrogen-fixing bacteria in their root nodules."
+      },
+      {
+        "id": "q43",
+        "text": "A measure of the total amount of dry organic matter produced in a given community is known as:",
+        "options": ["Ecosystem", "Population", "Biomass", "Food chain"],
+        "correctOptionIndex": 2,
+        "explanation": "Biomass is the total mass of living organisms in a given area or ecosystem."
+      },
+      {
+        "id": "q44",
+        "text": "Which of the following processes occurs during the carbon cycle?",
+        "options": ["CO₂ is released into the air during photosynthesis", "CO₂ is removed from the air during the burning of fossil fuels", "CO₂ is released into the air during decomposition", "CO₂ is removed from the air during respiration"],
+        "correctOptionIndex": 2,
+        "explanation": "Decomposition releases CO₂ into the atmosphere as organic matter breaks down."
+      },
+      {
+        "id": "q45",
+        "text": "Which of the following characteristics is considered an adaptive mechanism for animals to live in the Arctic?",
+        "options": ["Large body size", "Dark color", "Thin fur", "Big ears"],
+        "correctOptionIndex": 0,
+        "explanation": "Large body size helps retain heat in cold environments."
+      },
+      {
+        "id": "q46",
+        "text": "Which of the following procedures of tree planting is correct?",
+        "options": ["Prepare the soil → Dig hole → Water it → Plant tree → Use stake → Press soil around", "Prepare the soil → Water it → Dig hole → Use stake → Plant tree → Press soil around", "Prepare the soil → Dig hole → Water it → Plant tree → Press soil around → Use stake", "Prepare the soil → Water it → Dig hole → Plant tree → Press soil around → Use stake"],
+        "correctOptionIndex": 2,
+        "explanation": "The correct procedure ensures the tree is planted securely and watered adequately."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following is correct about an autotroph? It:",
+        "options": ["Makes its own food", "Feeds on dead animal and plant material", "Feeds on plants only", "Feeds on animals only"],
+        "correctOptionIndex": 0,
+        "explanation": "Autotrophs produce their own food through photosynthesis or chemosynthesis."
+      },
+      {
+        "id": "q48",
+        "text": "In the carbon cycle, which of the following processes removes carbon dioxide from the atmosphere?",
+        "options": ["Respiration", "Photosynthesis", "Fermentation", "Combustion"],
+        "correctOptionIndex": 1,
+        "explanation": "Photosynthesis removes CO₂ from the atmosphere and converts it into organic matter."
+      },
+      {
+        "id": "q49",
+        "text": "How do poikilotherms adapt to cold weather? By:",
+        "options": ["Bathing in water", "Licking their body parts", "Wallowing in mud", "Basking in the sun"],
+        "correctOptionIndex": 3,
+        "explanation": "Basking in the sun helps poikilotherms regulate their body temperature."
+      },
+      {
+        "id": "q50",
+        "text": "Which of the following shows mutualism?",
+        "options": ["A flowering plant and its pollinator", "A flea sucking blood from a dog", "Epiphytes growing on branches of larger trees", "A crocodile and a tooth-cleaning bird"],
+        "correctOptionIndex": 0,
+        "explanation": "Mutualism occurs when both the flowering plant and its pollinator benefit from the interaction."
+      },
+      {
+        "id": "q51",
+        "text": "What is the significance of planting trees? It:",
+        "options": ["Increases the amount of carbon dioxide", "Reduces the number of wildlife", "Reduces the number of soil microorganisms", "Reduces the rate of soil erosion"],
+        "correctOptionIndex": 3,
+        "explanation": "Trees help stabilize soil and prevent erosion."
+      }
+    ]
+  }
+  

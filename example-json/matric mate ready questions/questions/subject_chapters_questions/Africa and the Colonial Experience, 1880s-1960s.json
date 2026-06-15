@@ -1,0 +1,224 @@
+{
+    "title": "Africa and the Colonial Experience",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The British colonial policy was primarily developed by ________________.",
+        "options": [
+          "Winston Churchill",
+          "Cecil Rhodes",
+          "Lord Lugard",
+          "Queen Victoria"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Lord Lugard was instrumental in developing British colonial policy, particularly the system of indirect rule."
+      },
+      {
+        "id": "q2",
+        "text": "The colonial policy of direct rule was adopted by the ______________.",
+        "options": [
+          "British",
+          "French",
+          "Portuguese",
+          "Dutch"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The French implemented a policy of direct rule in their colonies, contrasting with the British system of indirect rule."
+      },
+      {
+        "id": "q3",
+        "text": "The anti-colonial struggle in West Africa against the French was led by ______________.",
+        "options": [
+          "Samori Touré",
+          "Jomo Kenyatta",
+          "Kwame Nkrumah",
+          "Nelson Mandela"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Samori Touré led the resistance against French colonial expansion in West Africa."
+      },
+      {
+        "id": "q4",
+        "text": "The Mau Mau was an anti-colonial movement in ______________.",
+        "options": [
+          "Nigeria",
+          "Kenya",
+          "South Africa",
+          "Ghana"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Mau Mau movement was an anti-colonial rebellion that took place in Kenya."
+      },
+      {
+        "id": "q5",
+        "text": "______________ have been a serious political challenge for independent African states.",
+        "options": [
+          "Natural disasters",
+          "Ethnic conflicts",
+          "Industrial revolutions",
+          "Economic booms"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Ethnic conflicts have posed significant political challenges for many African states after independence."
+      },
+      {
+        "id": "q6",
+        "text": "What was the main difference between British and French colonial policies?",
+        "options": [
+          "The British used indirect rule, while the French used assimilation",
+          "The British used assimilation, while the French used indirect rule",
+          "Both followed a policy of direct rule",
+          "Neither used direct nor indirect rule"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The British employed indirect rule through local authorities, while the French pursued a policy of assimilation."
+      },
+      {
+        "id": "q7",
+        "text": "What was the main objective of colonial agriculture in Africa?",
+        "options": [
+          "To promote local food production",
+          "To supply raw materials to European industries",
+          "To help African farmers grow independently",
+          "To encourage sustainable farming practices"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Colonial agriculture primarily focused on producing raw materials for European industrial needs."
+      },
+      {
+        "id": "q8",
+        "text": "How did colonial mining affect African societies?",
+        "options": [
+          "It led to economic independence for African states",
+          "It created wealth for local African rulers",
+          "It exploited African labor for European industries",
+          "It reduced European control over Africa"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Colonial mining operations primarily exploited African labor to benefit European industrial interests."
+      },
+      {
+        "id": "q9",
+        "text": "What was the impact of colonial trade on Africa?",
+        "options": [
+          "Encouraged fair trade policies for Africans",
+          "Forced African economies to depend on European markets",
+          "Strengthened African industries",
+          "Eliminated forced labor systems"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Colonial trade created economic dependency on European markets in African economies."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following was a major political impact of colonialism in Africa?",
+        "options": [
+          "Establishment of strong African governments",
+          "Creation of artificial borders that led to conflicts",
+          "Increased political unity among African states",
+          "Strengthening of traditional African leadership"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Colonialism created artificial borders without regard for ethnic and cultural boundaries, leading to conflicts."
+      },
+      {
+        "id": "q11",
+        "text": "What was a major social impact of colonialism in Africa?",
+        "options": [
+          "Strengthening of traditional African cultures",
+          "Introduction of Western education and religion",
+          "Promotion of African languages and traditions",
+          "Increased economic equality among Africans"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Colonialism introduced Western education systems and religious practices, significantly impacting African societies."
+      },
+      {
+        "id": "q12",
+        "text": "What was one major economic impact of colonialism in Africa?",
+        "options": [
+          "Economic self-sufficiency for African nations",
+          "Dependence on cash crops for export",
+          "Development of strong African industries",
+          "Equal trade relations with Europe"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Colonialism created economic systems dependent on cash crops for export to European markets."
+      },
+      {
+        "id": "q13",
+        "text": "How did colonialism economically exploit Africa?",
+        "options": [
+          "It created free trade policies beneficial to Africans",
+          "It developed African-owned industries",
+          "It extracted raw materials for European industries",
+          "It reduced European influence on African economies"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Colonial economic exploitation primarily focused on extracting raw materials for European industrial use."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following best describes the long-term impact of colonialism on Africa?",
+        "options": [
+          "Economic independence",
+          "Industrial development",
+          "Political instability and economic dependence",
+          "Strengthening of African traditional economies"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Colonialism's long-term impact includes ongoing political instability and economic dependence on former colonial powers."
+      },
+      {
+        "id": "q15",
+        "text": "What was the main cause of the Mahdist Movement?",
+        "options": [
+          "Economic independence from European rule",
+          "Religious and political opposition to foreign rule",
+          "Support for European colonialism",
+          "Promotion of industrialization"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Mahdist Movement was primarily driven by religious and political opposition to foreign colonial rule."
+      },
+      {
+        "id": "q16",
+        "text": "What was a major effect of the Mahdist Movement?",
+        "options": [
+          "Strengthening of European colonial rule",
+          "Establishment of an independent Islamic state in Sudan",
+          "Complete European withdrawal from Africa",
+          "Increase in European control over the region"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Mahdist Movement resulted in the establishment of an independent Islamic state in Sudan."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following was a major settlement colony in Africa?",
+        "options": [
+          "Ghana",
+          "South Africa",
+          "Ethiopia",
+          "Sudan"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "South Africa was a major settlement colony where significant numbers of Europeans established permanent residence."
+      },
+      {
+        "id": "q18",
+        "text": "What was one major sacrifice Africans made to achieve political independence?",
+        "options": [
+          "Peaceful negotiations with colonial rulers",
+          "Armed struggles and loss of lives",
+          "Voluntary acceptance of colonial rule",
+          "Economic prosperity and stability"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Many African nations achieved independence through armed struggles that resulted in significant loss of life."
+      }
+    ]
+  }

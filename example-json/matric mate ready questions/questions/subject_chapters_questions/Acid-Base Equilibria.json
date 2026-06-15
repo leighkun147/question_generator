@@ -1,0 +1,632 @@
+{
+    "title": "Acid-Base Equilibria",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 90,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A Brønsted-Lowry base is defined as a substance that:",
+        "options": ["Acts as a proton donor", "Increases [H+] when placed in water", "Decreases [H+] when placed in water", "Acts as a proton acceptor"],
+        "correctOptionIndex": 3,
+        "explanation": "A Brønsted-Lowry base is a proton acceptor."
+      },
+      {
+        "id": "q2",
+        "text": "Given the reaction HC2O4– (aq) + H2O (l) ⇌ H3O+ (aq) + C2O42– (aq), which of the following is a conjugate acid-base pair?",
+        "options": ["HC2O4– and H2O", "HC2O4– and H3O+", "HC3O2– and H3O", "HC3O2– and H2O"],
+        "correctOptionIndex": 1,
+        "explanation": "HC2O4– and H3O+ form a conjugate acid-base pair."
+      },
+      {
+        "id": "q3",
+        "text": "In the reaction AlCl3 + Cl– ⇌ AlCl4–, AlCl3 acts as a:",
+        "options": ["Salt", "Lewis acid", "Lewis base", "Brønsted base"],
+        "correctOptionIndex": 1,
+        "explanation": "AlCl3 acts as a Lewis acid by accepting an electron pair from Cl–."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is the conjugate base of HCO3–?",
+        "options": ["OH–", "CO3–2", "H2CO3", "HCO3+"],
+        "correctOptionIndex": 1,
+        "explanation": "The conjugate base of HCO3– is CO3–2."
+      },
+      {
+        "id": "q5",
+        "text": "What is the pH of an aqueous solution at 25°C in which [OH–] is 0.00250 M?",
+        "options": ["2.60", "11.4", "3.60", "12.4"],
+        "correctOptionIndex": 1,
+        "explanation": "pOH = -log[OH–] = -log(0.00250) = 2.60. pH = 14 - pOH = 14 - 2.60 = 11.4."
+      },
+      {
+        "id": "q6",
+        "text": "A substance that is capable of acting as both an acid and a base is:",
+        "options": ["Amphiprotic", "Diprotic", "Conjugated", "Binary acid-base"],
+        "correctOptionIndex": 0,
+        "explanation": "An amphiprotic substance can act as both an acid and a base."
+      },
+      {
+        "id": "q7",
+        "text": "The magnitude of Kw indicates that:",
+        "options": ["Water autoionizes very slowly", "Water autoionizes very quickly", "Water autoionizes only to a very small extent", "Water autoionizes completely"],
+        "correctOptionIndex": 2,
+        "explanation": "The ion product constant (Kw) for water is very small, indicating that water autoionizes only to a very small extent."
+      },
+      {
+        "id": "q8",
+        "text": "When sodium acetate is added to an aqueous solution of acetic acid, its pH:",
+        "options": ["Increases", "Remains constant", "Decreases", "May increase or decrease"],
+        "correctOptionIndex": 0,
+        "explanation": "Adding sodium acetate to acetic acid forms a buffer solution, which increases the pH."
+      },
+      {
+        "id": "q9",
+        "text": "pKa values of three acids A, B, and C are 4.5, 3.5, and 6.5, respectively. Which of the following represents the correct order of acid strength?",
+        "options": ["A > B > C", "C > A > B", "B > A > C", "C > B > A"],
+        "correctOptionIndex": 2,
+        "explanation": "The lower the pKa value, the stronger the acid. Therefore, B (pKa = 3.5) > A (pKa = 4.5) > C (pKa = 6.5)."
+      },
+      {
+        "id": "q10",
+        "text": "An acid buffer can be prepared by mixing solutions of:",
+        "options": ["Sodium chloride and hydrochloric acid", "Sodium borate and boric acid", "Sodium sulfate and sulfuric acid", "Sodium hydroxide and hydrochloric acid"],
+        "correctOptionIndex": 1,
+        "explanation": "An acid buffer can be prepared by mixing a weak acid (boric acid) and its conjugate base (sodium borate)."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following is not true about strong acid-strong base titration?",
+        "options": ["The pH is low at the beginning of the titration", "At the equivalence point, the pH is 7.00", "Any indicator whose color changes in the pH range from about 4 to 10 can be used", "None of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "At the equivalence point, the pH is not necessarily 7.00 for strong acid-strong base titrations."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following salts will yield a basic solution on dissolution in water?",
+        "options": ["A salt of weak acid and weak base", "A salt of strong acid and strong base", "A salt of weak acid and strong base", "A salt of strong acid and weak base"],
+        "correctOptionIndex": 2,
+        "explanation": "A salt of a weak acid and a strong base will yield a basic solution."
+      },
+      {
+        "id": "q13",
+        "text": "A more generalized acid-base concept is that of:",
+        "options": ["Brønsted and Lowry", "Lewis", "Arrhenius", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The Lewis acid-base concept is more generalized, as it includes electron pair acceptance/donation."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following anions is the weakest base?",
+        "options": ["NO2–", "CH3COO–", "NO3–", "PO4–3"],
+        "correctOptionIndex": 2,
+        "explanation": "NO3– is the weakest base among the given options."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following buffer solutions has a pH greater than 7?",
+        "options": ["CH3COOH/CH3COONa", "HCOOH/HCOOK", "CH3COOH/CH3COONH4", "NH4OH/NH4Cl"],
+        "correctOptionIndex": 0,
+        "explanation": "CH3COOH/CH3COONa is a buffer solution with a pH greater than 7."
+      },
+      {
+        "id": "q16",
+        "text": "A Brønsted-Lowry base is defined as a substance that:",
+        "options": ["Increases [H+] when placed in H2O", "Decreases [H+] when placed in H2O", "Increases [OH–] when placed in H2O", "Acts as a proton acceptor", "Acts as a proton donor"],
+        "correctOptionIndex": 3,
+        "explanation": "A Brønsted-Lowry base acts as a proton acceptor."
+      },
+      {
+        "id": "q17",
+        "text": "Which below best describes the behavior of an amphoteric hydroxide in water?",
+        "options": ["Dissolves in NaOH only", "Dissolves in HCl only", "Forms a precipitate in NaOH only", "Forms a precipitate in HCl only", "Dissolves in NaOH or HCl"],
+        "correctOptionIndex": 4,
+        "explanation": "An amphoteric hydroxide can dissolve in both NaOH and HCl."
+      },
+      {
+        "id": "q18",
+        "text": "Which one of the following statements regarding Kw is false?",
+        "options": ["pKw is 14.00 at 25°C", "The value of Kw is always 1.0 × 10⁻¹⁴", "Kw changes with temperature", "The value of Kw shows that water is a weak acid", "Kw is known as the ion product of water"],
+        "correctOptionIndex": 3,
+        "explanation": "The value of Kw does not show that water is a weak acid; it shows that water autoionizes to a very small extent."
+      },
+      {
+        "id": "q19",
+        "text": "Of the following acids, which is a strong acid?",
+        "options": ["HNO2", "H2CO3", "HNO3", "HClO", "HF"],
+        "correctOptionIndex": 2,
+        "explanation": "HNO3 is a strong acid."
+      },
+      {
+        "id": "q20",
+        "text": "Which one of the following is the weakest acid?",
+        "options": ["HF (Ka = 6.8 × 10⁻⁴)", "HClO (Ka = 3.0 × 10⁻⁸)", "HNO2 (Ka = 4.5 × 10⁻⁴)", "HCN (Ka = 4.9 × 10⁻¹⁰)", "Acetic acid (Ka = 1.8 × 10⁻⁵)"],
+        "correctOptionIndex": 3,
+        "explanation": "HCN is the weakest acid among the given options."
+      },
+      {
+        "id": "q21",
+        "text": "In which one of the following solutions is silver chloride the most soluble?",
+        "options": ["0.181 M HCl", "0.0176 M NH3", "0.744 M AgNO3", "Pure water", "0.181 M NaCl"],
+        "correctOptionIndex": 1,
+        "explanation": "Silver chloride is most soluble in 0.0176 M NH3 due to the formation of a complex ion with ammonia."
+      },
+      {
+        "id": "q22",
+        "text": "HA is a weak acid. Which equilibrium corresponds to the equilibrium constant Kb for A?",
+        "options": ["HA (aq) + H2O (l) ⇌ H2A+ (aq) + OH– (aq)", "A– (aq) + H3O+ (aq) ⇌ HA (aq) + H2O (l)", "HA (aq) + OH– (aq) ⇌ H2O (l) + H+ (aq)", "A– (aq) + H2O (l) ⇌ HA (aq) + OH– (aq)", "A– (aq) + OH– (aq) ⇌ HOA2– (aq)"],
+        "correctOptionIndex": 3,
+        "explanation": "The equilibrium constant Kb for A corresponds to A– (aq) + H2O (l) ⇌ HA (aq) + OH– (aq)."
+      },
+      {
+        "id": "q23",
+        "text": "Which species is a Lewis base? Cl– + BCl3 ⇌ BCl4–",
+        "options": ["Cl–", "BCl3", "BCl4–", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Cl– is a Lewis base as it donates an electron pair to BCl3."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following aqueous solutions has the highest [OH–]?",
+        "options": ["A solution with a pH of 3.0", "A 1 × 10⁻⁴ M solution of HNO3", "A solution with a pOH of 12.0", "Pure water", "A 1 × 10⁻³ M solution of NH4Cl"],
+        "correctOptionIndex": 2,
+        "explanation": "A solution with a pOH of 12.0 has the highest [OH–]."
+      },
+      {
+        "id": "q25",
+        "text": "A 0.0035 M aqueous solution of a particular compound has pH = 2.46. The compound is:",
+        "options": ["A weak base", "A weak acid", "A strong acid", "A strong base", "A salt"],
+        "correctOptionIndex": 1,
+        "explanation": "A weak acid would have a pH in this range."
+      },
+      {
+        "id": "q26",
+        "text": "In acidic solution:",
+        "options": ["[H3O+] > [OH–]", "[H3O+] = [OH–]", "[H3O+] < [OH–]", "[OH–] > 7.00", "[H3O+] = 0M"],
+        "correctOptionIndex": 0,
+        "explanation": "In acidic solutions, [H3O+] > [OH–]."
+      },
+      {
+        "id": "q27",
+        "text": "Hydrochloric acid is a strong acid. This means that:",
+        "options": ["HCl dissociates completely to H+ (aq) and Cl– (aq) when it dissolves in water", "HCl does not dissociate at all when it is dissolved in water", "HCl produces a gaseous product when it is neutralized", "HCl cannot be neutralized by a weak base", "Aqueous solutions of HCl contain equal concentrations of H+ (aq) and OH– (aq)"],
+        "correctOptionIndex": 0,
+        "explanation": "HCl dissociates completely in water, releasing H+ and Cl– ions."
+      },
+      {
+        "id": "q28",
+        "text": "Of the following, which is the strongest acid?",
+        "options": ["HIO4", "HIO3", "HIO2", "HIO", "The acid strength of all of the above is the same"],
+        "correctOptionIndex": 0,
+        "explanation": "HIO4 is the strongest acid among the given options."
+      },
+      {
+        "id": "q29",
+        "text": "What is the conjugate acid of NH3?",
+        "options": ["NH3", "NH2+", "NH3+", "NH4+", "NH4OH"],
+        "correctOptionIndex": 3,
+        "explanation": "The conjugate acid of NH3 is NH4+."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following could be added to a solution of sodium acetate to produce a buffer?",
+        "options": ["Acetic acid only", "Acetic acid or hydrochloric acid", "Hydrochloric acid only", "Potassium acetate only", "Sodium chloride or potassium acetate"],
+        "correctOptionIndex": 0,
+        "explanation": "Acetic acid can be added to sodium acetate to produce a buffer solution."
+      },
+      {
+        "id": "q31",
+        "text": "What change will be caused by the addition of a small amount of HCl to a solution containing fluoride ions and hydrogen fluoride?",
+        "options": ["The concentration of hydronium ions will increase significantly", "The concentration of fluoride ions will increase as will the concentration of hydronium ions", "The concentration of hydrogen fluoride will decrease and the concentration of fluoride ions will increase", "The concentration of fluoride ion will decrease and the concentration of hydrogen fluoride will increase", "The fluoride ions will precipitate out of solution as its acid salt"],
+        "correctOptionIndex": 3,
+        "explanation": "Adding HCl will shift the equilibrium, decreasing [F–] and increasing [HF]."
+      },
+      {
+        "id": "q32",
+        "text": "Of the following solutions, which has the greatest buffering capacity?",
+        "options": ["0.521 M HC2H3O2 and 0.217 M NaC2H3O2", "0.821 M HC2H3O2 and 0.713 M NaC2H3O2", "0.365 M HC2H3O2 and 0.497 M NaC2H3O2", "0.121 M HC2H3O2 and 0.116 M NaC2H3O2", "They are all buffer solutions and would all have the same capacity"],
+        "correctOptionIndex": 1,
+        "explanation": "The solution with the highest concentrations of acid and its conjugate base will have the greatest buffering capacity."
+      },
+      {
+        "id": "q33",
+        "text": "A 25.0 mL sample of a solution of an unknown compound is titrated with a 0.115 M NaOH solution. The titration curve here was obtained. The unknown compound is:",
+        "options": ["A strong acid", "A strong base", "A weak acid", "A weak base", "Neither an acid nor a base"],
+        "correctOptionIndex": 2,
+        "explanation": "The titration curve indicates that the unknown compound is a weak acid."
+      },
+      {
+        "id": "q34",
+        "text": "Cyanide ions form very stable complex ions with several metal ions. What is the concentration of free Ag+(aq) in a solution that initially contains 1.3 mol of Ag(CN)2- per liter of solution? Kf for Ag(CN)2- is 4.5 x 10^10.",
+        "options": ["5.2 x 10^3 M", "7.3 x 10^-12 M", "1.9 x 10^-4 M", "2.7 x 10^-6 M", "3.1 x 10^-4 M"],
+        "correctOptionIndex": 3,
+        "explanation": "The concentration of free Ag+ is calculated using the formation constant (Kf) for the complex ion."
+      },
+      {
+        "id": "q35",
+        "text": "Which compound listed below has the greatest molar solubility in water?",
+        "options": ["Ag3PO4 (Ksp = 1.8 x 10^-18)", "CdCO3 (Ksp = 5.2 x 10^-12)", "Cd(OH)2 (Ksp = 2.5 x 10^-14)", "Sr3(PO4)2 (Ksp = 1.0 x 10^-31)", "ZnCO3 (Ksp = 1.4 x 10^-11)"],
+        "correctOptionIndex": 4,
+        "explanation": "ZnCO3 has the highest Ksp value, indicating the greatest molar solubility."
+      },
+      {
+        "id": "q36",
+        "text": "The molar solubility of _______ is not affected by the pH of the solution.",
+        "options": ["Na3PO4", "NaF", "KNO3", "AlCl3", "Ca(OH)2"],
+        "correctOptionIndex": 2,
+        "explanation": "KNO3 is a neutral salt, and its solubility is not affected by pH."
+      },
+      {
+        "id": "q37",
+        "text": "A solution is prepared by dissolving 0.23 mol of benzoic acid and 0.27 mol of sodium benzoate in water sufficient to yield 1.00 L of solution. The addition of 0.05 mol of NaOH to this buffer solution causes the pH to increase slightly. The pH does not increase drastically because the NaOH reacts with the _______ present in the buffer solution. The Ka of benzoic acid is 6.3 × 10^-5.",
+        "options": ["H2O", "H3O+", "benzoate", "benzoic acid", "This is a buffer solution: the pH does not change upon addition of acid or base"],
+        "correctOptionIndex": 2,
+        "explanation": "NaOH reacts with benzoic acid in the buffer solution, preventing a drastic pH change."
+      },
+      {
+        "id": "q38",
+        "text": "Which is the correct Ksp expression for PbCl2 (s) dissolving in water?",
+        "options": ["Ksp = [Pb2+] [Cl–]2", "Ksp = [Pb2+] [Cl–]", "Ksp = [Pb2+]2 [Cl–]", "Ksp=[Pb+][Cl2-]"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct Ksp expression for PbCl2 is Ksp = [Pb2+] [Cl–]2."
+      },
+      {
+        "id": "q39",
+        "text": "A solution of NaF is added dropwise to a solution that is 0.0122 M in Ba²⁺. When the concentration of F⁻ exceeds ______ M, BaF₂ will precipitate. Neglect volume changes. For BaF₂, Ksp = 1.7 × 10⁻⁶.",
+        "options": ["7.0 × 10⁻⁵", "1.2 × 10⁻²", "2.1 × 10⁻⁸", "3.0 × 10⁻³", "1.4 × 10⁻⁴"],
+        "correctOptionIndex": 0,
+        "explanation": "BaF2 will precipitate when [F–] exceeds the value calculated from the Ksp expression."
+      },
+      {
+        "id": "q40",
+        "text": "The base-dissociation constant, Kb, for pyridine, C₅H₅N, is 1.4 × 10⁻⁹. The acid-dissociation constant, Ka, for the pyridinium ion, C₅H₅NH⁺, is:",
+        "options": ["1.0 × 10⁻⁷", "1.4 × 10⁻²³", "7.1 × 10⁻⁴", "1.4 × 10⁻⁵", "7.1 × 10⁻⁶"],
+        "correctOptionIndex": 3,
+        "explanation": "Ka = Kw / Kb = 1.0 × 10⁻¹⁴ / 1.4 × 10⁻⁹ = 1.4 × 10⁻⁵."
+      },
+      {
+        "id": "q41",
+        "text": "The Ka of benzoic acid is 6.30 × 10⁻⁵. The pH of a buffer prepared by combining 50.0 mL of 1.00 M potassium benzoate and 50.0 mL of 1.00 M benzoic acid is:",
+        "options": ["1.705", "0.851", "3.406", "4.201", "2.383"],
+        "correctOptionIndex": 3,
+        "explanation": "The pH of the buffer can be calculated using the Henderson-Hasselbalch equation."
+      },
+      {
+        "id": "q42",
+        "text": "What is the concentration (in M) of hydroxide ions in a solution at 25.0 °C with pH = 4.282?",
+        "options": ["4.28", "9.72", "1.92 × 10⁻¹⁰", "5.22 × 10⁻⁵", "none of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "[OH–] = 10⁻¹⁴ / 10⁻⁴.²⁸² = 1.92 × 10⁻¹⁰."
+      },
+      {
+        "id": "q43",
+        "text": "A 25.0 mL sample of a solution of a monoprotic acid is titrated with a 0.115 M NaOH solution. The titration curve below was obtained. Which of the following indicators would be best for this titration?",
+        "options": ["methyl red", "bromothymol blue", "thymol blue", "phenolphthalein", "bromocresol purple"],
+        "correctOptionIndex": 3,
+        "explanation": "Phenolphthalein is suitable for this titration as it changes color in the pH range of 8.3-10.0."
+      },
+      {
+        "id": "q44",
+        "text": "A 0.500 mole sample of which compound below, when placed in water, gives the lowest concentration of anions?",
+        "options": ["NaNO₂", "HNO₂", "Pb(NO₃)₂", "Al(NO₃)₃", "a and b would produce the same amount"],
+        "correctOptionIndex": 3,
+        "explanation": "Al(NO₃)₃ produces the lowest concentration of anions due to its higher charge."
+      },
+      {
+        "id": "q45",
+        "text": "The conjugate base of HSO₄⁻ is:",
+        "options": ["OH⁻", "H₂SO₄", "SO₄²⁻", "HSO₄⁻", "H₂SO₃"],
+        "correctOptionIndex": 2,
+        "explanation": "The conjugate base of HSO₄⁻ is SO₄²⁻."
+      },
+      {
+        "id": "q46",
+        "text": "What is the concentration of the hydroxide ion in pure water at 25°C?",
+        "options": ["0 M", "1 × 10⁻⁷ M", "1 × 10⁻¹⁴ M", "14 M"],
+        "correctOptionIndex": 1,
+        "explanation": "[OH–] = 1 × 10⁻⁷ M in pure water at 25°C."
+      },
+      {
+        "id": "q47",
+        "text": "What is the pH of an aqueous solution at 25.0 °C in which [H⁺] is 0.00250 M?",
+        "options": ["2.60", "−2.60", "3.40", "−3.40", "11.4"],
+        "correctOptionIndex": 0,
+        "explanation": "pH = -log[H⁺] = -log(0.00250) = 2.60."
+      },
+      {
+        "id": "q48",
+        "text": "What is the [OH⁻] in a solution that has a pH of 5?",
+        "options": ["1 × 10⁻¹⁴ M", "1 × 10⁻⁵ M", "1 × 10⁻⁹ M", "1 × 10⁺⁵ M", "1 × 10⁺⁹ M"],
+        "correctOptionIndex": 2,
+        "explanation": "[OH–] = 10⁻¹⁴ / 10⁻⁵ = 1 × 10⁻⁹ M."
+      },
+      {
+        "id": "q49",
+        "text": "What is the concentration of hydronium ions, H₃O⁺, in a solution at 25.0 °C with pOH = 4.282?",
+        "options": ["4.28 M", "9.72 M", "1.92 × 10⁻¹⁰ M", "5.22 × 10⁻⁵ M", "1.66 × 10⁴ M"],
+        "correctOptionIndex": 3,
+        "explanation": "[H₃O⁺] = 10⁻¹⁴ / 10⁻⁴.²⁸² = 5.22 × 10⁻⁵ M."
+      },
+      {
+        "id": "q50",
+        "text": "What is the pH of a 0.00005 M solution of barium hydroxide?",
+        "options": ["4.0", "4.3", "5.0", "9.7", "10.0"],
+        "correctOptionIndex": 3,
+        "explanation": "pOH = -log[OH–] = -log(0.00005) = 4.3. pH = 14 - 4.3 = 9.7."
+      },
+      {
+        "id": "q51",
+        "text": "In a basic solution:",
+        "options": ["[H₃O⁺] = [OH⁻]", "[H₃O⁺] > [OH⁻]", "[H₃O⁺] < [OH⁻]", "[H₃O⁺] = 0 M", "[OH⁻] > 7.00"],
+        "correctOptionIndex": 2,
+        "explanation": "In a basic solution, [H₃O⁺] < [OH⁻]."
+      },
+      {
+        "id": "q52",
+        "text": "Which one of the following statements regarding Kw is false?",
+        "options": ["pKw is 14.00 at 25°C", "The value of Kw is always 1.0 × 10⁻¹⁴", "Kw changes with temperature", "The value of Kw shows that water is a weak acid", "Kw is known as the ion product of water"],
+        "correctOptionIndex": 1,
+        "explanation": "The value of Kw is not always 1.0 × 10⁻¹⁴; it changes with temperature."
+      },
+      {
+        "id": "q53",
+        "text": "What is the pOH of a 0.002 M solution of NaNO₂? HNO₂, Ka = 5.0 × 10⁻⁴",
+        "options": ["3.15", "3.60", "6.70", "10.85", "13.40"],
+        "correctOptionIndex": 0,
+        "explanation": "pOH = -log[OH–]. The [OH–] can be calculated from the Ka value and the concentration of NaNO₂."
+      },
+      {
+        "id": "q54",
+        "text": "A 0.1-molar solution of acetic acid (CH₃COOH) has a pH of about:",
+        "options": ["1", "3", "7", "10", "14"],
+        "correctOptionIndex": 1,
+        "explanation": "A 0.1-molar solution of acetic acid has a pH of about 3."
+      },
+      {
+        "id": "q55",
+        "text": "Ka, the acid dissociation constant, for an acid is 9 × 10⁻⁴ at room temperature. At this temperature, what is the approximate percent dissociation of the acid in a 1.0 M solution?",
+        "options": ["0.03%", "0.09%", "3%", "5%"],
+        "correctOptionIndex": 1,
+        "explanation": "Percent dissociation = (Ka / [HA]) * 100 = (9 × 10⁻⁴ / 1.0) * 100 = 0.09%."
+      },
+      {
+        "id": "q56",
+        "text": "What is the ionization constant, Ka for a weak monoprotic acid if a 0.30-molar solution has a pH of 4.0?",
+        "options": ["9.7 × 10⁻¹⁰", "4.7 × 10⁻²", "1.7 × 10⁻⁶", "3.0 × 10⁻⁴", "3.3 × 10⁻⁸"],
+        "correctOptionIndex": 2,
+        "explanation": "Ka = [H⁺]² / [HA] = 10⁻⁴ / 0.30 = 1.7 × 10⁻⁶."
+      },
+      {
+        "id": "q57",
+        "text": "Phenol, C₆H₅OH, has a Ka = 1.0 × 10⁻¹⁰. What is the pH of a 0.010 M solution of phenol?",
+        "options": ["2", "5", "6", "10", "12"],
+        "correctOptionIndex": 1,
+        "explanation": "pH = -log[H⁺]. The [H⁺] can be calculated from the Ka value and the concentration of phenol."
+      },
+      {
+        "id": "q58",
+        "text": "IO₃⁻ + HC₂H₃O₂ ⇆ HIO₃ + C₂H₃O₂⁻. The above equation has an equilibrium constant that is less than 1. What are the relative strengths of the acids and bases?",
+        "options": ["HIO₃ < HC₂H₃O₂; IO₃⁻ < C₂H₃O₂⁻", "HIO₃ < HC₂H₃O₂; IO₃⁻ > C₂H₃O₂⁻", "HIO₃ > HC₂H₃O₂; IO₃⁻ > C₂H₃O₂⁻", "HIO₃ > HC₂H₃O₂; IO₃⁻ < C₂H₃O₂⁻", "HIO₃ = HC₂H₃O₂; IO₃⁻ = C₂H₃O₂⁻"],
+        "correctOptionIndex": 1,
+        "explanation": "Since the equilibrium constant is less than 1, HIO₃ is a weaker acid than HC₂H₃O₂, and IO₃⁻ is a stronger base than C₂H₃O₂⁻."
+      },
+      {
+        "id": "q59",
+        "text": "H₂C₃H₂O₄ + 2H₂O ⇆ 2H₃O⁺ + C₃H₂O₄²⁻. As shown above, malonic acid is a diprotic acid. The successive equilibrium constants are 1.5 × 10⁻³ (Ka₁) and 2.0 × 10⁻⁶ (Ka₂). What is the equilibrium constant for the above reaction?",
+        "options": ["1.0 × 10⁻¹⁴", "2.0 × 10⁻⁶", "4.0 × 10⁻¹²", "3.0 × 10⁻⁹", "1.5 × 10⁻³"],
+        "correctOptionIndex": 2,
+        "explanation": "The equilibrium constant for the reaction is Ka₁ * Ka₂ = 1.5 × 10⁻³ * 2.0 × 10⁻⁶ = 4.0 × 10⁻¹²."
+      },
+      {
+        "id": "q60",
+        "text": "H₂PO₄⁻ + H₂O ⇆ H₃O⁺ + HPO₄²⁻. Which species, in the above equilibrium, behave as bases?",
+        "options": ["I) HPO₄²⁻", "II) H₂PO₄⁻", "III) H₂O", "I only", "I and II", "II and III", "I and III", "III only"],
+        "correctOptionIndex": 6,
+        "explanation": "HPO₄²⁻ and H₂O behave as bases in the equilibrium."
+      },
+      {
+        "id": "q61",
+        "text": "HC₃H₅O₂ + HCOO⁻ ⇆ HCOOH + C₃H₅O₂⁻. The equilibrium constant, K, for the above equilibrium is 7.2 × 10⁻². This value implies which of the following?",
+        "options": ["The concentration of HC₃H₅O₂ and HCOO⁻ will always be equal.", "C₃H₅O₂⁻ is a stronger base than HCOO⁻.", "HC₃H₅O₂ is a stronger acid than HCOOH.", "HCOO⁻ is a stronger base than C₃H₅O₂⁻.", "The value of the equilibrium does not depend on the temperature."],
+        "correctOptionIndex": 1,
+        "explanation": "C₃H₅O₂⁻ is a stronger base than HCOO⁻, as indicated by the equilibrium constant."
+      },
+      {
+        "id": "q62",
+        "text": "The calculation of [H⁺] concentration and pH for weak acids is more complex than for strong acids due to:",
+        "options": ["The incomplete ionization of weak acids.", "The low Ka value for strong acids.", "The more complex atomic structures of strong acids.", "The low percent ionization of strong acids.", "The inconsistent Kb value for strong acids."],
+        "correctOptionIndex": 0,
+        "explanation": "Weak acids do not fully dissociate in water, making the calculation of [H⁺] and pH more complex."
+      },
+      {
+        "id": "q63",
+        "text": "The general reaction of an acid dissolving in water may be shown as: HA + HOH ⇆ H₃O⁺ + A⁻. One of the two conjugate acid-base pairs for this reaction is:",
+        "options": ["HA and HOH", "HA and A⁻", "HOH and A⁻", "H₃O⁺ and A⁻", "HA and H₃O⁺"],
+        "correctOptionIndex": 1,
+        "explanation": "HA and A⁻ form a conjugate acid-base pair."
+      },
+      {
+        "id": "q64",
+        "text": "Strong acids are those which:",
+        "options": ["Have an equilibrium lying far to the left.", "Yield a really weak (“pathetic” in fact) conjugate base when reacting with water.", "Have a conjugate base which is a stronger base than water.", "Readily remove the H⁺ ions from water.", "Are only slightly dissociated (ionized) at equilibrium."],
+        "correctOptionIndex": 3,
+        "explanation": "Strong acids readily dissociate in water, releasing H⁺ ions."
+      },
+      {
+        "id": "q65",
+        "text": "When calculating the pH of a hydrofluoric acid solution (Ka = 7.2 × 10⁻⁴) from its concentration, the contribution of water ionizing (Kw = 1.0 × 10⁻¹⁴) is usually ignored because:",
+        "options": ["Hydrofluoric acid is such a weak acid.", "Hydrofluoric acid can dissolve glass.", "The ionization of water provides relatively few H⁺ ions.", "The [OH⁻] for pure water is unknown.", "The conjugate base of HF is such a strong base."],
+        "correctOptionIndex": 2,
+        "explanation": "The ionization of water provides relatively few H⁺ ions compared to the dissociation of hydrofluoric acid."
+      },
+      {
+        "id": "q66",
+        "text": "The percent dissociation (percent ionization) for weak acids:",
+        "options": ["Is always the same for a given acid, no matter what the concentration.", "Usually increases as the acid becomes more concentrated.", "Compares the amount of acid that has dissociated at equilibrium with the initial concentration of the acid.", "May only be used to express the dissociation of weak acids.", "Has no meaning for polyprotic acids."],
+        "correctOptionIndex": 2,
+        "explanation": "Percent dissociation compares the amount of acid that has dissociated at equilibrium with the initial concentration of the acid."
+      },
+      {
+        "id": "q67",
+        "text": "The [OH⁻] of a certain aqueous solution is 1.0 × 10⁻⁵ M. The pH of this same solution must be:",
+        "options": ["1.0 × 10⁻¹⁴", "5.00", "7.00", "9.00", "12.00"],
+        "correctOptionIndex": 3,
+        "explanation": "pOH = -log[OH–] = 5.00. pH = 14 - pOH = 14 - 5.00 = 9.00."
+      },
+      {
+        "id": "q68",
+        "text": "In many calculations for the pH of a weak acid from the concentration of the acid, an assumption is made that often takes the form [HA]ₒ − x = [HA]ₒ. This:",
+        "options": ["Is valid because x is very small compared to the initial concentration of the weak acid.", "Is valid because the concentration of the acid changes by such large amounts.", "Is valid because the actual value of x cannot be known.", "Is valid because pH is not dependent upon the concentration of the weak acid.", "Approximation is always shown to be valid and so need not be checked."],
+        "correctOptionIndex": 0,
+        "explanation": "The assumption is valid because x (the amount of acid dissociated) is very small compared to the initial concentration of the weak acid."
+      },
+      {
+        "id": "q69",
+        "text": "What is the pH of a 0.01-molar solution of NaOH?",
+        "options": ["1", "2", "8", "10", "12"],
+        "correctOptionIndex": 3,
+        "explanation": "pOH = -log[OH–] = -log(0.01) = 2. pH = 14 - pOH = 14 - 2 = 12."
+      },
+      {
+        "id": "q70",
+        "text": "What is the volume of 0.05-molar HCl that is required to neutralize 50 mL of a 0.10-molar Mg(OH)₂ solution?",
+        "options": ["100 mL", "200 mL", "300 mL", "400 mL", "500 mL"],
+        "correctOptionIndex": 1,
+        "explanation": "The volume of HCl required can be calculated using the stoichiometry of the neutralization reaction."
+      },
+      {
+        "id": "q71",
+        "text": "Which of the following best describes the pH of a 0.01-molar solution of HBrO? (Ka = 2 × 10−9)",
+        "options": ["Less than or equal to 2", "Between 2 and 7", "7", "Between 7 and 11", "Greater than or equal to 11"],
+        "correctOptionIndex": 1,
+        "explanation": "The pH of a 0.01-molar solution of HBrO is between 2 and 7."
+      },
+      {
+        "id": "q72",
+        "text": "Which of the following species is amphoteric?",
+        "options": ["H+", "CO2−", "HCO3−", "H2CO3", "H2"],
+        "correctOptionIndex": 2,
+        "explanation": "HCO3− is amphoteric, as it can act as both an acid and a base."
+      },
+      {
+        "id": "q73",
+        "text": "How many liters of distilled water must be added to 1 liter of an aqueous solution of HCl with a pH of 1 to create a solution with a pH of 2?",
+        "options": ["0.1 L", "0.9 L", "2 L", "9 L", "10 L"],
+        "correctOptionIndex": 1,
+        "explanation": "Adding 0.9 L of distilled water to 1 L of a solution with pH 1 will result in a solution with pH 2."
+      },
+      {
+        "id": "q74",
+        "text": "A 1-molar solution of a very weak monoprotic acid has a pH of 5. What is the value of Ka for the acid?",
+        "options": ["Ka = 1 × 10−10", "Ka = 1 × 10−7", "Ka = 1 × 10−5", "Ka = 1 × 10−2", "Ka = 1 × 10−1"],
+        "correctOptionIndex": 0,
+        "explanation": "Ka = [H⁺]² / [HA] = 10⁻⁵ / 1 = 1 × 10⁻¹⁰."
+      },
+      {
+        "id": "q75",
+        "text": "The value of Ka for HSO4− is 1 × 10−2. What is the value of Kb for SO42−?",
+        "options": ["Kb = 1 × 10−12", "Kb = 1 × 10−8", "Kb = 1 × 10−5", "Kb = 1 × 10−2"],
+        "correctOptionIndex": 0,
+        "explanation": "Kb = Kw / Ka = 1 × 10⁻¹⁴ / 1 × 10⁻² = 1 × 10⁻¹²."
+      },
+      {
+        "id": "q76",
+        "text": "The concentrations of which of the following species will be increased when HCl is added to a solution of HC2H3O2 in water?",
+        "options": ["I. H+", "II. C2H3O2−", "III. HC2H3O2", "I only", "I and II only", "I and III only", "II and III only", "I, II, and III"],
+        "correctOptionIndex": 4,
+        "explanation": "Adding HCl will increase the concentrations of H⁺ and C2H3O2−."
+      },
+      {
+        "id": "q77",
+        "text": "Which of the following species is amphoteric?",
+        "options": ["HNO3", "HC2H3O2", "HSO4−", "H3PO4", "ClO4−"],
+        "correctOptionIndex": 2,
+        "explanation": "HSO4− is amphoteric, as it can act as both an acid and a base."
+      },
+      {
+        "id": "q78",
+        "text": "If 0.630 grams of HNO3 (molecular weight 63.0) are placed in 1 liter of distilled water at 25°C, what will be the pH of the solution?",
+        "options": ["0.01", "0.1", "1", "2", "3"],
+        "correctOptionIndex": 2,
+        "explanation": "The pH of a 0.630 M solution of HNO3 is approximately 1."
+      },
+      {
+        "id": "q79",
+        "text": "Which of the following is the strongest acid?",
+        "options": ["H2SO4", "HSO4−", "H2SO3", "HSO3−"],
+        "correctOptionIndex": 0,
+        "explanation": "H2SO4 is the strongest acid among the given options."
+      },
+      {
+        "id": "q80",
+        "text": "How much 0.1-molar NaOH solution must be added to 100 milliliters of a 0.2-molar H2SO3 solution to neutralize all of the hydrogen ions in H2SO3?",
+        "options": ["100 ml", "200 ml", "300 ml", "400 ml", "500 ml"],
+        "correctOptionIndex": 1,
+        "explanation": "200 mL of 0.1-molar NaOH is required to neutralize 100 mL of 0.2-molar H2SO3."
+      },
+      {
+        "id": "q81",
+        "text": "After adding the required amount of 0.01-molar NaOH to 100 milliliters of a 0.02-molar H2SO3 solution to neutralize, what would be the pH of the resulting solution?",
+        "options": ["2 or below", "Between 3 and 6", "7", "Between 8 and 10", "Above 10"],
+        "correctOptionIndex": 1,
+        "explanation": "The pH of the resulting solution will be between 3 and 6."
+      },
+      {
+        "id": "q82",
+        "text": "The first acid dissociation constant for tartaric acid, H2C4H4O6, is 1.0 × 10−3. What is the base dissociation constant, Kb, for HC4H4O6−?",
+        "options": ["1.0 × 10−13", "1.0 × 10−11", "1.0 × 10−7", "1.0 × 10−4", "1.0 × 10−1"],
+        "correctOptionIndex": 1,
+        "explanation": "Kb = Kw / Ka = 1 × 10⁻¹⁴ / 1.0 × 10⁻³ = 1.0 × 10⁻¹¹."
+      },
+      {
+        "id": "q83",
+        "text": "Which of the following expressions is approximately equal to the hydrogen ion concentration of a 1-molar solution of a very weak monoprotic acid, HA with an ionization constant Ka?",
+        "options": ["Ka", "Ka²", "2Ka", "2Ka²", "(Ka)½"],
+        "correctOptionIndex": 4,
+        "explanation": "[H⁺] ≈ (Ka)½ for a 1-molar solution of a weak acid."
+      },
+      {
+        "id": "q84",
+        "text": "A solution of a weak base is titrated with a solution of a standard strong acid. The progress of the titration is followed with a pH meter. Which of the following observations would occur?",
+        "options": ["The pH of the solution gradually decreases throughout the experiment.", "Initially the pH drops slowly, and then it drops much more rapidly.", "At the equivalence point the pH is 7", "After the equivalence point, the pH becomes constant because this is the buffer region.", "The pOH at the equivalence point equals the pKa of the base."],
+        "correctOptionIndex": 1,
+        "explanation": "Initially, the pH drops slowly as the weak base is titrated, and then it drops more rapidly near the equivalence point."
+      },
+      {
+        "id": "q85",
+        "text": "You are given equimolar solutions of each of the following. Which has the lowest pH?",
+        "options": ["NH4Cl", "NaCl", "K3PO4", "Na2CO3", "KNO3"],
+        "correctOptionIndex": 0,
+        "explanation": "NH4Cl has the lowest pH among the given options, as NH4+ is acidic."
+      },
+      {
+        "id": "q86",
+        "text": "Which of the solutions below would have a pH above 7?",
+        "options": ["NH4NO3", "AlCl3", "KClO4", "K2SO3"],
+        "correctOptionIndex": 3,
+        "explanation": "K2SO3 is a salt of a weak acid and a strong base, resulting in a pH above 7."
+      },
+      {
+        "id": "q87",
+        "text": "The addition of nitric acid would increase the solubility of which of the following solid compounds?",
+        "options": ["KCl", "Pb(CN)2", "Cu(NO3)2", "NH4NO3", "FeSO4"],
+        "correctOptionIndex": 1,
+        "explanation": "Adding nitric acid would increase the solubility of Pb(CN)2 due to the formation of a complex ion."
+      },
+      {
+        "id": "q88",
+        "text": "Which statement below is true about the soluble salts listed below?",
+        "options": ["KNO3 forms a basic solution", "NaCl forms an acidic solution", "KClO forms a neutral solution", "NH4NO3 forms a basic solution", "Na2CO3 forms a basic solution"],
+        "correctOptionIndex": 4,
+        "explanation": "Na2CO3 forms a basic solution, as it is a salt of a weak acid and a strong base."
+      },
+      {
+        "id": "q89",
+        "text": "Which of substances can produce an acidic solution?",
+        "options": ["I. Na+", "II. Fe3+", "III. Cl−", "I only", "II only", "I and II only", "II and III only", "I, II, and III"],
+        "correctOptionIndex": 1,
+        "explanation": "Fe3+ can produce an acidic solution due to its hydrolysis."
+      }
+    ]
+  }
+  

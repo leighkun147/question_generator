@@ -1,0 +1,347 @@
+{
+    "title": "Simple Machine",
+    "duration": 60,
+    "constants": {
+      "gravity": 9.81
+    },
+    "numberOfQuestions": 28,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following statements are correct?",
+        "options": [
+          "Centre of mass of a body always coincides with the centre of gravity of the body.",
+          "Centre of mass of a body is the point at which the total gravitational torque on the body is zero.",
+          "A couple on a body produces both translational and rotation motion in a body.",
+          "Mechanical advantage greater than one means that small effort can be used to lift a large load"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "The correct statements are B and D. Centre of mass is where gravitational torque is zero, and MA > 1 allows lifting large loads with small effort."
+      },
+      {
+        "id": "q2",
+        "text": "Which one is NOT correct about simple machine?",
+        "options": [
+          "Machines help us to make work easier",
+          "Machines create energy to help us",
+          "Machines act as force multipliers",
+          "Machines act as speed multipliers"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Machines do not create energy; they transform it."
+      },
+      {
+        "id": "q3",
+        "text": "Which one of the following is the purpose of a simple machine?",
+        "options": [
+          "Increasing volume",
+          "Changing mass",
+          "Multiplying energy",
+          "Multiplying force"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Simple machines primarily multiply force."
+      },
+      {
+        "id": "q4",
+        "text": "If a machine raises a load to height of 8 m when effort is moved by 2m, then the machine is",
+        "options": [
+          "Distance multiplier",
+          "Force multiplierBoth",
+          "force and speed multiplier",
+          "Direction changer"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "It's a distance multiplier because the load moves a greater distance than the effort."
+      },
+      {
+        "id": "q5",
+        "text": "A machine used 50 N effort through a distance of 8 m in order to lift a load of 100 N through a distance of 4 m. What is the efficiency of the machine?",
+        "options": [
+          "70%",
+          "80%",
+          "90%",
+          "100%"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Efficiency = (Output work / Input work) * 100 = (100N * 4m) / (50N * 8m) * 100 = 100%"
+      },
+      {
+        "id": "q6",
+        "text": "A weightlifter raised 210kg barbell from the ground to a height of 2m in 3s. what is the average Power output of the weightlifter? (Use g = 10m/s2)",
+        "options": [
+          "1400W",
+          "4200W",
+          "700W",
+          "1260W"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Power = Work / Time = (mgh) / t = (210kg * 10m/s^2 * 2m) / 3s = 1400W"
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following actions increases the efficiency of a machine?",
+        "options": [
+          "Decreasing the VR",
+          "Decreasing the AMA",
+          "Decreasing distance moved by the load",
+          "Decreasing the load"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Decreasing the VR (Velocity Ratio) while keeping the MA (Mechanical Advantage) constant increases efficiency."
+      },
+      {
+        "id": "q8",
+        "text": "A metallic wedge of thickness t = 1.5cm and length L = 9cm is used to split a wooden log(wood). If a force FE = 80N applied on the wedge results to a load of FL = 320N on the log, ,then which of the following statements is correct about the wedge.",
+        "options": [
+          "the velocity ratio is 1/6",
+          "the mechanical advantage (MA) of the wedge is ¼",
+          "the input work is 480J",
+          "the efficiency of the wedge is 66.7%"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "A: VR = L/t = 9/1.5 = 6. B: MA = FL/FE = 320/80 = 4. C: Not enough information. D: Efficiency = (MA/VR)*100 = (4/6)*100 = 66.7%"
+      },
+      {
+        "id": "q9",
+        "text": "The mechanical advantage of any machine is the ratio of the",
+        "options": [
+          "Force exerted by the machine to the force applied on it",
+          "Force applied to the machine to the force exerted by it",
+          "Work done on the machine to the work done by it",
+          "Work done by the machine to the work done on it"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Mechanical advantage is the ratio of output force to input force (force exerted by the machine to the force applied on it)."
+      },
+      {
+        "id": "q10",
+        "text": "Why is the actual mechanical advantage (AMA) always less than the ideal mechanical advantage (IMA)?",
+        "options": [
+          "Because friction and energy losses reduce efficiency",
+          "Because AMA is always incorrect",
+          "Because IMA ignores real-world effects",
+          "Because AMA does not account for effort"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Friction and other energy losses in real-world scenarios reduce the actual mechanical advantage."
+      },
+      {
+        "id": "q11",
+        "text": "What key concepts help in understanding simple machines?",
+        "options": [
+          "Mechanical advantage, velocity ratio, and efficiency",
+          "Mass and weight",
+          "Distance and speed",
+          "Temperature and pressure"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "These concepts are fundamental in analyzing the performance of simple machines."
+      },
+      {
+        "id": "q12",
+        "text": "Why do we use simple machines?",
+        "options": [
+          "To make work easier by reducing effort",
+          "To increase the total work done",
+          "To generate energy",
+          "To make objects heavier"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Simple machines make work easier by changing the magnitude or direction of the force needed."
+      },
+      {
+        "id": "q13",
+        "text": "Why is a fixed pulley useful for drawing water from a well?",
+        "options": [
+          "It increases force",
+          "It changes the direction of force",
+          "It reduces the weight of the bucket",
+          "It speeds up lifting"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A fixed pulley changes the direction of the force, making it easier to pull down."
+      },
+      {
+        "id": "q14",
+        "text": "What is mechanical advantage?",
+        "options": [
+          "The ratio of load to effort",
+          "The ratio of work output to work input",
+          "The ratio of distance moved by load to distance moved by effort",
+          "The sum of load and effort"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Mechanical advantage is the ratio of the load (output force) to the effort (input force)."
+      },
+      {
+        "id": "q15",
+        "text": "A hammer produces an output force 15 times greater than the input force. What is its mechanical advantage?",
+        "options": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Mechanical Advantage = Output Force / Input Force = 15"
+      },
+      {
+        "id": "q16",
+        "text": "What does it mean if:",
+        "options": [
+          "VR > 1 → Increases speed",
+          "VR < 1 → Decreases speed",
+          "MA > 1 → Increases force",
+          "MA < 1 → Increases distance"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "All are generally correct. VR > 1 means the effort moves a greater distance, so it increases speed. MA > 1 means the output force is greater than the input force."
+      },
+      {
+        "id": "q17",
+        "text": "What is the efficiency of a machine with MA = 3 and VR = 6?",
+        "options": [
+          "25%",
+          "50%",
+          "75%",
+          "100%"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Efficiency = (MA / VR) * 100 = (3 / 6) * 100 = 50%"
+      },
+      {
+        "id": "q18",
+        "text": "How can a lever act as a force or speed multiplier?",
+        "options": [
+          "By changing the position of the fulcrum",
+          "By applying more effort",
+          "By increasing the weight of the load",
+          "By reducing the size of the lever"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The position of the fulcrum relative to the load and effort determines whether a lever acts as a force or speed multiplier."
+      },
+      {
+        "id": "q19",
+        "text": "How can you increase the velocity ratio of an inclined plane?",
+        "options": [
+          "Decrease the slope angle",
+          "Increase the slope angle",
+          "Make the incline shorter",
+          "Use a heavier object"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "VR of an inclined plane = length / height. Increasing the slope angle increases the height for the same length."
+      },
+      {
+        "id": "q20",
+        "text": "What is the function of fixed and movable pulleys?",
+        "options": [
+          "Fixed pulleys change direction, and movable pulleys reduce effort",
+          "Fixed pulleys increase speed, and movable pulleys slow movement",
+          "Both increase force",
+          "Movable pulleys only change direction"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fixed pulleys change the direction of the force, while movable pulleys reduce the effort needed."
+      },
+      {
+        "id": "q21",
+        "text": "A machine moves a 300N effort through 2m and lifts a load through 0.4m. What is the maximum load lifted?",
+        "options": [
+          "600N",
+          "1200N",
+          "1500N",
+          "1800N"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Work in = Work out. 300N*2m = F*0.4m. F = 1500N"
+      },
+      {
+        "id": "q22",
+        "text": "A 50m slope rises to 10m. A 100N effort pushes a 250N object up. What is the efficiency?",
+        "options": [
+          "20%",
+          "40%",
+          "50%",
+          "80%"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Efficiency = (Load * Height) / (Effort * Length) = (250N * 10m) / (100N * 50m) = 0.5 = 50%"
+      },
+      {
+        "id": "q23",
+        "text": "A windlass has a mechanical advantage of 4. What effort is needed to lift a 24kg bucket of water? (g = 10m/s²)",
+        "options": [
+          "40N",
+          "50N",
+          "60N",
+          "80N"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Load = mg = 24kg * 10m/s^2 = 240N. Effort = Load / MA = 240N / 4 = 60N"
+      },
+      {
+        "id": "q24",
+        "text": "A screw moves 24.6π cm around while advancing 0.6π cm. What is its IMA?",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "VR = Distance Moved / Distance Advanced = 24.6*pi / 0.6*pi = 41. Since it moves 24.6, closest answer would be C"
+      },
+      {
+        "id": "q25",
+        "text": "A frictionless pulley system has F = 30N. What is the velocity ratio?",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "This question is incomplete. We need more information to determine the Velocity Ratio."
+      },
+      {
+        "id": "q26",
+        "text": "How does a lever act as a force multiplier?",
+        "options": [
+          "By placing the fulcrum closer to the load",
+          "By increasing the length of the lever",
+          "By increasing the applied effort",
+          "By reducing the load’s weight"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Placing the fulcrum closer to the load reduces the effort required."
+      },
+      {
+        "id": "q27",
+        "text": "How are screws similar to inclined planes?",
+        "options": [
+          "A screw is an inclined plane wrapped around a cylinder",
+          "A screw moves objects up a slope",
+          "A screw uses friction like an inclined plane",
+          "A screw reduces effort like an inclined plane"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A screw is essentially an inclined plane wrapped around a cylinder."
+      },
+      {
+        "id": "q28",
+        "text": "How does a jackscrew work, and how is its IMA calculated?",
+        "options": [
+          "It lifts heavy loads using a lever and screw; IMA = (2πR) / (Pitch)",
+          "It rotates objects; IMA = Load/Effort",
+          "It moves objects sideways; IMA = VR/MA",
+          "It balances forces; IMA = (Effort × Load) / Work Output"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A jackscrew uses a lever and screw to lift heavy loads, and its IMA is calculated by (2πR) / (Pitch)."
+      }
+    ]
+  }
+  

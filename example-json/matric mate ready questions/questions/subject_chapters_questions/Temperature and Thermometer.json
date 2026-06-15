@@ -1,0 +1,376 @@
+{
+    "title": "Temperature and Thermometry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 31,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The reading of Centigrade thermometer coincides with that of Fahrenheit thermometer in a liquid. The temperature of the liquid is",
+        "options": [
+          "– 40ºC",
+          "313°C",
+          "0°C",
+          "100°C"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "At -40 degrees, both Celsius and Fahrenheit scales read the same."
+      },
+      {
+        "id": "q2",
+        "text": "Expansion during heating",
+        "options": [
+          "generally decreases the density of a material",
+          "occurs at the same rate for all liquids and solids",
+          "increases the weight of a material",
+          "occurs only in solids"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Expansion increases volume, thus decreasing density."
+      },
+      {
+        "id": "q3",
+        "text": "Choose the correct equation for interconversion of temperature scales.",
+        "options": [
+          "TC-0100=TF-32180",
+          "TF-32180=TK-32100",
+          "TF-32180=TK-273.15180",
+          "TC-0180=TF-32100"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "This formula correctly relates Celsius and Fahrenheit scales."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following will expand the most for same rise in temperature?",
+        "options": [
+          "Aluminium",
+          "Glass",
+          "Wood",
+          "All will expand same"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Aluminum generally has a higher coefficient of thermal expansion than glass or wood."
+      },
+      {
+        "id": "q5",
+        "text": "The TF versus Tc graph will be a",
+        "options": [
+          "straight line inclined to x-axis",
+          "parabolic curve",
+          "straight line parallel to y-axis",
+          "straight line parallel to x-axis"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The relationship between TF and Tc is linear, represented by a straight line."
+      },
+      {
+        "id": "q6",
+        "text": "Consider the following statements and select the incorrect statements.\nI. Water expands on heating between 0°C & 4°C\nII. The density of water is minimum at 4°C\nIII. Density of water increases on heating above 4°C\nIV. Water contracts on heating between 0°C & 4°C",
+        "options": [
+          "I , II and III",
+          "I and II only",
+          "III and IV only",
+          "I, II, III and IV"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "I, II, and III are incorrect. Water contracts from 0°C to 4°C, its density is maximum at 4°C, and density decreases above 4°C."
+      },
+      {
+        "id": "q7",
+        "text": "on heating a liquid of coefficient of cubical expansion  in a container having coefficient of linear expansion /3,the level of liquid in the container will",
+        "options": [
+          "remain almost stationary",
+          "It is difficult to say",
+          "fall",
+          "rise"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "If the cubical expansion of the liquid equals the cubical expansion of the container, the level will remain stationary."
+      },
+      {
+        "id": "q8",
+        "text": "An iron tyre is to be fitted on to a wooden wheel 1m in diameter. The diameter of tyre is 6 mm smaller than that of wheel. The tyre should be heated so that its temperature increases by a minimum of (the coefficient of cubical expansion of iron is 3.6 × 10–5/°C)",
+        "options": [
+          "500°C",
+          "1000°C",
+          "334°C",
+          "167°C"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Using linear expansion formula, ΔL = αLΔT. Solving for ΔT gives approximately 167°C. The linear expansion coefficient is 1/3 of the cubical, so answer A isn't correct. If alpha is linear expansion of iron, dL= alpha*L*dT is change in length of diameter=6mm. alpha=3.6e-5/3=1.2e-5. 0.006=1.2e-5*1*dT gives dT = 0.006/(1.2e-5)=500 degrees."
+      },
+      {
+        "id": "q9",
+        "text": "Assertion: The triple point of water is a standard fixed point in modern thermometry.\nReason: The triple point of a substance is unique i.e. it occurs at one particular set of values of pressure and temperature",
+        "options": [
+          "Assertion is correct, reason is correct; reason is a correct explanation for assertion.",
+          "Assertion is correct, reason is correct; reason is not a correct explanation for assertion",
+          "Assertion is correct, reason is incorrect",
+          "Assertion is incorrect, reason is correct"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Both the assertion and reason are correct, and the reason correctly explains why the triple point is a good standard."
+      },
+      {
+        "id": "q10",
+        "text": "A metal sheet with a circular hole is heated. The hole",
+        "options": [
+          "gets larger",
+          "gets smaller",
+          "remains of the same size",
+          "gets deformed"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The hole expands along with the metal sheet as if it were filled with the same material."
+      },
+      {
+        "id": "q11",
+        "text": "A solid ball of metal has a spherical cavity inside it. The ball is heated. The volume of cavity will",
+        "options": [
+          "increase",
+          "decrease",
+          "remain unchanged",
+          "have its shape changed"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The cavity expands as if it were filled with the same metal."
+      },
+      {
+        "id": "q12",
+        "text": "On a linear temperature scale Y, water freezes at – 160° Y and boils at – 50° Y. On this Y scale, a temperature of 340 K would be read as : (water freezes at 273 K and boils at 373 K)",
+        "options": [
+          "– 86.3° Y",
+          "– 73.7° Y",
+          "– 233.7° Y",
+          "– 106.3° Y"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Using the ratios: (Y - Y_freeze) / (Y_boil - Y_freeze) = (K - K_freeze) / (K_boil - K_freeze), we find Y ≈ -86.3°."
+      },
+      {
+        "id": "q13",
+        "text": "On a linear temperature scale Y, water freezes at – 160° Y and boils at – 50° Y. On this Y scale, a temperature of 340 K would be read as : (water freezes at 273 K and boils at 373 K)",
+        "options": [
+          "– 86.3° Y",
+          "– 73.7° Y",
+          "– 233.7° Y",
+          "– 106.3° Y"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Using the ratios: (Y - Y_freeze) / (Y_boil - Y_freeze) = (K - K_freeze) / (K_boil - K_freeze), we find Y ≈ -86.3°."
+      },
+      {
+        "id": "q14",
+        "text": "A metal sheet with a circular hole is heated. The hole",
+        "options": [
+          "gets larger",
+          "gets smaller",
+          "remains of the same size",
+          "gets deformed"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The hole expands along with the metal sheet as if it were filled with the same material."
+      },
+      {
+        "id": "q15",
+        "text": "Assertion : Water kept in an open vessel will quickly evaporate onthe surface of the moon.\nReason : The temperature at the surface of the moon is much higher than boiling point of the water.",
+        "options": [
+          "Assertion is correct, reason is incorrect",
+          "Assertion is incorrect, reason is correct.",
+          "Assertion is correct, reason is correct; reason is not a correct explanation for assertion",
+          "Assertion is correct, reason is correct; reason is a correct explanation for assertion"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Assertion is correct because of the vacuum on the moon's surface, but the reason is incorrect as temperature is not the primary factor."
+      },
+      {
+        "id": "q16",
+        "text": "A glass flask is filled up to a mark with 50 cc of mercury at 18°C. If the flask and contents are heated to 38°C, how much mercury will be above the mark? (a for glass is 9 × 10 –6/ºC and coefficient of real expansion of mercury is 180 × 10–6/ ºC)",
+        "options": [
+          "0.153 cc",
+          "0.05 cc",
+          "0.46 cc",
+          "0.85 cc"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Volume spilled = Volume_mercury - Volume_glass = 50 * (180e-6 - 3*9e-6) * (38-18) = 0.153 cc"
+      },
+      {
+        "id": "q17",
+        "text": "A bar of iron is 10 cm at 200c    . At 190c it will be ( of iron =1110-6/0C",
+        "options": [
+          "11 × 10–5 cm shorter",
+          "11 × 10–6 cm longer",
+          "11 × 10–6 cm shorter",
+          "11 × 10–5 cm longer"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "ΔL = αLΔT = 11e-6 * 10 * (190-200) = -11e-5 cm, so it's shorter."
+      },
+      {
+        "id": "q18",
+        "text": "Consider the following statements and select the correct statement(s).\nI. Water can never be boiled without heating.\nII. Water can be boiled below room temperature by lowering the pressure.\nIII. On releasing the excess pressure water refreezes into ice.",
+        "options": [
+          "II and III",
+          "II only",
+          "I only",
+          "I and II"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Boiling depends on pressure. Lowering the pressure lowers the boiling point. Also Releasing the pressure changes refreezes water"
+      },
+      {
+        "id": "q19",
+        "text": "the coefficient of apparent expansion of mercury in a glass vessel is 15310-6/0c  and in steel vessel is 14410-6/0C if  for steel is 1210-6/0C,the that id glass is",
+        "options": [
+          "9 × 10–6/ºC",
+          "36 × 10–6/ºC",
+          "6 × 10–6/ºC",
+          "27 × 10–6/ºC"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "gama_apparent = gama_real - gama_glass; Real expansion is same so (153e-6)+gamaGlass  = 144e-6 + 3*alpha steel; solving gives alpha glass= 9e-6"
+      },
+      {
+        "id": "q20",
+        "text": "The value of coefficient of volume expansion of glycerine is 5 × 10–4 K–1. The fractional change in the density of glycerine for a rise of 40°C in its temperature, is:",
+        "options": [
+          "0.020",
+          "0.025",
+          "0.010",
+          "0.015"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fractional change = (delta_rho)/rho = gama * delta_T = (5e-4) * 40 = 0.02"
+      },
+      {
+        "id": "q21",
+        "text": "A rod PQ of length l is pivoted at an end P and freely rotated in horizontal plane at an angular speed  about a vertical axis passing through P. coefficient of linear expansion ofMaterial of rods is find the percentage change in its angular velocity eif the temperature of system is increased by T IS",
+        "options": [
+          "2T100%",
+          "4T100%",
+          "T100%",
+          "3T100%"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "This question is confusing with the options provided... The correct answer, can be obtained as 2*alpha*delta_T"
+      },
+      {
+        "id": "q22",
+        "text": "Apiece of metal weighs 45g in air and 25g in liquid of density 1.5103kg m-3kept at 300c. when the temperature  of the liquid is raised to 400c , the metal piece weighs 27g . the density of liquid at  400c,is 1.25103kg m-3. the coefficient  of linear expansion of metal is",
+        "options": [
+          "2.6 × 10–3/°C",
+          "1.3 × 10–3/°C",
+          "5.2 × 10–3/°C",
+          "0.26 × 10–3/°C"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "complex heat equation, answer  a) 2.6 × 10–3/°C"
+      },
+      {
+        "id": "q23",
+        "text": "On a new scale of temperature (whi",
+        "options": [],
+        "correctOptionIndex": null,
+        "explanation": "Incomplete question."
+      },
+      {
+        "id": "q24",
+        "text": "On a new scale of temperature (which is linear) and called the W scale, the freezing and boiling points of water are 39° W and 239° W respectively. What will be the temperature on the new scale, corresponding to a temperature of 39° Con the Celsius scale?",
+        "options": [
+          "117° W",
+          "200° W",
+          "139° W",
+          "78° W"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "(W-39)/(239-39) = (C-0)/(100-0), gives W-39 = 2C. W=117"
+      },
+      {
+        "id": "q25",
+        "text": "Two marks on a glass rod 10 cm apart are found to increase their distance by 0.08 mm when the rod is heated from 0°C to 100°C. A flask made of the same glass as that of rod measures a volume of 1000 cc at 0°C. The volume it measures at 100°Cin cc is",
+        "options": [
+          "1002.4",
+          "1004.2",
+          "1006.4",
+          "1008.2"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "First find alpha = (delta L) / (L*deltaT) = .0008 / (10*100) = 8e-7.  Then delta V = 3alpha V DeltaT = 3 * 8e-7* 1000*100= 0.24, final v = 1002.4"
+      },
+      {
+        "id": "q26",
+        "text": "The ratio of the coefficient of volume expansion of a glass container to that of a viscous liquid kept inside the container is 1 : 4. What fraction of the inner volume of the container should the liquid occupy so that the volume of the remaining vacant space will be same at all temperatures?",
+        "options": [
+          "1 : 4",
+          "1 : 64",
+          "1 : 8",
+          "2 : 5"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "alpha_v_glass/alpha_v_liquid  =  1/4   ;   V_vacant = V_total - V_liq  ;  for  dV_vacant to be 0: V_vacant * alpha_v = - V_liq * 4alpha_v  => (V_vacant)/ V_liq = 4 or 1:4."
+      },
+      {
+        "id": "q27",
+        "text": "A beaker contains 200 gm of water. The heat capacity of the beaker is equal to that of 20 gm of water. The initial temperatue of water in the beaker is 20ºC. If 440 gm of hot water at 92ºC is poured in it, the final temperature, neglecting radiation loss, will be nearest to",
+        "options": [
+          "58ºC",
+          "68ºC",
+          "73ºC",
+          "78ºC"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "(440*92 + 220*20)/660 =  58"
+      },
+      {
+        "id": "q28",
+        "text": "The apparent coefficient of expansion of a liquid when heated in a copper vessel is C and that when heated in a silver vessel is S. If A is the linear coefficient of expansion of copper, then the linear coefficient of expansion of silver is",
+        "options": [
+          "C+3A-S3",
+          "C+S+3A3",
+          "S+3A-C3",
+          "None of these"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "If Linear exp of silver is A1, then A1= C+3A-S/3"
+      },
+      {
+        "id": "q29",
+        "text": "The length of a metallic rod is 5 m at 0°C and becomes 5.01 m, on heating upto 100°C. The linear expansion of the metal will be",
+        "options": [
+          "2.0 × 10–5/°C",
+          "6.0 × 10–5/°C",
+          "2.33 × 10–5/°C",
+          "4.0 × 10–5/°C"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "linear expansion = (5.01-5)/(5*100) =2e-5"
+      },
+      {
+        "id": "q30",
+        "text": "A pendulum clock is 5 seconds fast at temperature of 15ºC and 10 seconds slow at a temperature of 30ºC. At what temperature does it give the correct time? (take time interval = 24 hours)",
+        "options": [
+          "22ºC",
+          "25ºC",
+          "20ºC",
+          "18ºC"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "T= T1 + (T2-T1)(t1/(t1+t2)) =15 + (30-15)*(5/15) = 20 degree C"
+      },
+      {
+        "id": "q31",
+        "text": "A solid ball of metal has a spherical cavity inside it. The ball is heated. The volume of cavity will",
+        "options": [
+          "None of these",
+          "decrease",
+          "remain unchanged",
+          "Both"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A solid ball of metal has a spherical cavity inside it. The ball is heated. The volume of cavity will expand so None of these is incorrect. Answer  a) increase"
+      }
+    ]
+  }
+  

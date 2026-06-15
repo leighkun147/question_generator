@@ -1,0 +1,78 @@
+{
+    "title": "National Income Accounting",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "GDP is the market value of all goods which are produced in a country over many years.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "This statement is false because GDP measures the value of goods produced in a specific period, typically a year."
+      },
+      {
+        "id": "q2",
+        "text": "The income approach of measuring GDP leads to a higher value for the GDP.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "This statement is false; the income approach does not necessarily lead to a higher GDP value compared to other methods."
+      },
+      {
+        "id": "q3",
+        "text": "The GDP deflator is sometimes called an 'implicit measure of general price.'",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "This statement is true; the GDP deflator is indeed an implicit measure of the general price level."
+      },
+      {
+        "id": "q4",
+        "text": "CPI is the most widely used measure of cost of living.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "This statement is true; the Consumer Price Index (CPI) is widely used to measure the cost of living."
+      },
+      {
+        "id": "q5",
+        "text": "An increase in GDP shows a rise in income differences among the people.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "This statement is false; an increase in GDP does not necessarily indicate rising income differences."
+      },
+      {
+        "id": "q6",
+        "text": "What is the difference between Gross Domestic Product (GDP) and Gross National Product (GNP)?",
+        "options": ["GDP measures the value of goods and services produced within a country’s borders, while GNP includes the value produced by the country’s residents, even abroad.", "GDP measures the total income of a country’s residents, while GNP measures the income of foreign residents in the country.", "GDP and GNP are the same in all cases.", "GDP measures only final goods, while GNP includes intermediate goods."],
+        "correctOptionIndex": 0,
+        "explanation": "GDP measures domestic production, while GNP includes income earned by residents from abroad."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following are the three approaches of measuring GDP?",
+        "options": ["Expenditure approach, income approach, and output approach.", "Consumption approach, investment approach, and saving approach.", "Consumption approach, production approach, and income approach.", "Expenditure approach, income approach, and production approach."],
+        "correctOptionIndex": 3,
+        "explanation": "The three approaches to measuring GDP are the expenditure approach, income approach, and production approach."
+      },
+      {
+        "id": "q8",
+        "text": "What is the difference between Real GDP and Nominal GDP?",
+        "options": ["Real GDP is adjusted for inflation, while Nominal GDP is not.", "Real GDP measures output at current prices, while Nominal GDP is based on constant prices.", "Real GDP includes government spending, while Nominal GDP does not.", "Real GDP is used to measure income, while Nominal GDP measures only output."],
+        "correctOptionIndex": 0,
+        "explanation": "Real GDP is adjusted for inflation, while Nominal GDP is measured at current prices without inflation adjustment."
+      },
+      {
+        "id": "q9",
+        "text": "What is the difference between Per capita GDP and National Income?",
+        "options": ["Per capita GDP divides total GDP by the population, while National Income measures the total income of a country’s residents.", "Per capita GDP measures income per person, while National Income measures income earned only from goods and services.", "Per capita GDP measures the total income of a country, while National Income divides GDP by population.", "Per capita GDP and National Income are the same concept."],
+        "correctOptionIndex": 0,
+        "explanation": "Per capita GDP is calculated by dividing total GDP by the population, while National Income measures the total income of residents."
+      },
+      {
+        "id": "q10",
+        "text": "What is the difference between Stock and Flow variables?",
+        "options": ["Stock variables are measured at a point in time, while Flow variables are measured over a period of time.", "Stock variables are time-based, while Flow variables are volume-based.", "Stock variables represent the accumulated value, while Flow variables are used for investments.", "Stock variables are always positive, while Flow variables can be negative."],
+        "correctOptionIndex": 0,
+        "explanation": "Stock variables are measured at a specific point in time, while flow variables are measured over a period of time."
+      }
+    ]
+  }

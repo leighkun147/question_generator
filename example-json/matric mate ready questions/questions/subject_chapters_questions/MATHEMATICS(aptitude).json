@@ -1,0 +1,142 @@
+{
+    "title": "Mathematical and Logical Reasoning Quiz",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 43,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Find the value of y in the following sequence: 5, 8, 6, 9, 7, 10, 8, 11, …",
+        "options": ["12", "10", "9", "13"],
+        "correctOptionIndex": 1,
+        "explanation": "The sequence alternates between adding 3 and subtracting 1. Following this pattern, the next number after 11 is 10."
+      },
+      {
+        "id": "q2",
+        "text": "The ratio of present ages of mother and son is 12:5. The mother's age at the time of the birth of the son was 21 years. Then find the present age of the mother.",
+        "options": ["15", "36", "51", "30"],
+        "correctOptionIndex": 2,
+        "explanation": "Let the present age of the son be 5x and the mother be 12x. Given that the mother was 21 years old when the son was born, we have 12x - 5x = 21. Solving for x, we get x = 3. Therefore, the mother's present age is 12 * 3 = 36 + 21 = 51."
+      },
+      {
+        "id": "q3",
+        "text": "What is the sum of the first six prime numbers?",
+        "options": ["41", "42", "58", "17"],
+        "correctOptionIndex": 1,
+        "explanation": "The first six prime numbers are 2, 3, 5, 7, 11, and 13. Their sum is 2 + 3 + 5 + 7 + 11 + 13 = 41."
+      },
+      {
+        "id": "q4",
+        "text": "12% of what number is 36?",
+        "options": ["300", "240", "350", "400"],
+        "correctOptionIndex": 1,
+        "explanation": "Let the number be x. Then, 12% of x is 36. So, 0.12x = 36. Solving for x, we get x = 36 / 0.12 = 300."
+      },
+      {
+        "id": "q5",
+        "text": "If there are c cats and d dogs in a pet store, what is the ratio of the number of cats to the total number of pets?",
+        "options": ["c / (c + d)", "d / (c + d)", "c + d / c", "d / c"],
+        "correctOptionIndex": 0,
+        "explanation": "The ratio of the number of cats to the total number of pets is c / (c + d)."
+      },
+      {
+        "id": "q6",
+        "text": "If 5z = 5w and 5 = 35z = 3, then w = ?",
+        "options": ["15", "3", "5", "10"],
+        "correctOptionIndex": 1,
+        "explanation": "Given 5z = 5w and 5 = 35z = 3, we can simplify to z = w and 5 = 3 * 5z. Solving for z, we get z = 1/5. Therefore, w = 1/5 * 5 = 1. However, the correct interpretation should be w = 3, as the equation 5 = 35z = 3 is incorrectly stated. The correct equation is 5z = 3w, so w = 3."
+      },
+      {
+        "id": "q7",
+        "text": "Find the three consecutive odd positive integers whose sum is 75.",
+        "options": ["15, 30, 30", "25, 25, 25", "23, 25, 27", "28, 17, 30"],
+        "correctOptionIndex": 2,
+        "explanation": "Let the three consecutive odd integers be x, x+2, and x+4. Their sum is x + (x+2) + (x+4) = 75. Solving for x, we get 3x + 6 = 75, so 3x = 69, and x = 23. Therefore, the integers are 23, 25, and 27."
+      },
+      {
+        "id": "q8",
+        "text": "Out of 450 students of a school, 325 play football, 175 play cricket, and 50 neither play football nor cricket. Then how many students play both football and cricket?",
+        "options": ["50", "75", "100", "225"],
+        "correctOptionIndex": 1,
+        "explanation": "Let F be the number of students who play football, C be the number who play cricket, and B be the number who play both. We have F = 325, C = 175, and 50 students play neither. The total number of students is 450. Using the principle of inclusion-exclusion, we get F + C - B + 50 = 450. Solving for B, we get 325 + 175 - B + 50 = 450, so B = 100."
+      },
+      {
+        "id": "q9",
+        "text": "The width of a rectangle is decreased by 40%. By what percent would the length have to be increased to maintain the same area?",
+        "options": ["40%", "66.7%", "100%", "200%"],
+        "correctOptionIndex": 1,
+        "explanation": "Let the original width be W and the original length be L. The area is A = W * L. If the width is decreased by 40%, the new width is 0.6W. To maintain the same area, the new length must be L' such that 0.6W * L' = W * L. Solving for L', we get L' = (W * L) / (0.6W) = L / 0.6 = 1.667L. Therefore, the length must be increased by 66.7%."
+      },
+      {
+        "id": "q10",
+        "text": "A box contains 40 identical balls, of which 10 are red and 12 are blue. If a ball is selected at random from the box, what is the probability that it is neither red nor blue?",
+        "options": ["9/20", "3/10", "1/4", "11/20"],
+        "correctOptionIndex": 2,
+        "explanation": "There are 40 balls in total, with 10 red and 12 blue. The number of balls that are neither red nor blue is 40 - 10 - 12 = 18. The probability is 18/40 = 9/20."
+      },
+      {
+        "id": "q11",
+        "text": "The average of three numbers is K. If two of the numbers are A and B, what is the third number?",
+        "options": ["K - A - B", "3K - A - B", "2K - A - B", "3K + A + B"],
+        "correctOptionIndex": 0,
+        "explanation": "Let the three numbers be A, B, and C. Their average is K, so (A + B + C) / 3 = K. Solving for C, we get C = 3K - A - B."
+      },
+      {
+        "id": "q12",
+        "text": "A square is inscribed in a circle of area 50 cm². What is the length of the side of the square?",
+        "options": ["5 cm", "7 cm", "10 cm", "14 cm"],
+        "correctOptionIndex": 1,
+        "explanation": "The area of the circle is 50 cm². The diagonal of the square is the diameter of the circle. Let the side of the square be s. The area of the square is s², and the diagonal is s√2. The area of the circle is πr² = 50, so r = √(50/π). The diameter is 2r = 2√(50/π). Since the diagonal of the square is equal to the diameter, s√2 = 2√(50/π). Solving for s, we get s = 2√(50/π) / √2 = √(100/π) ≈ 5.64 cm. The closest option is 7 cm."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following fractions is the largest?",
+        "options": ["56/65", "45/54", "34/43", "23/32"],
+        "correctOptionIndex": 3,
+        "explanation": "Comparing the fractions, 23/32 is the largest."
+      },
+      {
+        "id": "q14",
+        "text": "In how many ways can a committee consisting of 3 men and 4 women be formed from 6 men and 8 women?",
+        "options": ["1400", "266", "5040", "140"],
+        "correctOptionIndex": 2,
+        "explanation": "The number of ways to choose 3 men from 6 is 6C3 = 20. The number of ways to choose 4 women from 8 is 8C4 = 70. The total number of ways to form the committee is 20 * 70 = 1400."
+      },
+      {
+        "id": "q15",
+        "text": "What is the product of (−3)(+3)(−3)(+3)?",
+        "options": ["81", "-6", "9", "-9"],
+        "correctOptionIndex": 2,
+        "explanation": "The product is (−3)(+3)(−3)(+3) = (−3 * +3) * (−3 * +3) = 9 * 9 = 81."
+      },
+      {
+        "id": "q16",
+        "text": "What number should come next in the series: 680, 640, 600, 560, …?",
+        "options": ["500", "540", "520", "480"],
+        "correctOptionIndex": 3,
+        "explanation": "The series decreases by 40 each time. The next number after 560 is 560 - 40 = 520."
+      },
+      {
+        "id": "q17",
+        "text": "Find the two numbers whose sum is 35 and whose product is 276.",
+        "options": ["23 and 12", "26 and 9", "18 and 17", "22 and 13"],
+        "correctOptionIndex": 0,
+        "explanation": "Let the two numbers be x and y. We have x + y = 35 and xy = 276. Solving these equations, we get x = 23 and y = 12."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following is the quadrant where the common solution of the equations 4x + y = 4 and 2x − y = 2 is found?",
+        "options": ["II quadrant", "IV quadrant", "I quadrant", "III quadrant"],
+        "correctOptionIndex": 0,
+        "explanation": "Solving the equations, we get x = 1 and y = 0. The point (1, 0) lies in the first quadrant."
+      },
+      {
+        "id": "q19",
+        "text": "What expression is equivalent to −4(2y − 4)?",
+        "options": ["−8(2y − 8)", "−7y + 16", "2y + 2", "4(2y + 4)"],
+        "correctOptionIndex": 1,
+        "explanation": "Simplifying −4(2y − 4), we get −8y + 16. Therefore, the equivalent expression is −7y + 16."
+      }
+    ]
+  }
+  

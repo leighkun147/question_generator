@@ -1,0 +1,219 @@
+{
+    "title": "Reproduction",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is an example of asexual reproduction?",
+        "options": ["Budding in yeast", "Fertilization in humans", "Pollination in flowers", "Mating in animals"],
+        "correctOptionIndex": 0,
+        "explanation": "Budding in yeast is a form of asexual reproduction where a new organism develops from a bud."
+      },
+      {
+        "id": "q2",
+        "text": "Which type of reproduction produces genetically identical offspring?",
+        "options": ["Sexual reproduction", "Asexual reproduction", "Internal fertilization", "External fertilization"],
+        "correctOptionIndex": 1,
+        "explanation": "Asexual reproduction produces offspring that are genetically identical to the parent."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is NOT a method of asexual reproduction?",
+        "options": ["Binary fission", "Budding", "Fragmentation", "Pollination"],
+        "correctOptionIndex": 3,
+        "explanation": "Pollination is a method of sexual reproduction in plants."
+      },
+      {
+        "id": "q4",
+        "text": "In which type of asexual reproduction does an organism split into two equal halves?",
+        "options": ["Budding", "Binary fission", "Spore formation", "Parthenogenesis"],
+        "correctOptionIndex": 1,
+        "explanation": "Binary fission involves an organism splitting into two identical halves."
+      },
+      {
+        "id": "q5",
+        "text": "Which organism reproduces asexually through binary fission?",
+        "options": ["Bacteria", "Frogs", "Birds", "Mammals"],
+        "correctOptionIndex": 0,
+        "explanation": "Bacteria reproduce asexually through binary fission."
+      },
+      {
+        "id": "q6",
+        "text": "Which process is used by fungi like bread mold to reproduce?",
+        "options": ["Budding", "Spore formation", "Fragmentation", "Binary fission"],
+        "correctOptionIndex": 1,
+        "explanation": "Fungi like bread mold reproduce through spore formation."
+      },
+      {
+        "id": "q7",
+        "text": "What is a major advantage of asexual reproduction?",
+        "options": ["It increases genetic variation", "It allows for rapid population growth", "It requires two parents", "It prevents mutations"],
+        "correctOptionIndex": 1,
+        "explanation": "Asexual reproduction allows for rapid population growth as it does not require a mate."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is an example of sexual reproduction?",
+        "options": ["Budding in hydra", "Pollination in flowering plants", "Binary fission in bacteria", "Fragmentation in starfish"],
+        "correctOptionIndex": 1,
+        "explanation": "Pollination in flowering plants is a method of sexual reproduction."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is a disadvantage of sexual reproduction?",
+        "options": ["It leads to identical offspring", "It requires more energy and time", "It does not allow for adaptation", "It produces offspring quickly"],
+        "correctOptionIndex": 1,
+        "explanation": "Sexual reproduction requires more energy and time compared to asexual reproduction."
+      },
+      {
+        "id": "q10",
+        "text": "What is fertilization?",
+        "options": ["The division of a single cell", "The joining of male and female gametes", "The process of mitosis", "Asexual reproduction in plants"],
+        "correctOptionIndex": 1,
+        "explanation": "Fertilization is the fusion of male and female gametes to form a zygote."
+      },
+      {
+        "id": "q11",
+        "text": "How long does an average menstrual cycle last?",
+        "options": ["7 days", "14 days", "21 days", "28 days"],
+        "correctOptionIndex": 3,
+        "explanation": "The average menstrual cycle lasts about 28 days."
+      },
+      {
+        "id": "q12",
+        "text": "Which hormone is responsible for ovulation?",
+        "options": ["Estrogen", "Progesterone", "Luteinizing Hormone (LH)", "Oxytocin"],
+        "correctOptionIndex": 2,
+        "explanation": "Luteinizing Hormone (LH) triggers ovulation."
+      },
+      {
+        "id": "q13",
+        "text": "What is the main function of the menstrual cycle?",
+        "options": ["To produce eggs", "To prepare the uterus for pregnancy", "To eliminate toxins from the body", "To maintain hormone levels"],
+        "correctOptionIndex": 1,
+        "explanation": "The menstrual cycle prepares the uterus for potential pregnancy."
+      },
+      {
+        "id": "q14",
+        "text": "Which phase of the menstrual cycle is characterized by the shedding of the uterine lining?",
+        "options": ["Follicular phase", "Ovulation phase", "Menstrual phase", "Luteal phase"],
+        "correctOptionIndex": 2,
+        "explanation": "The menstrual phase involves the shedding of the uterine lining."
+      },
+      {
+        "id": "q15",
+        "text": "During which phase does ovulation occur?",
+        "options": ["Follicular phase", "Ovulation phase", "Menstrual phase", "Luteal phase"],
+        "correctOptionIndex": 1,
+        "explanation": "Ovulation occurs during the ovulation phase of the menstrual cycle."
+      },
+      {
+        "id": "q16",
+        "text": "Which hormone maintains the uterine lining for pregnancy?",
+        "options": ["Estrogen", "Testosterone", "Progesterone", "Luteinizing Hormone"],
+        "correctOptionIndex": 2,
+        "explanation": "Progesterone maintains the uterine lining to support a potential pregnancy."
+      },
+      {
+        "id": "q17",
+        "text": "If fertilization does not occur, what happens to the uterus lining?",
+        "options": ["It thickens", "It is shed during menstruation", "It absorbs nutrients", "It remains unchanged"],
+        "correctOptionIndex": 1,
+        "explanation": "If fertilization does not occur, the uterine lining is shed during menstruation."
+      },
+      {
+        "id": "q18",
+        "text": "Which gland controls the menstrual cycle?",
+        "options": ["Thyroid gland", "Pituitary gland", "Adrenal gland", "Pancreas"],
+        "correctOptionIndex": 1,
+        "explanation": "The pituitary gland controls the menstrual cycle through the release of hormones."
+      },
+      {
+        "id": "q19",
+        "text": "What happens to the egg if it is not fertilized?",
+        "options": ["It is reabsorbed by the body", "It dissolves and is shed with the uterine lining", "It grows into a fetus", "It stays in the ovary"],
+        "correctOptionIndex": 1,
+        "explanation": "If not fertilized, the egg dissolves and is shed with the uterine lining during menstruation."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following is NOT a phase of the menstrual cycle?",
+        "options": ["Follicular phase", "Ovulation phase", "Reproductive phase", "Luteal phase"],
+        "correctOptionIndex": 2,
+        "explanation": "Reproductive phase is not a specific phase of the menstrual cycle."
+      },
+      {
+        "id": "q21",
+        "text": "Which structure in the female reproductive system produces eggs?",
+        "options": ["Uterus", "Fallopian tubes", "Ovaries", "Cervix"],
+        "correctOptionIndex": 2,
+        "explanation": "The ovaries produce eggs in the female reproductive system."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following is the male reproductive cell?",
+        "options": ["Egg", "Sperm", "Zygote", "Embryo"],
+        "correctOptionIndex": 1,
+        "explanation": "Sperm is the male reproductive cell."
+      },
+      {
+        "id": "q23",
+        "text": "Which process restores the diploid number in sexual reproduction?",
+        "options": ["Meiosis", "Fertilization", "Mitosis", "Binary fission"],
+        "correctOptionIndex": 1,
+        "explanation": "Fertilization restores the diploid number by combining haploid gametes."
+      },
+      {
+        "id": "q24",
+        "text": "Where does fertilization usually occur in humans?",
+        "options": ["Uterus", "Vagina", "Fallopian tubes", "Ovaries"],
+        "correctOptionIndex": 2,
+        "explanation": "Fertilization typically occurs in the fallopian tubes."
+      },
+      {
+        "id": "q25",
+        "text": "Which structure provides nourishment to a developing fetus?",
+        "options": ["Ovary", "Placenta", "Fallopian tube", "Uterus"],
+        "correctOptionIndex": 1,
+        "explanation": "The placenta provides nourishment to the developing fetus."
+      },
+      {
+        "id": "q26",
+        "text": "What is the primary function of testosterone?",
+        "options": ["To stimulate egg production", "To develop male reproductive organs", "To maintain pregnancy", "To regulate the menstrual cycle"],
+        "correctOptionIndex": 1,
+        "explanation": "Testosterone is essential for the development of male reproductive organs."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following organisms can reproduce both sexually and asexually?",
+        "options": ["Humans", "Bacteria", "Hydra", "Fish"],
+        "correctOptionIndex": 2,
+        "explanation": "Hydra can reproduce both sexually and asexually."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following is true about external fertilization?",
+        "options": ["It occurs inside the female body", "It usually happens in aquatic environments", "It involves direct contact between male and female", "It is a type of asexual reproduction"],
+        "correctOptionIndex": 1,
+        "explanation": "External fertilization typically occurs in aquatic environments."
+      },
+      {
+        "id": "q29",
+        "text": "Which part of the sperm contains the genetic material?",
+        "options": ["Tail", "Middle piece", "Head", "Acrosome"],
+        "correctOptionIndex": 2,
+        "explanation": "The head of the sperm contains the genetic material."
+      },
+      {
+        "id": "q30",
+        "text": "Which hormone triggers the thickening of the uterine lining after ovulation?",
+        "options": ["Estrogen", "Progesterone", "Testosterone", "Oxytocin"],
+        "correctOptionIndex": 1,
+        "explanation": "Progesterone triggers the thickening of the uterine lining after ovulation."
+      }
+    ]
+  }
+  

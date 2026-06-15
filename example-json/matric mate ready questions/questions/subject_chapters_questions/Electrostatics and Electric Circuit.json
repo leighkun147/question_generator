@@ -1,0 +1,1087 @@
+{
+    "title": "Electrostatics and Electric Circuit",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 154,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which particles are responsible for the electrification of a body?",
+        "options": ["Electrons", "Protons", "Neutrons", "Ions"],
+        "correctOptionIndex": 0,
+        "explanation": "Electrons are the particles responsible for the electrification of a body."
+      },
+      {
+        "id": "q2",
+        "text": "What is the name given to a pair of equal and opposite charges separated by a small distance?",
+        "options": ["Electric dipole", "Electric field", "Electric potential", "Magnetic dipole"],
+        "correctOptionIndex": 0,
+        "explanation": "An electric dipole consists of two equal and opposite charges separated by a small distance."
+      },
+      {
+        "id": "q3",
+        "text": "How does the mass of a body change when it is positively charged?",
+        "options": ["The mass increases slightly", "The mass decreases slightly", "The mass remains the same", "The mass becomes zero"],
+        "correctOptionIndex": 0,
+        "explanation": "The mass increases slightly due to the energy required to add charge."
+      },
+      {
+        "id": "q4",
+        "text": "What amount of flux is linked with the XY plane of a square of side 10 cm if the electric field E=2i^+3j^​?",
+        "options": ["2 Nm2/c2", "0 Nm2/C", "1.5 Nm2/C", "3 Nm2/c3"],
+        "correctOptionIndex": 1,
+        "explanation": "Since the electric field is parallel to the XY plane, no flux passes through it."
+      },
+      {
+        "id": "q5",
+        "text": "Is the dipole moment a scalar or a vector?",
+        "options": ["Scalar", "Vector", "Neither", "Both"],
+        "correctOptionIndex": 1,
+        "explanation": "The dipole moment is a vector quantity."
+      },
+      {
+        "id": "q6",
+        "text": "Which law relates the net electric flux through a surface to the net charge enclosed by it?",
+        "options": ["Gauss's Law", "Coulomb's Law", "Ampère's Law", "Faraday's Law"],
+        "correctOptionIndex": 0,
+        "explanation": "Gauss's Law relates the net electric flux through a surface to the net charge enclosed by it."
+      },
+      {
+        "id": "q7",
+        "text": "Which law governs the force between two point charges?",
+        "options": ["Coulomb's Law", "Gauss's Law", "Ohm's Law", "Faraday's Law"],
+        "correctOptionIndex": 0,
+        "explanation": "Coulomb's Law governs the force between two point charges."
+      },
+      {
+        "id": "q8",
+        "text": "Which property of charges indicates that a charged body cannot possess charge which is a fraction of e?",
+        "options": ["Charge quantization", "Coulomb's law", "Superposition principle", "Conservation of charge"],
+        "correctOptionIndex": 0,
+        "explanation": "Charge quantization indicates that charge is quantized in units of e, the elementary charge."
+      },
+      {
+        "id": "q9",
+        "text": "What is the angle between the electrostatic line of force and the surface of a charged conductor just outside the conductor?",
+        "options": ["90°", "0°", "45°", "60°"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric field lines are perpendicular to the surface of the conductor."
+      },
+      {
+        "id": "q10",
+        "text": "The minimum charge on an object is:",
+        "options": ["One Coulomb", "One Stat coulomb", "1.6×10−20 Coulomb", "1.6×10−19 Coulomb"],
+        "correctOptionIndex": 2,
+        "explanation": "The elementary charge, e, is 1.6×10−19 Coulomb."
+      },
+      {
+        "id": "q11",
+        "text": "In MKS system 1/4πϵ0 equals:",
+        "options": ["9×109 Nm2/C2", "1 Nm2/c2", "1 Dyne × cm2/c2", "9×1010Nm2/c2"],
+        "correctOptionIndex": 0,
+        "explanation": "In the MKS system, 1/4πϵ0 equals 9×109 Nm2/C2."
+      },
+      {
+        "id": "q12",
+        "text": "Two charges are at distance d apart in air. The Coulomb force between them is F. If a dielectric material of dielectric constant K is placed between them, the Coulomb force now becomes:",
+        "options": ["F/K", "FK", "F/K2", "K2F"],
+        "correctOptionIndex": 0,
+        "explanation": "The Coulomb force is inversely proportional to the dielectric constant."
+      },
+      {
+        "id": "q13",
+        "text": "A charge q is placed at the center of a cube of side a. The electric flux through any one face of the cube is:",
+        "options": ["q/0", "q/30​", "q/60", "6q/0"],
+        "correctOptionIndex": 2,
+        "explanation": "By Gauss's law, the flux through each face is q/6ϵ0."
+      },
+      {
+        "id": "q14",
+        "text": "In a region of space having a uniform electric field E, a hemispherical closed bowl of radius rrr is placed. The electric flux through the bowl is:",
+        "options": ["r2E", "2πr2E", "2rE", "4r2E"],
+        "correctOptionIndex": 1,
+        "explanation": "The electric flux through the hemispherical bowl is 2πr2E."
+      },
+      {
+        "id": "q15",
+        "text": "A hollow spherical conductor of radius 2m carries a charge of 5c. Then the electric field strength at its surface is:",
+        "options": ["Zero", "1.125×106 N/C", "2.25×106 N/C", "4.5×106 N/C"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric field inside a conductor is zero, and on the surface of a spherical conductor, the field is directed radially outward but its strength is zero inside."
+      },
+      {
+        "id": "q16",
+        "text": "The electric field intensity on the surface of a charged conductor is:",
+        "options": ["Zero", "Directed normally to the surface", "Directed tangentially to the surface", "Directed along 45° to the surface"],
+        "correctOptionIndex": 1,
+        "explanation": "The electric field is directed normally to the surface of a charged conductor."
+      },
+      {
+        "id": "q17",
+        "text": "Three charges, each of +Q+, are placed at the corners A, B, C of an equilateral triangle. The electric field strength at the circumcenter O is:",
+        "options": ["Zero", "1/40", "1/40", "1/40 Q/2r2"],
+        "correctOptionIndex": 0,
+        "explanation": "Due to symmetry, the net electric field at the circumcenter cancels out."
+      },
+      {
+        "id": "q18",
+        "text": "The electric field intensity E due to an infinite uniformly charged plane sheet at a point distant rrr from the sheet is:",
+        "options": ["E∝r", "E∝r-1", "E∝r-2", "E is independent of r"],
+        "correctOptionIndex": 3,
+        "explanation": "For an infinite sheet, the electric field is constant and does not depend on the distance from the sheet."
+      },
+      {
+        "id": "q19",
+        "text": "An electric dipole consists of two opposite charges each of magnitude 1.6×10-19c at separation 10-11 m. The dipole moment is:",
+        "options": ["1.6×1019Cm", "1.6×10-29cm", "1.6×10-9 C m", "0.8×10-29 C m"],
+        "correctOptionIndex": 1,
+        "explanation": "Dipole moment p=q×d = 1.6×10-19 C × 10-11 m = 1.6×10-29 C m."
+      },
+      {
+        "id": "q20",
+        "text": "An electric dipole of moment P is placed in a uniform electric field E. The torque acting on the dipole is:",
+        "options": ["P⋅E", "P×E", "E×P", "P⋅(P×E)"],
+        "correctOptionIndex": 1,
+        "explanation": "The torque acting on the dipole is given by τ = P×E."
+      },
+      {
+        "id": "q21",
+        "text": "The S.I. unit of electric flux is:",
+        "options": ["Weber", "N/C", "Volt × meter", "J/C"],
+        "correctOptionIndex": 0,
+        "explanation": "Electric flux is measured in Weber."
+      },
+      {
+        "id": "q22",
+        "text": "The units of permittivity of free space ϵ0 can be written as:",
+        "options": ["C/Nm2", "C2/Nm", "C2/Jm", "C/Jm"],
+        "correctOptionIndex": 1,
+        "explanation": "The units of permittivity of free space ϵ0 are C2/Nm."
+      },
+      {
+        "id": "q23",
+        "text": "Two point charges having a total charge Q are distance x apart. What is the charge on each point so that the force they exert on one another is maximum?",
+        "options": ["Q/4,3Q/4", "Q/2,Q/2", "Q/8,7Q/8", "Q,zero"],
+        "correctOptionIndex": 1,
+        "explanation": "The force is maximum when the charges are equal, i.e., Q/2 each."
+      },
+      {
+        "id": "q24",
+        "text": "Four charges are placed at the corners of a square ABCD of side aaa as shown in the figure. The charge at A is in equilibrium. Then the ratio q1​/q2​ is:",
+        "options": ["1", "2", "1/2", "2/2"],
+        "correctOptionIndex": 0,
+        "explanation": "For equilibrium, the charges must be equal, so q1 = q2."
+      },
+      {
+        "id": "q25",
+        "text": "A body gets a positive charge. It means that:",
+        "options": ["It has lost electrons", "It has gained protons", "It has gained positrons", "It has gained alpha particles"],
+        "correctOptionIndex": 0,
+        "explanation": "A body gets a positive charge by losing electrons."
+      },
+      {
+        "id": "q26",
+        "text": "When no current is passed through a conductor, the average of the velocities of all the free electrons at an instant is non zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The average velocity of free electrons is non-zero due to their random motion."
+      },
+      {
+        "id": "q27",
+        "text": "Drift velocity of electrons is due to motion of conduction electrons due to electric field E.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Drift velocity is the average velocity of electrons due to an applied electric field."
+      },
+      {
+        "id": "q28",
+        "text": "A current passes through a wire of nonuniform crosssection. Which of the following quantities are independent of the cross-section?",
+        "options": ["Free-electron density", "Drift velocity", "The charge crossing", "Current density"],
+        "correctOptionIndex": 0,
+        "explanation": "Free-electron density is independent of the cross-section."
+      },
+      {
+        "id": "q29",
+        "text": "In the equation AB = C, A is the current density, C is the electric field, Then B is resistivity.",
+        "options": ["resistivity", "conductivity", "potential difference", "resistance"],
+        "correctOptionIndex": 0,
+        "explanation": "In the equation J = σE, B represents resistivity (ρ), where J is current density and E is the electric field."
+      },
+      {
+        "id": "q30",
+        "text": "When a potential difference V is applied across a conductor at a temperature T, the drift velocity of electrons is proportional to V.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Drift velocity is proportional to the applied potential difference."
+      },
+      {
+        "id": "q31",
+        "text": "For which of the following dependence of drift velocity vd on electric field E, is Ohm’s law obeyed?",
+        "options": ["vd = E", "vd = E1/2", "vd = constant", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Ohm's law is obeyed when drift velocity is directly proportional to the electric field."
+      },
+      {
+        "id": "q32",
+        "text": "Constantan wire is used for making standard resistance, because it has negligible temperature coefficient of resistance.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Constantan wire has a negligible temperature coefficient of resistance, making it suitable for standard resistances."
+      },
+      {
+        "id": "q33",
+        "text": "A strip of copper and another of germanium are cooled from room temperature to 80 K. The resistance of copper strip decreases and that of germanium increases.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Copper is a metal and its resistance decreases with temperature, while germanium is a semiconductor and its resistance increases with decreasing temperature."
+      },
+      {
+        "id": "q34",
+        "text": "The resistance of a metal increases with increasing temperature because the collisions of the conducting electrons with the electrons increase.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The resistance of a metal increases with temperature due to increased collisions of electrons with the lattice ions."
+      },
+      {
+        "id": "q35",
+        "text": "Consider the following statements and select the correct statement(s). I. Current is the time rate of flow of charge through any cross-section. II. For a given conductor current does not change with change in cross-sectional area. III. The net charge in a current carrying conductor is infinite.",
+        "options": ["I and II", "I and III", "II and III", "I, II and III"],
+        "correctOptionIndex": 0,
+        "explanation": "Current is the time rate of flow of charge and does not change with cross-sectional area for a given conductor."
+      },
+      {
+        "id": "q36",
+        "text": "The relaxation time in conductors decreases with the increases of temperature.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The relaxation time in conductors decreases with increasing temperature."
+      },
+      {
+        "id": "q37",
+        "text": "A metal wire is subjected to a constant potential difference. When the temperature of the metal wire increases, the drift velocity of the electron in it decreases, thermal velocity of the electron increases.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "With increasing temperature, drift velocity decreases while thermal velocity increases."
+      },
+      {
+        "id": "q38",
+        "text": "A current passes through a resistor. If K1 and K2 represent the average kinetic energy of the conduction electrons and the metal ions respectively then K1 > K2.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The average kinetic energy of conduction electrons is greater than that of metal ions."
+      },
+      {
+        "id": "q39",
+        "text": "The electric resistance of a certain wire of iron is R. If its length and radius are both doubled, then the resistance will be halved and the specific resistance will remain unchanged.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Doubling the length and radius of a wire halves the resistance, but the specific resistance remains unchanged."
+      },
+      {
+        "id": "q40",
+        "text": "We are able to obtain fairly large currents in a conductor because the number density of free electrons is very high and this can compensate for the low values of the electron drift speed and the very small magnitude of the electron charge.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "High number density of free electrons compensates for their low drift speed and small charge."
+      },
+      {
+        "id": "q41",
+        "text": "Two wires A and B of the same material, having radii in the ratio 1 : 2 and carry currents in the ratio 4 : 1. The ratio of drift speed of electrons in A and B is 16 : 1.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The drift speed is inversely proportional to the area, leading to a ratio of 16:1."
+      },
+      {
+        "id": "q42",
+        "text": "When a current I is set up in a wire of radius r, the drift velocity is vd. If the same current is set up through a wire of radius 2 r, the drift velocity will be vd/4.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Drift velocity is inversely proportional to the area, so it becomes vd/4 when the radius is doubled."
+      },
+      {
+        "id": "q43",
+        "text": "A straight conductor of uniform cross-section carries a current I. If s is the specific charge of an electron, the momentum of all the free electrons per unit length of the conductor, due to their drift velocity only is I/s.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The momentum per unit length is given by I/s, where s is the specific charge of an electron."
+      },
+      {
+        "id": "q44",
+        "text": "If negligibly small current is passed though a wire of length 15m and resistance of 5, having uniform cross section of 610-7m2, then coefficient of resistivity of material is 310-7-m.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The coefficient of resistivity is calculated as ρ = RA/L = 3×10-7 m."
+      },
+      {
+        "id": "q45",
+        "text": "A wire X is half the diameter and half the length of a wire Y of similar material. The ratio of resistance of X to that of Y is 2 : 1.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The resistance ratio is 2:1 when wire X is half the diameter and half the length of wire Y."
+      },
+      {
+        "id": "q46",
+        "text": "The amount of charge Q passed in time t through a crosssection of a wire is Q = 5 t2 + 3 t + 1. The value of current at time t = 5 s is 53 A.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Current I = dQ/dt = 10t + 3. At t = 5s, I = 53 A."
+      },
+      {
+        "id": "q47",
+        "text": "The resistance of a wire is R. It is bent at the middle by 180° and both the ends are twisted together to make a shorter wire. The resistance of the new wire is R/4.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Bending the wire and twisting the ends together reduces the resistance to R/4."
+      },
+      {
+        "id": "q48",
+        "text": "At what temperature will the resistance of a copper wire becomes three times its value at 0°C? (Temperature coefficient of resistance of copper is 4 × 10–3/°C)",
+        "options": ["500°C", "450°C", "400°C", "550°C"],
+        "correctOptionIndex": 0,
+        "explanation": "Using R = R0(1 + αΔT), the resistance triples at 500°C."
+      },
+      {
+        "id": "q49",
+        "text": "A wire of a certain material is stretched slowly by ten per cent. Its new resistance and specific resistance become respectively: 1.21 times, same.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Stretching a wire increases its resistance by 1.21 times, but the specific resistance remains the same."
+      },
+      {
+        "id": "q50",
+        "text": "The length of a given cylindrical wire is increased by 100%. Due to the consequent decrease in diameter the change in the resistance of the wire will be 300%.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Increasing the length by 100% and decreasing the diameter changes the resistance by 300%."
+      },
+      {
+        "id": "q51",
+        "text": "The masses of the three wires of copper are in the ratio of 1 : 3 : 5 and their lengths are in the ratio of 5 : 3 : 1. The ratio of their electrical resistance is 125 : 45 : 3.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The resistance ratio is calculated based on the mass and length ratios."
+      },
+      {
+        "id": "q52",
+        "text": "The number of free electrons per 100 mm of ordinary copper wire is 2 × 1021. Average drift speed of electrons is 0.25 mm/s. The current flowing is 0.8 A.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Current I = nAve = 2 × 1021 × 1.6 × 10-19 C × 0.25 mm/s = 0.8 A."
+      },
+      {
+        "id": "q53",
+        "text": "An electron beam has an aperture 1.0 mm2. A total of 6×1016 electrons go through any perpendicular cross section per second. Find the current density in the beam. (in A/m2)",
+        "options": ["9.6 × 103", "8.6 × 1011", "6.6 × 105", "9.1 × 1013"],
+        "correctOptionIndex": 0,
+        "explanation": "Current density J = I/A = 6×1016 electrons/s × 1.6×10-19 C/electron / 1.0 mm2 = 9.6 × 103 A/m2."
+      },
+      {
+        "id": "q54",
+        "text": "A positively charged particle is released from rest in an uniform electric field. The electric potential energy of the charge decreases because the charge moves along the electric field.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential energy decreases as the charge moves along the electric field."
+      },
+      {
+        "id": "q55",
+        "text": "The electrostatic potential on the surface of a charged conducting sphere is 100V. Two statements are made in this regard S1 at any point inside the sphere, electric intensity is zero. S2 at any point inside the sphere, the electrostatic potential is 100V. Which of the following is a correct statement?",
+        "options": ["S1 is true but S2 is false", "Both S1 and S2 are false", "S1 is true, S2 is also true and S1 is the cause of S2", "S1 is true, S2 is also true but the statements are independent"],
+        "correctOptionIndex": 2,
+        "explanation": "S1 is true because the electric field inside a conductor is zero, and S2 is true because the potential is constant inside a conductor."
+      },
+      {
+        "id": "q56",
+        "text": "Consider the following statements and select the correct statement(s). I. Electric field lines are always perpendicular to equipotential surface. II. No two equipotential surfaces can intersect each other. III. Electric field lines are in the direction of tangent to an equipotential surface.",
+        "options": ["I only", "II only", "I and II", "I, II and III"],
+        "correctOptionIndex": 2,
+        "explanation": "Electric field lines are perpendicular to equipotential surfaces, and no two equipotential surfaces can intersect."
+      },
+      {
+        "id": "q57",
+        "text": "Equipotentials at a great distance from a collection of charges whose total sum is not zero are approximately spheres.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "At a great distance, equipotentials are approximately spherical."
+      },
+      {
+        "id": "q58",
+        "text": "In a region, the potential is represented by V(x, y, z) = 6x – 8xy – 8y + 6yz, where V is in volts and x, y, z are in metres. The electric force experienced by a charge of 2 coulomb situated at point (1, 1, 1) is 435 N.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric force is calculated using E = -∇V and F = qE."
+      },
+      {
+        "id": "q59",
+        "text": "A capacitor is charged by a battery. The battery is removed and another identical uncharged capacitor is connected in parallel. The total electrostatic energy of resulting system decreases by a factor of 2.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting an identical uncharged capacitor in parallel halves the total energy."
+      },
+      {
+        "id": "q60",
+        "text": "Assertion : Electric potential and electric potential energy are different quantities. Reason : For a system of positive test charge and point charge electric potential energy = electric potential.",
+        "options": ["Assertion is correct, reason is correct; reason is a correct explanation for assertion.", "Assertion is correct, reason is correct; reason is not a correct explanation for assertion", "Assertion is correct, reason is incorrect", "Assertion is incorrect, reason is correct."],
+        "correctOptionIndex": 2,
+        "explanation": "Electric potential and electric potential energy are different quantities, but the reason is incorrect."
+      },
+      {
+        "id": "q61",
+        "text": "A long, hollow conducting cylinder is kept coaxially inside another long, hollow conducting cylinder of larger radius. Both the cylinders are initially electrically neutral. A potential difference appears between the two cylinders when a charge density is given to the inner cylinder.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A potential difference appears when a charge density is given to the inner cylinder."
+      },
+      {
+        "id": "q62",
+        "text": "The electrostatic force between the metal plates of an isolated parallel plate capacitor C having a charge Q and area A, is independent of the distance between the plates.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electrostatic force is independent of the distance between the plates for an isolated capacitor."
+      },
+      {
+        "id": "q63",
+        "text": "Assertion : For a non-uniformly charged thin circular ring with net charge is zero, the electric field at any point on axis of the ring is zero. Reason : For a non-uniformly charged thin circular ring with net charge zero, the electric potential at each point on axis of the ring is zero.",
+        "options": ["Assertion is correct, reason is correct; reason is a correct explanation for assertion.", "Assertion is correct, reason is correct; reason is not a correct explanation for assertion", "Assertion is correct, reason is incorrect", "Assertion is incorrect, reason is correct."],
+        "correctOptionIndex": 3,
+        "explanation": "The assertion is incorrect because the electric field at any point on the axis of a non-uniformly charged ring is not necessarily zero."
+      },
+      {
+        "id": "q64",
+        "text": "In a region of constant potential, the electric field is zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "In a region of constant potential, the electric field is zero."
+      },
+      {
+        "id": "q65",
+        "text": "The electric potential inside a conducting sphere remains constant from centre to surface.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric potential inside a conducting sphere is constant."
+      },
+      {
+        "id": "q66",
+        "text": "It becomes possible to define potential at a point in an electric field because electric field is a conservative field.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential can be defined because the electric field is conservative."
+      },
+      {
+        "id": "q67",
+        "text": "The potential at a point P due to a given point charge is a function of distance from the point charge.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential at a point is a function of the distance from the point charge."
+      },
+      {
+        "id": "q68",
+        "text": "Potential difference between two points does not depend on the choice of zero potential or zero potential energy.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential difference is independent of the choice of zero potential."
+      },
+      {
+        "id": "q69",
+        "text": "A cube of a metal is given a positive charge. For this system, which of the following statements is true? Electric field varies within the cube.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric field varies within a charged metal cube."
+      },
+      {
+        "id": "q70",
+        "text": "A unit charge moves on an equipotential surface from a point A to point B, then the potential difference between the points is zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential difference between points on an equipotential surface is zero."
+      },
+      {
+        "id": "q71",
+        "text": "An equipotential surface is that surface on which each and every point has the same potential.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "An equipotential surface has the same potential at every point."
+      },
+      {
+        "id": "q72",
+        "text": "To obtain 3 μF capacity from three capacitors of 2 μF each, they will be arranged with two capacitors in series and the third in parallel with the combination of first two.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting two capacitors in series and the third in parallel gives a total capacitance of 3 μF."
+      },
+      {
+        "id": "q73",
+        "text": "There are two metallic spheres of same radii but one is solid and the other is hollow, then they can be charged equally (maximum).",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Both solid and hollow spheres of the same radius can hold the same maximum charge."
+      },
+      {
+        "id": "q74",
+        "text": "If a unit positive charge is taken from one point to another over an equipotential surface, then no work is done.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "No work is done when moving a charge on an equipotential surface."
+      },
+      {
+        "id": "q75",
+        "text": "On moving a charge of Q coulomb by X cm, W J of work is done, then the potential difference between the points is W/Q V.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential difference is given by V = W/Q."
+      },
+      {
+        "id": "q76",
+        "text": "The positive terminal of 12 V battery is connected to the ground. Then the negative terminal will be at -12 V.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting the positive terminal to ground makes the negative terminal -12 V."
+      },
+      {
+        "id": "q77",
+        "text": "The maximum electric field that a dielectric medium can withstand without break-down is called its dielectric strength.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Dielectric strength is the maximum electric field a dielectric can withstand."
+      },
+      {
+        "id": "q78",
+        "text": "The potential energy of a system of two charges is negative when one charge is positive and other is negative.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential energy is negative for opposite charges."
+      },
+      {
+        "id": "q79",
+        "text": "The electric potential at a point on the equatorial line of an electric dipole is none of these.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric potential at a point on the equatorial line of a dipole does not follow simple distance relations."
+      },
+      {
+        "id": "q80",
+        "text": "An electric dipole is kept in non-uniform electric field. it experiences a force and a torque.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A dipole in a non-uniform field experiences both force and torque."
+      },
+      {
+        "id": "q81",
+        "text": "Consider the following statements regarding series grouping of capacitors and select the correct statements. I. Charge on each capacitor remains same and equals to the main charge supplied by the battery. II. Potential difference and energy distributes in the reverse ratio of capacitance. III. Effective capacitance is even less than the least of the individual capacitances.",
+        "options": ["I and II", "I and III", "II and III", "I, II and III"],
+        "correctOptionIndex": 3,
+        "explanation": "All statements are correct for capacitors in series."
+      },
+      {
+        "id": "q82",
+        "text": "A hollow metal sphere of radius 5 cm is charged such that the potential on its surface is 10 V. The potential at a distance of 2 cm from the centre of the sphere is 10 V.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential inside a charged conducting sphere is the same as on its surface."
+      },
+      {
+        "id": "q83",
+        "text": "A charge is brought from a point on the equatorial plane of a dipole to its mid-point. Which of the following quantities remains constant? Electric potential.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Electric potential remains constant when moving from the equatorial plane to the mid-point of a dipole."
+      },
+      {
+        "id": "q84",
+        "text": "On decreasing the distance between the plates of a parallel plate capacitor, its capacitance increases.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Decreasing the distance between the plates increases the capacitance."
+      },
+      {
+        "id": "q85",
+        "text": "Energy is stored in a capacitor in the form of electrostatic energy.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy in a capacitor is stored as electrostatic energy."
+      },
+      {
+        "id": "q86",
+        "text": "A capacitor works in neither A. C. circuits nor D. C. circuits.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Capacitors work in both A.C. and D.C. circuits."
+      },
+      {
+        "id": "q87",
+        "text": "In a charged capacitor, the energy is stored in the field between the plates.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy in a capacitor is stored in the electric field between the plates."
+      },
+      {
+        "id": "q88",
+        "text": "A sheet of aluminium foil of negligible thickness is introduced between the plates of a capacitor. The capacitance of the capacitor remains unchanged.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Introducing a sheet of aluminium foil does not change the capacitance."
+      },
+      {
+        "id": "q89",
+        "text": "The potential gradient at which the dielectric of a condenser just gets punctured is called its dielectric strength.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Dielectric strength is the potential gradient at which a dielectric gets punctured."
+      },
+      {
+        "id": "q90",
+        "text": "When air in a capacitor is replaced by a medium of dielectric constant K, the capacity increases K times.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Replacing air with a dielectric of constant K increases the capacitance by K times."
+      },
+      {
+        "id": "q91",
+        "text": "A parallel plate condenser is immersed in an oil of dielectric constant 2. The field between the plates is decreased, proportional to 1/2.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Immersing in oil with dielectric constant 2 decreases the field by 1/2."
+      },
+      {
+        "id": "q92",
+        "text": "A conductor carries a certain charge. When it is connected to another uncharged conductor of finite capacity, then the energy of the combined system is less than that of the first conductor.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting to an uncharged conductor reduces the total energy."
+      },
+      {
+        "id": "q93",
+        "text": "Capacitors are used in electrical circuits where appliances need more current.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Capacitors are used to provide more current in electrical circuits."
+      },
+      {
+        "id": "q94",
+        "text": "The work done in placing a charge of 8 × 10–18 coulomb on a condenser of capacity 100 micro-farad is 32 × 10–32 joule.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Work done is calculated as W = 1/2 CV2 = 32 × 10-32 J."
+      },
+      {
+        "id": "q95",
+        "text": "An arrangement which consists of two conductors separated by a dielectric medium is called a capacitor.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A capacitor consists of two conductors separated by a dielectric."
+      },
+      {
+        "id": "q96",
+        "text": "Capacity of a parallel plate condenser can be increased by decreasing the distance between the plates.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Decreasing the distance between the plates increases the capacitance."
+      },
+      {
+        "id": "q97",
+        "text": "In a charged capacitor, the energy resides in the field between the plates.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy in a capacitor is stored in the electric field between the plates."
+      },
+      {
+        "id": "q98",
+        "text": "...X... is a machine that can build up high voltages of the order of a few million volts. Here, A refers to Van De Graaff generator.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A Van de Graaff generator can build up high voltages."
+      },
+      {
+        "id": "q99",
+        "text": "In case of a Van de Graaff generator, the breakdown field of air is 3 × 106 V m–1.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The breakdown field of air is 3 × 106 V m–1."
+      },
+      {
+        "id": "q100",
+        "text": "Van de Graaff generator is used to build up high voltage of few million volts.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A Van de Graaff generator is used to build up high voltages."
+      },
+      {
+        "id": "q101",
+        "text": "Consider the following statements and select the correct option. I. In an external electric field, the positive and negative charges of a non–polar molecule are displaced in opposite directions. II. In non –polar molecules displacement stops when the external force on the constituent charges of the molecule is balanced by the restoring force. III. The non–polar molecule develops an induced dipole moment.",
+        "options": ["I and II", "II and III", "I and III", "I, II and III"],
+        "correctOptionIndex": 3,
+        "explanation": "All statements are correct for non-polar molecules in an external electric field."
+      },
+      {
+        "id": "q102",
+        "text": "Consider the following statements and select the correct statement(s). I. Electric field lines are always perpendicular to equipotential surface. II. No two equipotential surfaces can intersect each other. III. Electric field lines are in the direction of tangent to an equipotential surface.",
+        "options": ["I only", "II only", "I and II", "I, II and III"],
+        "correctOptionIndex": 2,
+        "explanation": "Electric field lines are perpendicular to equipotential surfaces, and no two equipotential surfaces can intersect."
+      },
+      {
+        "id": "q103",
+        "text": "When a metal plate is introduced between the two plates of a charged capacitor and insulated from them, then which of following statement(s) is/are correct? II. The metal plate divides the capacitors into two capacitors connected in series with each other.",
+        "options": ["I only", "II only", "I and II", "I, II and III"],
+        "correctOptionIndex": 1,
+        "explanation": "The metal plate divides the capacitor into two capacitors in series."
+      },
+      {
+        "id": "q104",
+        "text": "Which of the following statements is/are correct for equipotential surface? I. The potential at all the points on an equipotential surface is same. II. Equipotential surfaces never intersect each other. III. Work done in moving a charge from one point to other on an equipotential surface is zero.",
+        "options": ["I only", "II only", "I and II", "I, II and III"],
+        "correctOptionIndex": 3,
+        "explanation": "All statements are correct for equipotential surfaces."
+      },
+      {
+        "id": "q105",
+        "text": "In a region of constant potential, the electric field is zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "In a region of constant potential, the electric field is zero."
+      },
+      {
+        "id": "q106",
+        "text": "The electric potential inside a conducting sphere remains constant from centre to surface.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric potential inside a conducting sphere is constant."
+      },
+      {
+        "id": "q107",
+        "text": "It becomes possible to define potential at a point in an electric field because electric field is a conservative field.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential can be defined because the electric field is conservative."
+      },
+      {
+        "id": "q108",
+        "text": "The potential at a point P due to a given point charge is a function of distance from the point charge.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential at a point is a function of the distance from the point charge."
+      },
+      {
+        "id": "q109",
+        "text": "Potential difference between two points does not depend on the choice of zero potential or zero potential energy.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential difference is independent of the choice of zero potential."
+      },
+      {
+        "id": "q110",
+        "text": "A cube of a metal is given a positive charge. For this system, which of the following statements is true? Electric field varies within the cube.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric field varies within a charged metal cube."
+      },
+      {
+        "id": "q111",
+        "text": "A unit charge moves on an equipotential surface from a point A to point B, then the potential difference between the points is zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential difference between points on an equipotential surface is zero."
+      },
+      {
+        "id": "q112",
+        "text": "An equipotential surface is that surface on which each and every point has the same potential.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "An equipotential surface has the same potential at every point."
+      },
+      {
+        "id": "q113",
+        "text": "To obtain 3 μF capacity from three capacitors of 2 μF each, they will be arranged with two capacitors in series and the third in parallel with the combination of first two.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting two capacitors in series and the third in parallel gives a total capacitance of 3 μF."
+      },
+      {
+        "id": "q114",
+        "text": "There are two metallic spheres of same radii but one is solid and the other is hollow, then they can be charged equally (maximum).",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Both solid and hollow spheres of the same radius can hold the same maximum charge."
+      },
+      {
+        "id": "q115",
+        "text": "If a unit positive charge is taken from one point to another over an equipotential surface, then no work is done.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "No work is done when moving a charge on an equipotential surface."
+      },
+      {
+        "id": "q116",
+        "text": "On moving a charge of Q coulomb by X cm, W J of work is done, then the potential difference between the points is W/Q V.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential difference is given by V = W/Q."
+      },
+      {
+        "id": "q117",
+        "text": "The positive terminal of 12 V battery is connected to the ground. Then the negative terminal will be at -12 V.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting the positive terminal to ground makes the negative terminal -12 V."
+      },
+      {
+        "id": "q118",
+        "text": "The maximum electric field that a dielectric medium can withstand without break-down is called its dielectric strength.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Dielectric strength is the maximum electric field a dielectric can withstand."
+      },
+      {
+        "id": "q119",
+        "text": "The potential energy of a system of two charges is negative when one charge is positive and other is negative.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential energy is negative for opposite charges."
+      },
+      {
+        "id": "q120",
+        "text": "The electric potential at a point on the equatorial line of an electric dipole is none of these.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric potential at a point on the equatorial line of a dipole does not follow simple distance relations."
+      },
+      {
+        "id": "q121",
+        "text": "An electric dipole is kept in non-uniform electric field. it experiences a force and a torque.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A dipole in a non-uniform field experiences both force and torque."
+      },
+      {
+        "id": "q122",
+        "text": "Consider the following statements regarding series grouping of capacitors and select the correct statements. I. Charge on each capacitor remains same and equals to the main charge supplied by the battery. II. Potential difference and energy distributes in the reverse ratio of capacitance. III. Effective capacitance is even less than the least of the individual capacitances.",
+        "options": ["I and II", "I and III", "II and III", "I, II and III"],
+        "correctOptionIndex": 3,
+        "explanation": "All statements are correct for capacitors in series."
+      },
+      {
+        "id": "q123",
+        "text": "A hollow metal sphere of radius 5 cm is charged such that the potential on its surface is 10 V. The potential at a distance of 2 cm from the centre of the sphere is 10 V.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential inside a charged conducting sphere is the same as on its surface."
+      },
+      {
+        "id": "q124",
+        "text": "A charge is brought from a point on the equatorial plane of a dipole to its mid-point. Which of the following quantities remains constant? Electric potential.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Electric potential remains constant when moving from the equatorial plane to the mid-point of a dipole."
+      },
+      {
+        "id": "q125",
+        "text": "On decreasing the distance between the plates of a parallel plate capacitor, its capacitance increases.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Decreasing the distance between the plates increases the capacitance."
+      },
+      {
+        "id": "q126",
+        "text": "Energy is stored in a capacitor in the form of electrostatic energy.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy in a capacitor is stored as electrostatic energy."
+      },
+      {
+        "id": "q127",
+        "text": "A capacitor works in neither A. C. circuits nor D. C. circuits.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Capacitors work in both A.C. and D.C. circuits."
+      },
+      {
+        "id": "q128",
+        "text": "In a charged capacitor, the energy is stored in the field between the plates.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy in a capacitor is stored in the electric field between the plates."
+      },
+      {
+        "id": "q129",
+        "text": "A sheet of aluminium foil of negligible thickness is introduced between the plates of a capacitor. The capacitance of the capacitor remains unchanged.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Introducing a sheet of aluminium foil does not change the capacitance."
+      },
+      {
+        "id": "q130",
+        "text": "The potential gradient at which the dielectric of a condenser just gets punctured is called its dielectric strength.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Dielectric strength is the potential gradient at which a dielectric gets punctured."
+      },
+      {
+        "id": "q131",
+        "text": "When air in a capacitor is replaced by a medium of dielectric constant K, the capacity increases K times.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Replacing air with a dielectric of constant K increases the capacitance by K times."
+      },
+      {
+        "id": "q132",
+        "text": "A parallel plate condenser is immersed in an oil of dielectric constant 2. The field between the plates is decreased, proportional to 1/2.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Immersing in oil with dielectric constant 2 decreases the field by 1/2."
+      },
+      {
+        "id": "q133",
+        "text": "A conductor carries a certain charge. When it is connected to another uncharged conductor of finite capacity, then the energy of the combined system is less than that of the first conductor.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting to an uncharged conductor reduces the total energy."
+      },
+      {
+        "id": "q134",
+        "text": "Capacitors are used in electrical circuits where appliances need more current.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Capacitors are used to provide more current in electrical circuits."
+      },
+      {
+        "id": "q135",
+        "text": "The work done in placing a charge of 8 × 10–18 coulomb on a condenser of capacity 100 micro-farad is 32 × 10–32 joule.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Work done is calculated as W = 1/2 CV2 = 32 × 10-32 J."
+      },
+      {
+        "id": "q136",
+        "text": "An arrangement which consists of two conductors separated by a dielectric medium is called a capacitor.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A capacitor consists of two conductors separated by a dielectric."
+      },
+      {
+        "id": "q137",
+        "text": "Capacity of a parallel plate condenser can be increased by decreasing the distance between the plates.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Decreasing the distance between the plates increases the capacitance."
+      },
+      {
+        "id": "q138",
+        "text": "In a charged capacitor, the energy resides in the field between the plates.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy in a capacitor is stored in the electric field between the plates."
+      },
+      {
+        "id": "q139",
+        "text": "...X... is a machine that can build up high voltages of the order of a few million volts. Here, A refers to Van De Graaff generator.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A Van de Graaff generator can build up high voltages."
+      },
+      {
+        "id": "q140",
+        "text": "In case of a Van de Graaff generator, the breakdown field of air is 3 × 106 V m–1.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The breakdown field of air is 3 × 106 V m–1."
+      },
+      {
+        "id": "q141",
+        "text": "Van de Graaff generator is used to build up high voltage of few million volts.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "A Van de Graaff generator is used to build up high voltages."
+      },
+      {
+        "id": "q142",
+        "text": "Consider the following statements and select the correct option. I. In an external electric field, the positive and negative charges of a non–polar molecule are displaced in opposite directions. II. In non –polar molecules displacement stops when the external force on the constituent charges of the molecule is balanced by the restoring force. III. The non–polar molecule develops an induced dipole moment.",
+        "options": ["I and II", "II and III", "I and III", "I, II and III"],
+        "correctOptionIndex": 3,
+        "explanation": "All statements are correct for non-polar molecules in an external electric field."
+      },
+      {
+        "id": "q143",
+        "text": "Consider the following statements and select the correct statement(s). I. Electric field lines are always perpendicular to equipotential surface. II. No two equipotential surfaces can intersect each other. III. Electric field lines are in the direction of tangent to an equipotential surface.",
+        "options": ["I only", "II only", "I and II", "I, II and III"],
+        "correctOptionIndex": 2,
+        "explanation": "Electric field lines are perpendicular to equipotential surfaces, and no two equipotential surfaces can intersect."
+      },
+      {
+        "id": "q144",
+        "text": "When a metal plate is introduced between the two plates of a charged capacitor and insulated from them, then which of following statement(s) is/are correct? II. The metal plate divides the capacitors into two capacitors connected in series with each other.",
+        "options": ["I only", "II only", "I and II", "I, II and III"],
+        "correctOptionIndex": 1,
+        "explanation": "The metal plate divides the capacitor into two capacitors in series."
+      },
+      {
+        "id": "q145",
+        "text": "Which of the following statements is/are correct for equipotential surface? I. The potential at all the points on an equipotential surface is same. II. Equipotential surfaces never intersect each other. III. Work done in moving a charge from one point to other on an equipotential surface is zero.",
+        "options": ["I only", "II only", "I and II", "I, II and III"],
+        "correctOptionIndex": 3,
+        "explanation": "All statements are correct for equipotential surfaces."
+      },
+      {
+        "id": "q146",
+        "text": "The electric potential inside a conducting sphere remains constant from centre to surface.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric potential inside a conducting sphere is constant."
+      },
+      {
+        "id": "q147",
+        "text": "It becomes possible to define potential at a point in an electric field because electric field is a conservative field.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential can be defined because the electric field is conservative."
+      },
+      {
+        "id": "q148",
+        "text": "The potential at a point P due to a given point charge is a function of distance from the point charge.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential at a point is a function of the distance from the point charge."
+      },
+      {
+        "id": "q149",
+        "text": "Potential difference between two points does not depend on the choice of zero potential or zero potential energy.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential difference is independent of the choice of zero potential."
+      },
+      {
+        "id": "q150",
+        "text": "A cube of a metal is given a positive charge. For this system, which of the following statements is true? Electric field varies within the cube.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The electric field varies within a charged metal cube."
+      },
+      {
+        "id": "q151",
+        "text": "A unit charge moves on an equipotential surface from a point A to point B, then the potential difference between the points is zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential difference between points on an equipotential surface is zero."
+      },
+      {
+        "id": "q152",
+        "text": "An equipotential surface is that surface on which each and every point has the same potential.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "An equipotential surface has the same potential at every point."
+      },
+      {
+        "id": "q153",
+        "text": "To obtain 3 μF capacity from three capacitors of 2 μF each, they will be arranged with two capacitors in series and the third in parallel with the combination of first two.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting two capacitors in series and the third in parallel gives a total capacitance of 3 μF."
+      },
+      {
+        "id": "q154",
+        "text": "There are two metallic spheres of same radii but one is solid and the other is hollow, then they can be charged equally (maximum).",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Both solid and hollow spheres of the same radius can hold the same maximum charge."
+      }
+    ]
+  }
+  

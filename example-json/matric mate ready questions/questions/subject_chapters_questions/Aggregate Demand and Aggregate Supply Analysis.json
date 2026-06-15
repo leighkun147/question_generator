@@ -1,0 +1,117 @@
+{
+    "title": "Aggregate Demand and Aggeregate Supply Analyis",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 9,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The increase in spending that occurs because of the increase in the real value of money when the price level falls is called:",
+        "options": [
+          "The wealth effect.",
+          "The interest rate effect.",
+          "The foreign trade effect.",
+          "The income effect."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The increase in spending that occurs because of the increase in the real value of money when the price level falls is called the wealth effect."
+      },
+      {
+        "id": "q2",
+        "text": "An increase in government spending, all else being equal, will shift the AD curve from the initial AD curve to the curve labeled:",
+        "options": [
+          "Increase in AD.",
+          "Decrease in AD.",
+          "Neither curve because government spending does not affect the AD curve.",
+          "Either curve, depending on the simultaneous changes in taxation."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "An increase in government spending, all else being equal, will shift the AD curve to an increase in AD."
+      },
+      {
+        "id": "q3",
+        "text": "In the short run, lower aggregate demand will cause:",
+        "options": [
+          "A large decrease in the price level, but no change in the level of output.",
+          "A lower price level, but only a slight decrease in the level of output.",
+          "A lower level of output, but only a slight decrease in the price level.",
+          "A large decrease in both the price level and the level of output."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "In the short run, lower aggregate demand will cause a lower level of output, but only a slight decrease in the price level."
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following is a determinant of aggregate demand?",
+        "options": [
+          "General level of income of the people.",
+          "Real interest rate.",
+          "The level of exports.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The general level of income of the people, real interest rate, and the level of exports are all determinants of aggregate demand."
+      },
+      {
+        "id": "q5",
+        "text": "Everything else held constant, aggregate demand increases when:",
+        "options": [
+          "Government spending is reduced.",
+          "The money supply is reduced.",
+          "Taxes are cut.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Everything else held constant, aggregate demand increases when taxes are cut."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following best defines aggregate demand?",
+        "options": [
+          "The total amount of goods and services that producers are willing and able to produce at various price levels.",
+          "The total amount of goods and services that consumers, businesses, and the government are willing to purchase at various price levels.",
+          "The total amount of government spending in an economy.",
+          "The total supply of goods and services available in the economy."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Aggregate demand is the total amount of goods and services that consumers, businesses, and the government are willing to purchase at various price levels."
+      },
+      {
+        "id": "q7",
+        "text": "How is the equilibrium level of output determined by aggregate demand and aggregate supply?",
+        "options": [
+          "The equilibrium level of output is where aggregate demand equals aggregate supply.",
+          "The equilibrium level of output is determined by the level of government spending alone.",
+          "The equilibrium level of output is determined by the consumer spending in the economy.",
+          "The equilibrium level of output occurs at the point where aggregate supply exceeds aggregate demand."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The equilibrium level of output is where aggregate demand equals aggregate supply."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following correctly distinguishes between a change in aggregate demand and a change in aggregate quantity demanded?",
+        "options": [
+          "A change in aggregate demand is caused by a change in the price level, while a change in aggregate quantity demanded is caused by a change in factors other than the price level.",
+          "A change in aggregate quantity demanded is caused by a change in the price level, while a change in aggregate demand is caused by changes in factors such as consumer confidence, fiscal policy, and monetary policy.",
+          "A change in aggregate demand refers to a shift along the demand curve, while a change in quantity demanded refers to a shift in the demand curve itself.",
+          "Both a change in aggregate demand and a change in aggregate quantity demanded refer to shifts in the supply curve."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A change in aggregate quantity demanded is caused by a change in the price level, while a change in aggregate demand is caused by changes in factors such as consumer confidence, fiscal policy, and monetary policy."
+      },
+      {
+        "id": "q9",
+        "text": "Distinguish between a change in aggregate supply and a change in aggregate quantity supplied.",
+        "options": [
+          "A change in aggregate supply is caused by changes in the price level, while a change in aggregate quantity supplied is caused by changes in factors such as technology or input prices.",
+          "A change in aggregate quantity supplied refers to a shift in the supply curve, while a change in aggregate supply refers to a movement along the curve.",
+          "A change in aggregate supply is a movement along the supply curve, while a change in aggregate quantity supplied is a shift in the supply curve.",
+          "A change in aggregate quantity supplied refers to a change in the level of government spending."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A change in aggregate quantity supplied refers to a shift in the supply curve, while a change in aggregate supply refers to a movement along the curve."
+      }
+    ]
+  }
+  

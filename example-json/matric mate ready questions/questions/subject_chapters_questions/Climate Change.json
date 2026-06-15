@@ -1,0 +1,86 @@
+{
+    "title": "Climate Change",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "From which phenomenon is the term ‘Greenhouse effect’ derived?",
+        "options": ["That occurs in a boathouse", "That occurs in a greenhouse", "That occurs in a blue house", "That occurs in a house"],
+        "correctOptionIndex": 1,
+        "explanation": "The term 'Greenhouse effect' is derived from the phenomenon that occurs in a greenhouse."
+      },
+      {
+        "id": "q2",
+        "text": "What is a small glasshouse used for growing plants especially during winter called?",
+        "options": ["Greenhouse", "Lakehouse", "Boathouse", "Treehouse"],
+        "correctOptionIndex": 0,
+        "explanation": "A greenhouse is a small glasshouse used for growing plants, especially during winter."
+      },
+      {
+        "id": "q3",
+        "text": "In a greenhouse the glass panel lets the light in, but what is not escaped?",
+        "options": ["Light", "Heat", "Energy", "Air"],
+        "correctOptionIndex": 1,
+        "explanation": "In a greenhouse, the glass panel lets light in but does not allow heat to escape."
+      },
+      {
+        "id": "q4",
+        "text": "What helps in warming the greenhouse?",
+        "options": ["Light", "Energy", "Plants", "Heat"],
+        "correctOptionIndex": 3,
+        "explanation": "Heat helps in warming the greenhouse by being trapped inside."
+      },
+      {
+        "id": "q5",
+        "text": "Which naturally occurring phenomenon is responsible for heating of Earth’s surface and atmosphere?",
+        "options": ["Eutrophication", "Bio-magnification", "Greenhouse effect", "Cooking"],
+        "correctOptionIndex": 2,
+        "explanation": "The greenhouse effect is responsible for heating Earth’s surface and atmosphere."
+      },
+      {
+        "id": "q6",
+        "text": "Which gases are commonly known as greenhouse gases?",
+        "options": ["Nitrogen", "Carbon dioxide", "Chlorine", "Oxygen"],
+        "correctOptionIndex": 1,
+        "explanation": "Greenhouse gases include carbon dioxide, methane, nitrous oxide, and others."
+      },
+      {
+        "id": "q7",
+        "text": "The given diagram shows the contribution of greenhouse gases. Which gas contributes maximum to the greenhouse effect?",
+        "options": ["Methane", "CFC", "Nitrous oxide", "Carbon dioxide"],
+        "correctOptionIndex": 3,
+        "explanation": "Carbon dioxide contributes the most to the greenhouse effect."
+      },
+      {
+        "id": "q8",
+        "text": "The given diagram shows the contribution of greenhouse gases. Which gas contributes a minimum to the greenhouse effect?",
+        "options": ["Methane", "CFC", "Nitrous oxide", "Carbon dioxide"],
+        "correctOptionIndex": 2,
+        "explanation": "Nitrous oxide contributes the least to the greenhouse effect."
+      },
+      {
+        "id": "q9",
+        "text": "What does the increase in the level of greenhouse gases lead to?",
+        "options": ["No change in ecosystem cycles", "Proper plant growth", "Proper rainfall", "Global warming"],
+        "correctOptionIndex": 3,
+        "explanation": "An increase in greenhouse gases leads to global warming."
+      },
+      {
+        "id": "q10",
+        "text": "Which one of the following ways can be used to control global warming?",
+        "options": ["Increasing deforestation", "Reducing efficiency of energy usage", "Reducing the use of fossil fuel", "Increasing the growth of human population"],
+        "correctOptionIndex": 2,
+        "explanation": "Reducing the use of fossil fuels can help control global warming."
+      },
+      {
+        "id": "q11",
+        "text": "Which one of the following ways can be used to control global warming?",
+        "options": ["Increasing the growth of human population", "Planting trees", "Increasing the use of fossil fuel", "Increasing deforestation"],
+        "correctOptionIndex": 1,
+        "explanation": "Planting trees can help control global warming by absorbing carbon dioxide."
+      }
+    ]
+  }
+  

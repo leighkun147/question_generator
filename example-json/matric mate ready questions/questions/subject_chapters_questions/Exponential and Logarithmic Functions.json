@@ -1,0 +1,228 @@
+{
+    "title": "Exponential and Logarithmic  Function",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The graph of y=log3(7)(x-4) is the image of the graph of y=log3(x) after it has been:",
+        "options": [
+          "Compressed horizontally by a factor of 1/7, and then translated 4 units left.",
+          "Stretched horizontally by a factor of 7, and then translated 4 units right.",
+          "Compressed horizontally by a factor of 1/7, and then translated 4 units right.",
+          "Stretched horizontally by a factor of 7, and then translated 4 units left."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The transformation involves compressing horizontally by a factor of 1/7 and translating 4 units right."
+      },
+      {
+        "id": "q2",
+        "text": "The graph of y = log2(x) is compressed horizontally by a factor of 1/7 and then translated 8 units down. Identify the equation of the image graph:",
+        "options": [
+          "y = -8 + log2(7x)",
+          "y = -8log2(x) - 7",
+          "y = 7log2(x) - 8",
+          "y = -8 + log2(7x)"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The transformation results in y = -8 + log2(7x)."
+      },
+      {
+        "id": "q3",
+        "text": "What is the domain of the function y=log2(3x) - 5?",
+        "options": ["x > 0", "x > 5", "x ∈ R", "x ≥ 0"],
+        "correctOptionIndex": 0,
+        "explanation": "The argument of the logarithm must be positive, so x must be greater than 0."
+      },
+      {
+        "id": "q4",
+        "text": "Solve for x: log3(0x) = log5(x)",
+        "options": ["x = 25", "x = 150", "x = 35", "x = 6"],
+        "correctOptionIndex": 0,
+        "explanation": "Setting the logs equal leads to x = 25."
+      },
+      {
+        "id": "q5",
+        "text": "Solve for x: log(x)x + log(x) - 21 = 2",
+        "options": ["x = 25", "x = 4", "x = 25, -4", "x = 25, 4"],
+        "correctOptionIndex": 3,
+        "explanation": "Solving the equation gives two possible solutions: x = 25 and x = 4."
+      },
+      {
+        "id": "q6",
+        "text": "Chloe makes weekly payments for 5 years to repay a loan. How many payments does she make?",
+        "options": ["260", "52", "5", "57"],
+        "correctOptionIndex": 0,
+        "explanation": "Weekly payments for 5 years result in 260 payments."
+      },
+      {
+        "id": "q7",
+        "text": "Use the equation 600 = 300(1.0075)^{4t} to determine the time (in years, rounded to the nearest year) it will take an investment of $300 to double when invested at 3% annual interest, compounded quarterly.",
+        "options": ["23 years", "12 years", "24 years", "1 year"],
+        "correctOptionIndex": 1,
+        "explanation": "Solving the equation shows it takes approximately 12 years to double."
+      },
+      {
+        "id": "q8",
+        "text": "The Richter scale measures earthquake intensity using the function M = log(I/S). How many times more intense was Indonesia’s earthquake than California’s?",
+        "options": ["102 times", "3 times", "1000 times", "Approximately 1.4 times"],
+        "correctOptionIndex": 2,
+        "explanation": "The difference in magnitudes results in Indonesia's earthquake being 1000 times more intense."
+      },
+      {
+        "id": "q9",
+        "text": "Soap has a pH of 9.5, and household ammonia has a pH of 11.4. How many times more alkaline is ammonia than soap?",
+        "options": ["79 times", "12 times", "40 times", "2 times"],
+        "correctOptionIndex": 0,
+        "explanation": "The difference in pH indicates ammonia is approximately 79 times more alkaline."
+      },
+      {
+        "id": "q10",
+        "text": "A credit card has a $274.51 balance, with 20% annual interest, compounded monthly. If no more purchases are made and only minimum payments are made, how long will it take to pay off the balance?",
+        "options": ["23 months", "40 months", "17 months", "37 months"],
+        "correctOptionIndex": 1,
+        "explanation": "Calculating the payments shows it will take approximately 40 months to pay off the balance."
+      },
+      {
+        "id": "q11",
+        "text": "Which set of properties describes the function y = 4^x?",
+        "options": ["No x-intercept, no y-intercept", "X-intercept is 1, no y-intercept", "No x-intercept, y-intercept is 1", "X-intercept is 0, y-intercept is 0"],
+        "correctOptionIndex": 2,
+        "explanation": "The function has no x-intercept and a y-intercept at 1."
+      },
+      {
+        "id": "q12",
+        "text": "Which is the correct range of y = 3(2^x - 7)?",
+        "options": ["y > 7", "y ∈ R", "y > 0", "y = 3"],
+        "correctOptionIndex": 0,
+        "explanation": "The range starts above 7."
+      },
+      {
+        "id": "q13",
+        "text": "What is the y-intercept of the graph y = 4^{3x - 2}?",
+        "options": ["62", "1", "-1", "-2"],
+        "correctOptionIndex": 1,
+        "explanation": "The y-intercept occurs at x = 0, yielding a value of 1."
+      },
+      {
+        "id": "q14",
+        "text": "What is the equation of the horizontal asymptote of the function y = cad(x-h) where a>0, d>0, h>0?",
+        "options": ["y = 0", "y = k", "y = 1", "y = k"],
+        "correctOptionIndex": 0,
+        "explanation": "The horizontal asymptote approaches y = 0."
+      },
+      {
+        "id": "q15",
+        "text": "What is the inverse of the function y = log5(x - 2)?",
+        "options": ["y = 5^x + 2", "y = 5^(x + 2)", "y = log5(x) + 2", "y = 5^x - 2"],
+        "correctOptionIndex": 0,
+        "explanation": "The inverse function is y = 5^x + 2."
+      },
+      {
+        "id": "q16",
+        "text": "For the equation y = 3(2^x - 5) + 8, what is the horizontal asymptote?",
+        "options": ["y = 8", "y = 5", "y = 3", "y = -5"],
+        "correctOptionIndex": 0,
+        "explanation": "As x approaches infinity, the function approaches y = 8."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following is the range of y = log(x + 2)?",
+        "options": ["y > -2", "y ∈ R", "y ≥ 0", "y ≤ 0"],
+        "correctOptionIndex": 1,
+        "explanation": "The range of the logarithmic function is all real numbers."
+      },
+      {
+        "id": "q18",
+        "text": "What is the value of log3(81)?",
+        "options": ["4", "3", "2", "5"],
+        "correctOptionIndex": 0,
+        "explanation": "Since 81 is 3 raised to the power of 4, log3(81) = 4."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following statements is true about the function y = 2^(x - 4)?",
+        "options": ["The function has a y-intercept at 4.", "The graph is a reflection over the x-axis.", "The graph is translated 4 units to the right.", "The function has an asymptote at x = 4."],
+        "correctOptionIndex": 2,
+        "explanation": "The function is a horizontal shift to the right by 4."
+      },
+      {
+        "id": "q20",
+        "text": "If the function y = 2x + 5 represents the price of a product, and the price increases by 10%, what is the new equation?",
+        "options": ["y = 2x + 0.5", "y = 2.2x + 5.5", "y = 2.2x + 5", "y = 2x + 5.5"],
+        "correctOptionIndex": 2,
+        "explanation": "A 10% increase on 5 results in the new equation y = 2.2x + 5."
+      },
+      {
+        "id": "q21",
+        "text": "What is the solution to the equation log4(x + 3) = 2?",
+        "options": ["x = 12", "x = 13", "x = 10", "x = 16"],
+        "correctOptionIndex": 0,
+        "explanation": "Using the definition of logarithms gives x = 12."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following is the range of y = log(x - 2)?",
+        "options": ["y ∈ R", "y > 2", "y < 2", "y > 0"],
+        "correctOptionIndex": 0,
+        "explanation": "The range is all real numbers."
+      },
+      {
+        "id": "q23",
+        "text": "If the function is given by y = 3(2^(x + 3)), what is the horizontal shift of the graph?",
+        "options": ["3 units left", "3 units right", "5 units right", "5 units left"],
+        "correctOptionIndex": 0,
+        "explanation": "The graph is shifted 3 units left due to the (x + 3) term."
+      },
+      {
+        "id": "q24",
+        "text": "What is the value of log(0.01)?",
+        "options": ["-2", "-1", "2", "1"],
+        "correctOptionIndex": 0,
+        "explanation": "log(0.01) is equal to -2."
+      },
+      {
+        "id": "q25",
+        "text": "If log(x) = 2, what is the value of x?",
+        "options": ["100", "10", "1", "0.01"],
+        "correctOptionIndex": 0,
+        "explanation": "The equation log(x) = 2 implies x = 100."
+      },
+      {
+        "id": "q26",
+        "text": "Solve for x: log(x) + log(2x) = 2",
+        "options": ["x = 1", "x = 10", "x = 100", "x = 50"],
+        "correctOptionIndex": 1,
+        "explanation": "Combining the logs gives log(2x^2) = 2, leading to x = 10."
+      },
+      {
+        "id": "q27",
+        "text": "Solve the equation: log(x - 1) + log(x) = 1",
+        "options": ["x = 2", "x = 10", "x = 3", "x = 4"],
+        "correctOptionIndex": 0,
+        "explanation": "This results in x = 2 after solving."
+      },
+      {
+        "id": "q28",
+        "text": "If the graph of y = log5(x) is shifted 3 units to the left, what is the new equation?",
+        "options": ["y = log5(x + 3)", "y = log5(x - 3)", "y = log5(x) + 3", "y = log5(x) - 3"],
+        "correctOptionIndex": 0,
+        "explanation": "Shifting left means adding to the argument."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following is true for the function y = 10^(x + 4)?",
+        "options": ["The graph is translated 4 units down.", "The graph is translated 4 units up.", "The graph is translated 4 units to the left.", "The graph is translated 4 units to the right."],
+        "correctOptionIndex": 2,
+        "explanation": "The function is translated 4 units left."
+      },
+      {
+        "id": "q30",
+        "text": "Which is the inverse of y = log3(x + 5)?",
+        "options": ["y = 3^(x + 5)", "y = log3(x) + 5", "y = 3^x - 5", "y = log3(x - 5)"],
+        "correctOptionIndex": 2,
+        "explanation": "The inverse function is y = 3^x - 5."
+      }
+    ]
+  }

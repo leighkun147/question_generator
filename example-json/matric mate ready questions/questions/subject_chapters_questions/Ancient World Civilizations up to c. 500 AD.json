@@ -1,0 +1,191 @@
+{
+    "title": "Major Spots of Ancient World Civilization up to 50",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 26,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Religion in the ancient world was primarily…",
+        "options": ["Christian", "Monotheistic", "Polytheistic", "Hindu"],
+        "correctOptionIndex": 2,
+        "explanation": "Religion in the ancient world was primarily polytheistic."
+      },
+      {
+        "id": "q2",
+        "text": "Cuneiform was a writing system developed in __________.",
+        "options": ["Africa", "Mesopotamia", "India", "Egypt"],
+        "correctOptionIndex": 1,
+        "explanation": "Cuneiform was a writing system developed in Mesopotamia."
+      },
+      {
+        "id": "q3",
+        "text": "In ancient societies, the majority of people were…",
+        "options": ["Peasant farmers", "Rich nobles", "Rulers", "Scribes"],
+        "correctOptionIndex": 0,
+        "explanation": "In ancient societies, the majority of people were peasant farmers."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following was not a factor in the spread of Christianity in the early Roman Empire?",
+        "options": ["The persecution of Christians", "Absence of converts", "The Roman Military", "Roman Roads"],
+        "correctOptionIndex": 1,
+        "explanation": "The absence of converts was not a factor in the spread of Christianity in the early Roman Empire."
+      },
+      {
+        "id": "q5",
+        "text": "How did the ancient world influence human life?",
+        "options": ["Through the development of advanced technology", "By introducing the concept of written language, organized societies, and agriculture", "By promoting global trade networks", "All of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The ancient world influenced human life by introducing the concept of written language, organized societies, and agriculture."
+      },
+      {
+        "id": "q6",
+        "text": "What was the role of women in the ancient world?",
+        "options": ["Women had equal rights and privileges as men", "Women were mainly confined to domestic roles, with limited public participation", "Women held positions of political leadership and influence", "Women were not present in ancient civilizations"],
+        "correctOptionIndex": 1,
+        "explanation": "Women in the ancient world were mainly confined to domestic roles, with limited public participation."
+      },
+      {
+        "id": "q7",
+        "text": "What important lesson can be learned from the ancient world about indigenous knowledge in solving social problems?",
+        "options": ["Indigenous knowledge is often outdated and irrelevant", "Indigenous knowledge contributes practical, sustainable solutions and promotes community cohesion", "Indigenous knowledge was mainly focused on mythological explanations", "Indigenous knowledge had no role in problem-solving in ancient times"],
+        "correctOptionIndex": 1,
+        "explanation": "Indigenous knowledge contributes practical, sustainable solutions and promotes community cohesion."
+      },
+      {
+        "id": "q8",
+        "text": "How does leadership quality relate to the success or decline of states in the ancient world, and how does this extend to modern states?",
+        "options": ["Effective leadership helped states grow and prosper, while poor leadership contributed to their downfall", "Leadership was irrelevant to the success or failure of states", "Only economic factors influenced the rise and fall of states", "Military strength was the only factor influencing a state's fate"],
+        "correctOptionIndex": 0,
+        "explanation": "Effective leadership helped states grow and prosper, while poor leadership contributed to their downfall."
+      },
+      {
+        "id": "q9",
+        "text": "How did different belief systems influence human character in the ancient world?",
+        "options": ["Belief systems had little influence on character development", "Religious and philosophical beliefs helped shape moral codes, social structures, and personal behavior", "Belief systems only influenced political leaders", "Belief systems had no impact on the lives of common people"],
+        "correctOptionIndex": 1,
+        "explanation": "Religious and philosophical beliefs helped shape moral codes, social structures, and personal behavior."
+      },
+      {
+        "id": "q10",
+        "text": "What was the role of belief systems in the shaping of societies in the ancient world?",
+        "options": ["Belief systems were mainly focused on the political control of people", "Belief systems had no impact on social structures or personal behavior", "Belief systems helped shape moral values and social norms, guiding daily life", "Belief systems were mainly used for economic gain"],
+        "correctOptionIndex": 2,
+        "explanation": "Belief systems helped shape moral values and social norms, guiding daily life."
+      },
+      {
+        "id": "q11",
+        "text": "What role did the ancient world's domestication of plants and animals play in modern human nutrition?",
+        "options": ["It introduced new methods of farming to support growing populations.", "It provided the foundations for modern genetic engineering in agriculture.", "It significantly impacted human dietary habits, which continue today.", "It led to the extinction of certain animal species used for food."],
+        "correctOptionIndex": 2,
+        "explanation": "The ancient world's domestication of plants and animals significantly impacted human dietary habits, which continue today."
+      },
+      {
+        "id": "q12",
+        "text": "How has irrigation agriculture, introduced in the ancient world, continued to influence modern farming practices?",
+        "options": ["It has become an obsolete practice due to advancements in genetic crop modification.", "It serves as a primary method in desert farming to complement rain-fed agriculture.", "It has been replaced entirely by technological advancements in farming machinery.", "It is only practiced in ancient regions without influence on modern agriculture."],
+        "correctOptionIndex": 1,
+        "explanation": "Irrigation agriculture serves as a primary method in desert farming to complement rain-fed agriculture."
+      },
+      {
+        "id": "q13",
+        "text": "In what way did ancient government systems contribute to the political structures in the modern world?",
+        "options": ["They led to the complete abandonment of monarchy in favor of democracy.", "They introduced important principles of governance, administration, and justice that continue to shape modern political systems.", "They established systems that were entirely overhauled by modern constitutional law.", "They were focused solely on authoritarian rule with no lasting influence on contemporary governance."],
+        "correctOptionIndex": 1,
+        "explanation": "Ancient government systems introduced important principles of governance, administration, and justice that continue to shape modern political systems."
+      },
+      {
+        "id": "q14",
+        "text": "The ancient world's influence on trade contributed to which major economic sector in the modern world?",
+        "options": ["Agriculture", "Banking and finance", "Trade and commerce", "Technology and innovation"],
+        "correctOptionIndex": 2,
+        "explanation": "The ancient world's influence on trade contributed to the trade and commerce sector in the modern world."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following scientific and technological achievements is credited to the ancient world, as mentioned in the passage?",
+        "options": ["Development of the internet", "Invention of electricity", "Advancements in astronomy and mathematics", "Discovery of DNA and genetics"],
+        "correctOptionIndex": 2,
+        "explanation": "The ancient world is credited with advancements in astronomy and mathematics."
+      },
+      {
+        "id": "q16",
+        "text": "How did the introduction of monotheistic religions like Judaism, Christianity, and Islam impact the modern world?",
+        "options": ["They had no significant impact on the moral and ethical systems of the modern world.", "They shaped the moral and ethical foundations of the modern world.", "They resulted in the decline of philosophical thought in the modern world.", "They have been replaced by secularism in modern moral discourse."],
+        "correctOptionIndex": 1,
+        "explanation": "The introduction of monotheistic religions shaped the moral and ethical foundations of the modern world."
+      },
+      {
+        "id": "q17",
+        "text": "The ancient world’s knowledge of medicinal plants and surgery influenced modern medicine in what way?",
+        "options": ["It led to the complete replacement of herbal medicine with pharmaceutical drugs.", "It laid the foundation for modern surgical techniques and the use of medicinal plants.", "It had minimal influence, with most ancient medical practices being abandoned.", "It resulted in the development of new forms of alternative medicine that do not rely on modern techniques."],
+        "correctOptionIndex": 1,
+        "explanation": "The ancient world’s knowledge of medicinal plants and surgery laid the foundation for modern surgical techniques and the use of medicinal plants."
+      },
+      {
+        "id": "q18",
+        "text": "The 365-day calendar, still in use today, is a direct legacy of which ancient civilization?",
+        "options": ["Ancient Greece", "Ancient Egypt", "Ancient Mesopotamia", "Ancient India"],
+        "correctOptionIndex": 1,
+        "explanation": "The 365-day calendar is a direct legacy of Ancient Egypt."
+      },
+      {
+        "id": "q19",
+        "text": "How did the development of astronomy in the ancient world impact later scientific progress?",
+        "options": ["It slowed progress by focusing too much on the philosophical aspects of the universe.", "It laid the groundwork for modern astronomical discoveries and space exploration.", "It was largely ignored and replaced by medieval scientific developments.", "It focused primarily on astrology rather than astronomical sciences."],
+        "correctOptionIndex": 1,
+        "explanation": "The development of astronomy in the ancient world laid the groundwork for modern astronomical discoveries and space exploration."
+      },
+      {
+        "id": "q20",
+        "text": "The technological advancements in iron working from the ancient world had what major impact on subsequent civilizations?",
+        "options": ["They led to the complete collapse of ancient civilizations.", "They were key to the development of tools, weapons, and infrastructure that enabled the growth of empires.", "They had no lasting effect, as iron was soon replaced by other materials.", "They only impacted the agricultural sector, leaving other industries unchanged."],
+        "correctOptionIndex": 1,
+        "explanation": "The technological advancements in iron working were key to the development of tools, weapons, and infrastructure that enabled the growth of empires."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following best exemplifies the role of indigenous knowledge in addressing modern social problems?",
+        "options": ["It has largely been ignored in favor of globalized scientific approaches.", "It provides essential solutions in areas such as herbal medicine and sustainable agriculture.", "It is seen as outdated and irrelevant in the modern world.", "It is used primarily in rural, underdeveloped areas with no global impact."],
+        "correctOptionIndex": 1,
+        "explanation": "Indigenous knowledge provides essential solutions in areas such as herbal medicine and sustainable agriculture."
+      },
+      {
+        "id": "q22",
+        "text": "In what way did the development of sculpture and architecture in the ancient world shape modern artistic practices?",
+        "options": ["Ancient practices were completely forgotten and had no influence on later artists.", "Ancient sculpture and architecture formed the foundation for Renaissance and modern architectural styles.", "They introduced abstract art, which replaced classical forms.", "They primarily focused on religious themes that were abandoned in modern art."],
+        "correctOptionIndex": 1,
+        "explanation": "The development of sculpture and architecture in the ancient world formed the foundation for Renaissance and modern architectural styles."
+      },
+      {
+        "id": "q23",
+        "text": "How does the continuation of the ancient practice of using medicinal plants relate to modern health care?",
+        "options": ["It has become irrelevant due to modern pharmaceutical advances.", "It is still used alongside modern medicine in many cultures for holistic health approaches.", "It has been completely replaced by synthetic drugs and treatments.", "It is primarily used in alternative health systems, with no integration into mainstream medicine."],
+        "correctOptionIndex": 1,
+        "explanation": "The ancient practice of using medicinal plants is still used alongside modern medicine in many cultures for holistic health approaches."
+      },
+      {
+        "id": "q24",
+        "text": "The expansion of trade in the ancient world can be seen as a precursor to what modern development?",
+        "options": ["The rise of multinational corporations and global trade networks.", "The isolation of nations and regional economies.", "The decline of urbanization and local markets.", "The complete dominance of local self-sufficiency over international trade."],
+        "correctOptionIndex": 0,
+        "explanation": "The expansion of trade in the ancient world can be seen as a precursor to the rise of multinational corporations and global trade networks."
+      },
+      {
+        "id": "q25",
+        "text": "The political contributions of ancient civilizations to modern governance primarily focused on which of the following?",
+        "options": ["Centralized control with no citizen involvement.", "Democratic systems that include checks and balances, along with justice systems.", "Complete absence of any legal systems or governance structures.", "Exclusively military-led governments with no civilian administration."],
+        "correctOptionIndex": 1,
+        "explanation": "The political contributions of ancient civilizations to modern governance primarily focused on democratic systems that include checks and balances, along with justice systems."
+      },
+      {
+        "id": "q26",
+        "text": "How did the Roman Empire’s system of roads and infrastructure influence modern transportation and communication systems?",
+        "options": ["The Roman roads had no lasting influence on modern infrastructure.", "They laid the groundwork for modern highways, trade routes, and communication networks.", "They were abandoned after the fall of the Roman Empire and had no effect on later civilizations.", "They only impacted military logistics and were not utilized in civilian applications."],
+        "correctOptionIndex": 1,
+        "explanation": "The Roman Empire’s system of roads and infrastructure laid the groundwork for modern highways, trade routes, and communication networks."
+      }
+    ]
+  }
+  

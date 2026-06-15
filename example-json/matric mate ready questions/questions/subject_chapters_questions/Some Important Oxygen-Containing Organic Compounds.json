@@ -1,0 +1,562 @@
+{
+    "title": "Some Important Oxygen Containing Organic Compounds",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 79,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is the correct name for the following compound?\nA. 2-Methyl-3-butanol\nB. 2-Pentanol\nC. Isobutanol\nD. 3-Methyl-2-butanol\nE. None of these",
+        "options": ["A. 2-Methyl-3-butanol", "B. 2-Pentanol", "C. Isobutanol", "D. 3-Methyl-2-butanol", "E. None of these"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct name for the compound is D. 3-Methyl-2-butanol."
+      },
+      {
+        "id": "q2",
+        "text": "Which statement is incorrect concerning these two molecules with the same formula, C₂H₆O?\nA. Compound (II) will more likely be soluble in water than compound (I).\nB. Compound (I) will have a lower boiling point than compound (II).\nC. Hydrogen bonding will be the most likely for compound (II).\nD. The vapor pressure of compound (II) will be lower than that of compound (I) at a given temperature.\nE. Compound (I) would be a better solvent.",
+        "options": ["A. Compound (II) will more likely be soluble in water than compound (I).", "B. Compound (I) will have a lower boiling point than compound (II).", "C. Hydrogen bonding will be the most likely for compound (II).", "D. The vapor pressure of compound (II) will be lower than that of compound (I) at a given temperature.", "E. Compound (I) would be a better solvent."],
+        "correctOptionIndex": 4,
+        "explanation": "The incorrect statement is E. Compound (I) would be a better solvent."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following classes of organic compounds does not contain oxygen?\nA. Aldehydes\nB. Amines\nC. Amino acids\nD. Ethers\nE. Amides",
+        "options": ["A. Aldehydes", "B. Amines", "C. Amino acids", "D. Ethers", "E. Amides"],
+        "correctOptionIndex": 1,
+        "explanation": "Amines do not contain oxygen."
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following compounds is not expected to be completely soluble in water at room temperature?\nA. CH₃CH₂CH₂OH\nB. CH₃CO₂H\nC. CH₃(CH₂)₁₆CO₂H\nD. CH₃OH",
+        "options": ["A. CH₃CH₂CH₂OH", "B. CH₃CO₂H", "C. CH₃(CH₂)₁₆CO₂H", "D. CH₃OH"],
+        "correctOptionIndex": 2,
+        "explanation": "CH₃(CH₂)₁₆CO₂H is not expected to be completely soluble in water at room temperature."
+      },
+      {
+        "id": "q5",
+        "text": "Which statement below is incorrect?\nA. The smallest aldehyde has the formula HCOH.\nB. A carbonyl carbon consists of a carbon-oxygen double bond.\nC. In an aldehyde, the carbonyl carbon is always bonded to a hydrogen atom.\nD. Ketones are more soluble in water than alcohols with the equivalent number of carbons.",
+        "options": ["A. The smallest aldehyde has the formula HCOH.", "B. A carbonyl carbon consists of a carbon-oxygen double bond.", "C. In an aldehyde, the carbonyl carbon is always bonded to a hydrogen atom.", "D. Ketones are more soluble in water than alcohols with the equivalent number of carbons."],
+        "correctOptionIndex": 0,
+        "explanation": "The correct formula for the smallest aldehyde is HCHO, formaldehyde."
+      },
+      {
+        "id": "q6",
+        "text": "What is the proper name for the given structure?\nA. 3-Methyl-2-butanone\nB. 3-Pentanone\nC. 1-Ethyl-1-propanone\nD. 1,1-Dimethyl-1-propanone",
+        "options": ["A. 3-Methyl-2-butanone", "B. 3-Pentanone", "C. 1-Ethyl-1-propanone", "D. 1,1-Dimethyl-1-propanone"],
+        "correctOptionIndex": 0,
+        "explanation": "The proper name for the given structure is A. 3-Methyl-2-butanone."
+      },
+      {
+        "id": "q7",
+        "text": "The correct order of increasing acidic strength is:\nA. Phenol < Ethanol < Chloroacetic acid < Acetic acid\nB. Ethanol < Phenol < Chloroacetic acid < Acetic acid\nC. Ethanol < Phenol < Acetic acid < Chloroacetic acid\nD. Chloroacetic acid < Acetic acid < Phenol < Ethanol",
+        "options": ["A. Phenol < Ethanol < Chloroacetic acid < Acetic acid", "B. Ethanol < Phenol < Chloroacetic acid < Acetic acid", "C. Ethanol < Phenol < Acetic acid < Chloroacetic acid", "D. Chloroacetic acid < Acetic acid < Phenol < Ethanol"],
+        "correctOptionIndex": 2,
+        "explanation": "The correct order of increasing acidic strength is C. Ethanol < Phenol < Acetic acid < Chloroacetic acid."
+      },
+      {
+        "id": "q8",
+        "text": "The given compound can be prepared by the reaction of:\nA. Phenol and benzoic acid in the presence of NaOH\nB. Phenol and benzoyl chloride in the presence of pyridine\nC. Phenol and benzoyl chloride in the presence of ZnCl₂\nD. Phenol and benzaldehyde in the presence of palladium",
+        "options": ["A. Phenol and benzoic acid in the presence of NaOH", "B. Phenol and benzoyl chloride in the presence of pyridine", "C. Phenol and benzoyl chloride in the presence of ZnCl₂", "D. Phenol and benzaldehyde in the presence of palladium"],
+        "correctOptionIndex": 1,
+        "explanation": "The given compound can be prepared by the reaction of B. Phenol and benzoyl chloride in the presence of pyridine."
+      },
+      {
+        "id": "q9",
+        "text": "The reagent which does not react with both acetone and benzaldehyde is:\nA. Sodium hydrogensulphite\nB. Phenyl hydrazine\nC. Fehling’s solution\nD. Grignard reagent",
+        "options": ["A. Sodium hydrogensulphite", "B. Phenyl hydrazine", "C. Fehling’s solution", "D. Grignard reagent"],
+        "correctOptionIndex": 2,
+        "explanation": "Fehling’s solution does not react with both acetone and benzaldehyde."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following compounds will give butanone on oxidation with alkaline KMnO₄ solution?\nA. Butan-1-ol\nB. Butan-2-ol\nC. Both of these\nD. None of these",
+        "options": ["A. Butan-1-ol", "B. Butan-2-ol", "C. Both of these", "D. None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "Butan-2-ol will give butanone on oxidation with alkaline KMnO₄ solution."
+      },
+      {
+        "id": "q11",
+        "text": "In Clemmensen reduction, a carbonyl compound is treated with:\nA. Zinc amalgam + HCl\nB. Sodium amalgam + HCl\nC. Zinc amalgam + Nitric acid\nD. Sodium amalgam + HNO₃",
+        "options": ["A. Zinc amalgam + HCl", "B. Sodium amalgam + HCl", "C. Zinc amalgam + Nitric acid", "D. Sodium amalgam + HNO₃"],
+        "correctOptionIndex": 0,
+        "explanation": "In Clemmensen reduction, a carbonyl compound is treated with A. Zinc amalgam + HCl."
+      },
+      {
+        "id": "q12",
+        "text": "Aldehydes have which type of smell?\nA. Fish-like smell\nB. Bitter almond smell\nC. Pungent smell\nD. Rotten egg-like smell",
+        "options": ["A. Fish-like smell", "B. Bitter almond smell", "C. Pungent smell", "D. Rotten egg-like smell"],
+        "correctOptionIndex": 2,
+        "explanation": "Aldehydes have a pungent smell."
+      },
+      {
+        "id": "q13",
+        "text": "What is the name of the process in which aldehyde gets oxidized in the presence of air?\nA. Calcination\nB. Autoxidation\nC. Cannizzaro reaction\nD. Baeyer-Villiger oxidation",
+        "options": ["A. Calcination", "B. Autoxidation", "C. Cannizzaro reaction", "D. Baeyer-Villiger oxidation"],
+        "correctOptionIndex": 1,
+        "explanation": "The process in which aldehyde gets oxidized in the presence of air is called B. Autoxidation."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following aldehyde shows oligomerization?\nA. Acetaldehyde\nB. Propanal\nC. Butanal\nD. Benzaldehyde",
+        "options": ["A. Acetaldehyde", "B. Propanal", "C. Butanal", "D. Benzaldehyde"],
+        "correctOptionIndex": 0,
+        "explanation": "Acetaldehyde shows oligomerization."
+      },
+      {
+        "id": "q15",
+        "text": "What will be the product if we add water to the aldehyde?\nA. Alcohols\nB. Epoxides\nC. Geminal diols\nD. Peroxides",
+        "options": ["A. Alcohols", "B. Epoxides", "C. Geminal diols", "D. Peroxides"],
+        "correctOptionIndex": 2,
+        "explanation": "The product if we add water to the aldehyde is C. Geminal diols."
+      },
+      {
+        "id": "q16",
+        "text": "In Infrared spectroscopy, at what wave number will the band of the CO bond of aldehyde will occur?\nA. 1500 cm-1\nB. 1495 cm-1\nC. 1965 cm-1\nD. 1700 cm-1",
+        "options": ["A. 1500 cm-1", "B. 1495 cm-1", "C. 1965 cm-1", "D. 1700 cm-1"],
+        "correctOptionIndex": 3,
+        "explanation": "The band of the CO bond of aldehyde will occur at D. 1700 cm-1."
+      },
+      {
+        "id": "q17",
+        "text": "What is the chemical shift of formyl hydrogen in aldehyde?\nA. 6\nB. 7\nC. 8\nD. 9",
+        "options": ["A. 6", "B. 7", "C. 8", "D. 9"],
+        "correctOptionIndex": 3,
+        "explanation": "The chemical shift of formyl hydrogen in aldehyde is D. 9."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following aldehyde is present as gas?\nA. Acetaldehyde\nB. Formaldehyde\nC. Butyraldehyde\nD. Benzaldehyde",
+        "options": ["A. Acetaldehyde", "B. Formaldehyde", "C. Butyraldehyde", "D. Benzaldehyde"],
+        "correctOptionIndex": 1,
+        "explanation": "Formaldehyde is present as gas."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following compound has a more boiling point than aldehyde?\nA. Alcohol\nB. Alkanes\nC. Ketones\nD. Ether",
+        "options": ["A. Alcohol", "B. Alkanes", "C. Ketones", "D. Ether"],
+        "correctOptionIndex": 0,
+        "explanation": "Alcohol has a more boiling point than aldehyde."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following is the characteristic smell of benzaldehyde?\nA. Fish-like smell\nB. Bitter almond-like\nC. Pungent smell\nD. Rotten egg-like smell",
+        "options": ["A. Fish-like smell", "B. Bitter almond-like", "C. Pungent smell", "D. Rotten egg-like smell"],
+        "correctOptionIndex": 1,
+        "explanation": "Benzaldehyde has a characteristic bitter almond-like smell."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following aldehyde is most soluble in water?\nA. Acetaldehyde\nB. Formaldehyde\nC. Butyraldehyde\nD. Benzaldehyde",
+        "options": ["A. Acetaldehyde", "B. Formaldehyde", "C. Butyraldehyde", "D. Benzaldehyde"],
+        "correctOptionIndex": 1,
+        "explanation": "Formaldehyde is most soluble in water."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following methods cannot produce aldehydes?\nA. Oxidation of primary alcohols\nB. Dehydrogenation of secondary alcohols\nC. Ozonolysis of alkenes\nD. Hydration of ethyne with acid",
+        "options": ["A. Oxidation of primary alcohols", "B. Dehydrogenation of secondary alcohols", "C. Ozonolysis of alkenes", "D. Hydration of ethyne with acid"],
+        "correctOptionIndex": 1,
+        "explanation": "Dehydrogenation of secondary alcohols gives ketones, not aldehydes."
+      },
+      {
+        "id": "q23",
+        "text": "Which of the following reactions can produce ketones?\nA. Oxidation of primary alcohols\nB. Dehydrogenation of primary alcohols\nC. Dehydrogenation of tertiary alcohols\nD. Oxidation of secondary alcohols",
+        "options": ["A. Oxidation of primary alcohols", "B. Dehydrogenation of primary alcohols", "C. Dehydrogenation of tertiary alcohols", "D. Oxidation of secondary alcohols"],
+        "correctOptionIndex": 3,
+        "explanation": "Oxidation of secondary alcohols produces ketones."
+      },
+      {
+        "id": "q24",
+        "text": "Conversion of propyne to acetone requires three important reagents. Identify which of the following is not one of the three?\nA. Water\nB. Zinc dust\nC. H2SO4\nD. HgSO4",
+        "options": ["A. Water", "B. Zinc dust", "C. H2SO4", "D. HgSO4"],
+        "correctOptionIndex": 1,
+        "explanation": "Zinc dust is not one of the three important reagents for the conversion of propyne to acetone."
+      },
+      {
+        "id": "q25",
+        "text": "What is the catalyst used in the hydrogenation of acetyl chloride to produce ethanal?\nA. Pt over BaSO4\nB. Pt over CuSO4\nC. Pd over BaSO4\nD. Pd over CuSO4",
+        "options": ["A. Pt over BaSO4", "B. Pt over CuSO4", "C. Pd over BaSO4", "D. Pd over CuSO4"],
+        "correctOptionIndex": 2,
+        "explanation": "The catalyst used in the hydrogenation of acetyl chloride to produce ethanal is C. Pd over BaSO4."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following carbonyl compounds can be prepared from the Rosenmund reaction?\nA. Methanal\nB. Acetone\nC. Butanone\nD. Benzaldehyde",
+        "options": ["A. Methanal", "B. Acetone", "C. Butanone", "D. Benzaldehyde"],
+        "correctOptionIndex": 3,
+        "explanation": "Benzaldehyde can be prepared from the Rosenmund reaction."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following compounds helps in reducing esters to aldehydes?\nA. BINAL-H\nB. DIBAL-H\nC. DIPT\nD. TBAF",
+        "options": ["A. BINAL-H", "B. DIBAL-H", "C. DIPT", "D. TBAF"],
+        "correctOptionIndex": 1,
+        "explanation": "DIBAL-H helps in reducing esters to aldehydes."
+      },
+      {
+        "id": "q28",
+        "text": "Identify ‘X’ in the reaction given below. The X in the Etard reaction is CrO2Cl2 obtained by hydrolysis gives benzaldehyde.\nA. CrO3\nB. CrO2Cl2\nC. Alkaline KMnO4\nD. Anhydrous AlCl3",
+        "options": ["A. CrO3", "B. CrO2Cl2", "C. Alkaline KMnO4", "D. Anhydrous AlCl3"],
+        "correctOptionIndex": 1,
+        "explanation": "The X in the Etard reaction is B. CrO2Cl2."
+      },
+      {
+        "id": "q29",
+        "text": "Benzaldehyde can be obtained from the hydrolysis of the product formed during side chain chlorination of toluene.\nA. True\nB. False",
+        "options": ["A. True", "B. False"],
+        "correctOptionIndex": 0,
+        "explanation": "Benzaldehyde can be obtained from the hydrolysis of the product formed during side chain chlorination of toluene."
+      },
+      {
+        "id": "q30",
+        "text": "Identify the reagent(s) for the conversion of chlorobenzene to 3-chlorobenzaldehyde.\nA. CrO3 and (CH3CO)2O\nB. CrO2Cl2; H2O\nC. Cl2/hv; H2O\nD. CO, HCl and CuCl",
+        "options": ["A. CrO3 and (CH3CO)2O", "B. CrO2Cl2; H2O", "C. Cl2/hv; H2O", "D. CO, HCl and CuCl"],
+        "correctOptionIndex": 3,
+        "explanation": "The reagent(s) for the conversion of chlorobenzene to 3-chlorobenzaldehyde is D. CO, HCl and CuCl."
+      },
+      {
+        "id": "q31",
+        "text": "Acetyl chloride reacts with _______ to give butan-2-one.\nA. cadmium chloride\nB. methyl magnesium chloride\nC. dimethyl cadmium\nD. diethyl cadmium",
+        "options": ["A. cadmium chloride", "B. methyl magnesium chloride", "C. dimethyl cadmium", "D. diethyl cadmium"],
+        "correctOptionIndex": 3,
+        "explanation": "Acetyl chloride reacts with D. diethyl cadmium to give butan-2-one."
+      },
+      {
+        "id": "q32",
+        "text": "What is formed after the hydrolysis of the product of the reaction between benzonitrile and methyl magnesium bromide in dry ether?\nA. Phenyl acetaldehyde\nB. Acetophenone\nC. 1-Phenylpropanone\nD. Benzaldehyde",
+        "options": ["A. Phenyl acetaldehyde", "B. Acetophenone", "C. 1-Phenylpropanone", "D. Benzaldehyde"],
+        "correctOptionIndex": 1,
+        "explanation": "The product formed after the hydrolysis of the reaction between benzonitrile and methyl magnesium bromide in dry ether is B. Acetophenone."
+      },
+      {
+        "id": "q33",
+        "text": "Friedel-Crafts benzoylation of benzene gives ________\nA. acetophenone\nB. propiophenone\nC. benzophenone\nD. no reaction",
+        "options": ["A. acetophenone", "B. propiophenone", "C. benzophenone", "D. no reaction"],
+        "correctOptionIndex": 2,
+        "explanation": "Friedel-Crafts benzoylation of benzene gives C. benzophenone."
+      },
+      {
+        "id": "q34",
+        "text": "Identify the reagent for the conversion of but-2-ene to ethanal.\nA. O3/H2O-Zn dust\nB. H2O, H2SO4, HgSO4\nC. PCC\nD. DIBAL-H",
+        "options": ["A. O3/H2O-Zn dust", "B. H2O, H2SO4, HgSO4", "C. PCC", "D. DIBAL-H"],
+        "correctOptionIndex": 0,
+        "explanation": "The reagent for the conversion of but-2-ene to ethanal is A. O3/H2O-Zn dust."
+      },
+      {
+        "id": "q35",
+        "text": "Which of the following reactions does not give benzaldehyde?\nA. Rosenmund reaction\nB. Etard reaction\nC. Gatterman-Koch reaction\nD. Friedel-Craft acylation reaction",
+        "options": ["A. Rosenmund reaction", "B. Etard reaction", "C. Gatterman-Koch reaction", "D. Friedel-Craft acylation reaction"],
+        "correctOptionIndex": 3,
+        "explanation": "Friedel-Craft acylation reaction does not give benzaldehyde."
+      },
+      {
+        "id": "q36",
+        "text": "Aldehydes and ketones undergo __________ reactions.\nA. electrophilic addition\nB. electrophilic substitution\nC. nucleophilic addition\nD. nucleophilic substitution",
+        "options": ["A. electrophilic addition", "B. electrophilic substitution", "C. nucleophilic addition", "D. nucleophilic substitution"],
+        "correctOptionIndex": 2,
+        "explanation": "Aldehydes and ketones undergo C. nucleophilic addition reactions."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following is added to the tetrahedral intermediate when it reacts with a proton from the reaction medium?\nA. Nu–\nB. H+\nC. Both Nu– and H+\nD. OH–",
+        "options": ["A. Nu–", "B. H+", "C. Both Nu– and H+", "D. OH–"],
+        "correctOptionIndex": 1,
+        "explanation": "A H+ proton is added to the tetrahedral intermediate when it reacts with a proton from the reaction medium."
+      },
+      {
+        "id": "q38",
+        "text": "The nucleophilic addition reactions of aldehydes are carried out in ________ medium.\nA. neutral\nB. acidic\nC. weakly basic\nD. extremely basic",
+        "options": ["A. neutral", "B. acidic", "C. weakly basic", "D. extremely basic"],
+        "correctOptionIndex": 1,
+        "explanation": "The nucleophilic addition reactions of aldehydes are carried out in B. acidic medium."
+      },
+      {
+        "id": "q39",
+        "text": "What is the correct order of reactivity of the following towards nucleophilic addition?\nA. Methanal > Ethanal > Acetone\nB. Acetone > Ethanal > Methanal\nC. Methanal > Acetone > Ethanal\nD. Ethanal > Methanal > Acetone",
+        "options": ["A. Methanal > Ethanal > Acetone", "B. Acetone > Ethanal > Methanal", "C. Methanal > Acetone > Ethanal", "D. Ethanal > Methanal > Acetone"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct order of reactivity towards nucleophilic addition is A. Methanal > Ethanal > Acetone."
+      },
+      {
+        "id": "q40",
+        "text": "Which of the following is least reactive towards a nucleophilic attack?\nA. Acetaldehyde\nB. Butanone\nC. Diisopropyl ketone\nD. Ditert-Butyl ketone",
+        "options": ["A. Acetaldehyde", "B. Butanone", "C. Diisopropyl ketone", "D. Ditert-Butyl ketone"],
+        "correctOptionIndex": 3,
+        "explanation": "Ditert-Butyl ketone is least reactive towards a nucleophilic attack."
+      },
+      {
+        "id": "q41",
+        "text": "What is the correct order of reactivity towards nucleophilic addition?\nA. Benzaldehyde > Benzophenone > Acetophenone\nB. Benzophenone > Benzaldehyde > Acetophenone\nC. Acetophenone > Benzaldehyde > Benzophenone\nD. Benzaldehyde > Acetophenone > Benzophenone",
+        "options": ["A. Benzaldehyde > Benzophenone > Acetophenone", "B. Benzophenone > Benzaldehyde > Acetophenone", "C. Acetophenone > Benzaldehyde > Benzophenone", "D. Benzaldehyde > Acetophenone > Benzophenone"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct order of reactivity towards nucleophilic addition is D. Benzaldehyde > Acetophenone > Benzophenone."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following is the most reactive towards hydrogen cyanide?\nA. Acetophenone\nB. Benzaldehyde\nC. p-Nitrobenzaldehyde\nD. p-Tolualdehyde",
+        "options": ["A. Acetophenone", "B. Benzaldehyde", "C. p-Nitrobenzaldehyde", "D. p-Tolualdehyde"],
+        "correctOptionIndex": 2,
+        "explanation": "p-Nitrobenzaldehyde is the most reactive towards hydrogen cyanide."
+      },
+      {
+        "id": "q43",
+        "text": "Identify the catalyst in the nucleophilic addition of HCN to acetone.\nA. NaOH\nB. HCl\nC. NaCl\nD. NaCN",
+        "options": ["A. NaOH", "B. HCl", "C. NaCl", "D. NaCN"],
+        "correctOptionIndex": 0,
+        "explanation": "The catalyst in the nucleophilic addition of HCN to acetone is A. NaOH."
+      },
+      {
+        "id": "q44",
+        "text": "The hydrolysis of the addition product of acetone and methyl magnesium iodide gives _______\nA. ethyl alcohol\nB. isopropyl alcohol\nC. tert-Butyl alcohol\nD. phenol",
+        "options": ["A. ethyl alcohol", "B. isopropyl alcohol", "C. tert-Butyl alcohol", "D. phenol"],
+        "correctOptionIndex": 2,
+        "explanation": "The hydrolysis of the addition product of acetone and methyl magnesium iodide gives C. tert-Butyl alcohol."
+      },
+      {
+        "id": "q45",
+        "text": "The following is an addition product of the reaction between _______ and sodium bisulphite.\nA. formaldehyde\nB. acetaldehyde\nC. ethanone\nD. acetone",
+        "options": ["A. formaldehyde", "B. acetaldehyde", "C. ethanone", "D. acetone"],
+        "correctOptionIndex": 1,
+        "explanation": "The addition product is formed by the reaction between B. acetaldehyde and sodium bisulphite."
+      },
+      {
+        "id": "q46",
+        "text": "The following acetal shown is formed by the reaction between ______ and ______ in the presence of dry HCl.\nA. methanal; methanol\nB. methanal; ethanol\nC. ethanal; methanol\nD. ethanal; ethanol",
+        "options": ["A. methanal; methanol", "B. methanal; ethanol", "C. ethanal; methanol", "D. ethanal; ethanol"],
+        "correctOptionIndex": 3,
+        "explanation": "The acetal is formed by the reaction between D. ethanal and ethanol in the presence of dry HCl."
+      },
+      {
+        "id": "q47",
+        "text": "Acetone reacts with ethylene glycol in dry HCl gas to form _________\nA. hemiacetals\nB. acetals\nC. cyclic acetals\nD. cyclic ketals",
+        "options": ["A. hemiacetals", "B. acetals", "C. cyclic acetals", "D. cyclic ketals"],
+        "correctOptionIndex": 3,
+        "explanation": "Acetone reacts with ethylene glycol in dry HCl gas to form D. cyclic ketals."
+      },
+      {
+        "id": "q48",
+        "text": "Which of the following products is formed when an aldehyde reacts with an amine in acidic medium?\nA. Imine\nB. Schiff’s base\nC. Oxime\nD. Hydrazone",
+        "options": ["A. Imine", "B. Schiff’s base", "C. Oxime", "D. Hydrazone"],
+        "correctOptionIndex": 1,
+        "explanation": "Schiff’s base is formed when an aldehyde reacts with an amine in acidic medium."
+      },
+      {
+        "id": "q49",
+        "text": "Identify the N-substituted derivative of carbonyl compounds that are coloured compounds and are useful in the identification of aldehydes and ketones.\nA. Hydrazone\nB. Phenylhydrazone\nC. 2,4-Dinitrophenylhydrazone\nD. Semicarbazone",
+        "options": ["A. Hydrazone", "B. Phenylhydrazone", "C. 2,4-Dinitrophenylhydrazone", "D. Semicarbazone"],
+        "correctOptionIndex": 2,
+        "explanation": "2,4-Dinitrophenylhydrazone derivatives are coloured compounds and are useful in the identification of aldehydes and ketones."
+      },
+      {
+        "id": "q50",
+        "text": "Which of the following exists as a gas at 287K?\nA. Formaldehyde\nB. Acetaldehyde\nC. Propanal\nD. Acetone",
+        "options": ["A. Formaldehyde", "B. Acetaldehyde", "C. Propanal", "D. Acetone"],
+        "correctOptionIndex": 0,
+        "explanation": "Formaldehyde exists as a gas at 287K."
+      },
+      {
+        "id": "q51",
+        "text": "If the boiling points of methoxyethane and propanol are 281 K and 370 K respectively, predict the boiling point of propanal.\nA. 273 K\nB. 281 K\nC. 322 K\nD. 370 K",
+        "options": ["A. 273 K", "B. 281 K", "C. 322 K", "D. 370 K"],
+        "correctOptionIndex": 2,
+        "explanation": "The boiling point of propanal is C. 322 K."
+      },
+      {
+        "id": "q52",
+        "text": "Which of the following is the least soluble in water?\nA. Methanal\nB. Ethanal\nC. Propanone\nD. Pentanal",
+        "options": ["A. Methanal", "B. Ethanal", "C. Propanone", "D. Pentanal"],
+        "correctOptionIndex": 3,
+        "explanation": "Pentanal is the least soluble in water."
+      },
+      {
+        "id": "q53",
+        "text": "Propanal has a slightly higher boiling point than propanone.\nA. True\nB. False",
+        "options": ["A. True", "B. False"],
+        "correctOptionIndex": 1,
+        "explanation": "Propanone has a higher boiling point than propanal."
+      },
+      {
+        "id": "q54",
+        "text": "Two compounds A and B were being tested for their boiling points. It was observed that A started boiling after B, when both were subjected to the same conditions. If the compound B is acetone, which of the following can be compound A?\nA. n-Butane\nB. Methoxyethane\nC. Propanal\nD. Propanol",
+        "options": ["A. n-Butane", "B. Methoxyethane", "C. Propanal", "D. Propanol"],
+        "correctOptionIndex": 3,
+        "explanation": "Compound A is D. Propanol."
+      },
+      {
+        "id": "q55",
+        "text": "During a reaction of Tollens test, the formation of mirror inside the tube is due to which of the following?\nA. silver ions\nB. silver atoms\nC. silver compounds\nD. silver nitrate",
+        "options": ["A. silver ions", "B. silver atoms", "C. silver compounds", "D. silver nitrate"],
+        "correctOptionIndex": 1,
+        "explanation": "The formation of mirror inside the tube is due to B. silver atoms."
+      },
+      {
+        "id": "q56",
+        "text": "Reduction of Aldehydes to hydrocarbon take place in the presence of which of the following?\nA. Zn amalgam and HCl acid\nB. Pd/BaSO4\nC. Anhydrous AlCl3\nD. Ni/Pt",
+        "options": ["A. Zn amalgam and HCl acid", "B. Pd/BaSO4", "C. Anhydrous AlCl3", "D. Ni/Pt"],
+        "correctOptionIndex": 0,
+        "explanation": "Reduction of Aldehydes to hydrocarbon takes place in the presence of A. Zn amalgam and HCl acid."
+      },
+      {
+        "id": "q57",
+        "text": "For C6H5CHO which of the following is incorrect?\nA. On oxidation it yields benzoic acid\nB. It is used in perfumery\nC. It is an aromatic aldehyde\nD. On reduction yields phenol",
+        "options": ["A. On oxidation it yields benzoic acid", "B. It is used in perfumery", "C. It is an aromatic aldehyde", "D. On reduction yields phenol"],
+        "correctOptionIndex": 3,
+        "explanation": "On reduction of benzaldehyde, it gives benzyl alcohol, not phenol."
+      },
+      {
+        "id": "q58",
+        "text": "Which of the following compound will undergo self-aldol condensation in the presence of cold dilute alkali?\nA. C6H5CHO\nB. CH3CH2CHO\nC. CH≡C−CHO\nD. CH2=CH−CHO",
+        "options": ["A. C6H5CHO", "B. CH3CH2CHO", "C. CH≡C−CHO", "D. CH2=CH−CHO"],
+        "correctOptionIndex": 1,
+        "explanation": "CH3CH2CHO will undergo self-aldol condensation in the presence of cold dilute alkali."
+      },
+      {
+        "id": "q59",
+        "text": "Which of the following will not undergo aldol condensation?\nA. Acetaldehyde\nB. Propanaldehyde\nC. Benzaldehyde\nD. Trideuteroacetaldehyde",
+        "options": ["A. Acetaldehyde", "B. Propanaldehyde", "C. Benzaldehyde", "D. Trideuteroacetaldehyde"],
+        "correctOptionIndex": 2,
+        "explanation": "Benzaldehyde does not undergo aldol condensation."
+      },
+      {
+        "id": "q60",
+        "text": "Acetaldehyde cannot show which of the following test?\nA. Iodoform test\nB. Lucas test\nC. Benedict’s test\nD. Tollen’s test",
+        "options": ["A. Iodoform test", "B. Lucas test", "C. Benedict’s test", "D. Tollen’s test"],
+        "correctOptionIndex": 1,
+        "explanation": "Acetaldehyde cannot show B. Lucas test."
+      },
+      {
+        "id": "q61",
+        "text": "What will be the product if aldehyde reacts with NaOH?\nA. Benzyl alcohol\nB. Benzoic alcohol\nC. Hydrobenzamide\nD. Cinnamic acid",
+        "options": ["A. Benzyl alcohol", "B. Benzoic alcohol", "C. Hydrobenzamide", "D. Cinnamic acid"],
+        "correctOptionIndex": 0,
+        "explanation": "The product if aldehyde reacts with NaOH is A. Benzyl alcohol."
+      },
+      {
+        "id": "q62",
+        "text": "To distinguish between formaldehyde and acetaldehyde, we require which of the following reagent?\nA. Tollen’s reagent\nB. Fehling’s solution\nC. Schiff’s reagent\nD. Caustic soda solution",
+        "options": ["A. Tollen’s reagent", "B. Fehling’s solution", "C. Schiff’s reagent", "D. Caustic soda solution"],
+        "correctOptionIndex": 3,
+        "explanation": "Caustic soda solution is required to distinguish between formaldehyde and acetaldehyde."
+      },
+      {
+        "id": "q63",
+        "text": "If formaldehyde and KOH are heated, then we get which of the following compound?\nA. Acetylene\nB. Methane\nC. Methyl alcohol\nD. Ethyl formate",
+        "options": ["A. Acetylene", "B. Methane", "C. Methyl alcohol", "D. Ethyl formate"],
+        "correctOptionIndex": 2,
+        "explanation": "Methyl alcohol is formed when formaldehyde and KOH are heated."
+      },
+      {
+        "id": "q64",
+        "text": "Acetaldehyde reacts with C2H5MgCl the final product is which of the following?\nA. An aldehyde\nB. A ketone\nC. A primary alcohol\nD. A secondary alcohol",
+        "options": ["A. An aldehyde", "B. A ketone", "C. A primary alcohol", "D. A secondary alcohol"],
+        "correctOptionIndex": 3,
+        "explanation": "The final product is D. A secondary alcohol."
+      },
+      {
+        "id": "q65",
+        "text": "Which of the following is known as Jones reagent?\nA. KMnO4 in alkaline medium\nB. CrO3 in H2SO4\nC. K2Cr2O7 in acidic medium\nD. KMnO4 in H2SO4",
+        "options": ["A. KMnO4 in alkaline medium", "B. CrO3 in H2SO4", "C. K2Cr2O7 in acidic medium", "D. KMnO4 in H2SO4"],
+        "correctOptionIndex": 1,
+        "explanation": "Jones reagent is B. CrO3 in H2SO4."
+      },
+      {
+        "id": "q66",
+        "text": "Benzoic acid is obtained from the oxidation of _______ with alkaline KMnO4 followed by treatment with mineral acid.\nA. phenol\nB. benzaldehyde\nC. acetophenone\nD. benzyl alcohol",
+        "options": ["A. phenol", "B. benzaldehyde", "C. acetophenone", "D. benzyl alcohol"],
+        "correctOptionIndex": 3,
+        "explanation": "Benzoic acid is obtained from the oxidation of D. benzyl alcohol with alkaline KMnO4 followed by treatment with mineral acid."
+      },
+      {
+        "id": "q67",
+        "text": "Identify the most suitable reagent for the conversion of ethanal to acetic acid.\nA. Alkaline KMnO4; H3O+\nB. Jones reagent\nC. Tollen’s reagent\nD. LiAlH4",
+        "options": ["A. Alkaline KMnO4; H3O+", "B. Jones reagent", "C. Tollen’s reagent", "D. LiAlH4"],
+        "correctOptionIndex": 2,
+        "explanation": "The most suitable reagent for the conversion of ethanal to acetic acid is C. Tollen’s reagent."
+      },
+      {
+        "id": "q68",
+        "text": "Identify the product B in the reaction chain shown.\nA. Ethanoic acid\nB. Propanoic acid\nC. Butanoic acid\nD. 2-Methylpropanoic acid",
+        "options": ["A. Ethanoic acid", "B. Propanoic acid", "C. Butanoic acid", "D. 2-Methylpropanoic acid"],
+        "correctOptionIndex": 1,
+        "explanation": "The product B is B. Propanoic acid."
+      },
+      {
+        "id": "q69",
+        "text": "Identify X in the following conversion. Benzamide undergoes oxidation to form benzoic acid.\nA. Alkaline KMnO4; H3O+\nB. KOH; heat\nC. H3O+; heat\nD. KMnO4-KOH; heat",
+        "options": ["A. Alkaline KMnO4; H3O+", "B. KOH; heat", "C. H3O+; heat", "D. KMnO4-KOH; heat"],
+        "correctOptionIndex": 2,
+        "explanation": "Benzamide undergoes oxidation to form benzoic acid with C. H3O+; heat."
+      },
+      {
+        "id": "q70",
+        "text": "Benzoic acid can be prepared by oxidation of tert-Butyl benzene.\nA. True\nB. False",
+        "options": ["A. True", "B. False"],
+        "correctOptionIndex": 1,
+        "explanation": "Benzoic acid cannot be prepared by oxidation of tert-Butyl benzene."
+      },
+      {
+        "id": "q71",
+        "text": "Which of the following pairs do not give the same compound on heating with alkaline potassium permanganate?\nA. Toluene and propyl benzene\nB. Toluene and n-Butyl benzene\nC. Propyl benzene and isopropyl benzene\nD. o-Xylene and n-Butyl benzene",
+        "options": ["A. Toluene and propyl benzene", "B. Toluene and n-Butyl benzene", "C. Propyl benzene and isopropyl benzene", "D. o-Xylene and n-Butyl benzene"],
+        "correctOptionIndex": 3,
+        "explanation": "o-Xylene and n-Butyl benzene do not give the same compound on heating with alkaline potassium permanganate."
+      },
+      {
+        "id": "q72",
+        "text": "p-Xylene on reaction with acidified potassium dichromate at high temperature gives ________\nA. benzoic acid\nB. phthalic acid\nC. terephthalic acid\nD. no reaction",
+        "options": ["A. benzoic acid", "B. phthalic acid", "C. terephthalic acid", "D. no reaction"],
+        "correctOptionIndex": 2,
+        "explanation": "p-Xylene on reaction with acidified potassium dichromate at high temperature gives C. terephthalic acid."
+      },
+      {
+        "id": "q73",
+        "text": "Which of the following cannot be converted to benzoic acid on reaction with KMnO4-KOH followed by H3O+?\nA. Ethyl benzene\nB. Acetophenone\nC. 4-Methylacetophenone\nD. Styrene",
+        "options": ["A. Ethyl benzene", "B. Acetophenone", "C. 4-Methylacetophenone", "D. Styrene"],
+        "correctOptionIndex": 2,
+        "explanation": "4-Methylacetophenone cannot be converted to benzoic acid on reaction with KMnO4-KOH followed by H3O+."
+      },
+      {
+        "id": "q74",
+        "text": "How can methyl magnesium bromide be converted to propanoic acid?\nA. Jones reagent\nB. KMnO4-KOH; heat\nC. H3O+; heat\nD. CO2-dry ether; H3o+",
+        "options": ["A. Jones reagent", "B. KMnO4-KOH; heat", "C. H3O+; heat", "D. CO2-dry ether; H3o+"],
+        "correctOptionIndex": 3,
+        "explanation": "Methyl magnesium bromide can be converted to propanoic acid with D. CO2-dry ether; H3o+."
+      },
+      {
+        "id": "q75",
+        "text": "3-Chlorophenyl magnesium bromide on reaction with dry ice followed by acidification in mineral acid gives _________\nA. 3-Chlorophenol\nB. 3-Chlorophenylethanoic acid\nC. 3-Chlorobenzaldehyde\nD. 3-Chlorobenzoic acid",
+        "options": ["A. 3-Chlorophenol", "B. 3-Chlorophenylethanoic acid", "C. 3-Chlorobenzaldehyde", "D. 3-Chlorobenzoic acid"],
+        "correctOptionIndex": 3,
+        "explanation": "3-Chlorophenyl magnesium bromide on reaction with dry ice followed by acidification in mineral acid gives D. 3-Chlorobenzoic acid."
+      },
+      {
+        "id": "q76",
+        "text": "Benzoic ethanoic anhydride on hydrolysis gives __________\nA. benzoic acid and methanoic acid\nB. benzoic acid and ethanoic acid\nC. phenylethanoic acid and methanoic acid\nD. no products",
+        "options": ["A. benzoic acid and methanoic acid", "B. benzoic acid and ethanoic acid", "C. phenylethanoic acid and methanoic acid", "D. no products"],
+        "correctOptionIndex": 1,
+        "explanation": "Benzoic ethanoic anhydride on hydrolysis gives B. benzoic acid and ethanoic acid."
+      },
+      {
+        "id": "q77",
+        "text": "Ethanoyl chloride on hydrolysis with aqueous NaOH gives _______\nA. acetate ion\nB. acetic acid\nC. propanoic acid\nD. no reaction",
+        "options": ["A. acetate ion", "B. acetic acid", "C. propanoic acid", "D. no reaction"],
+        "correctOptionIndex": 0,
+        "explanation": "Ethanoyl chloride on hydrolysis with aqueous NaOH gives A. acetate ion."
+      },
+      {
+        "id": "q78",
+        "text": "The final product(s) of basic hydrolysis followed by acidification of ethyl butanoate is _______\nA. ethanoic acid\nB. butanoic acid\nC. ethanoic acid and butanoic acid\nD. butanoic acid and ethanol",
+        "options": ["A. ethanoic acid", "B. butanoic acid", "C. ethanoic acid and butanoic acid", "D. butanoic acid and ethanol"],
+        "correctOptionIndex": 1,
+        "explanation": "The final product of basic hydrolysis followed by acidification of ethyl butanoate is B. butanoic acid."
+      },
+      {
+        "id": "q79",
+        "text": "Acidic hydrolysis of ethyl benzoate directly gives benzoic acid.\nA. True\nB. False",
+        "options": ["A. True", "B. False"],
+        "correctOptionIndex": 0,
+        "explanation": "Acidic hydrolysis of ethyl benzoate directly gives benzoic acid."
+      }
+    ]
+  }
+  

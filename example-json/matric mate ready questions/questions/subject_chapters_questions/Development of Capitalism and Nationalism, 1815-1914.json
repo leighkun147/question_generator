@@ -1,0 +1,200 @@
+{
+    "title": "Development of Capitalism and Nationalism",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 16,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The kingdom that played a pivotal role in the unification of Italy was ______________.",
+        "options": [
+          "Kingdom of France",
+          "Kingdom of Sardinia-Piedmont",
+          "Kingdom of Prussia",
+          "Kingdom of Spain"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Kingdom of Sardinia-Piedmont played a crucial role in the unification of Italy."
+      },
+      {
+        "id": "q2",
+        "text": "One significant result of the Battle of Solferino was the founding of the International Red Cross Association by Swiss humanitarian ______________.",
+        "options": [
+          "Albert Einstein",
+          "Albert Schweitzer",
+          "Henry Dunant",
+          "John Muir"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Henry Dunant founded the International Red Cross Association after witnessing the Battle of Solferino."
+      },
+      {
+        "id": "q3",
+        "text": "In the 1850s, Germany was a loose confederation of 39 states known as the ______________.",
+        "options": [
+          "Holy Roman Empire",
+          "German Confederation",
+          "Prussian Empire",
+          "Confederation of the Rhine"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "In the 1850s, Germany existed as the German Confederation, a loose association of 39 independent states."
+      },
+      {
+        "id": "q4",
+        "text": "The German state that spearheaded the unification of Germany was ______________.",
+        "options": [
+          "Bavaria",
+          "Prussia",
+          "Austria",
+          "Saxony"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Prussia, under the leadership of Otto von Bismarck, led the process of German unification."
+      },
+      {
+        "id": "q5",
+        "text": "The president of the Confederate States of America during the Civil War was ______________.",
+        "options": [
+          "Abraham Lincoln",
+          "Jefferson Davis",
+          "Ulysses S. Grant",
+          "George Washington"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Jefferson Davis served as the first and only president of the Confederate States of America during the Civil War."
+      },
+      {
+        "id": "q6",
+        "text": "The amendment to the US Constitution that abolished slavery was the ______________.",
+        "options": [
+          "13th Amendment",
+          "14th Amendment",
+          "15th Amendment",
+          "12th Amendment"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The 13th Amendment, ratified in 1865, abolished slavery in the United States."
+      },
+      {
+        "id": "q7",
+        "text": "What was the Industrial Revolution?",
+        "options": [
+          "A period of economic decline",
+          "A period of rapid industrial growth",
+          "The rise of agricultural methods",
+          "The fall of industrialism"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Industrial Revolution was characterized by rapid industrial growth and technological advancement."
+      },
+      {
+        "id": "q8",
+        "text": "Mention at least four suggested causes of the Industrial Revolution.",
+        "options": [
+          "Invention of the steam engine, growth of colonial trade, rise of factories, and availability of raw materials",
+          "The decline in agriculture, invention of the printing press, growth of urban areas, and decline in the workforce",
+          "The development of democracy, rise of communism, global conflicts, and technological stagnation",
+          "Invention of airplanes, industrial policies, lack of workers, and agricultural innovations"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The main causes included technological innovations like the steam engine, colonial trade expansion, factory development, and raw material availability."
+      },
+      {
+        "id": "q9",
+        "text": "List the impacts of the Industrial Revolution on agriculture.",
+        "options": [
+          "Increased land ownership and fewer workers on farms",
+          "Decline in farm production and urban growth",
+          "Increased production due to mechanization, fewer workers needed",
+          "No impact on agriculture"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The Industrial Revolution led to increased agricultural production through mechanization while requiring fewer farm workers."
+      },
+      {
+        "id": "q10",
+        "text": "What is the definition of nationalism?",
+        "options": [
+          "A desire to limit the power of the state",
+          "The belief that every nation should be governed by a king",
+          "A political ideology advocating for the loyalty of people to their nation or country",
+          "A system of government based on socialism"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Nationalism is a political ideology that emphasizes loyalty and devotion to one's nation or country."
+      },
+      {
+        "id": "q11",
+        "text": "What were the factors that facilitated the growth of nationalism in the nineteenth century?",
+        "options": [
+          "Decline in monarchies, rise of democratic ideals, spread of enlightenment ideas",
+          "Industrialization, wars, nationalism in neighboring countries, and rise of monarchies",
+          "Growth of feudalism, rise of absolutist governments, and decline of the working class",
+          "Inventions in technology, decrease in population, and imperialism"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Nationalism grew due to the decline of monarchies, emergence of democratic ideals, and the spread of enlightenment thinking."
+      },
+      {
+        "id": "q12",
+        "text": "What does the \"Eastern Question\" refer to?",
+        "options": [
+          "The question of how to modernize Eastern Europe",
+          "The geopolitical and diplomatic issues involving the decline of the Ottoman Empire",
+          "A debate over economic development in Eastern nations",
+          "A conflict between Eastern and Western religions"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Eastern Question referred to the diplomatic and political problems posed by the decline of the Ottoman Empire."
+      },
+      {
+        "id": "q13",
+        "text": "How did the USA successfully assimilate millions of emigrants into American society in the 19th century?",
+        "options": [
+          "Through strict immigration laws",
+          "By offering free land and job opportunities",
+          "By isolating immigrants and keeping them in specific regions",
+          "By denying immigrants the right to citizenship"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The USA assimilated immigrants by providing opportunities through free land and jobs."
+      },
+      {
+        "id": "q14",
+        "text": "Identify the obstacles and favorable factors for the unification of Germany.",
+        "options": [
+          "Obstacle: Fragmented states; Favorable factor: Strong leadership by Prussia",
+          "Obstacle: Lack of external support; Favorable factor: Diplomatic relations with France",
+          "Obstacle: External influence from Austria; Favorable factor: Lack of internal conflict",
+          "Obstacle: Economic independence of states; Favorable factor: Military alliances with Spain"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Germany's unification faced obstacles from state fragmentation but benefited from Prussia's strong leadership."
+      },
+      {
+        "id": "q15",
+        "text": "What were the economic and social conditions of the North and the South on the eve of the Civil War?",
+        "options": [
+          "The North was industrialized, and the South relied on agriculture and slavery",
+          "The North was agricultural, and the South was industrialized",
+          "Both the North and South were equally industrialized with similar economies",
+          "The North had a focus on trade while the South had an industrial economy"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The North had an industrialized economy while the South's economy was based on agriculture and slave labor."
+      },
+      {
+        "id": "q16",
+        "text": "What were the four divisive issues between the North and South states of the USA that led to the American Civil War?",
+        "options": [
+          "Slavery, tariffs, states' rights, economic differences",
+          "Land ownership, voting rights, foreign relations, banking",
+          "Education, land distribution, taxation, and labor rights",
+          "Abolition of slavery, national bank, civil rights, and trade policies"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The main divisive issues were slavery, tariffs, states' rights, and economic differences between the North and South."
+      }
+    ]
+  }

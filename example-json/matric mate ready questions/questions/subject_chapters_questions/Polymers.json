@@ -1,0 +1,275 @@
+{
+    "title": "Polymers",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 38,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Any substance made up of multiple repeating units called polymers is referred to as a polymer.",
+        "options": ["Mers", "Plastic", "Resins", "Blocks"],
+        "correctOptionIndex": 0,
+        "explanation": "Any substance made up of multiple repeating units, known as mers, is referred to as a polymer. Polymers are made up of a large number of molecules connected together to form long chains."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following polymers does not fall within the configuration category?",
+        "options": ["Cross-linked", "Atactic", "Syndiotactic", "Isotactic"],
+        "correctOptionIndex": 0,
+        "explanation": "The category of configuration does not include cross-linked polymers. The categories of configuration include syndiotactic, atactic, and isotactic. Within a macromolecule, tacticity refers to the relative stereochemistry of neighbouring chiral centres."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is not a thermoplastic example?",
+        "options": ["Polyvinyl chloride", "Epoxy", "Polyesters", "Nylon"],
+        "correctOptionIndex": 1,
+        "explanation": "Epoxy is not a thermoplastic material. Thermoplastics include polyvinyl chloride, nylon, and polyesters."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following criteria does not apply to polymers?",
+        "options": ["Source", "Structure", "Method of preparation", "Number of monomers"],
+        "correctOptionIndex": 3,
+        "explanation": "Polymers are very massive molecules made up of a large number of simple units, or monomers, joined together. They are classed primarily based on their source, structure, synthesis mode, and molecular forces."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following does not belong in the category of natural polymers?",
+        "options": ["Cellulose", "Starch", "Rayon", "RNA"],
+        "correctOptionIndex": 2,
+        "explanation": "Natural polymers are made up of polymers derived from plants and animals. Rayon is a semi-synthetic polymer that is created by chemically altering a natural polymer. Cellulose acetate polymer or rayon is produced by acetylation of cellulose with acetic anhydride in sulphuric acid."
+      },
+      {
+        "id": "q6",
+        "text": "The synthesis of which of the following polymers necessitates the loss of tiny molecules on a regular basis?",
+        "options": ["Polythene", "Nylon-6,6", "Buna-N", "Buna-S"],
+        "correctOptionIndex": 1,
+        "explanation": "Condensation polymers are created through a series of condensation reactions between two bi-functional or tri-functional monomeric units, as well as the loss of minor molecules such as water, alcohol, and HCl. The condensation of hexamethylenediammine and adipic acid produces nylon-6,6, which is devoid of water molecules."
+      },
+      {
+        "id": "q7",
+        "text": "The crystallinity rises as the polymer’s brittleness _______.",
+        "options": ["Increases", "Remains constant", "Moderate", "Decreases"],
+        "correctOptionIndex": 3,
+        "explanation": "The brittleness of the polymer increases as the crystallinity of the polymer increases. The polymers’ strength and chemical resistance improve as well."
+      },
+      {
+        "id": "q8",
+        "text": "The polymer absorbs ______ and expands.",
+        "options": ["Water", "Ether", "Ethyl alcohol", "Methanol"],
+        "correctOptionIndex": 0,
+        "explanation": "The polymer soaks up the water and expands. Slowly, the polymer dissolves into the viscous, heterogeneous polymer solution."
+      },
+      {
+        "id": "q9",
+        "text": "Short-chained, low-molecular-weight polymers are known as liquid or gas polymers.",
+        "options": ["High-polymers", "Oligo-polymers", "Copolymers", "Homopolymers"],
+        "correctOptionIndex": 1,
+        "explanation": "Oligo-polymers are liquid or gaseous polymers with very short chains. Their molecular weight is in the range of 100 g/mol. The molecular weights of high-polymers range from 10000 to 1000000 g/mol."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following stages of addition polymerization is not one of them?",
+        "options": ["Initiation", "Recrystallisation", "Termination", "Propagation"],
+        "correctOptionIndex": 1,
+        "explanation": "Similar monomers are joined to produce long chain molecules in the addition polymerization process. Initiation, propagation, and termination are all part of the process. A chain reaction polymerization is another name for this technique."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following is a co-polymer?",
+        "options": ["Polythene", "Bakelite", "PVC", "Polyacrylonitrile"],
+        "correctOptionIndex": 1,
+        "explanation": "A polymer formed from one type of monomer is called a homopolymer. Polythene, PVC and PAN are homopolymers. A polymer formed from two or more different monomers is a co-polymer or a mixed polymer."
+      },
+      {
+        "id": "q12",
+        "text": "Polymers are not classified on the basis of which of the following?",
+        "options": ["Source", "Number of monomers", "Method of preparation", "Structure"],
+        "correctOptionIndex": 1,
+        "explanation": "Polymers are very large molecules formed by joining together huge number of simple units, or monomers. They are mainly classified on the basis of their source, structure, mode of synthesis and molecular forces."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following types of polymers is not based on the classification by the source?",
+        "options": ["Natural", "Semi-synthetic", "Elastomers", "Synthetic"],
+        "correctOptionIndex": 2,
+        "explanation": "On the basis of source, polymers are classified as natural, semi-synthetic or synthetic. Elastomers are a class of polymers based on the molecular forces."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following is not a natural polymer?",
+        "options": ["Rayon", "Starch", "Cellulose", "RNA"],
+        "correctOptionIndex": 0,
+        "explanation": "The polymers obtained from plants and animals are called natural polymers. Rayon is a semi-synthetic polymer which is derived from a natural polymer by chemical modification. Cellulose on acetylation with acetic anhydride in sulphuric acid gives cellulose acetate polymer or rayon."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following polymers has a structure as shown? Low-density polythene polymers has unconnected linear chains with intermediate branches.",
+        "options": ["Low-density polythene", "High-density polythene", "Polyvinyl chloride", "Bakelite"],
+        "correctOptionIndex": 0,
+        "explanation": "The shown structure has unconnected linear chains with some intermediate branches. This is a branched chain polymer. They are irregularly packed and have lower density and strength than linear polymers."
+      },
+      {
+        "id": "q16",
+        "text": "All macromolecules are polymers.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "Polymers consists of thousands of repeating units, and are macromolecules because of their very large size and high molecular mass (103 to 107 u). However, a macromolecule may or may not contain repeating monomer units (for example, chlorophyll). Therefore, all polymers are macromolecules, but all macromolecules are not polymers."
+      },
+      {
+        "id": "q17",
+        "text": "The synthesis of which of the following polymers involves the repeated loss of small molecules?",
+        "options": ["Polythene", "Buna-S", "Buna-N", "Nylon-6,6"],
+        "correctOptionIndex": 3,
+        "explanation": "Condensation polymers are formed by the repeated condensation reaction between two different bi-functional or tr-functional monomeric units, along with the loss of small molecules like water, alcohol, HCl, etc. Nylon-6,6 is formed by the condensation of hexamethylene diamine and adipic acid, resulting in loss of water molecules."
+      },
+      {
+        "id": "q18",
+        "text": "The compound [-CH2-CH(C6H5)–]n is a ________.",
+        "options": ["homopolymer", "co-polymer", "condensation polymer", "network polymer"],
+        "correctOptionIndex": 0,
+        "explanation": "[-CH2-CH(C6H5)–]n is a homopolymer with a linear structure. It is obtained from the addition polymerisation of the monomer styrene, C6H5CH=CH2."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following is not an elastomer?",
+        "options": ["Buna-S", "Buna-N", "PVC", "Neoprene"],
+        "correctOptionIndex": 2,
+        "explanation": "Elastomers are polymers that have rubber like elastic properties. The polymer chains are held together by the weakest intermolecular forces, which facilitate the stretching of the polymer. PVC is a plastic and not an elastomer."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following fibres does not have dipole-dipole interactions?",
+        "options": ["Nylon", "Terylene", "Dacron", "Orlon"],
+        "correctOptionIndex": 0,
+        "explanation": "Fibres are polymers which have strong intermolecular forces between the chains, either by hydrogen bonding or dipole-dipole interactions. In case of polyamides (nylon), the forces are hydrogen bonding, whereas in polyesters (terylene, dacron) and polyacrylonitriles (orlon) it is dipole-dipole interactions."
+      },
+      {
+        "id": "q21",
+        "text": "What are the intermolecular forces in acrilan?",
+        "options": ["Hydrogen bonds", "Dipole-dipole interaction between carbonyl groups", "Dipole-dipole interaction between carbonyl and cyano groups", "Van der Waals forces"],
+        "correctOptionIndex": 2,
+        "explanation": "Acrilan is a fibre of polyacrylonitrile. It forms strong intermolecular bonds through dipole-dipole interactions between the carbonyl and cyano groups."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following has the weakest intermolecular forces?",
+        "options": ["Buna-N", "Nylon-6,6", "Polythene", "Polystyrene"],
+        "correctOptionIndex": 0,
+        "explanation": "Elastomers (buna-N) have the weakest intermolecular forces whereas fibres (nylon-6,6) have very strong intermolecular forces due to hydrogen bonds and dipole-dipole forces. Thermoplastic polymers (polythene, polystyrene) have intermolecular attractions intermediate to that of elastomers and fibres."
+      },
+      {
+        "id": "q23",
+        "text": "The polymer shown is a ________. Polymer is polyvinyl chloride with dense linear polymer capable of softening on heating.",
+        "options": ["elastomer", "fibre", "thermoplastic", "thermosetting plastic"],
+        "correctOptionIndex": 2,
+        "explanation": "The shown polymer is polyvinyl chloride. It is a dense linear polymer which is capable of repeatedly softening on heating and hardening on cooling."
+      },
+      {
+        "id": "q24",
+        "text": "______ undergoes permanent deformation on heating.",
+        "options": ["Polythene", "PVC", "Teflon", "Bakelite"],
+        "correctOptionIndex": 3,
+        "explanation": "Bakelite is a cross-linked thermosetting polymer, which on heating undergoes extensive cross-linking and undergo permanent change. They cannot be reused."
+      },
+      {
+        "id": "q25",
+        "text": "Terylene is a thermoplastic polymer prepared from addition polymerisation.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "Terylene, also known as polyethylene terephthalate, is a thermoplastic polymer of the polyester family. Terylene is made from the condensation polymerisation of terephthalic acid and ethylene glycol."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following is not a trade name of PMMA polymer?",
+        "options": ["Acrylite", "Lucite", "Vectran", "Perspex"],
+        "correctOptionIndex": 2,
+        "explanation": "PMMA is a polymer of methyl methacrylate. It is used in the manufacturing of lenses, dentures, aircrafts windows, etc. It is known by the commercial names plexiglass, lucite, acrylite, perspex and crylux. Vectran is an aromatic polyester."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following is used in the manufacture of building materials?",
+        "options": ["Urea-formaldehyde resin", "Kevlar", "Glyptal", "Bakelite"],
+        "correctOptionIndex": 2,
+        "explanation": "Glyptal is a copolymer of ethylene glycol and phthalic acid. It is an important component in the manufacturing of paints, lacquers and building materials."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following is used in the making of unbreakable cups?",
+        "options": ["Urea formaldehyde", "Novolac", "Polystyrene", "Bakelite"],
+        "correctOptionIndex": 0,
+        "explanation": "Urea formaldehyde is a thermosetting resin polymer produced by the condensation of urea and methanal. It is used in making unbreakable cups and laminated sheets."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following is used in the firewall of vehicles?",
+        "options": ["Teflon", "Nomex", "Viton", "Zylon"],
+        "correctOptionIndex": 1,
+        "explanation": "Nomex is a highly fire-resistant meta-aramid polymer that is rigid and durable. Its monomers are m-phenylenediamine and isophthaloyl chloride. It is commonly used in firefighting equipment and in the driving apparel of racers to protect them in the case of a fire."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following is a non-biodegradable polymer?",
+        "options": ["PHB", "PGA", "LDPE", "PHBV"],
+        "correctOptionIndex": 2,
+        "explanation": "Low density polyethylene is a plastic that cannot be decomposed by the abiotic sources and microorganisms and have a harmful effect on the environment."
+      },
+      {
+        "id": "q31",
+        "text": "Identify the biodegradable polymer from the following.",
+        "options": ["Polyvinyl chloride", "Polypropylene", "Polystyrene", "Polylactic acid"],
+        "correctOptionIndex": 3,
+        "explanation": "Polylactic acid (PLA) is one of the most common bioplastics which can be easily broken down by soil microorganisms and does not cause any negative effects on the environment. It is a polyester made from lactic acid and lactide."
+      },
+      {
+        "id": "q32",
+        "text": "What are the monomers of PHBV?",
+        "options": ["2-Hydroxybutanoic acid, 2-hydroxypentanoic acid", "2-Hydroxybutanoic acid, 3-hydroxypentanoic acid", "3-Hydroxybutanoic acid, 2-hydroxypentanoic acid", "3-Hydroxybutanoic acid, 3-hydroxypentanoic acid"],
+        "correctOptionIndex": 3,
+        "explanation": "PHBV is short for poly β-hydroxybutyrate-co-β-hydroxy valerate. This shows that is a copolymer of β-hydroxybutyrate (3-hydroxybutanoic acid) and β-hydroxy valerate (3-hydroxypentanoic acid). PHBV is biodegradable as it can be decomposed by bacteria."
+      },
+      {
+        "id": "q33",
+        "text": "Nylon-2-nylon-6 is a biodegradable polymer.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "It is a polyamide copolymer of an amino acid NH2-CH2-COOH (glycine) and NH2-(CH2)5-COOH (amino caproic acid). The two monomer units alternate after each other. It is an important biodegradable copolymer."
+      },
+      {
+        "id": "q34",
+        "text": "Molecular mass of polymers are expressed as a/an _______.",
+        "options": ["average", "median", "mode", "percentage"],
+        "correctOptionIndex": 0,
+        "explanation": "The length of polymer and their molecular mass depends on the number of monomers available for reaction. As a result, the chain lengths of polymers are varying and are expressed as an average."
+      },
+      {
+        "id": "q35",
+        "text": "Polydispersity index is defined as ______ where Mw and Mn are the weight average and number average molecular masses respectively.",
+        "options": ["Mw x Mn", "Mw/Mn", "Mn/Mw", "Mw – Mn"],
+        "correctOptionIndex": 1,
+        "explanation": "Polydispersity index (PDI) is defines as the ratio of weight average molecular mass to the number average molecular mass. It gives an idea of the homogeneity of the polymer."
+      },
+      {
+        "id": "q36",
+        "text": "The polydispersity index of natural polymers is _________.",
+        "options": ["0", "<0.8", "1", ">1.2"],
+        "correctOptionIndex": 2,
+        "explanation": "Natural polymers generally have chains of identical lengths and have definite molecular masses (Mw=Mn). This makes them more homogeneous and monodisperse, with a PDI of approximately 1."
+      },
+      {
+        "id": "q37",
+        "text": "Calculate the number average molecular mass of a polymer having four different monomers A, B, C and D present in equal number. The molecular masses of the monomers are 10000, 15000, 30000 and 50000 respectively.",
+        "options": ["10050", "17350", "26250", "35475"],
+        "correctOptionIndex": 2,
+        "explanation": "Since the 4 monomers are present in equal amount, there is 25% of each monomer in the polymer. The number average molecular mass is, Mn = (25×10000 + 25×15000 + 25×30000 + 25×50000)/(25+25+25+25) = 26250."
+      },
+      {
+        "id": "q38",
+        "text": "The polydispersity index can be less than 1.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "The weighted average molecular mass is always greater than the number average molecular mass. This is because of the 2-degree nature of Mw (because of squaring of masses). Hence PDI ≥ 1."
+      }
+    ]
+  }
+  

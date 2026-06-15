@@ -1,0 +1,184 @@
+{
+    "title": "Analogies and Statements Quiz",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "TEACHER: CLASSROOM is most similar to:",
+        "options": ["Pilot: Airplane", "Chef: Kitchen", "Author: Book", "Lawyer: Court"],
+        "correctOptionIndex": 1,
+        "explanation": "A teacher works in a classroom, similar to how a chef works in a kitchen."
+      },
+      {
+        "id": "q2",
+        "text": "FIRE: HEAT is most similar to:",
+        "options": ["Sun: Light", "Ice: Cold", "Water: Wet", "Earthquake: Tremor"],
+        "correctOptionIndex": 1,
+        "explanation": "Fire produces heat, similar to how ice produces cold."
+      },
+      {
+        "id": "q3",
+        "text": "PHOTOGRAPHER: CAMERA is most similar to:",
+        "options": ["Painter: Brush", "Musician: Instrument", "Writer: Pen", "Gardener: Spade"],
+        "correctOptionIndex": 1,
+        "explanation": "A photographer uses a camera, similar to how a musician uses an instrument."
+      },
+      {
+        "id": "q4",
+        "text": "PARENT: CHILD is most similar to:",
+        "options": ["Teacher: Student", "Doctor: Patient", "Mentor: Protégé", "Officer: Cadet"],
+        "correctOptionIndex": 0,
+        "explanation": "A parent's relationship with a child is similar to a teacher's relationship with a student."
+      },
+      {
+        "id": "q5",
+        "text": "NIGHT: DAY is most similar to:",
+        "options": ["Moon: Sun", "Sleep: Wake", "Darkness: Light", "Winter: Summer"],
+        "correctOptionIndex": 2,
+        "explanation": "Night is associated with darkness, and day is associated with light."
+      },
+      {
+        "id": "q6",
+        "text": "VICTORY: WIN is most similar to:",
+        "options": ["Defeat: Lose", "Gain: Lose", "Achievement: Fail", "Success: Fail"],
+        "correctOptionIndex": 0,
+        "explanation": "Victory means to win, and defeat means to lose."
+      },
+      {
+        "id": "q7",
+        "text": "The manager was astute in negotiating the contract. The word 'astute' is most similar to:",
+        "options": ["Clever", "Foolish", "Honest", "Lazy"],
+        "correctOptionIndex": 0,
+        "explanation": "Astute means clever or shrewd."
+      },
+      {
+        "id": "q8",
+        "text": "The disheveled room needed immediate cleaning. The word 'disheveled' is most similar to:",
+        "options": ["Neat", "Messy", "Large", "Small"],
+        "correctOptionIndex": 1,
+        "explanation": "Disheveled means messy or untidy."
+      },
+      {
+        "id": "q9",
+        "text": "The athlete was resilient after the injury. The word 'resilient' is most similar to:",
+        "options": ["Fragile", "Strong", "Lazy", "Timid"],
+        "correctOptionIndex": 1,
+        "explanation": "Resilient means strong or able to recover quickly from difficulties."
+      },
+      {
+        "id": "q10",
+        "text": "The elusive concept was hard to grasp. The word 'elusive' is most similar to:",
+        "options": ["Simple", "Obvious", "Difficult", "Clear"],
+        "correctOptionIndex": 2,
+        "explanation": "Elusive means difficult to grasp or understand."
+      },
+      {
+        "id": "q11",
+        "text": "She was elated by the good news. The word 'elated' is most similar to:",
+        "options": ["Sad", "Angry", "Thrilled", "Confused"],
+        "correctOptionIndex": 2,
+        "explanation": "Elated means very happy or thrilled."
+      },
+      {
+        "id": "q12",
+        "text": "The opposite of 'OBSCURE' is:",
+        "options": ["Clear", "Hidden", "Unknown", "Ambiguous"],
+        "correctOptionIndex": 0,
+        "explanation": "The opposite of obscure is clear."
+      },
+      {
+        "id": "q13",
+        "text": "The opposite of 'TRANQUIL' is:",
+        "options": ["Peaceful", "Calm", "Noisy", "Quiet"],
+        "correctOptionIndex": 2,
+        "explanation": "The opposite of tranquil is noisy."
+      },
+      {
+        "id": "q14",
+        "text": "The opposite of 'AFFLUENT' is:",
+        "options": ["Wealthy", "Poor", "Prosperous", "Rich"],
+        "correctOptionIndex": 1,
+        "explanation": "The opposite of affluent is poor."
+      },
+      {
+        "id": "q15",
+        "text": "The opposite of 'ENTHUSIASTIC' is:",
+        "options": ["Eager", "Indifferent", "Passionate", "Zealous"],
+        "correctOptionIndex": 1,
+        "explanation": "The opposite of enthusiastic is indifferent."
+      },
+      {
+        "id": "q16",
+        "text": "The opposite of 'CONSIDERATE' is:",
+        "options": ["Thoughtful", "Kind", "Rude", "Caring"],
+        "correctOptionIndex": 2,
+        "explanation": "The opposite of considerate is rude."
+      },
+      {
+        "id": "q17",
+        "text": "Statement: The Bank of England moved to auction 25 metric tons of gold which drew plenty of bidders looking for a bargain, but was criticized by major gold producers worldwide.",
+        "options": ["Only conclusion I follows", "Only conclusion II follows", "Either I or II follows", "Neither I nor II follows"],
+        "correctOptionIndex": 3,
+        "explanation": "Neither conclusion I nor II follows from the statement."
+      },
+      {
+        "id": "q18",
+        "text": "Statement: The use of non-conventional sources of energy will eliminate the energy crisis in the world.",
+        "options": ["Only conclusion I follows", "Only conclusion II follows", "Either I or II follows", "Neither I nor II follows"],
+        "correctOptionIndex": 2,
+        "explanation": "Either conclusion I or II follows from the statement."
+      },
+      {
+        "id": "q19",
+        "text": "Statement: The new company policy states that employees must not use social media during working hours to improve productivity.",
+        "options": ["Only conclusion I follows", "Only conclusion II follows", "Both I and II follow", "Neither I nor II follows"],
+        "correctOptionIndex": 2,
+        "explanation": "Both conclusions I and II follow from the statement."
+      },
+      {
+        "id": "q20",
+        "text": "Statement: 'If it does not rain tomorrow, we will go for a picnic,' said Jane.",
+        "options": ["Only conclusion I follows", "Only conclusion II follows", "Both I and II follow", "Neither I nor II follows"],
+        "correctOptionIndex": 2,
+        "explanation": "Both conclusions I and II follow from the statement."
+      },
+      {
+        "id": "q21",
+        "text": "Statement: Many graduates are unable to find jobs due to lack of relevant skills.",
+        "options": ["Only conclusion I follows", "Only conclusion II follows", "Both I and II follow", "Neither I nor II follows"],
+        "correctOptionIndex": 2,
+        "explanation": "Both conclusions I and II follow from the statement."
+      },
+      {
+        "id": "q22",
+        "text": "ACCEPT: REJECT is most similar to:",
+        "options": ["Arrive: Depart", "Understand: Ignore", "Love: Hate", "Build: Destroy"],
+        "correctOptionIndex": 3,
+        "explanation": "Accept is the opposite of reject, similar to how build is the opposite of destroy."
+      },
+      {
+        "id": "q23",
+        "text": "ABUNDANCE: SCARCITY is most similar to:",
+        "options": ["Plenty: Shortage", "Wealth: Poverty", "Happiness: Sadness", "Strength: Weakness"],
+        "correctOptionIndex": 0,
+        "explanation": "Abundance is the opposite of scarcity, similar to how plenty is the opposite of shortage."
+      },
+      {
+        "id": "q24",
+        "text": "LETHAL: DEADLY is most similar to:",
+        "options": ["Happy: Joyful", "Dangerous: Safe", "Sad: Joyful", "Bright: Dark"],
+        "correctOptionIndex": 1,
+        "explanation": "Lethal means deadly, which is associated with danger, the opposite of safe."
+      },
+      {
+        "id": "q25",
+        "text": "MOUNT: HORSE is most similar to:",
+        "options": ["Drive: Car", "Board: Train", "Fly: Plane", "Sail: Boat"],
+        "correctOptionIndex": 0,
+        "explanation": "Mounting a horse is similar to driving a car."
+      }
+    ]
+  }
+  

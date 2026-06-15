@@ -1,0 +1,81 @@
+{
+    "title": "The Ethiopian Economy",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 6,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is not one of agriculture’s roles in the Ethiopian economy?",
+        "options": [
+          "Source of raw materials for non-agro-based industries",
+          "Source of food supply",
+          "Source of foreign currency earnings",
+          "All of the above"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Agriculture is not a source of raw materials for non-agro-based industries in the Ethiopian economy."
+      },
+      {
+        "id": "q2",
+        "text": "One of the following is the dominant farming structural type in Ethiopia.",
+        "options": [
+          "The large-scale animal husbandry sub-sector",
+          "State farms",
+          "The smallholder farm system",
+          "The collective farm system"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The smallholder farm system is the dominant farming structural type in Ethiopia."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is true regarding agricultural and industrial development?",
+        "options": [
+          "Agricultural development is more important than industrial development.",
+          "Industrial development is more important than agricultural development.",
+          "Both agricultural and industrial developments are equally important.",
+          "Agricultural development and industrial development are not related."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Both agricultural and industrial developments are equally important."
+      },
+      {
+        "id": "q4",
+        "text": "The current developmental strategy adopted in Ethiopia is the Industrial Development-Led Agriculture Strategy (IDLA). What is the current developmental strategy adopted in Ethiopia?",
+        "options": [
+          "Agricultural Development-Led Industrial Strategy (ADLI)",
+          "Industrial Development-Led Agriculture Strategy (IDLA)",
+          "Sustainable Development Strategy (SDS)",
+          "Green Growth Strategy (GGS)"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The current developmental strategy adopted in Ethiopia is the Agricultural Development-Led Industrial Strategy (ADLI)."
+      },
+      {
+        "id": "q5",
+        "text": "In terms of output volume, which of the following is true about cereal production?",
+        "options": [
+          "Cereal production ranks second, next to oil seed production.",
+          "Cereal production ranks first, followed by oil seed production.",
+          "Oil seed production ranks second, followed by cereal production.",
+          "Cereal and oil seed production are equal in volume."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Cereal production ranks first, followed by oil seed production in terms of output volume."
+      },
+      {
+        "id": "q6",
+        "text": "What is the effect of European demand on Ethiopian floriculture?",
+        "options": [
+          "The European demand for cut flowers has little effect on the promotion of floriculture in Ethiopia.",
+          "The European demand has a significant effect on the promotion of floriculture in Ethiopia.",
+          "The European demand for cut flowers has no effect on Ethiopian floriculture.",
+          "European demand affects only oil seed production, not floriculture."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The European demand has a significant effect on the promotion of floriculture in Ethiopia."
+      }
+    ]
+  }
+  

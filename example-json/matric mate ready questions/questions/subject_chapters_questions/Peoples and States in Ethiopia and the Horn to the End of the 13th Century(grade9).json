@@ -1,0 +1,148 @@
+{
+    "title": "People and States in Ethiopia and the Horn",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which state was formed first in the region of Ethiopia and the Horn of Africa?",
+        "options": ["Punt", "Aksumite", "Damat", "Yeha"],
+        "correctOptionIndex": 2,
+        "explanation": "Damat is considered one of the earliest states in the region."
+      },
+      {
+        "id": "q2",
+        "text": "The people who live along Ethiopia’s western border speak languages that belong to:",
+        "options": ["Chari-Nile and Koman", "Cushitic and Semitic", "Omotic and Koman", "Omotic and Cushitic"],
+        "correctOptionIndex": 0,
+        "explanation": "The languages spoken along Ethiopia's western border are classified under the Chari-Nile and Koman families."
+      },
+      {
+        "id": "q3",
+        "text": "Which one of the following is not a Cushitic language spoken in southern Ethiopia?",
+        "options": ["Sidama", "Hadiya", "Agaw", "Burji"],
+        "correctOptionIndex": 2,
+        "explanation": "Agaw is not classified as a Cushitic language."
+      },
+      {
+        "id": "q4",
+        "text": "Which language family is not predominantly spoken in Ethiopia and the Horn of Africa?",
+        "options": ["Semitic", "Omotic", "Koman", "Cushitic"],
+        "correctOptionIndex": 2,
+        "explanation": "Koman is not a predominant language family in Ethiopia."
+      },
+      {
+        "id": "q5",
+        "text": "The Zagwe dynasty was known in Ethiopian history for its:",
+        "options": ["Large-scale territorial expansion", "Monolithic churches", "Monopoly over the Red Sea trade", "Rivalry with Muslim Arabs"],
+        "correctOptionIndex": 1,
+        "explanation": "The Zagwe dynasty is renowned for its impressive monolithic churches."
+      },
+      {
+        "id": "q6",
+        "text": "Which language families do the languages spoken in Ethiopia belong to?",
+        "options": ["Afro-Asiatic and Indo-European", "Afro-Asiatic and Nilo-Saharan", "Indo-European and Nilo-Saharan", "Afro-Asiatic and Turkic"],
+        "correctOptionIndex": 1,
+        "explanation": "Languages spoken in Ethiopia primarily belong to the Afro-Asiatic and Nilo-Saharan families."
+      },
+      {
+        "id": "q7",
+        "text": "What is the indigenous religion in Ethiopia?",
+        "options": ["Christianity", "Judaism", "Islam", "Beliefs practiced within specific cultures, native to the lands"],
+        "correctOptionIndex": 3,
+        "explanation": "The indigenous religion consists of beliefs practiced within specific cultures native to Ethiopia."
+      },
+      {
+        "id": "q8",
+        "text": "What is the community known as Bete-Israel associated with in Ethiopia?",
+        "options": ["Christianity", "Judaism", "Islam", "Indigenous religion"],
+        "correctOptionIndex": 1,
+        "explanation": "Bete-Israel is associated with Judaism."
+      },
+      {
+        "id": "q9",
+        "text": "When was Christianity introduced to Ethiopia?",
+        "options": ["In the early 1st century AD", "In the early 4th century AD", "In the 7th century AD", "In the 11th century AD"],
+        "correctOptionIndex": 1,
+        "explanation": "Christianity was introduced to Ethiopia in the early 4th century AD."
+      },
+      {
+        "id": "q10",
+        "text": "What is the origin of Protestantism in Ethiopia?",
+        "options": ["Introduced in the 16th century", "Introduced in the 19th century", "Introduced in the 20th century", "Introduced by Muslim missionaries"],
+        "correctOptionIndex": 1,
+        "explanation": "Protestantism was introduced to Ethiopia in the 19th century."
+      },
+      {
+        "id": "q11",
+        "text": "Who founded Islam?",
+        "options": ["Prophet Jesus", "Prophet Mohammed", "Prophet Moses", "Prophet Abraham"],
+        "correctOptionIndex": 1,
+        "explanation": "Islam was founded by Prophet Mohammed."
+      },
+      {
+        "id": "q12",
+        "text": "When did many Muslim refugees arrive in Ethiopia due to the Quraysh tribe's attacks?",
+        "options": ["Around 610 AD", "Around 700 AD", "Around 800 AD", "Around 1000 AD"],
+        "correctOptionIndex": 0,
+        "explanation": "Many Muslim refugees arrived in Ethiopia around 610 AD."
+      },
+      {
+        "id": "q13",
+        "text": "What was the earliest Muslim sultanate in Ethiopia?",
+        "options": ["Sultanate of Shewa", "Sultanate of Zeila", "Sultanate of Aksum", "Sultanate of Hawzien"],
+        "correctOptionIndex": 1,
+        "explanation": "The Sultanate of Zeila is recognized as the earliest Muslim sultanate in Ethiopia."
+      },
+      {
+        "id": "q14",
+        "text": "How did Islam enter the interior of Ethiopia?",
+        "options": ["Through missionary activities", "Through the Red Sea trade", "Through the port of Zeila", "Through the spread of Judaism"],
+        "correctOptionIndex": 1,
+        "explanation": "Islam entered the interior of Ethiopia primarily through the Red Sea trade."
+      },
+      {
+        "id": "q15",
+        "text": "What is the main reason Aksum's economy shifted from agriculture to Red Sea trade?",
+        "options": ["Decline in agricultural output", "Expansion of the kingdom's territorial borders", "Increased maritime trade and contact", "The introduction of Protestantism"],
+        "correctOptionIndex": 2,
+        "explanation": "The shift was due to increased maritime trade and contact."
+      },
+      {
+        "id": "q16",
+        "text": "What is suggested about the emergence of Aksum in Ethiopia's history?",
+        "options": ["Aksum was the first centralized polity in the Horn of Africa", "Aksum was the last centralized polity in the Horn", "Several principalities emerged and declined before Aksum", "Aksum was the largest empire in Africa"],
+        "correctOptionIndex": 0,
+        "explanation": "Aksum is suggested to be the first centralized polity in the Horn of Africa."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following regions did Aksum expand to control?",
+        "options": ["South Sudan", "The Arabian Peninsula", "Egypt", "The Horn of Africa"],
+        "correctOptionIndex": 1,
+        "explanation": "Aksum expanded to control parts of the Arabian Peninsula."
+      },
+      {
+        "id": "q18",
+        "text": "Which dynasty marked the shift of state power from Semitic-speaking rulers to Cushitic-speaking rulers in Ethiopia?",
+        "options": ["Aksumite dynasty", "Zagwe dynasty", "Solomonic dynasty", "Gondarine dynasty"],
+        "correctOptionIndex": 1,
+        "explanation": "The Zagwe dynasty marked this significant shift in state power."
+      },
+      {
+        "id": "q19",
+        "text": "Which people were primarily involved in the rise of the Zagwe dynasty in Ethiopia?",
+        "options": ["Agaw people", "Sabeans", "Oromo people", "Tigrayans"],
+        "correctOptionIndex": 0,
+        "explanation": "The Agaw people played a crucial role in the rise of the Zagwe dynasty."
+      },
+      {
+        "id": "q20",
+        "text": "What does the political shift during the Zagwe dynasty represent?",
+        "options": ["The establishment of a new religion", "A new kingdom arising", "A political power shift without creating a new kingdom", "A cultural revolution"],
+        "correctOptionIndex": 2,
+        "explanation": "It represents a political power shift without the establishment of a new kingdom."
+      }
+    ]
+  }

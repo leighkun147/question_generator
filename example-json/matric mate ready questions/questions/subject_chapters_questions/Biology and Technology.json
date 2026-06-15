@@ -1,0 +1,149 @@
+{
+    "title": "Biology and Technology",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Biotechnology is a technology that utilizes _ to develop different products.",
+        "options": ["Biotech", "Biological systems", "A and B", "All"],
+        "correctOptionIndex": 1,
+        "explanation": "Biotechnology utilizes biological systems to develop different products."
+      },
+      {
+        "id": "q2",
+        "text": "The system of manufacturing biological elements is called _",
+        "options": ["Synthetic biology", "Plant biology", "Environmental biology", "Animal biology"],
+        "correctOptionIndex": 0,
+        "explanation": "Synthetic biology involves the manufacturing of biological elements."
+      },
+      {
+        "id": "q3",
+        "text": "The device used to collect geographical data or information is _",
+        "options": ["CT scans", "GPS", "Microscope", "X-ray"],
+        "correctOptionIndex": 1,
+        "explanation": "GPS (Global Positioning System) is used to collect geographical data."
+      },
+      {
+        "id": "q4",
+        "text": "The sum of techniques, skills, and processes used in the production or delivery of services is called _",
+        "options": ["Biology", "Biochemistry", "Technology", "Genetic engineering"],
+        "correctOptionIndex": 2,
+        "explanation": "Technology encompasses the techniques, skills, and processes used in production or service delivery."
+      },
+      {
+        "id": "q5",
+        "text": "The influences of biological and technological products on society and nature are called _",
+        "options": ["Benefits of biology and technology", "The advantages of biology and technology", "Development of biology and technology", "Impacts of biology and technology"],
+        "correctOptionIndex": 3,
+        "explanation": "The impacts of biology and technology refer to their influences on society and nature."
+      },
+      {
+        "id": "q6",
+        "text": "An instrument used to measure human body temperature is _",
+        "options": ["Microscope", "Thermometer", "Barometer", "CT scan"],
+        "correctOptionIndex": 1,
+        "explanation": "A thermometer is used to measure human body temperature."
+      },
+      {
+        "id": "q7",
+        "text": "What are industrial wastes?",
+        "options": ["Effluents", "House wastes", "Air pollution", "Vehicle wastes"],
+        "correctOptionIndex": 0,
+        "explanation": "Industrial wastes are often referred to as effluents."
+      },
+      {
+        "id": "q8",
+        "text": "Soil fertilizers can cause _",
+        "options": ["Toxicity", "Biohazards", "A and B", "All"],
+        "correctOptionIndex": 3,
+        "explanation": "Soil fertilizers can cause toxicity, biohazards, and other environmental issues."
+      },
+      {
+        "id": "q9",
+        "text": "Designing technologies from nature is achieved through _",
+        "options": ["Sketching", "Imitation", "Drawing", "Photographing"],
+        "correctOptionIndex": 1,
+        "explanation": "Imitation of natural processes and structures is used to design technologies."
+      },
+      {
+        "id": "q10",
+        "text": "Plants have _",
+        "options": ["Centralized function systems", "Brain-led functional systems", "Decentralized function systems", "All system units are not functioning"],
+        "correctOptionIndex": 2,
+        "explanation": "Plants have decentralized function systems."
+      },
+      {
+        "id": "q11",
+        "text": "Which field of biotechnology focuses on using living organisms to clean up environmental pollutants?",
+        "options": ["Genetic engineering", "Bioinformatics", "Bioremediation", "Agricultural biotechnology"],
+        "correctOptionIndex": 2,
+        "explanation": "Bioremediation uses living organisms to clean up environmental pollutants."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is a major ethical concern in biotechnology?",
+        "options": ["Increased food production", "Genetic modification of humans", "Use of fertilizers", "Organic farming"],
+        "correctOptionIndex": 1,
+        "explanation": "Genetic modification of humans raises significant ethical concerns."
+      },
+      {
+        "id": "q13",
+        "text": "Which type of pollution is caused by industrial waste being dumped into rivers and oceans?",
+        "options": ["Air pollution", "Soil pollution", "Water pollution", "Noise pollution"],
+        "correctOptionIndex": 2,
+        "explanation": "Dumping industrial waste into rivers and oceans causes water pollution."
+      },
+      {
+        "id": "q14",
+        "text": "What is the main purpose of genetic engineering in agriculture?",
+        "options": ["To increase plant height", "To create pest-resistant crops", "To eliminate plants", "To reduce oxygen levels"],
+        "correctOptionIndex": 1,
+        "explanation": "Genetic engineering in agriculture aims to create pest-resistant crops."
+      },
+      {
+        "id": "q15",
+        "text": "What does GPS stand for?",
+        "options": ["Geographical Positioning System", "Global Positioning System", "General Processing System", "Geometric Projection System"],
+        "correctOptionIndex": 1,
+        "explanation": "GPS stands for Global Positioning System."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following technologies is used to diagnose internal injuries in the human body?",
+        "options": ["GPS", "X-ray", "Thermometer", "Microscope"],
+        "correctOptionIndex": 1,
+        "explanation": "X-rays are used to diagnose internal injuries in the human body."
+      },
+      {
+        "id": "q17",
+        "text": "Which type of biotechnology is primarily used in medicine for drug production?",
+        "options": ["Red biotechnology", "Green biotechnology", "Blue biotechnology", "White biotechnology"],
+        "correctOptionIndex": 0,
+        "explanation": "Red biotechnology is used in medicine for drug production."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following is an example of green biotechnology?",
+        "options": ["Developing cancer treatment drugs", "Creating biofuels", "Producing genetically modified crops", "Cloning animals"],
+        "correctOptionIndex": 2,
+        "explanation": "Producing genetically modified crops is an example of green biotechnology."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following is a renewable energy source?",
+        "options": ["Coal", "Solar power", "Natural gas", "Nuclear power"],
+        "correctOptionIndex": 1,
+        "explanation": "Solar power is a renewable energy source."
+      },
+      {
+        "id": "q20",
+        "text": "Which process converts organic waste into usable energy?",
+        "options": ["Biodegradation", "Photosynthesis", "Biomass energy production", "Fermentation"],
+        "correctOptionIndex": 2,
+        "explanation": "Biomass energy production converts organic waste into usable energy."
+      }
+    ]
+  }
+  

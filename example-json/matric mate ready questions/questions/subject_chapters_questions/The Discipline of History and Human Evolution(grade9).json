@@ -1,0 +1,220 @@
+{
+    "title": "The Discipline of History and Human Evolution",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The invention of ___________ is considered to be the period when human prehistory ends.",
+        "options": ["Stone tools", "Art of writing", "Bronze wheels", "Iron Plough"],
+        "correctOptionIndex": 1,
+        "explanation": "The art of writing marks the end of prehistory and the beginning of recorded history."
+      },
+      {
+        "id": "q2",
+        "text": "During which period did human beings domesticate plants and animals?",
+        "options": ["Mesolithic Stone Age", "Middle Stone Age", "Neolithic Stone Age", "Palaeolithic Stone Age"],
+        "correctOptionIndex": 2,
+        "explanation": "The Neolithic Stone Age is characterized by the domestication of plants and animals."
+      },
+      {
+        "id": "q3",
+        "text": "In human evolution, which species appeared first?",
+        "options": ["Homo sapiens", "Homo erectus", "Homo habilis", "Modern human"],
+        "correctOptionIndex": 2,
+        "explanation": "Homo habilis is considered one of the earliest species in human evolution."
+      },
+      {
+        "id": "q4",
+        "text": "All of the following are included under primary sources of artifacts, except:",
+        "options": ["Chronicles", "Inscriptions", "Utensils", "Ruins of buildings"],
+        "correctOptionIndex": 0,
+        "explanation": "Chronicles are considered secondary sources as they interpret historical events."
+      },
+      {
+        "id": "q5",
+        "text": "Which one is not a characteristic of modern human beings?",
+        "options": ["Bi-pedal", "Large brain", "Large jaws", "Use language"],
+        "correctOptionIndex": 2,
+        "explanation": "Modern humans are characterized by smaller jaws compared to earlier hominins."
+      },
+      {
+        "id": "q6",
+        "text": "Which one of the following is a specific feature of a state?",
+        "options": ["Population", "Government", "Definite territory", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "A state is defined by its population, government, and definite territory."
+      },
+      {
+        "id": "q7",
+        "text": "What is the main objective of studying history?",
+        "options": [
+          "To predict future events accurately",
+          "To understand the past, present, and foresee future developments",
+          "To record personal experiences",
+          "To focus solely on the present"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The study of history aims to provide insights into past events and their implications for the present and future."
+      },
+      {
+        "id": "q8",
+        "text": "What does the term 'historiography' refer to?",
+        "options": [
+          "The study of historical events",
+          "The study of historical artifacts",
+          "The study of how knowledge of the past is attained and transmitted",
+          "The study of primary sources"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Historiography is the study of how history is written and understood."
+      },
+      {
+        "id": "q9",
+        "text": "What is the key distinction between history and prehistory?",
+        "options": [
+          "Prehistory includes written records, while history does not",
+          "History begins after the development of writing, while prehistory does not",
+          "Prehistory only refers to oral traditions",
+          "History is a more subjective field than prehistory"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "History is defined by the existence of written records, while prehistory refers to the time before writing."
+      },
+      {
+        "id": "q10",
+        "text": "How are historical sources generally divided?",
+        "options": [
+          "Primary and tertiary sources",
+          "Primary and secondary sources",
+          "Primary and interpretative sources",
+          "Secondary and modern sources"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Historical sources are typically divided into primary and secondary sources."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following is true about the creationist and evolutionist theories?",
+        "options": [
+          "Both theories agree on the origin of human beings",
+          "The creationist theory suggests humans evolved from animals",
+          "The creationist theory is opposed to the evolutionist theory",
+          "The evolutionist theory has no basis in historical records"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The creationist theory and the evolutionist theory present opposing views on the origin of human beings."
+      },
+      {
+        "id": "q12",
+        "text": "What is one of the basic distinguishing features of the human species?",
+        "options": [
+          "The ability to communicate",
+          "The ability to make tools",
+          "The ability to live in communities",
+          "The ability to form religions"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The ability to make tools is a key distinguishing feature of the human species."
+      },
+      {
+        "id": "q13",
+        "text": "What material were the earliest human tools made from?",
+        "options": ["Wood", "Metal", "Stone", "Bone"],
+        "correctOptionIndex": 2,
+        "explanation": "The earliest human tools were primarily made from stone."
+      },
+      {
+        "id": "q14",
+        "text": "Before the invention of tools, how did humans obtain their food?",
+        "options": [
+          "By agriculture",
+          "By hunting wild animals and gathering fruits",
+          "Through fishing",
+          "By trading with other tribes"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Early humans relied on hunting and gathering for their food before the invention of tools."
+      },
+      {
+        "id": "q15",
+        "text": "Which age is NOT part of the Stone Age?",
+        "options": ["Paleolithic Age", "Mesolithic Age", "Neolithic Age", "Bronze Age"],
+        "correctOptionIndex": 3,
+        "explanation": "The Bronze Age follows the Stone Age and is characterized by the use of metal tools."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following is true about the Paleolithic, Mesolithic, and Neolithic Ages?",
+        "options": [
+          "They represent distinct stages in human tool development",
+          "They refer to different periods of human written history",
+          "They were all part of the agricultural revolution",
+          "The Paleolithic Age followed the Neolithic Age"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "These ages represent distinct stages in the development of human tools and technology."
+      },
+      {
+        "id": "q17",
+        "text": "What marks the beginning of history?",
+        "options": [
+          "The creation of stone tools",
+          "The development of writing systems",
+          "The discovery of fire",
+          "The establishment of agriculture"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The development of writing systems marks the beginning of recorded history."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following is the primary feature of primary sources in history?",
+        "options": [
+          "They are written in modern languages",
+          "They are second-hand interpretations of events",
+          "They are original records from the time being studied",
+          "They include only oral accounts"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Primary sources are original documents or evidence from the time being studied."
+      },
+      {
+        "id": "q19",
+        "text": "How does history help us understand the present?",
+        "options": [
+          "By focusing solely on past events",
+          "By drawing direct conclusions from the past without considering context",
+          "By providing insights into the causes and consequences of current events",
+          "By predicting future trends based on the past"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "History provides valuable insights into the causes and consequences of current events."
+      },
+      {
+        "id": "q20",
+        "text": "What did human beings primarily rely on for survival before technological advancements?",
+        "options": [
+          "Trade",
+          "Hunting and gathering",
+          "Domesticated animals",
+          "Agriculture"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Before technological advancements, humans relied on hunting and gathering for survival."
+      },
+      {
+        "id": "q21",
+        "text": "What is the key focus of studying history in terms of human evolution?",
+        "options": [
+          "Understanding the technological advances in human history",
+          "Knowing the exact date of human origins",
+          "Learning about how humans evolved and adapted over time",
+          "Analyzing written historical accounts"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The study of history in the context of human evolution focuses on understanding how humans have evolved and adapted throughout time."
+      }
+    ]
+  }

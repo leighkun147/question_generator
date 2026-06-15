@@ -1,0 +1,366 @@
+{
+    "title": "Basics of Electronics",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 51,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which material is most commonly used as a semiconductor?",
+        "options": ["Copper", "Silicon", "Iron", "Aluminum"],
+        "correctOptionIndex": 1,
+        "explanation": "Silicon is the most commonly used material in semiconductors."
+      },
+      {
+        "id": "q2",
+        "text": "What type of charge carriers are found in N-type semiconductors?",
+        "options": ["Holes", "Electrons", "Protons", "Neutrons"],
+        "correctOptionIndex": 1,
+        "explanation": "N-type semiconductors have electrons as the majority charge carriers."
+      },
+      {
+        "id": "q3",
+        "text": "What is the function of a diode?",
+        "options": ["Store electrical energy", "Control voltage levels", "Allow current to flow in only one direction", "Generate power"],
+        "correctOptionIndex": 2,
+        "explanation": "A diode allows current to flow in only one direction."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is NOT a logic gate?",
+        "options": ["AND", "OR", "NOT", "AMP"],
+        "correctOptionIndex": 3,
+        "explanation": "AMP is not a logic gate."
+      },
+      {
+        "id": "q5",
+        "text": "What is the purpose of doping in semiconductors?",
+        "options": ["To increase electrical resistance", "To increase conductivity", "To store energy", "To decrease temperature"],
+        "correctOptionIndex": 1,
+        "explanation": "Doping increases the conductivity of semiconductors."
+      },
+      {
+        "id": "q6",
+        "text": "Which type of semiconductor doping creates a P-type material?",
+        "options": ["Adding atoms with 5 valence electrons", "Adding atoms with 3 valence electrons", "Adding atoms with 4 valence electrons", "Removing electrons"],
+        "correctOptionIndex": 1,
+        "explanation": "Adding atoms with 3 valence electrons creates a P-type semiconductor."
+      },
+      {
+        "id": "q7",
+        "text": "What happens to the depletion region in a diode when forward bias is applied?",
+        "options": ["It widens", "It disappears completely", "It narrows", "It remains unchanged"],
+        "correctOptionIndex": 2,
+        "explanation": "Forward bias narrows the depletion region in a diode."
+      },
+      {
+        "id": "q8",
+        "text": "In a full-wave rectifier, how many diodes are used?",
+        "options": ["1", "2", "4", "6"],
+        "correctOptionIndex": 2,
+        "explanation": "A full-wave rectifier uses four diodes."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following devices amplifies electrical signals?",
+        "options": ["Diode", "Transistor", "Capacitor", "Resistor"],
+        "correctOptionIndex": 1,
+        "explanation": "A transistor amplifies electrical signals."
+      },
+      {
+        "id": "q10",
+        "text": "In an NPN transistor, which terminal receives the input signal?",
+        "options": ["Collector", "Base", "Emitter", "Anode"],
+        "correctOptionIndex": 1,
+        "explanation": "The base terminal receives the input signal in an NPN transistor."
+      },
+      {
+        "id": "q11",
+        "text": "What is the primary function of an integrated circuit (IC)?",
+        "options": ["To store electrical energy", "To act as a large resistor", "To contain multiple interconnected electronic components", "To block electrical current"],
+        "correctOptionIndex": 2,
+        "explanation": "An integrated circuit contains multiple interconnected electronic components."
+      },
+      {
+        "id": "q12",
+        "text": "Which type of logic gate produces a HIGH output only if both inputs are HIGH?",
+        "options": ["AND", "OR", "NOT", "XOR"],
+        "correctOptionIndex": 0,
+        "explanation": "The AND gate produces a HIGH output only if both inputs are HIGH."
+      },
+      {
+        "id": "q13",
+        "text": "What is the main advantage of digital electronics over analog electronics?",
+        "options": ["Digital signals have infinite values", "Digital signals are less susceptible to noise", "Digital circuits use more power", "Analog signals are easier to process"],
+        "correctOptionIndex": 1,
+        "explanation": "Digital signals are less susceptible to noise compared to analog signals."
+      },
+      {
+        "id": "q14",
+        "text": "Which property of semiconductors allows them to function in electronic devices?",
+        "options": ["They are good conductors", "Their conductivity can be controlled", "They do not conduct electricity at all", "They block all signals"],
+        "correctOptionIndex": 1,
+        "explanation": "The conductivity of semiconductors can be controlled through doping."
+      },
+      {
+        "id": "q15",
+        "text": "In an OR gate, what will be the output if one input is 0 and the other is 1?",
+        "options": ["0", "1", "2", "-1"],
+        "correctOptionIndex": 1,
+        "explanation": "The OR gate produces a HIGH output if at least one input is HIGH."
+      },
+      {
+        "id": "q16",
+        "text": "What happens when a diode is in reverse bias?",
+        "options": ["It allows current to flow", "It blocks current flow", "It stores energy", "It amplifies the voltage"],
+        "correctOptionIndex": 1,
+        "explanation": "A diode in reverse bias blocks current flow."
+      },
+      {
+        "id": "q17",
+        "text": "Which type of transistor has a layer arrangement of P-N-P?",
+        "options": ["NPN", "PNP", "MOSFET", "Diode"],
+        "correctOptionIndex": 1,
+        "explanation": "A PNP transistor has a layer arrangement of P-N-P."
+      },
+      {
+        "id": "q18",
+        "text": "What type of circuit is used to change AC to DC?",
+        "options": ["Transformer", "Rectifier", "Amplifier", "Resistor"],
+        "correctOptionIndex": 1,
+        "explanation": "A rectifier is used to convert AC to DC."
+      },
+      {
+        "id": "q19",
+        "text": "A transistor can be used as a:",
+        "options": ["Conductor", "Insulator", "Switch and amplifier", "Power source"],
+        "correctOptionIndex": 2,
+        "explanation": "A transistor can be used as a switch and an amplifier."
+      },
+      {
+        "id": "q20",
+        "text": "What is the function of a depletion region in a PN junction?",
+        "options": ["Blocks current flow in reverse bias", "Conducts electricity freely", "Stores electrical energy", "Increases resistance in forward bias"],
+        "correctOptionIndex": 0,
+        "explanation": "The depletion region blocks current flow in reverse bias."
+      },
+      {
+        "id": "q21",
+        "text": "A silicon diode has a barrier voltage of 0.7V. If a 5V power source is applied in forward bias, what voltage appears across the diode?",
+        "options": ["5V", "4.3V", "0.7V", "0V"],
+        "correctOptionIndex": 2,
+        "explanation": "In forward bias, the voltage drop across a silicon diode is 0.7V."
+      },
+      {
+        "id": "q22",
+        "text": "The arrow direction in the diode symbol indicates:",
+        "options": ["Direction of electron flow", "Direction of hole flow (Direction of conventional current)", "Opposite to the direction of hole flow", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The arrow in the diode symbol indicates the direction of conventional current flow."
+      },
+      {
+        "id": "q23",
+        "text": "The knee voltage (cut-in voltage) of a Si diode is:",
+        "options": ["0.2 V", "0.7 V", "0.8 V", "1.0 V"],
+        "correctOptionIndex": 1,
+        "explanation": "The knee voltage of a silicon diode is approximately 0.7V."
+      },
+      {
+        "id": "q24",
+        "text": "When the diode is forward biased, it is equivalent to:",
+        "options": ["An off-switch", "An on-switch", "A high resistance", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "A forward-biased diode is equivalent to an on-switch."
+      },
+      {
+        "id": "q25",
+        "text": "Under normal reverse bias voltage applied to a diode, the reverse current in a Si diode is:",
+        "options": ["100 mA", "Order of μA", "1000 μA", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The reverse current in a silicon diode is in the order of microamperes (μA)."
+      },
+      {
+        "id": "q26",
+        "text": "Avalanche breakdown in a diode occurs when:",
+        "options": ["Potential barrier is reduced to zero", "Forward current exceeds a certain value", "Reverse bias exceeds a certain value", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Avalanche breakdown occurs when the reverse bias exceeds a certain value."
+      },
+      {
+        "id": "q27",
+        "text": "Reverse saturation current in a Silicon PN junction diode nearly doubles for every:",
+        "options": ["20°C rise in temperature", "50°C rise in temperature", "60°C rise in temperature", "100°C rise in temperature"],
+        "correctOptionIndex": 2,
+        "explanation": "The reverse saturation current doubles approximately every 60°C rise in temperature."
+      },
+      {
+        "id": "q28",
+        "text": "A forward potential of 10V is applied to a Si diode. A resistance of 1 KΩ is also in series with the diode. The current is:",
+        "options": ["10 mA", "9.3 mA", "0.7 mA", "0 mA"],
+        "correctOptionIndex": 1,
+        "explanation": "The current through the diode is calculated as ( I = \frac{V - V_{drop}}{R} = \frac{10 - 0.7}{1} = 9.3 , \text{mA} )."
+      },
+      {
+        "id": "q29",
+        "text": "Barrier potential at room temperature (25°C) is 0.7V, its value at 125°C is:",
+        "options": ["0.5 V", "0.3 V", "0.9 V", "0.7 V"],
+        "correctOptionIndex": 0,
+        "explanation": "The barrier potential decreases with an increase in temperature."
+      },
+      {
+        "id": "q30",
+        "text": "When a reverse bias is applied to a diode, it will:",
+        "options": ["Raise the potential barrier", "Lower the potential barrier", "Increase the majority-carrier current greatly", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Reverse bias raises the potential barrier in a diode."
+      },
+      {
+        "id": "q31",
+        "text": "The best description of a Zener diode is that:",
+        "options": ["It operates in reverse region", "It is a constant voltage device", "It is a constant current device", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "A Zener diode is a constant voltage device."
+      },
+      {
+        "id": "q32",
+        "text": "In a half-wave rectification, the diode conducts during:",
+        "options": ["Both half cycles", "Positive half cycle", "Negative half cycle", "One half of the input cycle"],
+        "correctOptionIndex": 1,
+        "explanation": "In half-wave rectification, the diode conducts during the positive half cycle."
+      },
+      {
+        "id": "q33",
+        "text": "A full-wave rectifier is ........ efficient than a half-wave rectifier.",
+        "options": ["More", "Less", "Equal", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "A full-wave rectifier is more efficient than a half-wave rectifier."
+      },
+      {
+        "id": "q34",
+        "text": "In full-wave rectification, if input frequency is 50 Hz, then output frequency is:",
+        "options": ["50 Hz", "100 Hz", "200 Hz", "400 Hz"],
+        "correctOptionIndex": 1,
+        "explanation": "The output frequency of a full-wave rectifier is twice the input frequency."
+      },
+      {
+        "id": "q35",
+        "text": "Ripple factor of a full-wave rectifier is:",
+        "options": ["0.58", "0.48", "0.28", "0.38"],
+        "correctOptionIndex": 1,
+        "explanation": "The ripple factor of a full-wave rectifier is 0.48."
+      },
+      {
+        "id": "q36",
+        "text": "The maximum efficiency of a full-wave rectifier is:",
+        "options": ["41.2%", "31.2%", "91.2%", "81.2%"],
+        "correctOptionIndex": 3,
+        "explanation": "The maximum efficiency of a full-wave rectifier is 81.2%."
+      },
+      {
+        "id": "q37",
+        "text": "A transistor has ......... PN junctions.",
+        "options": ["One", "Two", "Three", "Four"],
+        "correctOptionIndex": 2,
+        "explanation": "A transistor has three PN junctions."
+      },
+      {
+        "id": "q38",
+        "text": "The emitter is .......... doped.",
+        "options": ["Heavily", "Lightly", "Moderately", "Not doped"],
+        "correctOptionIndex": 0,
+        "explanation": "The emitter is heavily doped."
+      },
+      {
+        "id": "q39",
+        "text": "The base is .......... doped.",
+        "options": ["Heavily", "Lightly", "Moderately", "Not doped"],
+        "correctOptionIndex": 1,
+        "explanation": "The base is lightly doped."
+      },
+      {
+        "id": "q40",
+        "text": "The collector is .......... doped.",
+        "options": ["Heavily", "Lightly", "Moderately", "Not doped"],
+        "correctOptionIndex": 1,
+        "explanation": "The collector is lightly doped."
+      },
+      {
+        "id": "q41",
+        "text": "The main function of a transistor is to perform:",
+        "options": ["Rectification", "Amplification", "Light emission", "Heat emission"],
+        "correctOptionIndex": 1,
+        "explanation": "The main function of a transistor is amplification."
+      },
+      {
+        "id": "q42",
+        "text": "A logic circuit is an electronic circuit which:",
+        "options": ["Makes logical decisions", "Allows electron flow only in one direction", "Works on binary algebra", "Alternates between 0 and 1 values"],
+        "correctOptionIndex": 2,
+        "explanation": "A logic circuit works on binary algebra."
+      },
+      {
+        "id": "q43",
+        "text": "An Ex-OR gate produces an output only when its two inputs are:",
+        "options": ["High", "Low", "Different", "Same"],
+        "correctOptionIndex": 2,
+        "explanation": "An Ex-OR gate produces an output when its two inputs are different."
+      },
+      {
+        "id": "q44",
+        "text": "An AND gate:",
+        "options": ["Implements logic addition", "Is equivalent to a series switching circuit", "Is an any-or-all gate", "Is equivalent to a parallel switching circuit"],
+        "correctOptionIndex": 1,
+        "explanation": "An AND gate is equivalent to a series switching circuit."
+      },
+      {
+        "id": "q45",
+        "text": "The only function of a NOT gate is to:",
+        "options": ["Stop a signal", "Re-complement a signal", "Invert an input signal", "Act as a universal gate"],
+        "correctOptionIndex": 2,
+        "explanation": "A NOT gate inverts an input signal."
+      },
+      {
+        "id": "q46",
+        "text": "A NOR gate is ON only when all its inputs are:",
+        "options": ["ON", "Positive", "High", "OFF"],
+        "correctOptionIndex": 3,
+        "explanation": "A NOR gate is ON only when all its inputs are OFF."
+      },
+      {
+        "id": "q47",
+        "text": "The output of a two-input OR gate is high:",
+        "options": ["Only if both inputs are high", "Only if both inputs are low", "Only if one input is high and the other is low", "If at least one of the inputs is high"],
+        "correctOptionIndex": 3,
+        "explanation": "The output of an OR gate is high if at least one input is high."
+      },
+      {
+        "id": "q48",
+        "text": "The output of a two-input AND gate is high:",
+        "options": ["Only if both inputs are high", "Only if both inputs are low", "Only if one input is high and the other is low", "If at least one of the inputs is low"],
+        "correctOptionIndex": 0,
+        "explanation": "The output of an AND gate is high only if both inputs are high."
+      },
+      {
+        "id": "q49",
+        "text": "The total number of input states for a 4-input OR gate is:",
+        "options": ["20", "16", "12", "8"],
+        "correctOptionIndex": 1,
+        "explanation": "A 4-input gate has 2^4 = 16 possible input states."
+      },
+      {
+        "id": "q50",
+        "text": "The total number of high outputs for 16 input states in a 4-input AND gate is:",
+        "options": ["16", "8", "4", "1"],
+        "correctOptionIndex": 3,
+        "explanation": "A 4-input AND gate has only one high output state when all inputs are high."
+      },
+      {
+        "id": "q51",
+        "text": "The total number of high outputs for 16 input states in a 4-input OR gate is:",
+        "options": ["16", "15", "8", "1"],
+        "correctOptionIndex": 1,
+        "explanation": "A 4-input OR gate has 15 high output states, as only one state (all inputs low) results in a low output."
+      }
+    ]
+  }
+  

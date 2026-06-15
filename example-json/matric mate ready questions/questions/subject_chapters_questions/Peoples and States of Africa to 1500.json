@@ -1,0 +1,170 @@
+{
+    "title": "People and States of Africa to 1500",
+    "duration": 60,
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The economy of the West African Kingdoms was based on…",
+        "options": ["Farming", "Trade", "Fishing", "Animal husbandry"],
+        "correctOptionIndex": 1,
+        "explanation": "The economy of the West African Kingdoms was primarily based on trade."
+      },
+      {
+        "id": "q2",
+        "text": "Which two items of trade were very important in West African Kingdoms?",
+        "options": ["Beads and copper", "Gold and salt", "Iron and tin", "Bronze and silver"],
+        "correctOptionIndex": 1,
+        "explanation": "Gold and salt were the most important trade items in the West African Kingdoms."
+      },
+      {
+        "id": "q3",
+        "text": "What people were the griots in West Africa?",
+        "options": ["Religious reformers", "Storytellers who pass down history orally", "Brokers in the Sahara desert", "Bandits in the Sahara"],
+        "correctOptionIndex": 1,
+        "explanation": "Griots are traditional storytellers who preserve and pass down history orally."
+      },
+      {
+        "id": "q4",
+        "text": "What is the correct chronological order of the West African kingdoms?",
+        "options": ["Mali, Songhai, Ghana", "Ghana, Songhai, Mali", "Songhai, Mali, Ghana", "Ghana, Mali, Songhai"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct chronological order is Ghana, Mali, and then Songhai."
+      },
+      {
+        "id": "q5",
+        "text": "The most important West African city, for trade and intellectual life, was...",
+        "options": ["Gao", "Timbuktu", "Awdagust", "Djene"],
+        "correctOptionIndex": 1,
+        "explanation": "Timbuktu was a major center for trade and intellectual life in West Africa."
+      },
+      {
+        "id": "q6",
+        "text": "The greatness of Mali was closely linked to…",
+        "options": ["Sundiata", "Mansa Musa", "Askia Muhammed Toure", "Sunni Ali"],
+        "correctOptionIndex": 1,
+        "explanation": "Mansa Musa is often credited with the greatness of the Mali Empire due to his wealth and pilgrimage."
+      },
+      {
+        "id": "q7",
+        "text": "Which one of the following was the main reason for the fall of West African Kingdoms?",
+        "options": ["Population pressure", "Invasion", "Drought", "Earthquake"],
+        "correctOptionIndex": 1,
+        "explanation": "Invasion was a significant factor in the decline of West African Kingdoms."
+      },
+      {
+        "id": "q8",
+        "text": "Which three parts of Africa were connected by the Trans-Saharan Caravan trade?",
+        "options": [
+          "North Africa, West Africa, East Africa",
+          "West Africa, Central Africa, Southern Africa",
+          "North Africa, Central Africa, Southern Africa",
+          "North Africa, West Africa, Central Africa"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Trans-Saharan Caravan trade connected North Africa, West Africa, and Central Africa."
+      },
+      {
+        "id": "q9",
+        "text": "What are the assumed factors that led to the decline and fall of Great Zimbabwe?",
+        "options": [
+          "Environmental degradation and loss of trade routes",
+          "Invasions from neighboring kingdoms",
+          "Internal conflict and political instability",
+          "A shift in regional trade networks"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Environmental degradation and loss of trade routes are believed to have contributed to the decline of Great Zimbabwe."
+      },
+      {
+        "id": "q10",
+        "text": "What item of trade in Great Zimbabwe was highly needed on the East coast of Africa?",
+        "options": ["Gold", "Ivory", "Salt", "Cotton"],
+        "correctOptionIndex": 0,
+        "explanation": "Gold was a highly sought-after trade item on the East coast of Africa."
+      },
+      {
+        "id": "q11",
+        "text": "What is the lingua franca of the East African coast?",
+        "options": ["Swahili", "Arabic", "English", "Portuguese"],
+        "correct OptionIndex": 0,
+        "explanation": "Swahili serves as the lingua franca of the East African coast, facilitating trade and communication."
+      },
+      {
+        "id": "q12",
+        "text": "Who were the main actors in the commercial activities undertaken on the East African coast?",
+        "options": ["Arabs and Indians", "Portuguese and Dutch", "Swahili merchants and Europeans", "Africans and Chinese"],
+        "correctOptionIndex": 0,
+        "explanation": "Arabs and Indians played significant roles in the commercial activities along the East African coast."
+      },
+      {
+        "id": "q13",
+        "text": "Which city-state of the East coast was the center of the gold trade?",
+        "options": ["Kilwa", "Mombasa", "Zanzibar", "Malindi"],
+        "correctOptionIndex": 0,
+        "explanation": "Kilwa was a prominent city-state known for being a center of the gold trade."
+      },
+      {
+        "id": "q14",
+        "text": "What were the economic means of the empires of Ghana, Mali, and Songhai?",
+        "options": ["Agriculture and mining", "Gold and salt trade", "Textile production and pottery", "Fishing and cattle herding"],
+        "correctOptionIndex": 1,
+        "explanation": "The economies of Ghana, Mali, and Songhai were primarily based on the trade of gold and salt."
+      },
+      {
+        "id": "q15",
+        "text": "What were the causes that led to the decline and fall of the empire of Ghana, Mali, and Songhai?",
+        "options": [
+          "Internal conflict and overextension of territory",
+          "Weak leadership and external invasions",
+          "Environmental disasters and economic decline",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the mentioned factors contributed to the decline and fall of these empires."
+      },
+      {
+        "id": "q16",
+        "text": "In which West African state today did the Hausa city-states flourish?",
+        "options": ["Nigeria", "Senegal", "Ghana", "Mali"],
+        "correctOptionIndex": 0,
+        "explanation": "The Hausa city-states flourished in what is now Nigeria."
+      },
+      {
+        "id": "q17",
+        "text": "When did the Ottoman Turks control Egypt? How did this event influence Mamluk rule in Egypt?",
+        "options": [
+          "1517; led to the decline of Mamluk power",
+          "1492; strengthened Mamluk control",
+          "1453; caused a power shift in Egypt",
+          "1600; led to Mamluk autonomy"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Ottoman Turks took control of Egypt in 1517, which led to the decline of Mamluk power."
+      },
+      {
+        "id": "q18",
+        "text": "How do you relate Mamluk rule with the Crusades?",
+        "options": [
+          "Mamluks fought against Crusaders in the 13th century",
+          "Mamluks participated in Crusades as allies",
+          "Mamluks supported the Crusaders’ military campaigns",
+          "Mamluks were neutral during the Crusades"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Mamluks were known for their military resistance against the Crusaders in the 13th century."
+      },
+      {
+        "id": "q19",
+        "text": "What were the military exploits of the Mamluks?",
+        "options": [
+          "Defeating the Mongols at the Battle of Ayn Jalut",
+          "Conquering Constantinople",
+          "Leading the Reconquista in Spain",
+          "Invading the Byzantine Empire"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Mamluks are famous for defeating the Mongols at the Battle of Ayn Jalut."
+      }
+    ]
+  }

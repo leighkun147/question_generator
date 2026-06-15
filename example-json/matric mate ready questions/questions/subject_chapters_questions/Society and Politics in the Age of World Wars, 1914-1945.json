@@ -1,0 +1,236 @@
+{
+    "title": "Society and Politics in the age of World Wars",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 19,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Francis Ferdinand and his wife, Sophie Choteck, were assassinated by:",
+        "options": [
+          "Adolf Hitler",
+          "Gavrilo Princip",
+          "Benito Mussolini",
+          "Vladimir Lenin"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Gavrilo Princip, a Serbian nationalist, assassinated Archduke Franz Ferdinand and his wife Sophie in Sarajevo, triggering World War I."
+      },
+      {
+        "id": "q2",
+        "text": "In July 1914, Germany supported Austria-Hungary to attack:",
+        "options": [
+          "France",
+          "Russia",
+          "Serbia",
+          "Britain"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Germany supported Austria-Hungary's attack on Serbia following the assassination of Archduke Franz Ferdinand."
+      },
+      {
+        "id": "q3",
+        "text": "Germany's war strategy to attack France via Belgium was called:",
+        "options": [
+          "Blitzkrieg",
+          "Schlieffen Plan",
+          "Operation Barbarossa",
+          "Maginot Plan"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Schlieffen Plan was Germany's strategy to quickly defeat France by attacking through Belgium, avoiding French defenses."
+      },
+      {
+        "id": "q4",
+        "text": "The economic crisis that occurred between 1929 and 1933 was known as:",
+        "options": [
+          "The Great Recession",
+          "The Wall Street Crash",
+          "The Great Depression",
+          "The Financial Meltdown"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The Great Depression was a severe worldwide economic downturn that lasted from 1929 to 1933."
+      },
+      {
+        "id": "q5",
+        "text": "Mussolini came to power in Italy in:",
+        "options": [
+          "1919",
+          "1922",
+          "1925",
+          "1933"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Benito Mussolini came to power in Italy in 1922 through the March on Rome."
+      },
+      {
+        "id": "q6",
+        "text": "When Hitler was in prison, he wrote a book entitled:",
+        "options": [
+          "Mein Kampf",
+          "Das Kapital",
+          "The Communist Manifesto",
+          "Fascism and War"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Hitler wrote 'Mein Kampf' (My Struggle) while imprisoned after the failed Beer Hall Putsch."
+      },
+      {
+        "id": "q7",
+        "text": "On September 1, 1939, World War II started when Hitler invaded:",
+        "options": [
+          "France",
+          "Poland",
+          "Soviet Union",
+          "Czechoslovakia"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "World War II began with Nazi Germany's invasion of Poland on September 1, 1939."
+      },
+      {
+        "id": "q8",
+        "text": "On December 7, 1941, Japan bombed a US naval base in the Pacific named:",
+        "options": [
+          "Midway",
+          "Pearl Harbor",
+          "Guam",
+          "Okinawa"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Japan's attack on Pearl Harbor brought the United States into World War II."
+      },
+      {
+        "id": "q9",
+        "text": "On August 6 and 9, 1945, America dropped atomic bombs on two Japanese cities named:",
+        "options": [
+          "Tokyo and Kyoto",
+          "Hiroshima and Nagasaki",
+          "Osaka and Sapporo",
+          "Fukuoka and Yokohama"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The US dropped atomic bombs on Hiroshima and Nagasaki, leading to Japan's surrender and the end of World War II."
+      },
+      {
+        "id": "q10",
+        "text": "What were the major theatres of World War I?",
+        "options": [
+          "Western Front",
+          "Eastern Front",
+          "Italian Front",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "World War I was fought on multiple fronts including the Western, Eastern, and Italian Fronts."
+      },
+      {
+        "id": "q11",
+        "text": "What were the four empires that collapsed as a result of World War I?",
+        "options": [
+          "British, French, German, Russian",
+          "Ottoman, Austro-Hungarian, German, Russian",
+          "Spanish, Portuguese, British, Ottoman",
+          "Italian, French, German, Russian"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "World War I led to the collapse of the Ottoman, Austro-Hungarian, German, and Russian empires."
+      },
+      {
+        "id": "q12",
+        "text": "Mention the treaties that were signed soon after the end of the First World War.",
+        "options": [
+          "Treaty of Tordesillas",
+          "Treaty of Versailles",
+          "Treaty of Saint-Germain",
+          "Both b and c"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Treaties of Versailles and Saint-Germain were among the peace treaties signed after World War I."
+      },
+      {
+        "id": "q13",
+        "text": "List down at least four decisions that were made at the Versailles Peace Treaty.",
+        "options": [
+          "Germany had to accept full responsibility for the war",
+          "Germany had to pay reparations",
+          "Germany had to disarm",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Treaty of Versailles imposed multiple harsh conditions on Germany, including war guilt, reparations, and disarmament."
+      },
+      {
+        "id": "q14",
+        "text": "What were the main causes of the Russian Revolution?",
+        "options": [
+          "Economic hardship",
+          "Political repression",
+          "Weak leadership",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Russian Revolution was caused by multiple factors including economic hardship, political repression, and weak leadership under the Tsar."
+      },
+      {
+        "id": "q15",
+        "text": "Mention the measures taken by the Bolsheviks soon after the October 1917 Revolution.",
+        "options": [
+          "Nationalization of industries",
+          "Redistribution of land",
+          "Withdrawal from World War I",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Bolsheviks implemented radical changes including nationalizing industry, redistributing land, and withdrawing from WWI."
+      },
+      {
+        "id": "q16",
+        "text": "List down the main features of Fascism.",
+        "options": [
+          "Totalitarian government",
+          "Militarism",
+          "Nationalism",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Fascism was characterized by totalitarian control, militarism, and extreme nationalism."
+      },
+      {
+        "id": "q17",
+        "text": "Explain the policy of appeasement briefly.",
+        "options": [
+          "Policy of resisting aggression",
+          "Policy of making concessions to avoid war",
+          "Policy of military expansion",
+          "Policy of forming alliances"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Appeasement was the policy of making concessions to aggressive powers in hopes of avoiding war."
+      },
+      {
+        "id": "q18",
+        "text": "Mention the two military blocs of World War II.",
+        "options": [
+          "Allies and Axis Powers",
+          "NATO and Warsaw Pact",
+          "League of Nations and United Nations",
+          "Entente and Central Powers"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "World War II was fought between the Allies (including Britain, France, USSR, and USA) and the Axis Powers (including Nazi Germany, Italy, and Japan)."
+      },
+      {
+        "id": "q19",
+        "text": "Which are the two major fronts of World War II?",
+        "options": [
+          "Eastern and Western Fronts",
+          "Northern and Southern Fronts",
+          "Pacific and Atlantic Fronts",
+          "African and Middle Eastern Fronts"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The main European theaters of World War II were the Eastern Front (Germany vs USSR) and Western Front (Allies vs Germany)."
+      }
+    ]
+  }

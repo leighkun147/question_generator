@@ -1,0 +1,134 @@
+{
+    "title": "Economic resources and Markets",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A resource is said to be free if the amount available is:",
+        "options": ["Less than the amount people desire to have at a non-zero price.", "Greater than the amount people desire to have at a non-zero price.", "Greater than the amount people desire to have at a zero price.", "Less than the amount people desire to have at a zero price."],
+        "correctOptionIndex": 2,
+        "explanation": "A resource is considered free if it is greater than the amount people desire to have at a zero price."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following statements is correct?",
+        "options": ["Air, sunshine, and solar energy are examples of economic resources.", "A resource is said to be economic when the amount available is plenty.", "Price is the test of whether a resource is economic or free.", "Since economic resources are plenty, they have a very low price."],
+        "correctOptionIndex": 2,
+        "explanation": "Price is indeed the test of whether a resource is economic or free."
+      },
+      {
+        "id": "q3",
+        "text": "All of the following are examples of scarce resources except:",
+        "options": ["A skilled and specialized labour.", "A mountain stream.", "Minerals, clean water, and forests.", "All types of capital resources."],
+        "correctOptionIndex": 1,
+        "explanation": "A mountain stream is not considered a scarce resource in the same way as the others listed."
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following indicates all the manufactured inputs that can be used to produce other goods and services?",
+        "options": ["Labour.", "Entrepreneurship.", "Land.", "Capital."],
+        "correctOptionIndex": 3,
+        "explanation": "Capital refers to all manufactured inputs used to produce goods and services."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is an example of a renewable resource?",
+        "options": ["Solar energy.", "Wind energy.", "Soil and forests.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options listed are examples of renewable resources."
+      },
+      {
+        "id": "q6",
+        "text": "___________ occurs when people put harmful chemicals and other things into nature.",
+        "options": ["Pollution.", "Conservation.", "Depletion.", "Preservation."],
+        "correctOptionIndex": 0,
+        "explanation": "Pollution occurs when harmful substances are introduced into the environment."
+      },
+      {
+        "id": "q7",
+        "text": "Which one of the following measures is necessary to take care of natural resources?",
+        "options": ["Reducing their use.", "Reusing them.", "Recycling them.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the measures listed are necessary to take care of natural resources."
+      },
+      {
+        "id": "q8",
+        "text": "A closed economy does not allow:",
+        "options": ["Sale of goods to households.", "Sale of goods to government.", "Sale of goods to other countries.", "Sale of goods to business firms."],
+        "correctOptionIndex": 2,
+        "explanation": "A closed economy does not allow the sale of goods to other countries."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following does not go with the three-sector circular flow model?",
+        "options": ["Investment.", "Households.", "Firms.", "Government."],
+        "correctOptionIndex": 0,
+        "explanation": "Investment is not a direct component of the three-sector circular flow model."
+      },
+      {
+        "id": "q10",
+        "text": "In a three-sector circular flow model, the two main government economic activities are:",
+        "options": ["Government revenue and expenditure.", "Government saving and payments.", "Government purchases and sales.", "Government transfers and expenditure."],
+        "correctOptionIndex": 0,
+        "explanation": "The two main government economic activities are government revenue and expenditure."
+      },
+      {
+        "id": "q11",
+        "text": "What is the basic difference between free and economic (scarce) resources?",
+        "options": ["Free resources are unlimited, while economic resources are limited and have opportunity costs.", "Free resources require payment, while economic resources are always free.", "Economic resources are abundant, while free resources are scarce.", "There is no difference between free and economic resources."],
+        "correctOptionIndex": 0,
+        "explanation": "Free resources are unlimited, while economic resources are limited and have opportunity costs."
+      },
+      {
+        "id": "q12",
+        "text": "Describe the four categories of economic resources. Which of them do you and your family own?",
+        "options": ["Land, labor, capital, and entrepreneurship.", "Money, wealth, income, and assets.", "Food, clothing, shelter, and water.", "Goods, services, products, and exports."],
+        "correctOptionIndex": 0,
+        "explanation": "The four categories of economic resources are land, labor, capital, and entrepreneurship."
+      },
+      {
+        "id": "q13" ,
+        "text": "How do you categorize the types of resources that go into producing goods and services? Explain each category briefly and give examples.",
+        "options": ["Natural, human, capital, and entrepreneurial resources.", "Manufactured, imported, exported, and used resources.", "Renewable, non-renewable, abundant, and rare resources.", "Agricultural, technological, industrial, and commercial resources."],
+        "correctOptionIndex": 0,
+        "explanation": "Resources can be categorized into natural (e.g., land), human (e.g., labor), capital (e.g., machinery), and entrepreneurial resources (e.g., business skills)."
+      },
+      {
+        "id": "q14",
+        "text": "Explain how pollution occurs and give examples of this problem.",
+        "options": ["Pollution occurs due to excessive waste and emissions, such as air, water, and land pollution.", "Pollution occurs only in urban areas due to industries.", "Pollution is always caused by natural disasters.", "Pollution has no impact on the environment."],
+        "correctOptionIndex": 0,
+        "explanation": "Pollution results from human activities that introduce harmful substances into the environment, affecting air, water, and land."
+      },
+      {
+        "id": "q15",
+        "text": "What is the difference between financial markets and labor markets?",
+        "options": ["Financial markets deal with the buying and selling of financial assets, while labor markets involve employment and wages.", "Financial markets deal with physical goods, while labor markets deal with services.", "Financial markets are regulated by the government, while labor markets are not.", "Financial markets operate locally, while labor markets operate internationally."],
+        "correctOptionIndex": 0,
+        "explanation": "Financial markets focus on financial assets, while labor markets are concerned with employment and wages."
+      },
+      {
+        "id": "q16",
+        "text": "Explain the circular flow of income. Distinguish between real flows and money flows.",
+        "options": ["Circular flow of income describes the movement of goods, services, and money in an economy, where real flows refer to physical goods and services and money flows refer to financial transactions.", "Circular flow of income only occurs in capitalist economies.", "Real flows and money flows are the same.", "Circular flow of income does not include households and firms."],
+        "correctOptionIndex": 0,
+        "explanation": "The circular flow of income illustrates how goods, services, and money circulate in an economy, distinguishing between real flows (goods/services) and money flows (financial transactions)."
+      },
+      {
+        "id": "q17",
+        "text": "Describe the circular flow of income in a three-sector economy.",
+        "options": ["A three-sector economy includes households, businesses, and the government.", "A three-sector economy includes only businesses and households.", "A three-sector economy refers to international trade only.", "A three-sector economy does not involve government participation."],
+        "correctOptionIndex": 0,
+        "explanation": "In a three-sector economy, the circular flow of income involves interactions between households, businesses, and the government."
+      },
+      {
+        "id": "q18",
+        "text": "Discuss the nature of land ownership rights in the context of Ethiopia during the pre-1974 period, from 1975 to 1991, and from 1991 to the present.",
+        "options": ["Pre-1974: Feudal land ownership; 1975-1991: State ownership; Post-1991: Government-controlled lease system.", "Land ownership in Ethiopia has always remained unchanged.", "Ethiopia allows full private ownership of land at all times.", "Land ownership was more accessible before 1974 than after."],
+        "correctOptionIndex": 0,
+        "explanation": "Land ownership rights in Ethiopia have evolved from feudal systems to state ownership and now to a government-controlled lease system."
+      }
+    ]
+  }

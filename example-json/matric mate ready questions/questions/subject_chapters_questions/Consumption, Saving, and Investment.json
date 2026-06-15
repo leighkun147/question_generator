@@ -1,0 +1,129 @@
+{
+    "title": "Consumption, Saving and Investment",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The average propensity to consume (APC) is:",
+        "options": [
+          "calculated by dividing total income by total consumption",
+          "always assumed to be less than unity",
+          "constant for all consumers",
+          "assumed to vary directly with income"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The average propensity to consume (APC) is calculated by dividing total income by total consumption."
+      },
+      {
+        "id": "q2",
+        "text": "When the marginal propensity to consume (MPC) is unity:",
+        "options": [
+          "the average propensity to save is zero",
+          "the consumption function intersects the 450 line",
+          "the marginal propensity to save is equal to zero",
+          "the desired savings are zero"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "When the marginal propensity to consume (MPC) is unity, the marginal propensity to save is equal to zero."
+      },
+      {
+        "id": "q3",
+        "text": "The distance between the origin and the point from which the consumption function starts on the vertical axis is a measure of:",
+        "options": [
+          "saving",
+          "income",
+          "fixed consumption",
+          "disposable income"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The distance between the origin and the point from which the consumption function starts on the vertical axis is a measure of fixed consumption."
+      },
+      {
+        "id": "q4",
+        "text": "An increase in expected future income would:",
+        "options": [
+          "increase today’s desired consumption",
+          "increase future consumption",
+          "decrease today’s desired consumption",
+          "lead to no change in consumption"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "An increase in expected future income would increase today’s desired consumption."
+      },
+      {
+        "id": "q5",
+        "text": "Dissaving means:",
+        "options": [
+          "the same thing as disinvesting",
+          "that households are spending more than their current incomes",
+          "that saving and investment are equal",
+          "that disposable income is less than zero"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Dissaving means that households are spending more than their current incomes."
+      },
+      {
+        "id": "q6",
+        "text": "What is the relationship between the Marginal Propensity to Save (MPS) and the Marginal Propensity to Consume (MPC)?",
+        "options": [
+          "MPS and MPC always add up to 1.",
+          "MPS is higher than MPC in all economies.",
+          "MPS and MPC are independent of each other.",
+          "MPS and MPC are inversely related, so as one increases, the other decreases."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "MPS and MPC always add up to 1."
+      },
+      {
+        "id": "q7",
+        "text": "What is the difference between autonomous and induced consumption?",
+        "options": [
+          "Autonomous consumption refers to consumption that is independent of income, while induced consumption changes with changes in income.",
+          "Autonomous consumption refers to consumption that changes with income, while induced consumption remains constant regardless of income.",
+          "Autonomous consumption is influenced by government policy, while induced consumption is influenced by the global market.",
+          "Autonomous consumption depends on the interest rate, while induced consumption depends on inflation."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Autonomous consumption refers to consumption that is independent of income, while induced consumption changes with changes in income."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following factors affect consumption?",
+        "options": [
+          "Interest rates and income levels.",
+          "Only income levels.",
+          "Government taxes and exports.",
+          "Inflation rate and interest rates."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Interest rates and income levels affect consumption."
+      },
+      {
+        "id": "q9",
+        "text": "Which factors determine the level of investment?",
+        "options": [
+          "Interest rates, business confidence, and government policy.",
+          "Only government policy.",
+          "Interest rates and inflation rate.",
+          "Business confidence and export levels."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Interest rates, business confidence, and government policy determine the level of investment."
+      },
+      {
+        "id": "q10",
+        "text": "What does the accelerator theory show?",
+        "options": [
+          "It explains the relationship between changes in investment and changes in national income.",
+          "It shows that the government can directly control consumption.",
+          "It demonstrates the direct link between interest rates and inflation.",
+          "It highlights the relationship between the production capacity of firms and their output."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The accelerator theory explains the relationship between changes in investment and changes in national income."
+      }
+    ]
+  }
+  

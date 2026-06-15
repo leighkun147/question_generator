@@ -1,0 +1,149 @@
+{
+    "title": "Statistics and Probability",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Consider the runs scored by 11 players in a match which are given below. What is the range of this given data? 8, 22, 64, 16, 32, 29, 16, 2, 7, 15, 1",
+        "options": ["(a) 63", "(b) 64", "(c) 1", "(d) 223"],
+        "correctOptionIndex": 0,
+        "explanation": "Range = Highest value – Lowest value = 64 – 1 = 63."
+      },
+      {
+        "id": "q2",
+        "text": "There are 25 cards numbered from 1 to 25. One card is drawn at random. What is the probability that the number on this card is not divisible by 3?",
+        "options": ["(A) 6/25", "(B) 17/25", "(C) 19/25", "(D) 11/25"],
+        "correctOptionIndex": 1,
+        "explanation": "The probability is (B) 17/25."
+      },
+      {
+        "id": "q3",
+        "text": "An urn contains 11 oranges, 8 mangoes and 13 apples. A fruit is drawn at random. What is the probability of not drawing an apple?",
+        "options": ["(A) 15/32", "(B) 19/32", "(C) 11/32", "(D) 13/32"],
+        "correctOptionIndex": 1,
+        "explanation": "The probability is (B) 19/32."
+      },
+      {
+        "id": "q4",
+        "text": "Two dice are thrown simultaneously. The probability of getting a multiple of 2 on one die and a multiple of 3 on the other is",
+        "options": ["(A) 5/36", "(B) 5/12", "(C) 11/36", "(D) 1/12"],
+        "correctOptionIndex": 2,
+        "explanation": "The probability is (C) 11/36."
+      },
+      {
+        "id": "q5",
+        "text": "In a lottery, there are 10 prizes and 25 blanks. A lottery is drawn at random. What is the probability of getting a prize?",
+        "options": ["(A) 10/35", "(B) 25/35", "(C) 15/35", "(D) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The probability is (A) 10/35."
+      },
+      {
+        "id": "q6",
+        "text": "A die is thrown once. The probability of getting a number greater than 6 is",
+        "options": ["(A) 1/2", "(B) 1/3", "(C) 2/3", "(D) 0"],
+        "correctOptionIndex": 3,
+        "explanation": "The probability is (D) 0."
+      },
+      {
+        "id": "q7",
+        "text": "The probability of guessing the correct answer to a question is x/2. If the probability of not guessing the correct answer to this question is 2/3, then x =",
+        "options": ["(A) 2", "(B) 3", "(C) 2/3", "(D) 1/3"],
+        "correctOptionIndex": 2,
+        "explanation": "The value of x is (C) 2/3."
+      },
+      {
+        "id": "q8",
+        "text": "Without looking at any page, a number is chosen at random from the page. What is the probability that the digit at the units place of the number chosen is greater than 6?",
+        "options": ["(A) 3/10", "(B) 6/10", "(C) 4/10", "(D) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The probability is (A) 3/10."
+      },
+      {
+        "id": "q9",
+        "text": "The probability that a red marble selected at random from a jar containing x red, y blue and z green marbles is",
+        "options": ["(A) y/x+y+z", "(B) x+z/x+y+z", "(C) x/x+y+z", "(D) y+z/x+y+z"],
+        "correctOptionIndex": 2,
+        "explanation": "The probability is (C) x/x+y+z."
+      },
+      {
+        "id": "q10",
+        "text": "One card is drawn from a well-shuffled deck of 52 cards. The probability of drawing a queen is",
+        "options": ["(A) 1/12", "(B) 1/13", "(C) 1/50", "(D) 3/10"],
+        "correctOptionIndex": 1,
+        "explanation": "The probability is (B) 1/13."
+      },
+      {
+        "id": "q11",
+        "text": "State ‘T’ for true and ‘F’ for false. I. The probability of an impossible event is 0. II. Sample space when two coins are tossed is {H, T, T, H}. III. Probability of an event ‘A’+ probability of an event ‘not A’ = 1. IV. Probability of choosing a vowel from the English alphabets is 1/5. V. The range of probability of any event lies between –1 to 1.",
+        "options": ["(A) T F F T T", "(B) T F T F T", "(C) F T F T T", "(D) T F T F F"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct answer is (D) T F T F F."
+      },
+      {
+        "id": "q12",
+        "text": "A card is drawn at random from a well shuffled pack of 52 cards. The probability that the card drawn is neither a red card nor a queen is",
+        "options": ["(A) 6/13", "(B) 5/13", "(C) 4/13", "(D) 2/13"],
+        "correctOptionIndex": 0,
+        "explanation": "The probability is (A) 6/13."
+      },
+      {
+        "id": "q13",
+        "text": "A city survey found that 47% of teenagers have a part time job. The same survey found that 30% plan to attend college. Find the probability that a teenager has a part time job.",
+        "options": ["(A) 37/100", "(B) 30/100", "(C) 40/100", "(D) 47/100"],
+        "correctOptionIndex": 3,
+        "explanation": "The probability is (D) 47/100."
+      },
+      {
+        "id": "q14",
+        "text": "In a coffee shop, there are 12 pastries for sale, including 6 chocolate muffins. What is the probability that a randomly selected pastry will be chocolate muffin?",
+        "options": ["(A) 2/3", "(B) 1/2", "(C) 1/4", "(D) 1"],
+        "correctOptionIndex": 1,
+        "explanation": "The probability is (B) 1/2."
+      },
+      {
+        "id": "q15",
+        "text": "Ram and Abebe are playing a game. Ram’s winning probability is 1/3 and the sum of their winning probabilities is 1. The numerator of Abebe’s winning probability is",
+        "options": ["(A) 2", "(B) 1", "(C) 3", "(D) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The numerator is (A) 2."
+      },
+      {
+        "id": "q16",
+        "text": "A box contains 5 green balls and some white balls. If the probability of drawing a white ball is half of the probability of drawing a green ball, then find the number of white balls in the box.",
+        "options": ["(A) 10", "(B) 5", "(C) 15", "(D) 20"],
+        "correctOptionIndex": 0,
+        "explanation": "The number of white balls is (A) 10."
+      },
+      {
+        "id": "q17",
+        "text": "Krish went to play a lucky draw contest. 70 tickets of a lucky draw were sold. If the probability of Krish winning the draw is 1/14, then the number of tickets bought by Krish is",
+        "options": ["(A) 5", "(B) 10", "(C) 15", "(D) 20"],
+        "correctOptionIndex": 0,
+        "explanation": "The number of tickets bought by Krish is (A) 5."
+      },
+      {
+        "id": "q18",
+        "text": "What is the probability of drawing a '4' or '6' of diamond from a deck of cards?",
+        "options": ["(A) 5/52", "(B) 1/52", "(C) 1/13", "(D) 1/26"],
+        "correctOptionIndex": 3,
+        "explanation": "The probability is (D) 1/26."
+      },
+      {
+        "id": "q19",
+        "text": "What is the probability of drawing a red ace from a deck of cards?",
+        "options": ["(A) 1/26", "(B) 2/26", "(C) 3/26", "(D) 4/26"],
+        "correctOptionIndex": 0,
+        "explanation": "The probability is (A) 1/26."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following statements is CORRECT? Cards marked with the numbers 2 to 101 are put in a box and mixed thoroughly. One card is drawn from the box. Statement-1: Probability of prime numbers less than 20 is 2/25. Statement-2: Probability of perfect square is 9/100.",
+        "options": ["(A) Only Statement-1", "(B) Only Statement-2", "(C) Both Statement-1 and Statement-2", "(D) Neither Statement-1 nor Statement-2"],
+        "correctOptionIndex": 2,
+        "explanation": "Both statements are correct (C)."
+      }
+    ]
+  }
+  

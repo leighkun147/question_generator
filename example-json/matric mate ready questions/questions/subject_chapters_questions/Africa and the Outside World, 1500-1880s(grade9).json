@@ -1,0 +1,155 @@
+{
+    "title": "Ancient Civilization of the World",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What was the Triangular Trade?",
+        "options": ["The journey made by slave ships", "A slave ship", "The importing of goods from Africa to Britain", "A slave trade connecting three continents"],
+        "correctOptionIndex": 3,
+        "explanation": "The Triangular Trade was a slave trade connecting three continents: Europe, Africa, and the Americas."
+      },
+      {
+        "id": "q2",
+        "text": "What did slave ships carry to Africa?",
+        "options": ["African slaves", "Cloth and guns", "British slaves", "Raw materials"],
+        "correctOptionIndex": 1,
+        "explanation": "Slave ships carried cloth and guns to Africa."
+      },
+      {
+        "id": "q3",
+        "text": "What goods did slave ships carry on their way from America to Britain?",
+        "options": ["Weapons", "Cloth", "Sugar", "Slaves"],
+        "correctOptionIndex": 2,
+        "explanation": "Slave ships carried sugar on their way from America to Britain."
+      },
+      {
+        "id": "q4",
+        "text": "How were slaves captured in Africa?",
+        "options": ["White slavers raided inland to capture new slaves", "White Europeans fought wars against African kingdoms", "Most slaves were sold by other Africans", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Slaves were captured in various ways, including raids, wars, and being sold by other Africans."
+      },
+      {
+        "id": "q5",
+        "text": "What happened to slaves when they arrived in the Caribbean?",
+        "options": ["They were put up for auction", "They were immediately sent to work", "They were sent to a slave factory", "They were sent back to their countries"],
+        "correctOptionIndex": 0,
+        "explanation": "Upon arrival in the Caribbean, slaves were put up for auction."
+      },
+      {
+        "id": "q6",
+        "text": "Where was the Slave Coast located?",
+        "options": ["North Africa", "West Africa", "East Africa", "The Caribbean"],
+        "correctOptionIndex": 1,
+        "explanation": "The Slave Coast was located in West Africa."
+      },
+      {
+        "id": "q7",
+        "text": "What was Portugal’s immediate goal when they first sailed along the West African coast?",
+        "options": ["To establish colonies in the Americas", "To bypass Muslim North Africa and gain access to the gold-producing region of West Africa", "To conquer Egypt and control the Mediterranean", "To find a direct sea route to China"],
+        "correctOptionIndex": 1,
+        "explanation": "Portugal aimed to bypass Muslim North Africa to access the gold-producing regions of West Africa."
+      },
+      {
+        "id": "q8",
+        "text": "What distant objective did the Portuguese have in mind during their voyages of exploration along the West African coast?",
+        "options": ["To colonize Australia", "To reach India", "To discover the Americas", "To conquer the Arabian Peninsula"],
+        "correctOptionIndex": 1,
+        "explanation": "The Portuguese aimed to reach India during their explorations."
+      },
+      {
+        "id": "q9",
+        "text": "Which major African empires' fragmentation contributed to the start of the Trans-Atlantic slave trade?",
+        "options": ["Egypt, Carthage, and Nubia", "Ghana, Mali, and Songhai", "Ethiopia, Aksum, and Zimbabwe", "Zulu, Shona, and Kikuyu"],
+        "correctOptionIndex": 1,
+        "explanation": "The fragmentation of the Ghana, Mali, and Songhai empires contributed to the start of the Trans-Atlantic slave trade."
+      },
+      {
+        "id": "q10",
+        "text": "What was the second major factor contributing to the Trans-Atlantic slave trade in West Africa?",
+        "options": ["The establishment of trade routes to India", "The region’s growing role as a source of enslaved people for caravan traffic across the Sahara", "The spread of Christianity across the continent", "The arrival of the Portuguese in the Americas"],
+        "correctOptionIndex": 1,
+        "explanation": "The region's growing role as a source of enslaved people for caravan traffic across the Sahara was a major factor."
+      },
+      {
+        "id": "q11",
+        "text": "How did small coastal states in West Africa contribute to the Trans-Atlantic slave trade?",
+        "options": ["By creating large empires that enslaved neighboring groups", "By offering gold and spices to European traders", "By cooperating with European traders and exchanging slaves for arms", "By establishing fortified military outposts to resist European influence"],
+        "correctOptionIndex": 2,
+        "explanation": "Small coastal states cooperated with European traders, exchanging slaves for arms."
+      },
+      {
+        "id": "q12",
+        "text": "When did the Dutch trading company establish a permanent settlement on the southern shores of South Africa?",
+        "options": ["1600", "1652", "1700", "1800"],
+        "correctOptionIndex": 1,
+        "explanation": "The Dutch trading company established a permanent settlement in South Africa in 1652."
+      },
+      {
+        "id": "q13",
+        "text ": "What was the main purpose of the Dutch trading company’s settlement in South Africa?",
+        "options": ["To create a military outpost", "To regulate trade with the Khoisan and provide fresh food for their ships", "To convert African rulers to Christianity", "To find new sources of gold"],
+        "correctOptionIndex": 1,
+        "explanation": "The main purpose was to regulate trade with the Khoisan and provide fresh food for their ships."
+      },
+      {
+        "id": "q14",
+        "text": "How did the Dutch settlement in South Africa pave the way for white settlement?",
+        "options": ["By establishing large agricultural plantations", "By creating a hospital for sick sailors and regulating trade", "By introducing new crops to the region", "By defeating African tribes and establishing control over the region"],
+        "correctOptionIndex": 3,
+        "explanation": "The Dutch settlement paved the way for white settlement by defeating African tribes and establishing control."
+      },
+      {
+        "id": "q15",
+        "text": "What role did Roman Catholic Christian missionaries play in the early stages of European colonialism in Africa?",
+        "options": ["They helped establish trade routes between Africa and Europe", "They assisted in the formation of African political states", "They played a significant role in promoting and shaping European colonialism", "They resisted European attempts to colonize Africa"],
+        "correctOptionIndex": 2,
+        "explanation": "Roman Catholic missionaries played a significant role in promoting and shaping European colonialism."
+      },
+      {
+        "id": "q16",
+        "text": "When were Catholic missionaries first sent to Africa by Portugal?",
+        "options": ["Late 15th and early 16th centuries", "Early 17th century", "Late 18th century", "Early 20th century"],
+        "correctOptionIndex": 0,
+        "explanation": "Catholic missionaries were first sent to Africa by Portugal in the late 15th and early 16th centuries."
+      },
+      {
+        "id": "q17",
+        "text": "Which group did the Dutch trading company interact with in South Africa?",
+        "options": ["Zulu", "Khoisan", "Xhosa", "Shona"],
+        "correctOptionIndex": 1,
+        "explanation": "The Dutch trading company interacted with the Khoisan in South Africa."
+      },
+      {
+        "id": "q18",
+        "text": "How did the Portuguese and Dutch settlements influence the African continent?",
+        "options": ["They helped create independent African states", "They established lasting African-European alliances", "They facilitated the growth of European colonies and the spread of Christianity", "They promoted the development of large-scale agriculture in Africa"],
+        "correctOptionIndex": 2,
+        "explanation": "The settlements facilitated the growth of European colonies and the spread of Christianity."
+      },
+      {
+        "id": "q19",
+        "text": "Why was the Portuguese settlement in South Africa significant?",
+        "options": ["It was the first European colony on the African continent", "It established a permanent European presence in southern Africa", "It was used primarily as a military base to control African kingdoms", "It marked the first major clash between Europeans and African civilizations"],
+        "correctOptionIndex": 1,
+        "explanation": "The Portuguese settlement established a permanent European presence in southern Africa."
+      },
+      {
+        "id": "q20",
+        "text": "How did the slave trade affect the political structures in West Africa?",
+        "options": ["It strengthened the power of empires like Ghana, Mali, and Songhai", "It caused the fragmentation of large indigenous political states", "It unified the region into a single political entity", "It led to the formation of new empires"],
+        "correctOptionIndex": 1,
+        "explanation": "The slave trade caused the fragmentation of large indigenous political states."
+      },
+      {
+        "id": "q21",
+        "text": "What role did European colonialism play in the religious transformation of Africa?",
+        "options": ["It led to the complete eradication of indigenous African religions", "It introduced Christianity, especially through Catholic missionaries", "It led to the spread of Islam across the continent", "It was focused solely on economic exploitation without affecting religious beliefs"],
+        "correctOptionIndex": 1,
+        "explanation": "European colonialism introduced Christianity, especially through Catholic missionaries."
+      }
+    ]
+  }

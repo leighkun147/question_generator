@@ -1,0 +1,201 @@
+{
+    "title": "Geographical Issues and Public Concerns",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 16,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following demonstrates the temporal dynamics of the world population?",
+        "options": [
+          "Higher births and lower deaths at the early stages",
+          "Higher births and higher deaths in the 21st century",
+          "Stationary population due to lower birth and death rates in modern times",
+          "Stagnant population during the 1950s"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A stationary population is characterized by lower birth and death rates in modern times."
+      },
+      {
+        "id": "q2",
+        "text": "At which stage of the demographic transition do parents have extended families (many children)?",
+        "options": [
+          "1st stage",
+          "2nd stage",
+          "3rd stage",
+          "4th stage",
+          "5th stage"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "In the 1st stage of demographic transition, families tend to have many children."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is not an indicator of environmental degradation?",
+        "options": [
+          "Change of color on water, soil, and plant leaves",
+          "Nutrient loss from soils; eutrophication of freshwater and quality alteration of biomass",
+          "Drying of watercourses; uprooting of vegetation; soil compaction",
+          "Greening of plant leaves; deeper soil profile; developed streams"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Greening of plant leaves and a deeper soil profile indicate healthy ecosystems, not degradation."
+      },
+      {
+        "id": "q4",
+        "text": "Which one is true about the worldwide digital divide?",
+        "options": [
+          "It makes no difference between individuals",
+          "It mainly creates gaps between more developed countries (MDCs)",
+          "One of its sources is the variation in know-how and education",
+          "Financial resources play no role in making a difference between countries"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The digital divide is influenced by variations in know-how and education."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is not the result of rapid population growth?",
+        "options": [
+          "Rapid environmental change and biodiversity alteration",
+          "Extended urbanization (expansion of slums and squatter settlements)",
+          "Better education, improved health, and sanitation",
+          "Chronic poverty and malnutrition (food insecurity and water scarcity)"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Better education, improved health, and sanitation are not typically results of rapid population growth."
+      },
+      {
+        "id": "q6",
+        "text": "What strategies should be designed to solve the challenges of rapid population change?",
+        "options": [
+          "Ensuring pertinent investment in human capital development",
+          "Avoidance of sexual contact and stopping childbirth",
+          "Promoting positive checks on population change",
+          "Promoting births through incentives"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Investing in human capital development is crucial for addressing challenges of rapid population change."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is not true?",
+        "options": [
+          "Drought causes livestock death and famine in eastern Ethiopia",
+          "Famine can be prevented with only the provision of food donations",
+          "Shifting cultivation commonly leads to the problem of deforestation",
+          "Droughts and famines are more disastrous in desert areas"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Famine prevention requires more than just food donations; it involves addressing underlying issues."
+      },
+      {
+        "id": "q8",
+        "text": "What describes the temporal dynamics of the world population from 1800 to 2100?",
+        "options": [
+          "Rapid growth followed by stabilization",
+          "Constant population decline",
+          "No significant changes",
+          "Immediate stabilization from 1800 onwards"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The world population has experienced rapid growth followed by expectations of stabilization."
+      },
+      {
+        "id": "q9",
+        "text": "What were Malthus’s basic presuppositions?",
+        "options": [
+          "Population grows exponentially while food supply grows arithmetically",
+          "Resources always grow faster than the population",
+          "Technological advancements will eliminate food shortages",
+          "Population has no relation to food supply"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Malthus believed that population growth would outpace food supply growth."
+      },
+      {
+        "id": "q10",
+        "text": "What is meant by underemployment?",
+        "options": [
+          "A situation where people work less than they are capable of",
+          "A complete lack of jobs in an economy",
+          "A period of rapid economic growth",
+          "Full utilization of human resources"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Underemployment refers to individuals working less than their full potential."
+      },
+      {
+        "id": "q11",
+        "text": "How do drought and famine differ in terms of occurrence?",
+        "options": [
+          "Drought is a prolonged period of low rainfall, while famine is extreme food shortage",
+          "Drought occurs only in tropical regions, while famine occurs worldwide",
+          "Famine results in increased rainfall, while drought reduces food availability",
+          "Drought and famine are the same phenomenon"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Drought refers to a lack of rainfall over an extended period, whereas famine is characterized by a severe shortage of food."
+      },
+      {
+        "id": "q12",
+        "text": "In the demographic history of the world population, when was the highest growth rate recorded?",
+        "options": [
+          "Mid-20th century",
+          "1800s",
+          "Before the Industrial Revolution",
+          "After 2100"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The highest growth rate of the world population was observed in the mid-20th century."
+      },
+      {
+        "id": "q13",
+        "text": "When is the age and sex structure of the world population predicted to change from a pyramid to a box shape?",
+        "options": [
+          "By the end of the 21st century",
+          "In the early 19th century",
+          "It will never change",
+          "By the year 1800"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Demographers predict that the age and sex structure will transition to a box shape by the end of the 21st century."
+      },
+      {
+        "id": "q14",
+        "text": "When was the shortest doubling time of the world population observed?",
+        "options": [
+          "Around the year 2000 AD",
+          "In the 18th century",
+          "It has never been recorded",
+          "Before the agricultural revolution"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The shortest doubling time of the world population occurred around the year 2000 AD."
+      },
+      {
+        "id": "q15",
+        "text": "Is there a difference between family and household?",
+        "options": [
+          "Yes, a family consists of related individuals, while a household includes all members sharing a residence",
+          "No, they are identical in meaning",
+          "A household only includes nuclear families",
+          "Family and household only differ in rural areas"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A family is made up of related individuals, while a household encompasses all individuals living together."
+      },
+      {
+        "id": "q16",
+        "text": "Are the occurrence and impacts of land degradation and desertification similar?",
+        "options": [
+          "Yes, both result in reduced land productivity and environmental degradation",
+          "No, land degradation occurs only in urban areas",
+          "Desertification only affects forests, while land degradation affects water bodies",
+          "Desertification increases soil fertility while land degradation reduces it"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Both land degradation and desertification lead to decreased land productivity and environmental harm."
+      }
+    ]
+  }

@@ -1,0 +1,667 @@
+{
+    "title": "Characteristics of Animals",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 94,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Invertebrates were formed and active about _______ million years ago.",
+        "options": ["350", "500", "320", "200"],
+        "correctOptionIndex": 1,
+        "explanation": "It was 500 million years ago when invertebrates were formed and active. Jawless fish and other fishes with strong stouts evolved around 350 million years ago. Seaweeds and few plants evolved about 320 million years ago."
+      },
+      {
+        "id": "q2",
+        "text": "The animals which evolved into the first amphibian that lived on both land and water were _____",
+        "options": ["Jawless fish", "Lobefin", "Ichthyosaurs", "Shrew"],
+        "correctOptionIndex": 1,
+        "explanation": "Lobefin were the first animals to be declared as amphibians. The first mammals resembled shrews whereas jawless fish evolved around 350 million years ago. Ichthyosaurs were fish-like reptiles that existed 200 million years ago."
+      },
+      {
+        "id": "q3",
+        "text": "Which of these are correct regarding the evolution of animals?",
+        "options": ["Lobefins were ancestors of modern-day frogs and salamanders", "Reptiles evolved into amphibians", "Reptiles lay thin-shelled eggs", "Reptiles of same shapes and sizes evolved"],
+        "correctOptionIndex": 0,
+        "explanation": "It is said to believe that modern-day frogs and salamanders evolved from lobefins. Amphibians evolved into reptiles also reptiles lay thick-shelled eggs. Reptiles of different shapes and sizes evolved during animal evolution."
+      },
+      {
+        "id": "q4",
+        "text": "The appearance of first amphibians was during the period of ______",
+        "options": ["Ordovician", "Louis Pasteur", "Cambrian", "Devonian"],
+        "correctOptionIndex": 3,
+        "explanation": "Appearance of first amphibians were during the period of Devonian. Bony fishes and lungfishes also evolved during this period. It occurred about 5 crore years ago."
+      },
+      {
+        "id": "q5",
+        "text": "Origin and evolution of sharks were during the Carboniferous period.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "It is a wrong statement. Origin and evolution of sharks were during the Devonian period. It is known as the 'Age of fishes'. They belong to the Palaeozoic era."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following did not originate during the Triassic period?",
+        "options": ["Oviparous prototheria", "Mammals", "Dinosaurs", "Apes"],
+        "correctOptionIndex": 3,
+        "explanation": "Origin of first oviparous prototheria, mammals, dinosaurs, flying reptiles. It occurred at about 3.5 crore years ago. Apes did not evolve during this period."
+      },
+      {
+        "id": "q7",
+        "text": "Evolution of toothed birds occurred about ______ crore years ago.",
+        "options": ["5.4 – 5.9", "5 – 6", "3.5", "7.1"],
+        "correctOptionIndex": 0,
+        "explanation": "Evolution of toothed birds occurred about 5.4 – 5.9 years ago. Birds like archaeopteryx evolved during this period. Also, marsupials evolved from prototherians. This all happened during the Jurassic period."
+      },
+      {
+        "id": "q8",
+        "text": "What occurred during the Cretaceous period of animal evolution?",
+        "options": ["Dinosaurs evolved", "Extinction of dinosaurs", "Evolution of primitive birds", "Modern birds disappeared"],
+        "correctOptionIndex": 1,
+        "explanation": "Extinction of dinosaurs and primitive birds occurred. First modern birds appeared during the Cretaceous period. Also, primitive placental mammals like insectivorous shrews also originated. This all occurred 7.1 crore years ago."
+      },
+      {
+        "id": "q9",
+        "text": "What evolved during Oligocene epoch of animal evolution?",
+        "options": ["Anthropoid apes", "Humans", "Birds", "Mammals"],
+        "correctOptionIndex": 0,
+        "explanation": "Anthropoid apes evolved during the Oligocene epoch of animal evolution. These apes are said to evolve from monkeys and crocodiles. It occurred at about 1.9 crore years ago during the Tertiary period."
+      },
+      {
+        "id": "q10",
+        "text": "Humans appeared during which epoch?",
+        "options": ["Holocene", "Pleistocene", "Pliocene", "Miocene"],
+        "correctOptionIndex": 1,
+        "explanation": "Human appeared during the Pleistocene epoch. The appearance of the social life of man was also observed. Miocene is the golden age of mammals. The apelike ancestor of human appeared during Pliocene epoch. Holocene is known as the 1."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following undergoes binary fission?",
+        "options": ["Amoeba", "Hydra", "Yeast", "Ring worm"],
+        "correctOptionIndex": 0,
+        "explanation": "Amoeba undergoes binary fission. Many single-celled organisms undergo binary fission."
+      },
+      {
+        "id": "q12",
+        "text": "Which organism undergoes the phenomenon of encystation?",
+        "options": ["Plants", "Amoeba", "Ring worm", "Fungi"],
+        "correctOptionIndex": 1,
+        "explanation": "Amoeba undergoes the phenomenon of encystation. Under unfavorable conditions, amoeba withdraws its pseudopodium and secretes a cyst that covers it."
+      },
+      {
+        "id": "q13",
+        "text": "Amoeba undergoes sporulation.",
+        "options": ["False", "True"],
+        "correctOptionIndex": 1,
+        "explanation": "Sporulation is the phenomenon of encysted amoeba undergoing multiple fission to produce pseudopodiospores that are scattered into the environment to grow independently."
+      },
+      {
+        "id": "q14",
+        "text": "What does the following image depict? Gemmules in sponges are reproductive structures formed of internal budding",
+        "options": ["Buds in yeast", "Zoospores in Chlamydomonas", "Conidia in Penicillium", "Gemmules in sponges"],
+        "correctOptionIndex": 3,
+        "explanation": "Gemmules are reproductive structures produced by sponges. It is a form of internal budding. Each gemmule is defined as a mass of undifferentiated archaeocytes surrounded by a protective spicule. When the sponge degenerates, it releases the gemmules into the water."
+      },
+      {
+        "id": "q15",
+        "text": "Which one of the following is an example of a runner?",
+        "options": ["Lolium multiflorum", "Narcissus", "Bryophyllum daigremontianum", "Kalanchoe"],
+        "correctOptionIndex": 0,
+        "explanation": "Lolium multiflorum also known as lawn grass is a type of runner. Narcissus is a plant that reproduces by bulb formation, like onions and the other 2 are plants that reproduce by adventitious buds."
+      },
+      {
+        "id": "q16",
+        "text": "What is budding also called in yeast?",
+        "options": ["Archaeocytes", "Vegetative propagation", "Torulation", "Fragmentation"],
+        "correctOptionIndex": 2,
+        "explanation": "Budding is the process of formation of small mini structures similar to the parent that grow to an extent and then falls off to grow independently. It is also called torulation in yeast as a parent cell. Buds bearing buds resemble a fungi genus Torula."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following is not an example of vegetative propagation?",
+        "options": ["Offset", "Sucker", "Rhizome", "Fragmentation"],
+        "correctOptionIndex": 3,
+        "explanation": "In some organisms a body part breaks and forms into an independent organism just like the parent. Hydra is one such organism which undergoes reproduction like that."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following is commonly known as walking fern?",
+        "options": ["Kalanchoe", "Saintpaulia", "Begonia", "Adiantum caudatum"],
+        "correctOptionIndex": 3,
+        "explanation": "Adiantum caudatum is commonly known as walking fern. This is because their leaf tips form new plants when they come in contact with the soil. Others are an example of plants that reproduce by leaves. It forms buds on the notches and falls off when old enough to grow on its own. In begonia, the injured leaf grows into a new plant."
+      },
+      {
+        "id": "q19",
+        "text": "Offset can also be described as a ______",
+        "options": ["Thick runner", "Thin tuber", "Long rhizome", "Short suckers"],
+        "correctOptionIndex": 0,
+        "explanation": "Offset is a thick runner type branch that helps in vegetative propagation by sub aerial stems. It can grow even if there is an injury and it will grow independently. Examples are Pistia, Eichhornia."
+      },
+      {
+        "id": "q20",
+        "text": "What is sexual reproduction?",
+        "options": ["Fusion of male and female gamete", "Fusion of male and male gamete", "Fusion of female and female gamete", "Either a male or a female gamete"],
+        "correctOptionIndex": 0,
+        "explanation": "The fusion of a haploid male (23 chromosomes) and a haploid female gamete (23 chromosomes) produces a diploid (46 chromosomes) egg or a zygote. This process of reproduction is known as sexual reproduction."
+      },
+      {
+        "id": "q21",
+        "text": "What is phase when the organism is old enough to reproduce known as?",
+        "options": ["Juvenile phase", "Vegetative phase", "Senescence", "Reproductive phase"],
+        "correctOptionIndex": 3,
+        "explanation": "The phase when it is growing is known as the juvenile phase or the vegetative phase (in plants). The phase after that when the reproductive organs in the organism matures is known as the reproductive phase. Senescence is the phase when the plant starts deteriorating as it grows old and finally dies."
+      },
+      {
+        "id": "q22",
+        "text": "In which plant species is it difficult to define the different phases (juvenile, reproductive phase)?",
+        "options": ["Biennial", "Annual", "Perennial", "Seasonal"],
+        "correctOptionIndex": 2,
+        "explanation": "It is difficult to clearly distinguish between the different phases in perennial plants. Some plants exhibit unusual flowering phenomena. Some plants flower every year, there are some that flower every 10 years and some plants flower every 50 years. Neelakurinji is a flowering plant that flowers every 12 years."
+      },
+      {
+        "id": "q23",
+        "text": "Which type of plants flower only once?",
+        "options": ["Monocarpic", "Polycarpic", "Vivipary", "Unocarpic"],
+        "correctOptionIndex": 0,
+        "explanation": "Monocarpic plants flower only once in its lifetime. They die after flowering. Annuals like marigold, wheat, paddy, biennials like radish, perennials like Bambusa tulda which flowers every 50-100 years, fruits and dies."
+      },
+      {
+        "id": "q24",
+        "text": "Which type of plant flowers repeatedly?",
+        "options": ["Polypary", "Vivipary", "Polycarpic", "Monocarpic"],
+        "correctOptionIndex": 2,
+        "explanation": "Polycarpic plants are those that flower repeatedly, which means they do not die after flowering once. Examples are perennials like apple, mango and perennial flowers like china rose, it flowers throughout the year."
+      },
+      {
+        "id": "q25",
+        "text": "What are the 3 phases in a life cycle (in order)?",
+        "options": ["reproductive, senescence, juvenile", "juvenile, senescence, death", "reproductive, senescence, death", "juvenile, reproductive, senescence"],
+        "correctOptionIndex": 3,
+        "explanation": "There are 3 phases in a life cycle. i. Juvenile phase/ vegetative phase: period from birth to maturation of reproductive systems. ii. Reproductive phase: period when the reproductive systems have matured and ready to produce offspring. iii. Senescence: period when the organism starts growing old and starts degrading."
+      },
+      {
+        "id": "q26",
+        "text": "Name the sequence in which sexual reproduction is divided into?",
+        "options": ["fertilization, post-fertilization, reproduction", "pre-fertilization, fertilization, post-fertilization", "pre-fertilization, fertilization, reproduction", "pre-fertilization, post-fertilization, fertilization"],
+        "correctOptionIndex": 1,
+        "explanation": "Sexual reproduction is the fusion of the male and the female gamete that forms a single celled zygote, the process is known as fertilization. This process has been divided into 3 events. The pre-fertilization, fertilization and post-fertilization events."
+      },
+      {
+        "id": "q27",
+        "text": "Which factor is responsible for the changes in the 3 phases in a life cycle?",
+        "options": ["Blood", "Hormones", "Respiration", "Nervous system (in animals)"],
+        "correctOptionIndex": 1,
+        "explanation": "Hormones are chemical messengers that travel through the bloodstream (in case of animals). Hormones are responsible for the change in the phases in both plants and animals. Hormonal change can be affected by environmental factors too."
+      },
+      {
+        "id": "q28",
+        "text": "What process does the image show? Fertilization is process of fusion of male & female gamete to form an egg or a zygote",
+        "options": ["Parthenogenesis", "Fertilization", "Torulation", "Sporulation"],
+        "correctOptionIndex": 1,
+        "explanation": "Fertilization is the process of fusion of the male and female gamete to form an egg or a zygote. It is a type of sexual reproduction. Formation of a diploid cell from 2 haploid cells."
+      },
+      {
+        "id": "q29",
+        "text": "Sexual reproduction is a fast process.",
+        "options": ["False", "True"],
+        "correctOptionIndex": 0,
+        "explanation": "Sexual reproduction, unlike asexual reproduction is a slow process. Since it is the fusion of 2 opposite sex gametes, it produces variations better than the parent. The time period varies from specie to specie."
+      },
+      {
+        "id": "q30",
+        "text": "Choose the set that has an incorrect combination.",
+        "options": ["(a) sperm, testis, sperm duct, penis", "(b) menstruation, egg, oviduct, uterus", "(c) sperm, oviduct, egg, uterus", "(d) ovulation, egg, oviduct, uterus"],
+        "correctOptionIndex": 2,
+        "explanation": "The incorrect combination is (c) sperm, oviduct, egg, uterus. Sperm is produced in the testis and travels through the sperm duct to the penis. The egg is produced in the ovary and travels through the oviduct to the uterus."
+      },
+      {
+        "id": "q31",
+        "text": "In humans, the development of fertilised egg takes place in the",
+        "options": ["ovary", "oviduct", "testis", "uterus"],
+        "correctOptionIndex": 3,
+        "explanation": "The fertilized egg develops in the uterus."
+      },
+      {
+        "id": "q32",
+        "text": "In the list of animals given below, hen is the odd one out. human being, cow, dog, hen The reason for this is",
+        "options": ["it undergoes internal fertilisation.", "it is oviparous.", "it is viviparous.", "it undergoes external fertilisation."],
+        "correctOptionIndex": 1,
+        "explanation": "Hen is oviparous, meaning it lays eggs, while the other animals (human being, cow, dog) are viviparous, meaning they give birth to live young."
+      },
+      {
+        "id": "q33",
+        "text": "Animals exhibiting external fertilisation produce a large number of gametes. Pick the appropriate reason from the following.",
+        "options": ["The animals are small in size and want to produce more offsprings.", "Food is available in plenty in water.", "To ensure better chance of fertilisation.", "Water promotes production of large number of gametes."],
+        "correctOptionIndex": 2,
+        "explanation": "External fertilization occurs in water, and the gametes are released into the environment. Producing a large number of gametes increases the chances of successful fertilization."
+      },
+      {
+        "id": "q34",
+        "text": "Reproduction by budding takes place in",
+        "options": ["hydra", "paramecium", "amoeba", "bacteria"],
+        "correctOptionIndex": 0,
+        "explanation": "Hydra reproduces by budding, where a new individual develops from an outgrowth (bud) on the parent's body."
+      },
+      {
+        "id": "q35",
+        "text": "Which of the following statements about reproduction in humans is correct?",
+        "options": ["Fertilisation takes place externally.", "Fertilisation takes place in the testes.", "During fertilisation egg moves towards the sperm.", "Fertilisation takes place in the human female."],
+        "correctOptionIndex": 3,
+        "explanation": "Fertilization in humans occurs internally within the female reproductive tract, typically in the fallopian tubes."
+      },
+      {
+        "id": "q36",
+        "text": "In human beings, after fertilisation, the structure which gets embedded in the wall of uterus is",
+        "options": ["ovum", "foetus", "embryo", "zygote"],
+        "correctOptionIndex": 2,
+        "explanation": "After fertilization, the zygote develops into an embryo, which then implants into the wall of the uterus."
+      },
+      {
+        "id": "q37",
+        "text": "Aquatic animals in which fertilisation occurs in water are said to be:",
+        "options": ["viviparous without fertilisation.", "oviparous with external fertilisation.", "viviparous with internal fertilisation.", "oviparous with internal fertilisation."],
+        "correctOptionIndex": 1,
+        "explanation": "Aquatic animals that undergo external fertilization in water are oviparous, meaning they lay eggs."
+      },
+      {
+        "id": "q38",
+        "text": "After fertilisation, the resulting cell which gives rise to a new individual is the",
+        "options": ["embryo", "foetus", "ovum", "zygote"],
+        "correctOptionIndex": 3,
+        "explanation": "The zygote is the cell formed after fertilization, which then develops into an embryo."
+      },
+      {
+        "id": "q39",
+        "text": "In human beings, the correct sequence of events during reproduction is",
+        "options": ["gamete formation, fertilisation, zygote, embryo", "embryo, zygote, fertilisation, gamete formation", "fertilisation, gamete formation, embryo, zygote", "gamete formation, fertilisation, embryo, zygote"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sequence is gamete formation, fertilization, zygote formation, and then embryo development."
+      },
+      {
+        "id": "q40",
+        "text": "In which of the following mammal estrous cycle is absent:",
+        "options": ["cow", "horse", "monkey", "rabbit"],
+        "correctOptionIndex": 2,
+        "explanation": "Monkeys, like humans, do not have an estrous cycle but instead have a menstrual cycle."
+      },
+      {
+        "id": "q41",
+        "text": "Identify the incorrect statement.",
+        "options": ["In asexual reproduction, the offspring produced are morphologically and genetically identical to the parent", "Zoospores are sexual reproductive structures", "In asexual reproduction, a single parent produces offspring with or without the formation of gametes", "Conidia are asexual structures in Penicillium"],
+        "correctOptionIndex": 1,
+        "explanation": "Zoospores are asexual reproductive structures, not sexual."
+      },
+      {
+        "id": "q42",
+        "text": "Asexual reproductive structure of sponge:",
+        "options": ["Gemmules", "conidia", "bulb", "none of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Gemmules are asexual reproductive structures in sponges."
+      },
+      {
+        "id": "q43",
+        "text": "Which of the following is developed by parthenogenesis:",
+        "options": ["Drones", "queen honey bee", "worker honey bee", "both b and c"],
+        "correctOptionIndex": 0,
+        "explanation": "Drones (male honey bees) are developed by parthenogenesis from unfertilized eggs."
+      },
+      {
+        "id": "q44",
+        "text": "----- is formed immediately after fertilization",
+        "options": ["morula", "blastula", "zygote", "foetus"],
+        "correctOptionIndex": 2,
+        "explanation": "A zygote is formed immediately after fertilization."
+      },
+      {
+        "id": "q45",
+        "text": "The process which results the formation of zygote",
+        "options": ["Isogamy", "Anisogamy", "Triple fusion", "Syngamy"],
+        "correctOptionIndex": 3,
+        "explanation": "Syngamy is the process of fusion of gametes to form a zygote."
+      },
+      {
+        "id": "q46",
+        "text": "Which of the following is not an asexual reproductive structure?",
+        "options": ["zoospores", "pollen", "buds", "conidia"],
+        "correctOptionIndex": 1,
+        "explanation": "Pollen is a sexual reproductive structure in plants."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following organism reproduces by multiple fission?",
+        "options": ["Euglena", "Paramecium", "Trypanosoma", "Plasmodium"],
+        "correctOptionIndex": 3,
+        "explanation": "Plasmodium reproduces by multiple fission, also known as schizogony."
+      },
+      {
+        "id": "q48",
+        "text": "Which type of stem modification is seen in banana?",
+        "options": ["stem tuber", "bulb", "corn", "rhizome"],
+        "correctOptionIndex": 3,
+        "explanation": "Banana plants have rhizomes, which are modified stems that grow horizontally underground."
+      },
+      {
+        "id": "q49",
+        "text": "Which animals have developed capacity of regeneration?",
+        "options": ["Hydra, Starfish", "Plasmodium", "Leech", "Paramoecium"],
+        "correctOptionIndex": 0,
+        "explanation": "Hydra and starfish have the capacity to regenerate lost body parts."
+      },
+      {
+        "id": "q50",
+        "text": "Either male or female reproductive organs are found in the body",
+        "options": ["Monoecious", "Dioecious", "Meiocyte", "Syngamy"],
+        "correctOptionIndex": 1,
+        "explanation": "Dioecious organisms have separate male and female reproductive organs on different individuals."
+      },
+      {
+        "id": "q51",
+        "text": "Identify the mis-match statement regarding post fertilization events from the following statements.",
+        "options": ["Wall of ovary is converted into pericarp.", "Outer integument is converted into inner endocarp", "Triploid nucleus develops as endosperm", "Ovary is developed as fruit."],
+        "correctOptionIndex": 1,
+        "explanation": "The outer integument is converted into the outer endocarp, not the inner endocarp."
+      },
+      {
+        "id": "q52",
+        "text": "In these organisms, gametes are released in the surrounding medium",
+        "options": ["Fishes", "Amphibians", "Mammals", "Both a and b"],
+        "correctOptionIndex": 3,
+        "explanation": "Both fishes and amphibians release their gametes into the surrounding medium for external fertilization."
+      },
+      {
+        "id": "q53",
+        "text": "Choose the correct statement from amongst the following:",
+        "options": ["Dioecious (hermaphrodite) organisms are seen only in animals", "Dioecious organisms are seen only in plants", "Dioecious organisms are seen in both plants and animals", "Dioecious organisms are seen only in vertebrates"],
+        "correctOptionIndex": 2,
+        "explanation": "Dioecious organisms, which have separate male and female individuals, are found in both plants and animals."
+      },
+      {
+        "id": "q54",
+        "text": "There is no natural death in single-celled organisms like Amoeba and bacteria because:",
+        "options": ["They cannot reproduce sexually", "They reproduce by binary fission", "They are not diploid", "They are microscopic"],
+        "correctOptionIndex": 1,
+        "explanation": "Single-celled organisms like Amoeba and bacteria reproduce by binary fission, which allows them to continue living as long as conditions are favorable."
+      },
+      {
+        "id": "q55",
+        "text": "Amoeba reproduces by-",
+        "options": ["Binary fission", "Budding", "Sporulation", "Both a and c"],
+        "correctOptionIndex": 3,
+        "explanation": "Amoeba reproduces by binary fission and sporulation."
+      },
+      {
+        "id": "q56",
+        "text": "Which of the following statements support the view that elaborate sexual reproductive processes appeared much later in organic evolution.",
+        "options": ["Lower groups of organisms have simpler body design", "Asexual reproduction is common in lower groups", "Asexual reproduction is common in higher groups of organisms", "The high incidence of sexual reproduction in angiosperms and vertebrates"],
+        "correctOptionIndex": 2,
+        "explanation": "Lower groups of organisms have simpler body designs and commonly reproduce asexually, while higher groups like angiosperms and vertebrates have more complex sexual reproduction processes."
+      },
+      {
+        "id": "q57",
+        "text": "Offspring formed by sexual reproduction exhibit more variation than those formed by Asexual reproduction because:",
+        "options": ["Sexual reproduction is a lengthy process", "Gametes of parents have qualitatively different genetic composition", "Genetic material comes from parents of two different species", "Greater amount of DNA is involved in sexual reproduction"],
+        "correctOptionIndex": 1,
+        "explanation": "Sexual reproduction involves the fusion of gametes from two different individuals, leading to greater genetic variation in the offspring."
+      },
+      {
+        "id": "q58",
+        "text": "The liver’s functions are required for",
+        "options": ["thermoregulation", "osmoregulation.", "homeostasis", "each and every one of them"],
+        "correctOptionIndex": 3,
+        "explanation": "The liver plays a crucial role in maintaining homeostasis, thermoregulation, and osmoregulation."
+      },
+      {
+        "id": "q59",
+        "text": "During the catabolism of amino acids, the amino group is released.",
+        "options": ["deamination", "hydrolysis", "hydration", "ammunition"],
+        "correctOptionIndex": 0,
+        "explanation": "Deamination is the process by which the amino group is removed from amino acids during catabolism."
+      },
+      {
+        "id": "q60",
+        "text": "The only treatment for uremia is dialysis.",
+        "options": ["dialysis", "lithotripsy", "lung transplantation", "transplantation"],
+        "correctOptionIndex": 3,
+        "explanation": "Renal replacement therapy, including dialysis and kidney transplantation, is the most effective treatment for uremia."
+      },
+      {
+        "id": "q61",
+        "text": "This type of nephron is the most efficient at conserving body water.",
+        "options": ["Nephrons in the juxtamedullary region", "Cortical nephrons", "both (a) and (b) are true", "serotinal nephrons"],
+        "correctOptionIndex": 0,
+        "explanation": "Juxtamedullary nephrons are the most efficient at conserving body water due to their longer loops of Henle."
+      },
+      {
+        "id": "q62",
+        "text": "Which of the following is responsible for concentrated urine production?",
+        "options": ["proximal tubule", "Cortical nephrons", "distal tubule", "juxtamedullary nephron"],
+        "correctOptionIndex": 3,
+        "explanation": "Juxtamedullary nephrons are responsible for producing concentrated urine."
+      },
+      {
+        "id": "q63",
+        "text": "Even in the presence of ADH, which nephron segment is not permeable to water?",
+        "options": ["Collecting duct", "the Henle loop’s descending limb", "ascending limb of Henle’s loop", "a combination of (b) and (c) (c)"],
+        "correctOptionIndex": 2,
+        "explanation": "The ascending limb of Henle's loop is not permeable to water, even in the presence of ADH."
+      },
+      {
+        "id": "q64",
+        "text": "The process of leaves falling, which assists the plant in getting rid of accumulated wastes, is referred to as",
+        "options": ["ebony", "make a sacrifice", "excretophore", "excretophore"],
+        "correctOptionIndex": 2,
+        "explanation": "An excretophore is a plant cell that aids in the diffusion of waste matter from the body."
+      },
+      {
+        "id": "q65",
+        "text": "The action of an enzyme promotes active sodium uptake. This enzyme’s name is:",
+        "options": ["an increase in adrenaline", "aldosterone", "aldosterone", "antidiuretic"],
+        "correctOptionIndex": 1,
+        "explanation": "Aldosterone promotes active sodium uptake by regulating the expression and activity of the epithelial sodium channel (ENaC)."
+      },
+      {
+        "id": "q66",
+        "text": "Dogs’ respiratory tracts have specialized evaporative cooling.",
+        "options": ["woofing", "panting", "licking", "sighing"],
+        "correctOptionIndex": 1,
+        "explanation": "Panting is the primary method of evaporative cooling in dogs exposed to heat and/or exercise."
+      },
+      {
+        "id": "q67",
+        "text": "Which claim about homeostasis is false.",
+        "options": ["As a result, the internal environment’s fluctuations are extremely limited in comparison to those of the external environment.", "Homeostatic activities are regulated by a specific control system.", "Despite large changes in the external environment, homeostatic mechanisms maintain a constant internal environment.", "all the preceding"],
+        "correctOptionIndex": 2,
+        "explanation": "Homeostatic mechanisms maintain a nearly constant internal environment despite large changes in the external environment."
+      },
+      {
+        "id": "q68",
+        "text": "Homeostasis is best described by which of the following statements?",
+        "options": ["Maintaining a stable and unaltered state of the body.", "Stable equilibrium", "Keeping the internal environment near-constant.", "Changing the external environment to meet the body’s requirements."],
+        "correctOptionIndex": 0,
+        "explanation": "Homeostasis is the process through which the body maintains a nearly constant internal environment."
+      },
+      {
+        "id": "q69",
+        "text": "Which of the following characteristics of a system is most likely to result in a stable homeostatic system?",
+        "options": ["Unfavourable feedback", "Positive Reaction", "Redundancy is a term that refers to a situation in which", "Complicatedness"],
+        "correctOptionIndex": 0,
+        "explanation": "Negative feedback is common in homeostatic mechanisms and aids in the maintenance of stable systems."
+      },
+      {
+        "id": "q70",
+        "text": "Which of the following drug classes is not expected to lower blood pressure?",
+        "options": ["Agonists of the -adrenoceptor", "Angiotensin-Converting Enzyme (ACE) Inhibitors", "Antagonists of angiotensin II", "Anti-aldosterone drugs"],
+        "correctOptionIndex": 0,
+        "explanation": "Agonists of the -adrenoceptor are expected to raise blood pressure."
+      },
+      {
+        "id": "q71",
+        "text": "Which of the following hypertension statements is false?",
+        "options": ["Hypertension is a medical term that refers to high blood pressure.", "Headaches and dizziness are common symptoms of high blood pressure.", "Lifestyle changes can help manage hypertension in some cases.", "Hypertension raises the chances of a heart attack or stroke."],
+        "correctOptionIndex": 1,
+        "explanation": "Hypertension often has no symptoms, but it increases the risk of heart attacks and strokes."
+      },
+      {
+        "id": "q72",
+        "text": "Which of the following statements about glucose is incorrect?",
+        "options": ["Glucose is a sugar that is made up of monosaccharides.", "Both aerobic and anaerobic metabolism can metabolise glucose.", "A normal blood glucose level is between 4 and 7 mmol/l.", "Hypoglycemia refers to a high blood glucose level."],
+        "correctOptionIndex": 3,
+        "explanation": "Hypoglycemia refers to a low blood glucose level, not high."
+      },
+      {
+        "id": "q73",
+        "text": "Which of the following strategies will not help you return to a normal body temperature if you have a high body temperature?",
+        "options": ["Thermogenesis without shivering", "Excessive sweating", "Skin hair flattening", "Blood flow redistribution to the periphery"],
+        "correctOptionIndex": 0,
+        "explanation": "Thermogenesis without shivering is a technique for raising body temperature without shivering. All the other methods listed lower body temperature."
+      },
+      {
+        "id": "q74",
+        "text": "In calcium homeostasis, which of the following hormones is not important?",
+        "options": ["Calcitonin", "Thyroid hormone", "Cholecalciferol 1,25-dihydroxy", "Glucagon"],
+        "correctOptionIndex": 3,
+        "explanation": "Glucagon is not involved in calcium homeostasis."
+      },
+      {
+        "id": "q75",
+        "text": "In terms of calcium homeostasis, which of the following statements is false?",
+        "options": ["The extracellular calcium concentration in the parathyroid is measured.", "Osteoclast inhibition aids in the normalisation of high extracellular calcium concentrations.", "The effects of calcitonin and parathyroid hormone on extracellular calcium concentration are diametrically opposed.", "The effects of 1,25-dihydroxycholecalciferol and parathyroid hormone on extracellular calcium concentration are antagonistic."],
+        "correctOptionIndex": 3,
+        "explanation": "Both parathyroid hormone and 1,25-dihydroxycholecalciferol work to raise extracellular calcium levels."
+      },
+      {
+        "id": "q76",
+        "text": "In terms of glycogenolysis, which of the following statements is false?",
+        "options": ["Glycogenolysis is the process by which glucose is released into the bloodstream.", "Glycogenolysis aids in the correction of hypoglycemia", "Glycogenolysis is the process of converting monosaccharides into carbohydrates.", "Glucagon stimulates glycogenolysis."],
+        "correctOptionIndex": 2,
+        "explanation": "Glycogenolysis is the process of converting glycogen into glucose molecules, which helps to raise blood sugar levels."
+      },
+      {
+        "id": "q77",
+        "text": "_________ is an example of a viviparous animal.",
+        "options": ["Goat", "Duck", "Crocodile", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Goats are viviparous, meaning they give birth to live young."
+      },
+      {
+        "id": "q78",
+        "text": "__________ is an example of an oviparous animal.",
+        "options": ["Pigeon", "Elephant", "Sheep", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Pigeons are oviparous, meaning they lay eggs."
+      },
+      {
+        "id": "q79",
+        "text": "The ________ is an ovoviviparous animal.",
+        "options": ["Basking shark", "Bonobo", "Blue shark", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "Blue sharks are ovoviviparous, meaning the eggs develop inside the mother's body and hatch internally."
+      },
+      {
+        "id": "q80",
+        "text": "If a dog that barks when indoors is always let outside immediately, it will learn to bark whenever it wants to go outside. This change in the dog’s behavior is an example of:",
+        "options": ["classical conditioning", "operant conditioning", "insight", "imprinting"],
+        "correctOptionIndex": 1,
+        "explanation": "Operant conditioning involves learning through the consequences of behavior, such as rewards or punishments."
+      },
+      {
+        "id": "q81",
+        "text": "People who move into an apartment near railroad tracks are awakened at night each time they hear a train go by. After about a week, they can sleep through the night, even though the trains continue to run on the same schedule. The change in their sleeping behavior is an example of:",
+        "options": ["classical conditioning", "imprinting", "habituation", "insight"],
+        "correctOptionIndex": 2,
+        "explanation": "Habituation is a decrease in response to a repeated stimulus that is not relevant or important."
+      },
+      {
+        "id": "q82",
+        "text": "After a young duck imprints on a nonliving model of an adult duck, the young duck will:",
+        "options": ["then imprint on its mother", "then imprint on any real adult duck", "follow only that model", "follow any other kind of model"],
+        "correctOptionIndex": 2,
+        "explanation": "Imprinting is a form of learning where a young animal follows the first moving object it sees within a critical period after birth."
+      },
+      {
+        "id": "q83",
+        "text": "Insight is a form of behavior that:",
+        "options": ["is characterized by decreased responsiveness to unimportant stimuli", "involves random responses that lead to either reward or punishment", "involves applying something already learned to a new situation", "is performed correctly without any previous experience"],
+        "correctOptionIndex": 2,
+        "explanation": "Insight involves applying previously learned information to solve new problems."
+      },
+      {
+        "id": "q84",
+        "text": "In some species of balloon flies, males spin balloons of silk and carry them while flying. If a female approaches one of the males and accepts his balloon, the two will fly off to mate. This type of behavior is an example of:",
+        "options": ["aggression", "territorial defense", "courtship", "language"],
+        "correctOptionIndex": 2,
+        "explanation": "Courtship behaviors are displays used to attract and mate with a partner."
+      },
+      {
+        "id": "q85",
+        "text": "Young sea turtles head for the ocean immediately after they hatch. This behavior is most likely:",
+        "options": ["innate", "learned through trial and error", "classically conditioned", "the result of habituation"],
+        "correctOptionIndex": 0,
+        "explanation": "Innate behaviors are instinctive and do not require learning."
+      },
+      {
+        "id": "q86",
+        "text": "You could conclude that a behavior is innate rather than learned if you showed that:",
+        "options": ["the behavior is different in individuals that have had different experiences", "some individuals perform the behavior and some do not", "individuals become better at performing the behavior the more they practice it", "all individuals perform the behavior the same way each time"],
+        "correctOptionIndex": 3,
+        "explanation": "Innate behaviors are consistent across individuals and do not require practice or learning."
+      },
+      {
+        "id": "q87",
+        "text": "The Fisher’s lovebird builds its nest with thin strips of vegetation that it cuts with its beak. A closely related species, the peach-faced lovebird, cuts shorter strips for its nests. When these two species are interbred, the hybrid offspring cut strips of intermediate length for their nests. These observations suggest that this aspect of nest building is:",
+        "options": ["an inherited behavior", "the product of insight learning", "influenced by imprinting", "a behavior cycle"],
+        "correctOptionIndex": 0,
+        "explanation": "The intermediate behavior in hybrids suggests a genetic component to the nest-building behavior."
+      },
+      {
+        "id": "q88",
+        "text": "Geese that are exposed to a moving box during the first two days after hatching will imprint on the box. Geese that are totally isolated from any moving objects during the same period will never imprint on anything. These results show that:",
+        "options": ["young geese must see some type of box to imprint correctly.", "the first two days after hatching are a critical period for imprinting in geese.", "geese have an instinctive tendency to avoid moving, box-shaped objects.", "geese must be exposed to their mother more than two days after hatching to imprint on her."],
+        "correctOptionIndex": 1,
+        "explanation": "Imprinting occurs during a critical period shortly after birth."
+      },
+      {
+        "id": "q89",
+        "text": "The process in which an animal stops responding to a repeated stimulus is called:",
+        "options": ["habituation", "classical conditioning", "operant conditioning", "instinct"],
+        "correctOptionIndex": 0,
+        "explanation": "Habituation is the decrease in response to a repeated, non-threatening stimulus."
+      },
+      {
+        "id": "q90",
+        "text": "Any change in which a behavior is altered as a result of experience is called:",
+        "options": ["habituation", "conditioning", "innate behavior", "learning"],
+        "correctOptionIndex": 3,
+        "explanation": "Learning is the process by which behavior is modified through experience."
+      },
+      {
+        "id": "q91",
+        "text": "Aquarium fish often swim to the water’s surface when a person approaches. Their behavior has probably formed through:",
+        "options": ["instinct", "classical conditioning", "imprinting", "insight"],
+        "correctOptionIndex": 1,
+        "explanation": "Classical conditioning involves learning to associate a stimulus with a response, such as associating the approach of a person with feeding time."
+      },
+      {
+        "id": "q92",
+        "text": "Defending a territory can mean exclusive access to all of the following EXCEPT:",
+        "options": ["predators", "food supplies", "breeding areas", "places to raise young"],
+        "correctOptionIndex": 0,
+        "explanation": "Defending a territory typically involves protecting resources like food, breeding areas, and places to raise young, not predators."
+      },
+      {
+        "id": "q93",
+        "text": "What would be the best way for an animal to communicate its ownership of an area's resources to other individuals that visit the area when the owner is not around?",
+        "options": ["Use colors and patterns on its body as visual displays.", "Produce sound signals while patrolling the area.", "Mark the boundaries of the area with urine.", "Show aggression when approached by other individuals."],
+        "correctOptionIndex": 2,
+        "explanation": "Marking territory with urine or other scents can communicate ownership even when the animal is not present."
+      },
+      {
+        "id": "q94",
+        "text": "Closely related species often look similar but have courtship behaviors that are slightly different. One function of courtship in such species would be to:",
+        "options": ["increase competition between the species", "increase communication between the species.", "ensure that mating occurs between members of the same species.", "promote the evolution of new species through interbreeding."],
+        "correctOptionIndex": 2,
+        "explanation": "Courtship behaviors help ensure that mating occurs between members of the same species, preventing hybridization."
+      }
+    ]
+  }
+  

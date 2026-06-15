@@ -1,0 +1,189 @@
+{
+    "title": "Further on Sets",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following statements is FALSE?",
+        "options": [
+          "(a) 2∈A∪B implies that if 2∉A then 2∈B.",
+          "(b) {2,3}⊆A implies that 2∈A and 3∈A.",
+          "(c) A∩B⊇{2,3} implies that {2,3}⊆A and {2,3}⊆B.",
+          "(d) A−B⊇{3} and {2}⊆B implies that {2,3}⊆A∪B.",
+          "(e) {2}∈A and {3}∈A implies that {2,3}⊆A."
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "The statement {2}∈A and {3}∈A implies that {2,3}⊆A is false because {2}∈A and {3}∈A means that the sets {2} and {3} are elements of A, not that 2 and 3 are elements of A."
+      },
+      {
+        "id": "q2",
+        "text": "Let A={0,1} and B={a,b,c}. Suppose A is listed in lexicographic order based on 0<10 < 1 and B is in alphabetical order. If A×B×A is listed in lexicographic order, then the next element after ((1,0),c,(1,1)) is:",
+        "options": [
+          "(a) ((1,0),a,(0,0))",
+          "(b) ((1,1),c,(0,0))",
+          "(c) ((1,1),a,(0,0))",
+          "(d) ((1,1),a,(1,1))",
+          "(e) ((1,1),b,(1,1))"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "In lexicographic order, after ((1,0),c,(1,1)), the next element is ((1,1),a,(0,0))."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements is TRUE?",
+        "options": [
+          "(a) For all sets A, B, and C, A−(B−C).",
+          "(b) For all sets A, B, and C, (A−B)∩(C−B).",
+          "(c) For all sets A, B, and C, (A−B)∩(C−B).",
+          "(d) For all sets A, B, and C, if A∩C=B∩C.",
+          "(e) For all sets A, B, and C, if A∪C=B∪C."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The statement 'For all sets A, B, and C, if A∩C=B∩C' is true because it implies that A and B must be equal when intersected with C."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following statements is FALSE?",
+        "options": [
+          "(a) C−(B∪A)=(C−B)−A",
+          "(b) A−(C∪B)=(A−B)−C",
+          "(c) B−(A∪C)=(B−C)−A",
+          "(d) A−(B∪C)=(B−C)−A",
+          "(e) A−(B∪C)=(A−C)−B"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The statement A−(B∪C)=(B−C)−A is false because the left side represents elements in A not in B or C, while the right side represents elements in B not in C or A."
+      },
+      {
+        "id": "q5",
+        "text": "Consider the true theorem, 'For all sets A and B, if A⊆B then A∩Bc=∅'. Which of the following statements is NOT equivalent to this statement:",
+        "options": [
+          "(a) For all sets Ac and B, if A⊆B then Ac∩Bc=∅.",
+          "(b) For all sets A and B, if Ac⊆B then Ac∩Bc=∅.",
+          "(c) For all sets Ac and Bc, if A⊆Bc then A∩B=∅.",
+          "(d) For all sets Ac and Bc, if Ac⊆Bc then Ac∩B=∅.",
+          "(e) For all sets Ac and Bc, if Ac⊇B then A∩B=∅."
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "The statement 'For all sets Ac and Bc, if Ac⊇B then A∩B=∅' is not equivalent to the original theorem."
+      },
+      {
+        "id": "q6",
+        "text": "The power set P((A×B)∪(B×A)) has the same number of elements as the power set P((A×B)∪(A×B)) if and only if:",
+        "options": [
+          "(a) A=B",
+          "(b) A=∅ or B=∅",
+          "(c) B=∅ or A=B",
+          "(d) A=∅ or B=∅ or A=B",
+          "(e) A=∅ or B=∅ or A∩B=∅"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The power sets have the same number of elements if A=∅, B=∅, or A=B."
+      },
+      {
+        "id": "q7",
+        "text": "Let f:X→Y. Consider the statement, 'For all subsets C and D of Y, f-1(C∩Dc)= f-1(C)∩[f−1(D)]c.' This statement is:",
+        "options": [
+          "(a) True and equivalent to: For all subsets C and D of Y, f^{-1}(C) - f^{-1}(D).",
+          "(b) False and equivalent to: For all subsets C and D of Y, = f^{-1}(C) - f^{-1}(D).",
+          "(c) True and equivalent to: For all subsets C and D of Y, = f^{-1}(C) - [f^{-1}(D)]^c.",
+          "(d) False and equivalent to: For all subsets C and D of Y, = f^{-1}(C) - [f^{-1}(D)]^c.",
+          "(e) True and equivalent to: For all subsets C and D of Y, = [f^{-1}(C)]^c - f^{-1}(D)."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The statement is false and equivalent to the given expression."
+      },
+      {
+        "id": "q8",
+        "text": "Define f(n) = n^2 + 1 - (-1)^n * 4 for all n∈Z. Which is correct?",
+        "options": [
+          "(a) f is not a function from Z→Z because n^2∉Z.",
+          "(b) f is a function and is onto and one-to-one.",
+          "(c) f is a function and is not onto but is one-to-one.",
+          "(d) f is a function and is not onto and not one-to-one.",
+          "(e) f is a function and is onto but not one-to-one."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The function f is not onto and not one-to-one."
+      },
+      {
+        "id": "q9",
+        "text": "The number of partitions of {1,2,3,4,5} into three blocks is S(5,3) = 25. The total number of functions f:{1,2,3,4,5}→{1,2,3,4} with |Image(f)| = 3 is:",
+        "options": [
+          "(a) 4×64",
+          "(b) 4×254",
+          "(c) 25×625",
+          "(d) 4×25×64",
+          "(e) 3×25×63"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The total number of such functions is calculated by considering the partitions and possible images."
+      },
+      {
+        "id": "q10",
+        "text": "Let f:X→Y and g:Y→Z. Let h=g∘f:X→Z. Suppose g is one-to-one and onto. Which of the following is FALSE?",
+        "options": [
+          "(a) If f is one-to-one, then h is one-to-one and onto.",
+          "(b) If f is not onto, then h is not onto.",
+          "(c) If f is not one-to-one, then h is not one-to-one.",
+          "(d) If f is one-to-one, then h is one-to-one.",
+          "(e) If f is onto, then h is onto."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The statement 'If f is not onto, then h is not onto' is false because g being one-to-one and onto can still make h onto."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following statements is FALSE?",
+        "options": [
+          "(a) {2,3,4}⊆A implies that 2∈A and {3,4}⊆A.",
+          "(b) {2,3,4}∈A and {2,3}∈B implies that {4}⊆A−B.",
+          "(c) A∩B⊇{2,3,4} implies that {2,3,4}⊆A and {2,3,4}⊆B.",
+          "(d) A−B⊇{3,4} and {1,2}⊆B implies that {1,2,3,4}⊆A∪B.",
+          "(e) {2,3}⊆A∪B implies that if {2,3}∩A=∅, then {2,3}⊆B."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The statement '{2,3,4}⊆A implies that 2∈A and {3,4}⊆A' is false because {2,3,4}⊆A implies that all elements 2, 3, and 4 are in A."
+      },
+      {
+        "id": "q12",
+        "text": "Let A={0,1} and B={a,b,c}. Suppose A is listed in lexicographic order based on 0<10 < 1 and B is listed in lexicographic order based on a<b<c. If A×B is listed in lexicographic order, then the next element after ((0,1,1),(c,c,c),(1,1,1)) is:",
+        "options": [
+          "(a) ((1,0,1),(a,a,b),(0,0,0))",
+          "(b) ((1,0,0),(b,a,a),(0,0,0))",
+          "(c) ((1,0,0),(a,a,a),(0,0,1))",
+          "(d) ((1,0,0),(a,a,a),(1,0,0))",
+          "(e) ((1,0,0),(a,a,a),(0,0,0))"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "In lexicographic order, after ((0,1,1),(c,c,c),(1,1,1)), the next element is ((1,0,0),(a,a,a),(0,0,0))."
+      },
+      {
+        "id": "q13",
+        "text": "Two numbers have a GCF of 18 and an LCM of 1080. If one of the numbers is 90, what is the other number?",
+        "options": [
+          "A 174",
+          "B 216",
+          "C 342",
+          "D 108"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using the relationship GCF(a, b) × LCM(a, b) = a × b, we find the other number to be 108."
+      },
+      {
+        "id": "q14",
+        "text": "Three numbers have a GCF of 12 and an LCM of 27,000. The sum of the three numbers is 750. If one of the numbers is 180, find the other two numbers.",
+        "options": [
+          "A 70 and 500",
+          "B 300 and 250",
+          "C 60 and 510",
+          "D 30 and 540"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Using the relationship GCF(a, b, c) × LCM(a, b, c) = a × b × c and the given sum, the other two numbers are 300 and 250."
+      }
+    ]
+  }
+  

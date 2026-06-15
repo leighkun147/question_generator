@@ -1,0 +1,172 @@
+{
+    "title": "Climate Classification and Climate Region",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 14,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following criteria is not used by an empirical classification system?",
+        "options": [
+          "Perception of habitability in the zones",
+          "Temperature",
+          "Precipitation",
+          "Air masses"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Perception of habitability in the zones is not used by an empirical classification system."
+      },
+      {
+        "id": "q2",
+        "text": "Which classification system combines the fundamentals of the empirical and genetic classification schemes?",
+        "options": [
+          "Simplified Köppen",
+          "Modified Köppen",
+          "Trewartha’s",
+          "All"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All classification systems combine the fundamentals of the empirical and genetic classification schemes."
+      },
+      {
+        "id": "q3",
+        "text": "Which one denotes hot summer and the third-order subdivisions in Mesothermal climates?",
+        "options": ["a", "b", "c", "d"],
+        "correctOptionIndex": 1,
+        "explanation": "The letter 'b' denotes hot summer and the third-order subdivisions in Mesothermal climates."
+      },
+      {
+        "id": "q4",
+        "text": "The region’s climate is categorized as savanna, with equatorial westerlies and inter-tropical convergence dominating in the summer and dry trade winds or subtropical anticyclones dominating in the winter.",
+        "options": [
+          "Tropical Wet and Dry Climate (Aw)",
+          "Monsoon Climate (Am)",
+          "Tropical Wet Climate (Af)",
+          "None"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The region’s climate is categorized as Tropical Wet and Dry Climate (Aw)."
+      },
+      {
+        "id": "q5",
+        "text": "Why are genetic schemes more difficult to implement and less successful overall even though they are scientifically more desirable?",
+        "options": [
+          "They require complex data and analysis",
+          "They are not based on scientific principles",
+          "They do not provide useful classifications",
+          "They are widely accepted and easy to use"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Genetic schemes require complex data and analysis."
+      },
+      {
+        "id": "q6",
+        "text": "Why is Köppen’s scheme commonly used for classifying world climate although it has some major limitations?",
+        "options": [
+          "It is easy to understand and apply",
+          "It is the only available classification system",
+          "It considers all climatic factors",
+          "It is not used widely"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Köppen’s scheme is easy to understand and apply."
+      },
+      {
+        "id": "q7",
+        "text": "What are the climatic factors not considered by Köppen’s climatic classification system?",
+        "options": [
+          "Precipitation amount and temperature",
+          "Solar radiation and wind patterns",
+          "Vegetation cover and landforms",
+          "Both B and C"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Köppen’s climatic classification system does not consider solar radiation, wind patterns, vegetation cover, and landforms."
+      },
+      {
+        "id": "q8",
+        "text": "What are the characteristic features of the dry climate?",
+        "options": [
+          "High humidity and frequent rainfall",
+          "Low precipitation and high evaporation",
+          "Extreme cold and heavy snowfall",
+          "Mild temperatures and moderate rainfall"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Dry climate is characterized by low precipitation and high evaporation."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the climatic regions are influenced most by the migration of the inter-tropical convergence zone (ITCZ)?",
+        "options": [
+          "Polar regions",
+          "Temperate regions",
+          "Tropical regions",
+          "Desert regions"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Tropical regions are influenced most by the migration of the inter-tropical convergence zone (ITCZ)."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the climatic regions is most influenced by upper air stability and subsidence?",
+        "options": [
+          "Equatorial regions",
+          "Polar regions",
+          "Tropical deserts",
+          "Mountainous regions"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Tropical deserts are most influenced by upper air stability and subsidence."
+      },
+      {
+        "id": "q11",
+        "text": "Why does solar energy insolation on a given day strike the surface at a decreasing angle from 90° to 0°?",
+        "options": [
+          "Due to the Earth's rotation",
+          "Because of atmospheric interference",
+          "Due to the curvature of the Earth",
+          "Both A and C"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Solar energy insolation strikes the surface at a decreasing angle due to the Earth's rotation and curvature."
+      },
+      {
+        "id": "q12",
+        "text": "How does the Earth-Sun relationship affect the spatial and temporal distribution of energy?",
+        "options": [
+          "By causing seasonal variations in temperature and daylight",
+          "By maintaining a constant climate everywhere",
+          "By preventing energy distribution",
+          "By blocking solar radiation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Earth-Sun relationship causes seasonal variations in temperature and daylight."
+      },
+      {
+        "id": "q13",
+        "text": "How does insolation at the water’s surface or the land’s surface affect temperature variation?",
+        "options": [
+          "Water heats up and cools down slower than land",
+          "Land and water heat and cool at the same rate",
+          "Land retains more heat than water",
+          "Water does not absorb solar radiation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Water heats up and cools down slower than land."
+      },
+      {
+        "id": "q14",
+        "text": "What is the difference between the maritime effect and continentality when examining the climate of selected cities at the same latitude?",
+        "options": [
+          "Maritime climates have less temperature variation, while continental climates have more extreme temperatures",
+          "Continental climates have milder temperatures than maritime climates",
+          "Maritime climates experience more desert conditions",
+          "There is no significant difference between the two"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Maritime climates have less temperature variation, while continental climates have more extreme temperatures."
+      }
+    ]
+  }
+  

@@ -1,0 +1,107 @@
+{
+    "title": "Introduction to Biology",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 14,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Professor Tilahun Yilma is an internationally renowned scientist. What is his contribution to the world?",
+        "options": ["Developed sorghum resistant to drought", "Developed a vaccine using genetic engineering", "Conducted research on the molluscicidal effect of endod", "Preserved many different traditional crop varieties"],
+        "correctOptionIndex": 1,
+        "explanation": "Professor Tilahun Yilma is known for developing a vaccine using genetic engineering."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following research institutes works on leprosy?",
+        "options": ["Armauer Hansen Research Institute (AHRI)", "Ethiopian Health and Nutrition Research Institute (EHNRI)", "Ethiopian Institute of Agricultural Research (EIAR)", "Aklilu Lemma Institute of Pathobiology (ALIPB)"],
+        "correctOptionIndex": 0,
+        "explanation": "The Armauer Hansen Research Institute (AHRI) conducts research on leprosy."
+      },
+      {
+        "id": "q3",
+        "text": "A renowned Ethiopian biomedical scientist and a long-serving professor at Addis Ababa University is:",
+        "options": ["Professor Beyene Petros", "Professor Gebisa Ejeta", "Professor Yalemtsehay Mekonnen", "Professor Sebsebe Demissew"],
+        "correctOptionIndex": 0,
+        "explanation": "Professor Beyene Petros is a renowned biomedical scientist and professor at Addis Ababa University."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following research institutes works on crop and livestock improvement?",
+        "options": ["Ethiopian Health and Nutrition Research Institute", "The Institute of Biodiversity Conservation", "Armauer Hansen Research Institute", "Ethiopian Institute of Agricultural Research (EIAR)"],
+        "correctOptionIndex": 3,
+        "explanation": "The Ethiopian Institute of Agricultural Research (EIAR) focuses on crop and livestock improvement."
+      },
+      {
+        "id": "q5",
+        "text": "Which Ethiopian biologist is internationally acclaimed for saving the genetic diversity of Ethiopia’s domestic plants?",
+        "options": ["Professor Legesse Negash", "Professor Sebsebe Demissew", "Dr. Melaku Worede", "Dr. Gebisa Ejeta"],
+        "correctOptionIndex": 2,
+        "explanation": "Dr. Melaku Worede is known for preserving the genetic diversity of Ethiopia’s domestic plants."
+      },
+      {
+        "id": "q6",
+        "text": "Which institution carries out research into leprosy and tuberculosis?",
+        "options": ["Institute of Biodiversity Conservation", "Armauer Hansen Research Institute (AHRI)", "Ethiopian Institute of Agricultural Research", "Ethiopian Health and Nutrition Research Institute"],
+        "correctOptionIndex": 1,
+        "explanation": "The Armauer Hansen Research Institute (AHRI) conducts research on leprosy and tuberculosis."
+      },
+      {
+        "id": "q7",
+        "text": "Which renowned Ethiopian biologist has been honored for developing high-yielding strains of sorghum?",
+        "options": ["Dr. Aklilu Lemma", "Professor Beyene Petros", "Dr. Gebisa Ejeta", "Professor Tilahun Yilma"],
+        "correctOptionIndex": 2,
+        "explanation": "Dr. Gebisa Ejeta is known for developing high-yielding strains of sorghum."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is NOT among the research areas of the Ethiopian Institute of Agricultural Research (EIAR)?",
+        "options": ["Development of crop technology", "Managing livestock", "Mechanized farming", "Vectors of diseases"],
+        "correctOptionIndex": 3,
+        "explanation": "Research on vectors of diseases is not a primary focus of the Ethiopian Institute of Agricultural Research (EIAR)."
+      },
+      {
+        "id": "q9",
+        "text": "All of the following are research areas of Aklilu Lemma Institute of Pathobiology (ALIPB) EXCEPT:",
+        "options": ["Human parasitic diseases", "Vectors of diseases and their control", "Nutritional state of mothers and babies", "Animal health and diseases"],
+        "correctOptionIndex": 2,
+        "explanation": "The nutritional state of mothers and babies is not a primary research area of ALIPB."
+      },
+      {
+        "id": "q10",
+        "text": "Which Ethiopian evolutionist discovered old human skulls that have a significant impact on human evolution?",
+        "options": ["Professor Legesse Negash", "Professor Mogessie Ashenafi", "Professor Ensermu Kelbessa", "Dr. Berhane Asfaw"],
+        "correctOptionIndex": 3,
+        "explanation": "Dr. Berhane Asfaw discovered old human skulls that significantly impacted the understanding of human evolution."
+      },
+      {
+        "id": "q11",
+        "text": "Professor Yalemtsehay Mekonnen is a renowned biologist known for her contribution to:",
+        "options": ["The discovery of endod as a control for schistosomiasis", "The development of hybrid sorghum resistant to drought", "The assessment of the impact of chemical pesticide hazards on humans", "The preservation of different traditional crop varieties"],
+        "correctOptionIndex": 2,
+        "explanation": "Professor Yalemtsehay Mekonnen is known for her work on the impact of chemical pesticide hazards on humans."
+      },
+      {
+        "id": "q12",
+        "text": "Which Ethiopian biological research institute is conducting research on leprosy and other diseases?",
+        "options": ["Armauer Hansen Research Institute (AHRI)", "Aklilu Lemma Institute of Pathobiology (ALIPB)", "Institute of Biodiversity Conservation", "Ethiopian Institute of Agricultural Research"],
+        "correctOptionIndex": 0,
+        "explanation": "The Armauer Hansen Research Institute (AHRI) conducts research on leprosy and other diseases."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following institutes is involved in the conservation of genes of plants and animals?",
+        "options": ["Ethiopian Health and Nutrition Research Institute", "Armauer Hansen Research Institute", "Aklilu Lemma Institute of Pathobiology", "Institute of Biodiversity Conservation"],
+        "correctOptionIndex": 3,
+        "explanation": "The Institute of Biodiversity Conservation focuses on the conservation of genes of plants and animals."
+      },
+      {
+        "id": "q14",
+        "text": "The Institute of Biodiversity Conservation is one of Ethiopia’s biological research institutes attempting to conserve the country’s genetic resources. Its major research efforts focus on all of the following EXCEPT:",
+        "options": ["Microorganism conservation", "Animal conservation", "Soil conservation", "Plant conservation"],
+        "correctOptionIndex": 2,
+        "explanation": "Soil conservation is not a primary focus of the Institute of Biodiversity Conservation."
+      }
+    ]
+  }
+  

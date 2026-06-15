@@ -1,0 +1,212 @@
+{
+    "title": "Human,Health,Nutrition,and disease",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 29,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Bile is produced and secreted by:",
+        "options": ["Gall bladder", "Pancreas", "Spleen", "Liver"],
+        "correctOptionIndex": 3,
+        "explanation": "Bile is produced by the liver."
+      },
+      {
+        "id": "q2",
+        "text": "The main function of intestinal villi is:",
+        "options": ["Stimulate peristalsis", "Prevent antiperistalsis", "Provide large surface area for absorption", "Distribute digestive enzymes uniformly"],
+        "correctOptionIndex": 2,
+        "explanation": "Intestinal villi prevent antiperistalsis."
+      },
+      {
+        "id": "q3",
+        "text": "Major function of HCl of gastric juice is:",
+        "options": ["Providing acidic medium for pepsin", "Kill microorganisms", "Dissolve food", "Facilitate absorption of food"],
+        "correctOptionIndex": 0,
+        "explanation": "HCl provides an acidic medium for pepsin."
+      },
+      {
+        "id": "q4",
+        "text": "The end product of fat digestion is:",
+        "options": ["Glucose", "Fatty acids and glycerol", "Amino acids", "Alkaloids"],
+        "correctOptionIndex": 1,
+        "explanation": "Fat digestion produces fatty acids and glycerol."
+      },
+      {
+        "id": "q5",
+        "text": "The action of bile can be called:",
+        "options": ["Oxidation", "Emulsification", "Esterification", "Dehydrogenation"],
+        "correctOptionIndex": 1,
+        "explanation": "Bile emulsifies fats for digestion."
+      },
+      {
+        "id": "q6",
+        "text": "Saliva converts:",
+        "options": ["Proteins into amino acids", "Glycogen into glucose", "Starch into maltose", "Fats into vitamins"],
+        "correctOptionIndex": 1,
+        "explanation": "Saliva converts glycogen into glucose."
+      },
+      {
+        "id": "q7",
+        "text": "Which set is mixed with the food in small intestine?",
+        "options": ["Saliva, gastric juice, bile", "Gastric juice, bile, pancreatic juice", "Bile, pancreatic juice, succus entericus", "Bile, pancreatic juice and saliva"],
+        "correctOptionIndex": 2,
+        "explanation": "Bile, pancreatic juice, and succus entericus are mixed in the small intestine."
+      },
+      {
+        "id": "q8",
+        "text": "A good source of lipase is:",
+        "options": ["Saliva", "Gastric juice", "Bile", "Pancreatic juice"],
+        "correctOptionIndex": 2,
+        "explanation": "Pancreatic juice is a good source of lipase."
+      },
+      {
+        "id": "q9",
+        "text": "Ptyalin is an enzyme present in:",
+        "options": ["Gastric juice", "Pancreatic juice", "Intestinal juice", "Saliva"],
+        "correctOptionIndex": 1,
+        "explanation": "Ptyalin is present in pancreatic juice."
+      },
+      {
+        "id": "q10",
+        "text": "Which one does not produce any digestive enzyme?",
+        "options": ["Pancreas", "Liver", "Stomach", "Duodenum"],
+        "correctOptionIndex": 1,
+        "explanation": "The liver does not produce any digestive enzymes."
+      },
+      {
+        "id": "q11",
+        "text": "The number of salivary glands present in human beings is:",
+        "options": ["5 pairs", "4 pairs", "3 pairs", "2 pairs"],
+        "correctOptionIndex": 2,
+        "explanation": "Humans have 3 pairs of salivary glands."
+      },
+      {
+        "id": "q12",
+        "text": "Largest gland in the body is:",
+        "options": ["Liver", "Pancreas", "Gastric gland", "Adrenal"],
+        "correctOptionIndex": 0,
+        "explanation": "The liver is the largest gland in the body."
+      },
+      {
+        "id": "q13",
+        "text": "CO2 and O2 balance in atmosphere is due to:",
+        "options": ["Photorespiration", "Photosynthesis", "Respiration", "Leaf anatomy"],
+        "correctOptionIndex": 1,
+        "explanation": "CO2 and O2 balance is due to photosynthesis."
+      },
+      {
+        "id": "q14",
+        "text": "During photosynthesis the oxygen in glucose comes from:",
+        "options": ["Water", "Carbon dioxide", "Both from water and carbon dioxide", "Oxygen in air"],
+        "correctOptionIndex": 0,
+        "explanation": "Oxygen in glucose comes from water."
+      },
+      {
+        "id": "q15",
+        "text": "With regards to natural eating habits, a human is:",
+        "options": ["An herbivore", "A carnivore", "An omnivore", "A granivore"],
+        "correctOptionIndex": 2,
+        "explanation": "Humans are omnivores."
+      },
+      {
+        "id": "q16",
+        "text": "Muscular contractions of alimentary canal are:",
+        "options": ["Circulation", "Deglutition", "Peristalsis", "Churning"],
+        "correctOptionIndex": 2,
+        "explanation": "Muscular contractions of the alimentary canal are peristalsis."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following regions of the alimentary canal of man does not secrete a digestive enzyme?",
+        "options": ["Oesophagus", "Stomach", "Duodenum", "Mouth"],
+        "correctOptionIndex": 0,
+        "explanation": "The oesophagus does not secrete a digestive enzyme."
+      },
+      {
+        "id": "q18",
+        "text": "Saliva has the enzyme:",
+        "options": ["Pepsin", "Ptyalin", "Trypsin", "Rennin"],
+        "correctOptionIndex": 1,
+        "explanation": "Saliva contains the enzyme ptyalin."
+      },
+      {
+        "id": "q19",
+        "text": "Pepsin digests:",
+        "options": ["Proteins into amino acids", "Glycogen into glucose", "Starch into maltose", "Fats into vitamins"],
+        "correctOptionIndex": 0,
+        "explanation": "Pepsin digests proteins into amino acids."
+      },
+      {
+        "id": "q20",
+        "text": "If the stomach did not produce any hydrochloric acid, which enzyme will not function?",
+        "options": ["Ptyalin", "Trypsin", "Pepsin", "Collagenase"],
+        "correctOptionIndex": 2,
+        "explanation": "Pepsin requires hydrochloric acid to function."
+      },
+      {
+        "id": "q21",
+        "text": "Chief function of bile is:",
+        "options": ["To digest fat by enzymatic action", "To emulsify fat for digestion", "To eliminate waste product", "To regulate process of digestion"],
+        "correctOptionIndex": 1,
+        "explanation": "Bile emulsifies fat for digestion."
+      },
+      {
+        "id": "q22",
+        "text": "Where is bile produced?",
+        "options": ["In gall bladder", "In blood", "In liver", "In spleen"],
+        "correctOptionIndex": 2,
+        "explanation": "Bile is produced in the liver."
+      },
+      {
+        "id": "q23",
+        "text": "The part of respiration where oxygen and carbon dioxide are exchanged in the capillaries lining the alveoli in the lungs is:",
+        "options": ["Pulmonary ventilation", "External respiration", "Transport of respiratory gases", "Internal respiration"],
+        "correctOptionIndex": 2,
+        "explanation": "Oxygen and carbon dioxide are exchanged in the capillaries lining the alveoli."
+      },
+      {
+        "id": "q24",
+        "text": "The part of respiration where oxygen and carbon dioxide are exchanged in the body's tissue cells is:",
+        "options": ["Pulmonary ventilation", "External respiration", "Transport of respiratory gases", "Internal respiration"],
+        "correctOptionIndex": 3,
+        "explanation": "Oxygen and carbon dioxide are exchanged in the tissue cells during internal respiration."
+      },
+      {
+        "id": "q25",
+        "text": "The organs of the respiratory system include all of the following EXCEPT:",
+        "options": ["Nose", "Trachea", "Lungs", "Body tissues"],
+        "correctOptionIndex": 3,
+        "explanation": "The respiratory system includes the nose, trachea, and lungs."
+      },
+      {
+        "id": "q26",
+        "text": "The organs of the respiratory zone of the respiratory system include all of the following EXCEPT:",
+        "options": ["Trachea", "Small bronchioles", "Alveolar ducts", "Alveoli"],
+        "correctOptionIndex": 3,
+        "explanation": "The respiratory zone includes the trachea, small bronchioles, and alveoli."
+      },
+      {
+        "id": "q27",
+        "text": "The organ of the respiratory system where air is warmed, moistened, and cleaned is the:",
+        "options": ["Nose", "Pharynx", "Larynx", "Trachea", "All of the above"],
+        "correctOptionIndex": 4,
+        "explanation": "Air is warmed, moistened, and cleaned in the nose, pharynx, larynx, and trachea."
+      },
+      {
+        "id": "q28",
+        "text": "The organ of the respiratory system that closes when food is being swallowed is the:",
+        "options": ["Nose", "Pharynx", "Larynx", "Trachea", "All of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The pharynx closes when food is being swallowed."
+      },
+      {
+        "id": "q29",
+        "text": "The lungs are covered by a two-layer membrane called the:",
+        "options": ["Pleura", "Diaphragm", "Respiratory membrane", "Intercostal muscles"],
+        "correctOptionIndex": 2,
+        "explanation": "The lungs are covered by the pleura."
+      }
+    ]
+  }
+  

@@ -1,0 +1,212 @@
+{
+    "title": "Global and Regional Developments Since 1945Global and Regional Developments Since 1945",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 17,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The permanent headquarters of the United Nations Organization is located in:",
+        "options": [
+          "Geneva",
+          "New York",
+          "Paris",
+          "London"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The UN headquarters has been located in New York City since its establishment."
+      },
+      {
+        "id": "q2",
+        "text": "The judicial body of the UN, the International Court of Justice, is situated in:",
+        "options": [
+          "The Hague",
+          "Brussels",
+          "Washington, D.C.",
+          "Rome"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The International Court of Justice (ICJ) is located in The Hague, Netherlands."
+      },
+      {
+        "id": "q3",
+        "text": "Who was the founder of the Zionist Movement?",
+        "options": [
+          "David Ben-Gurion",
+          "Theodor Herzl",
+          "Chaim Weizmann",
+          "Golda Meir"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Theodor Herzl founded the modern Zionist movement in the late 19th century."
+      },
+      {
+        "id": "q4",
+        "text": "The 1917 British decree that favored the establishment of a national homeland for the Jews in Palestine is known as:",
+        "options": [
+          "The Mandate for Palestine",
+          "The Balfour Declaration",
+          "The Camp David Accords",
+          "The Treaty of Versailles"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Balfour Declaration of 1917 expressed British support for a Jewish homeland in Palestine."
+      },
+      {
+        "id": "q5",
+        "text": "What was the first major conflict between the Jews and the Arabs?",
+        "options": [
+          "The Six-Day War",
+          "The First Arab-Israeli War (1948)",
+          "The Yom Kippur War",
+          "The Suez Crisis"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The First Arab-Israeli War in 1948 began immediately after Israel declared independence."
+      },
+      {
+        "id": "q6",
+        "text": "After 1979, Israel and Egypt entered normal diplomatic relations through the:",
+        "options": [
+          "Oslo Accords",
+          "Camp David Accords",
+          "Balfour Declaration",
+          "Sykes-Picot Agreement"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Camp David Accords led to the normalization of relations between Israel and Egypt."
+      },
+      {
+        "id": "q7",
+        "text": "Gorbachev proposed major economic and political reforms known as:",
+        "options": [
+          "Glasnost",
+          "Perestroika",
+          "Détente",
+          "Communism"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Perestroika was Gorbachev's program of economic restructuring in the Soviet Union."
+      },
+      {
+        "id": "q8",
+        "text": "Gorbachev's reform that allowed an extraordinarily broad public discussion and criticism of Soviet history and Soviet Communist Party policy was called:",
+        "options": [
+          "Perestroika",
+          "Glasnost",
+          "The Brezhnev Doctrine",
+          "The Warsaw Pact"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Glasnost was Gorbachev's policy of increased openness and transparency in government institutions."
+      },
+      {
+        "id": "q9",
+        "text": "What were the two legal instruments that became the basis for the Nuremberg trial?",
+        "options": [
+          "The Geneva Conventions and The Atlantic Charter",
+          "The Treaty of Versailles and The UN Charter",
+          "The London Charter and The Moscow Declaration",
+          "The Kellogg-Briand Pact and The Yalta Agreement"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The Nuremberg trials were based on The London Charter and The Moscow Declaration."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following were founding member states of NATO?",
+        "options": [
+          "USA, USSR, China, France",
+          "USA, Canada, UK, France",
+          "Germany, Italy, Japan, Spain",
+          "Brazil, Argentina, Mexico, Chile"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The USA, Canada, UK, and France were among NATO's founding members in 1949."
+      },
+      {
+        "id": "q11",
+        "text": "Why could NAM not be developed into an independent 'force'?",
+        "options": [
+          "Due to internal economic instability",
+          "Because of interference by superpowers",
+          "Lack of military strength",
+          "Limited diplomatic recognition"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Non-Aligned Movement's effectiveness was limited by superpower interference during the Cold War."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following are the three major themes that characterized US post-war history?",
+        "options": [
+          "Economic growth, civil rights movement, Cold War policies",
+          "Industrial decline, territorial expansion, space race",
+          "Isolationism, colonial expansion, economic recession",
+          "Peacekeeping missions, trade protectionism, energy crisis"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Post-war US history was significantly shaped by economic growth, the civil rights movement, and Cold War policies."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following were major conflicts in the post-war Middle East?",
+        "options": [
+          "The Korean War and Vietnam War",
+          "The Six-Day War and Yom Kippur War",
+          "The Gulf War and Cuban Missile Crisis",
+          "The Crimean War and American Civil War"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Six-Day War (1967) and Yom Kippur War (1973) were major Arab-Israeli conflicts."
+      },
+      {
+        "id": "q14",
+        "text": "What was the long-term significance of the Suez Crisis?",
+        "options": [
+          "It strengthened European colonialism in Africa",
+          "It marked the decline of British and French influence in the Middle East",
+          "It established NATO dominance in global politics",
+          "It increased the power of the League of Nations"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Suez Crisis of 1956 marked the decline of British and French influence in the Middle East."
+      },
+      {
+        "id": "q15",
+        "text": "What were the motives of the OPEC countries in forcing up the price of oil?",
+        "options": [
+          "To reduce global dependence on oil",
+          "To gain political leverage against Western countries",
+          "To promote alternative energy sources",
+          "To encourage economic competition among oil producers"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "OPEC countries used oil prices as political leverage against Western nations."
+      },
+      {
+        "id": "q16",
+        "text": "What were the names given to the period that followed the end of the Cold War?",
+        "options": [
+          "The Post-Colonial Era and the Age of Imperialism",
+          "The Information Age and the Era of Globalization",
+          "The Age of Enlightenment and the Great Depression",
+          "The Space Age and the Nuclear Arms Race"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The post-Cold War period is known as the Information Age and the Era of Globalization."
+      },
+      {
+        "id": "q17",
+        "text": "What were the phenomena responsible for the degeneration of the illusion of harmony at the end of the Cold War?",
+        "options": [
+          "Economic collapse of Western countries and global pandemics",
+          "The rise of nationalism, ethnic conflicts, and economic crises",
+          "The decline of communism and technological stagnation",
+          "The expansion of colonial empires and the spread of socialism"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The post-Cold War period saw increased nationalism, ethnic conflicts, and economic instability."
+      }
+    ]
+  }

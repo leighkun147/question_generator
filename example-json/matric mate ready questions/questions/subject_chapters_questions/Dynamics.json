@@ -1,0 +1,394 @@
+{
+    "title": "Dynamics",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 55,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What causes the motion of a body which is initially in the state of rest?",
+        "options": ["Force", "Displacement", "Speed", "Velocity"],
+        "correctOptionIndex": 0,
+        "explanation": "The first law of motion states that a body remains in the state of motion or in the state of rest until and unless an external force is applied on it. Hence, the answer is force. This is also known as the law of inertia."
+      },
+      {
+        "id": "q2",
+        "text": "People sitting in a moving bus experience a jerk when the bus stops. This is due to _____",
+        "options": ["Inertia of motion", "Inertia of rest", "Inertia of turning", "Inertia of acceleration"],
+        "correctOptionIndex": 0,
+        "explanation": "When the bus stops, the people sitting in it experience a jerk. This is because, while the bus was moving, the people were moving with it. Hence, they were having an inertia of motion. When the bus stops, the inertia of the bus changes from that of motion to that of rest. But the inertia of the people still remains that of motion. Hence, they experience a jerk."
+      },
+      {
+        "id": "q3",
+        "text": "Passengers sitting in a stationary car experience a jerk when the car suddenly starts. This is due to _____",
+        "options": ["Inertia of motion", "Inertia of rest", "Inertia of turning", "Inertia of acceleration"],
+        "correctOptionIndex": 1,
+        "explanation": "When the car starts, the people sitting in it experience a jerk. This is because, while the car was stationary, the people were stationary with it. Hence, they were having an inertia of rest. When the car starts, the inertia of the car changes from that of rest to that of motion. But the inertia of the people still remains that of rest. Hence, they experience a jerk."
+      },
+      {
+        "id": "q4",
+        "text": "In the following figure, what will happen to the ball hanging from the roof of the car if the car suddenly moves towards left (direction shown by arrow)?",
+        "options": ["Ball moves towards right", "Ball moves towards left", "Ball does not move", "Ball moves out of the paper"],
+        "correctOptionIndex": 0,
+        "explanation": "Since the system was initially at rest, the inertia of the ball is that of rest. When the car suddenly moves the inertia of the car changes but not that of the ball. Hence the ball moves towards right."
+      },
+      {
+        "id": "q5",
+        "text": "A straight moving bus takes a sharp right turn. What will happen to the passengers sitting inside the bus?",
+        "options": ["They will tilt rightwards", "They will tilt leftwards", "They will stay the way they were", "They will start jumping"],
+        "correctOptionIndex": 1,
+        "explanation": "When the bus takes a sharp right turn, the inertia of the bus changes. But the inertia of the passengers is still towards the straight direction. Hence, they will relatively move towards the left."
+      },
+      {
+        "id": "q6",
+        "text": "Why do we not experience any leaning when a train takes a turn?",
+        "options": ["Because the train is powerful", "Because of large turning radius", "Because the train does not turn", "Because the driver is smart"],
+        "correctOptionIndex": 1,
+        "explanation": "The train’s turning radius is large as compared to the turning radii of normal vehicles. Hence, there is no sharp or sudden turning. Therefore, the passengers do not experience any leaning."
+      },
+      {
+        "id": "q7",
+        "text": "Inertia is _____",
+        "options": ["Property of mass to remain unchanged", "Property of mass to change continuously", "Property of mass to accelerate", "Tendency of mass to accelerate"],
+        "correctOptionIndex": 0,
+        "explanation": "Inertia is the property of mass to remain unchanged. Inertia is because of which a mass continues to remain in its original state in absence of any external force. Inertia of a body can be changed only by an external force."
+      },
+      {
+        "id": "q8",
+        "text": "An example of variable mass system is _____",
+        "options": ["A car moving", "A rocket taking off", "A bicycle moving", "A man walking"],
+        "correctOptionIndex": 1,
+        "explanation": "In case of a rocket taking off, the mass of the fuel is large and cannot be neglected. As the rocket starts moving, a large amount of fuel is getting burnt out from the nozzle, hence the total mass decreases. Hence it is a variable mass system."
+      },
+      {
+        "id": "q9",
+        "text": "Static coefficient of friction is greater than the kinetic coefficient of friction.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Since the value of static frictional force is greater than the kinetic frictional force, dividing both values with constant normal reaction force yields a greater value of the static coefficient of friction."
+      },
+      {
+        "id": "q10",
+        "text": "What are the types of kinetic friction?",
+        "options": ["Sliding friction, rolling friction and adhesive friction", "Sliding friction and rolling friction", "Rolling friction and adhesive friction", "Sliding friction and adhesive friction"],
+        "correctOptionIndex": 1,
+        "explanation": "Kinetic friction is of two types; sliding and rolling. Rolling friction is less than sliding friction. This is the reason why rolling a body is always easier than sliding a body."
+      },
+      {
+        "id": "q11",
+        "text": "The maximum value of static friction when the body is at the verge of starting motion is known as _____",
+        "options": ["Static friction", "Limiting friction", "Impending motion", "Angle of repose"],
+        "correctOptionIndex": 1,
+        "explanation": "The value of limiting friction can be found by equating it to the product of the static frictional coefficient and normal reaction force of the body."
+      },
+      {
+        "id": "q12",
+        "text": "For a body of mass 'm' on a rough inclined plane with a constant but arbitrary coefficient of friction, what is the acceleration on the inclined plane if the net downward force is denoted as 'F'. Let 'g' be the acceleration due to gravity and 'u' be the coefficient of friction.",
+        "options": ["g x sin θ", "g x cos θ", "g (sin θ – u cos θ)", "g (cos θ – u sin θ)"],
+        "correctOptionIndex": 2,
+        "explanation": "To find the acceleration on the inclined plane; ma = mg sin θ – u mg cos θ, a = g (sin θ – u cos θ)."
+      },
+      {
+        "id": "q13",
+        "text": "_____ is known as the motion that would take place under the applied force if friction were absent.",
+        "options": ["Impending motion", "Constrained motion", "Unconstrained motion", "Linear motion"],
+        "correctOptionIndex": 0,
+        "explanation": "Impending motion is known as the motion that would take place under the applied force if friction were absent. The motion which can’t proceed arbitrarily in any manner is called constrained motion. Motion without any restriction is known as an unconstrained motion. One dimensional motion along a straight line is known as linear motion."
+      },
+      {
+        "id": "q14",
+        "text": "If a box is lying on the floor of a wagon with a coefficient of friction 0.2, what is the maximum acceleration of the wagon for which the box would remain stationary? (Let g = 9.81 m/s2)",
+        "options": ["1.96 m/s2", "2 m/s2", "3.92 m/s2", "4 m/s2"],
+        "correctOptionIndex": 0,
+        "explanation": "Let the mass of the box be 'm', ma = u x mg, a = u x g, a = 0.2 x 9.81 = 1.96 m/s2."
+      },
+      {
+        "id": "q15",
+        "text": "Limiting friction of a body depends on _____",
+        "options": ["Area of contact of surfaces", "The volume of the smaller body on larger surface", "Nature of surfaces", "The periphery of the contact surfaces"],
+        "correctOptionIndex": 2,
+        "explanation": "Since limiting friction depends only of the coefficient of friction of the surfaces, it, therefore, depends only of the nature of the surface, i.e., smoothness or roughness."
+      },
+      {
+        "id": "q16",
+        "text": "Consider a block of mass 9.81kg on an inclined surface of the coefficient of friction 0.15 and angle of inclination 30 degrees. What will be its acceleration on the inclined plane if acceleration due to gravity is 9.81 m/s2?",
+        "options": ["3.63 m/s2", "4.63 m/s2", "9.81 m/s2", "10 m/s2"],
+        "correctOptionIndex": 0,
+        "explanation": "a = g (sin θ – u cos θ), a = 9.81 (sin(30) – 0.15 cos(30)), = 9.81 x (0.5 – 0.13), = 3.63 m/s2."
+      },
+      {
+        "id": "q17",
+        "text": "The value of the frictional force for a body is always constant when it is static and does not vary with applied force.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "Friction is a self-adjusting force and depends on the normal reaction which varies with the applied force. However, the maximum magnitude of the force of friction is limited to the product of the coefficient of friction and weight of the object under static conditions."
+      },
+      {
+        "id": "q18",
+        "text": "The first condition of equilibrium of a body is ___",
+        "options": ["Sum of all force on a body should be zero", "Sum of all moments on a body should be zero", "Sum of the initial and final force should be zero", "Relative difference of forces should be zero"],
+        "correctOptionIndex": 0,
+        "explanation": "The first condition for a body to exist in equilibrium is that the sum of all forces on the body must be zero. Which means that the resultant force on a body should be zero."
+      },
+      {
+        "id": "q19",
+        "text": "The second condition of equilibrium of a body is ___",
+        "options": ["Sum of all force on a body should be zero", "Sum of all moments on a body should be zero", "Sum of the initial and final force should be zero", "Relative difference of forces should be zero"],
+        "correctOptionIndex": 1,
+        "explanation": "The second condition for a body to exist in equilibrium is that the sum of all moments on the body must be zero. Which means that the resultant moment on a body should be zero."
+      },
+      {
+        "id": "q20",
+        "text": "What can be said about a body which is moving with a constant velocity?",
+        "options": ["It is in static equilibrium", "It is in dynamic equilibrium", "It is in the state of non-equilibrium", "Its distance is conserved"],
+        "correctOptionIndex": 1,
+        "explanation": "When a body is moving with constant velocity, there is no net force or moment acting on it. Hence, the body is in equilibrium. But since the body is moving, the equilibrium is known as dynamic equilibrium. Static equilibrium occurs when the body is at rest."
+      },
+      {
+        "id": "q21",
+        "text": "Two forces are acting on a body. For the body to remain in equilibrium, the forces have to be ____",
+        "options": ["Equal in magnitude and opposite in direction", "Equal in direction and opposite in magnitude", "In the same direction", "In perpendicular directions"],
+        "correctOptionIndex": 0,
+        "explanation": "Only when the forces are equal in magnitude and opposite in direction, the net force will be zero on the body. Since there is no moment, we need not care about the second condition of equilibrium. The body is in equilibrium only when the net force acting on it is zero which is satisfied only in this manner."
+      },
+      {
+        "id": "q22",
+        "text": "Two forces act on a ball. One of the forces is positive and acts towards right, the other one acts towards left and is ______",
+        "options": ["Negative", "Positive", "Neutral", "Having a magnitude of 5 N"],
+        "correctOptionIndex": 1,
+        "explanation": "The force has to be positive. The reason is that the forces are acting in opposite directions. Which means that the direction of the forces has been specified and they are bound to cancel each other out. So, if, the second force is negative, the net direction will be towards right and the body will not be able to stay in equilibrium."
+      },
+      {
+        "id": "q23",
+        "text": "Two forces act on a body. One of them is 7î – 13ĵ. What is the value of the other force?",
+        "options": ["7î – 13ĵ", "-7î + 13ĵ", "7î + 13ĵ", "-7î – 13ĵ"],
+        "correctOptionIndex": 1,
+        "explanation": "For the body to remain in equilibrium, the total force on it should be zero. As one of the forces is given, the other force can be found out by subtracting it from zero. Hence the answer is -7î + 13ĵ."
+      },
+      {
+        "id": "q24",
+        "text": "Three forces act on a body. Two of them are 7î – 13ĵN and 2î – 11ĵ. What is the value of the other force?",
+        "options": ["-9î + 24ĵ", "-24î + 9ĵ", "24î + 9ĵ", "-9î – 24ĵ"],
+        "correctOptionIndex": 0,
+        "explanation": "For the body to remain in equilibrium, the total force on it should be zero. As two of the forces are given, the other force can be found out by subtracting the sum of both the given forces from zero. Hence the answer is -9î + 24ĵ."
+      },
+      {
+        "id": "q25",
+        "text": "If a body returns to its original state of equilibrium after giving it a small displacement, the equilibrium is known as ______",
+        "options": ["Stable equilibrium", "Unstable Equilibrium", "Neutral Equilibrium", "Simple equilibrium"],
+        "correctOptionIndex": 0,
+        "explanation": "The body is said to be in the state of stable equilibrium if it returns to its original equilibrium after giving it a slight displacement. In unstable equilibrium, the body does not return to its original equilibrium and moreover also does not achieve any other equilibrium. In neutral equilibrium, the body attains a new equilibrium every time it is displaced."
+      },
+      {
+        "id": "q26",
+        "text": "A set of forces are acting on a body in equilibrium. Which one of the following is true?",
+        "options": ["The vector sum of the forces is zero", "The scalar sum of the force is zero", "All the forces are zero", "All the forces are equal and opposite in direction to each other"],
+        "correctOptionIndex": 0,
+        "explanation": "When a body is in equilibrium, the sum of all the forces is zero. The sum of all the forces relates to the vector sum of all the forces and not any other sum. The scalar sum is always positive hence it cannot be zero. The forces need not be zero for the body to be in equilibrium, only the vector sum has to be zero. The same goes with the other options."
+      },
+      {
+        "id": "q27",
+        "text": "The main condition for the rigid body is that the distance between various particles of the body does change.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "The main condition for the rigid body is that the distance between various particles of the body does not change. If the distance does change the body is not to be called as rigid. Thus the fix distance of the particles is very much required for the equilibrium of the rigid body."
+      },
+      {
+        "id": "q28",
+        "text": "What does Newton’s third law states?",
+        "options": ["The rate of change of momentum is equal to the force applied", "For every reaction, there is an opposite reaction", "The body tends to be rotated if the force is applied tangentially", "The body is rest until a force is applied"],
+        "correctOptionIndex": 1,
+        "explanation": "The requirement of the third law is important in the equilibrium of the body. Especially the rigid bodies. The rigid body particles are in the equilibrium and are thus facing the forces and to be in the equilibrium they also react and apply the opposite force and thus the third law of Newton."
+      },
+      {
+        "id": "q29",
+        "text": "Determine the horizontal components of the reaction on the beam caused by the pin at P. The force 60N is multiplied by 10 and then is applied. Find horizontal components on beam caused by the pin at P if force 60N is multiplied by 10.",
+        "options": ["424N", "24N", "44N", "441N"],
+        "correctOptionIndex": 0,
+        "explanation": "The summation of the forces needs to be zero. So does the summation of the moments need to zero. But talking about the angles, they not needed to zero. But the forces which are acting at particular angles, must be needed to be equal to zero. The basic need of the forces to make the body in equilibrium."
+      },
+      {
+        "id": "q30",
+        "text": "For equilibrium, the net force acting on the body is zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The equilibrium is only attained if the net force on the body tends to be equal to zero. Thus the forces cancel out. If this happens there is no motion of the body along with any direction and hence the body is said to be in equilibrium. The body here is a rigid body."
+      },
+      {
+        "id": "q31",
+        "text": "For equilibrium, the net moment acting on the body by various forces is zero.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The equilibrium is only attained if the net moment on the body tends to be equal to zero. Thus the moments caused by different forces cancel out. If this happens there is no motion of the body along with any direction and hence the body is said to be in equilibrium. The body here is a rigid body."
+      },
+      {
+        "id": "q32",
+        "text": "The net moment of the body is zero that means the distance between the force and the rotational axis is zero.",
+        "options": ["The first part of the statement is false and other part is true", "The first part of the statement is false and other part is false too", "The first part of the statement is true and other part is false", "The first part of the statement is true and other part is true too"],
+        "correctOptionIndex": 2,
+        "explanation": "The net moment of the body is zero that doesn’t mean that the distance between the force and the rotational axis is zero. This means moments caused by different forces cancels out. If this happens there is no motion of the body along with any direction and hence the body is said to be in equilibrium."
+      },
+      {
+        "id": "q33",
+        "text": "The net force of the body is zero that means the force are not being applied to the body at all and hence the body is in equilibrium.",
+        "options": ["The first part of the statement is false and other part is true", "The first part of the statement is false and other part is false too", "The first part of the statement is true and other part is false", "The first part of the statement is true and other part is true too"],
+        "correctOptionIndex": 2,
+        "explanation": "The net force of the body is zero that doesn’t mean that the force are not being applied to the body at all and hence the body is in equilibrium. The equilibrium is only attained if the net force on the body tends to be equal to zero. Thus the forces cancels out. If this happens there is no motion of the body along any direction and hence the body is said to be in equilibrium."
+      },
+      {
+        "id": "q34",
+        "text": "Which of the following is correct?",
+        "options": ["The application of the conditions of the equilibrium of the body is valid only in the 2D", "The application of the conditions of the equilibrium of the body is valid only in the 3D", "The application of the conditions of the equilibrium of the body is valid only in the 1D", "The application of the conditions of the equilibrium of the body is valid throughout"],
+        "correctOptionIndex": 3,
+        "explanation": "The application of the conditions of the equilibrium of the body is valid throughout. This means that the conditions are irrespective of the dimensions. The conditions are the basic rules that define the equilibrium of the body and thus are applicable in any dimension of the real axis."
+      },
+      {
+        "id": "q35",
+        "text": "For the conditions of the equilibrium of the body, i.e. the rigid body only the external forces defines the equilibrium. Because the internal forces cancels out so not to be considered.",
+        "options": ["The first part of the statement is false and other part is true", "The first part of the statement is false and other part is false too", "The first part of the statement is true and other part is false", "The first part of the statement is true and other part is true too"],
+        "correctOptionIndex": 2,
+        "explanation": "The application of the internal forces does affect the conditions of the equilibrium of the body. Not only the external but the internal forces that are developed by the sake of external forces does develop a tending effect on the equilibrium of the body. Thus the internal forces doesn’t cancels out."
+      },
+      {
+        "id": "q36",
+        "text": "Which of the following needs to zero for the perfect equilibrium?",
+        "options": ["∑F=0, ∑M=0 and ∑θ = 0", "∑F=0, ∑M≠0 and ∑θ = 0", "∑F≠0, ∑M=0 and ∑θ = 0", "∑F=0, ∑M=0 and ∑θ≠0"],
+        "correctOptionIndex": 3,
+        "explanation": "The summation of the forces needs to be zero. So does the summation of the moments need to zero. But talking about the angles, they not needed to zero. But the forces which are acting at particular angles, must need to be equal to zero. The basic need of the forces to make the body in equilibrium."
+      },
+      {
+        "id": "q37",
+        "text": "The dimensions of energy are _____",
+        "options": ["[ML2T-2]", "[MLT-2]", "[ML2T-1]", "[MLT-1]"],
+        "correctOptionIndex": 0,
+        "explanation": "Energy = Force x Displacement, Units of energy = kg x (m/s2) x m = kg x m2 x s-2, Therefore; Dimensions of energy = [ML2T-2]."
+      },
+      {
+        "id": "q38",
+        "text": "Which of the following is not true?",
+        "options": ["Energy of an open system can be varied", "Energy cannot be created", "Energy cannot be destroyed", "Energy cannot be transformed"],
+        "correctOptionIndex": 3,
+        "explanation": "According to the law of conservation of energy, energy can neither be created nor destroyed but can only be changed from one form to another. Energy in an open system can be varying because of constant matter and radiation exchanges with the surrounding universe."
+      },
+      {
+        "id": "q39",
+        "text": "The law of conservation of energy is not applicable to mechanical systems as they require energy input to keep working.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "The law of conservation of energy is applicable to mechanical systems but it may not necessarily be applicable to a 'machine' that requires constant power input to operate because it would then essentially be an open system."
+      },
+      {
+        "id": "q40",
+        "text": "The energy possessed by an object because of its motion is termed _____",
+        "options": ["potential energy", "kinetic energy", "nuclear energy", "solar energy"],
+        "correctOptionIndex": 1,
+        "explanation": "An object in motion possesses a velocity 'v' at any instant of time. This energy is termed 'kinetic energy' and is given by; Kinetic Energy = 1/2 x m x v2, where; m = Mass of the object in motion."
+      },
+      {
+        "id": "q41",
+        "text": "The maximum potential energy in a roller coaster is at _____",
+        "options": ["the top of the steep climb", "somewhere during the climb", "somewhere during the descent", "the lowest point after the climb"],
+        "correctOptionIndex": 0,
+        "explanation": "The potential energy is given by; PE = m x g x h, where; PE = Potential energy, m = Mass of the object, g = Acceleration due to gravity, h = Height of the object. Hence, the higher the object, the greater the potential energy."
+      },
+      {
+        "id": "q42",
+        "text": "Fire is a form of _____",
+        "options": ["solar energy", "thermal energy", "gravitational energy", "kinetic energy"],
+        "correctOptionIndex": 1,
+        "explanation": "Thermal energy is the consequence of the temperature of an object that is transferred in the form of heat from a source of greater temperature to a region or object of lower temperature by modes such as conduction, convection or radiation."
+      },
+      {
+        "id": "q43",
+        "text": "When a roller coaster is at the top of a steep hill, its potential energy is maximum. When it hurdles down the slope and comes to the bottom, the potential energy reduces greatly. Hence we can say that the law of conservation of energy is not valid here since energy is destroyed.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "When a roller coaster is at the top of a steep hill, its potential energy is maximum. When it hurdles down the slope and comes to the bottom, the potential energy reduces greatly. However, kinetic energy increases. Thus, there is a change from potential energy to kinetic energy and hence no destruction of energy."
+      },
+      {
+        "id": "q44",
+        "text": "When a person intakes 3000 kcal of food, he is able to do work requiring energy of 2500 kcal. This means that the human body destroys a fraction of energy obtained from food.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "If a person consumes 3000 kcal of food and does a work requiring 2500 kcal of energy, the rest of the 500 kcal is mostly used for the metabolic activities of the body and some are lost in the form of heat energy to the atmosphere."
+      },
+      {
+        "id": "q45",
+        "text": "For a freely falling body, which of the following quantities will not change?",
+        "options": ["Total kinetic energy", "Total potential energy", "Total mechanical energy", "Insufficient data"],
+        "correctOptionIndex": 2,
+        "explanation": "For a body falling freely under the influence of gravity, the velocity increases as height decreases. Hence, there is a reduction in potential energy but an increase in kinetic energy. However, the total mechanical energy, i.e., the sum of potential and kinetic energy remains constant."
+      },
+      {
+        "id": "q46",
+        "text": "A force can do no work on a body, yet the body can move under accelerated motion.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "When the force is perpendicular to the direction of motion, the force can do no work on a body even if it is under accelerated motion. The moon revolves around the earth under the centripetal force of attraction of the earth, but the earth does not work on the moon."
+      },
+      {
+        "id": "q47",
+        "text": "What sort of energy does flying bird posses?",
+        "options": ["Potential energy", "Kinetic energy", "Elastic energy", "Both potential and kinetic energy"],
+        "correctOptionIndex": 3,
+        "explanation": "A flying bird possesses both kinetic and potential energies because it is at a certain height above the ground and moving with a certain velocity."
+      },
+      {
+        "id": "q48",
+        "text": "When a spring is compressed or stretched, the potential energy of the spring ___________",
+        "options": ["Decreases", "Stays constant", "Increases", "Becomes zero"],
+        "correctOptionIndex": 2,
+        "explanation": "The potential energy of a spring increases when it is compressed or stretched because work is done on it when it is compressed or stretched."
+      },
+      {
+        "id": "q49",
+        "text": "The water at the foot of the fall will be at a different temperature from that at the top.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "When water falls from a height, its potential energy is converted into kinetic energy and its velocity is maximum at the foot of the fall. The velocity is suddenly reduced to zero, and hence its kinetic energy gets converted into heat energy raising its temperature."
+      },
+      {
+        "id": "q50",
+        "text": "When the momentum of a body is doubled, its kinetic energy ___________",
+        "options": ["Remains the same", "Drops to zero", "Becomes four times its initial kinetic energy", "Becomes ten times its kinetic energy"],
+        "correctOptionIndex": 2,
+        "explanation": "K = 1/2 mv2 = (mv)2/2 m = p2/2 m, K α p2, When the momentum of a body is doubled, its kinetic energy becomes four times the initial kinetic energy."
+      },
+      {
+        "id": "q51",
+        "text": "When the velocity of an aeroplane is doubled, the momentum ___________",
+        "options": ["Remains unchanged", "Is conserved", "Becomes zero", "Increases uniformly"],
+        "correctOptionIndex": 1,
+        "explanation": "If velocity of the aeroplane is doubled, its momentum is also doubled. However, combined momentum of air and aeroplane is conserved. As the momentum of aeroplane increases, the momentum of air also increases by an equal amount in the opposite direction."
+      },
+      {
+        "id": "q52",
+        "text": "What happens to the potential energy when one proton and one electron are brought close together?",
+        "options": ["The potential energy gets increased", "The potential energy gets converted into kinetic energy", "The potential energy gets remains the same", "The potential energy gets decreased"],
+        "correctOptionIndex": 3,
+        "explanation": "The potential energy gets decreased when a proton and an electron are brought close because the work is done by the force of attraction between them."
+      },
+      {
+        "id": "q53",
+        "text": "In a thermal power station, coal is used for the generation of electricity. How energy changes from one form to another before it is transformed into electrical energy?",
+        "options": ["Heat energy->Mechanical energy->Electrical energy", "Heat energy->Electrical energy->Mechanical energy", "Mechanical energy->Heat energy->Electrical energy", "Electrical energy->Heat energy->Mechanical energy"],
+        "correctOptionIndex": 0,
+        "explanation": "The heat energy produced due to combustion of coal converts water into steam. The heat energy of steam is converted into mechanical energy when it turns blades of a turbine. The mechanical energy so obtained is converted into electrical energy by the generators."
+      },
+      {
+        "id": "q54",
+        "text": "A metal ball rebounds better than a rubber ball.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "When a rubber ball hits a massive object, it is distorted. A large amount of heat is generated in the ball by the rubbing of the rubber molecules against each other. This effect is essentially absent in hard material. So, a metal ball would lose less energy upon collision than would a rubber ball."
+      },
+      {
+        "id": "q55",
+        "text": "When a cricket bat hits a cricket ball, impulse is applied on the_________",
+        "options": ["Bat", "Ball", "Bat and ball", "No impulse is applied"],
+        "correctOptionIndex": 2,
+        "explanation": "The bat applies the force on the ball for a short period of time and hence it receives an impulse. By this way, we can say in accordance to the Newton’s third law forces come in pairs. So, the ball also applies a force on the bat, therefore it has an impulse applied to it."
+      }
+    ]
+  }
+  

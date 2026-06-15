@@ -1,0 +1,113 @@
+{
+    "title": "Vector Quantities",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The components of vector A are given as follows: Ax=10.5, Ay=15.2. What is the magnitude of the vector?",
+        "options": ["10.5", "15.2", "18.5", "25.7", "4.7"],
+        "correctOptionIndex": 2,
+        "explanation": "The magnitude of vector A is calculated using the formula √(Ax² + Ay²) = √(10.5² + 15.2²) ≈ 18.5."
+      },
+      {
+        "id": "q2",
+        "text": "The components of vector A are given as follows: Ax=5.6, Ay=−4.7. What is the angle between vector A and the positive direction of the x-axis?",
+        "options": ["320˚", "180˚", "90˚", "127˚", "230˚"],
+        "correctOptionIndex": 0,
+        "explanation": "The angle θ can be found using tan(θ) = Ay/Ax. Thus, θ = arctan(-4.7/5.6) which gives approximately 320˚."
+      },
+      {
+        "id": "q3",
+        "text": "The components of vectors A are given as follows: Ax=5.1, Bx=−2.6, Ay=−5, By=−4.3. What is the magnitude of the vector sum A+B?",
+        "options": ["5.1", "2.5", "-9.3", "9.6", "-3.8"],
+        "correctOptionIndex": 3,
+        "explanation": "The vector sum A+B has components (5.1 - 2.6, -5 - 4.3) = (2.5, -9.3). The magnitude is √(2.5² + (-9.3)²) ≈ 9.6."
+      },
+      {
+        "id": "q4",
+        "text": "The magnitude of vector A is 8.6. Vector lies in the fourth quadrant and forms an angle of 37˚ with the x-axis. What are the components of vector A?",
+        "options": ["Ax=8.6, Ay=−8.6", "Ax=−6.9, Ay=5.2", "Ax=−6.9, Ay=−5.2", "Ax=6.9, Ay=5.2", "Ax=6.9, Ay=−5.2"],
+        "correctOptionIndex": 4,
+        "explanation": "The components are calculated as Ax = 8.6 * cos(37˚) and Ay = 8.6 * sin(37˚), resulting in approximately Ax=6.9, Ay=−5.2."
+      },
+      {
+        "id": "q5",
+        "text": "Find the magnitude of vector C=A−B. Use all the information presented by the graph.",
+        "options": ["5.7", "6.9", "7.4", "8.6", "9.7"],
+        "correctOptionIndex": 2,
+        "explanation": "The magnitude of vector C can be calculated based on the components of A and B."
+      },
+      {
+        "id": "q6",
+        "text": "Find the dot product of two vectors A⋅B. Use all the information presented by the graph.",
+        "options": ["8.6", "3.5", "-11.6", "-17.5", "9.4"],
+        "correctOptionIndex": 1,
+        "explanation": "The dot product A⋅B is calculated using the formula A⋅B = Ax*Bx + Ay*By."
+      },
+      {
+        "id": "q7",
+        "text": "Two vectors are given as follows: A=−2i−5j+2k, B=−4i−2j−3k. What is the angle between the vectors?",
+        "options": ["114˚", "67˚", "41˚", "132˚", "94˚"],
+        "correctOptionIndex": 0,
+        "explanation": "The angle between two vectors can be found using the dot product and the magnitudes of the vectors."
+      },
+      {
+        "id": "q8",
+        "text": "The components of vector Z are given as follows: Zx=10.7, Zy=8.3. What is the magnitude of the vector?",
+        "options": ["7.8", "9.5", "14.2", "16", "13.6"],
+        "correctOptionIndex": 2,
+        "explanation": "The magnitude of vector Z is calculated using the formula √(Zx² + Zy²) = √(10.7² + 8.3²) ≈ 14.2."
+      },
+      {
+        "id": "q9",
+        "text": "The components of vector Q are given as follows: Qx=23.5, Qy=18.6. What is the measure of the angle, in degrees, that the resultant vector makes with the x-axis?",
+        "options": ["38.4˚", "47.9˚", "56.3˚", "62˚", "74.7˚"],
+        "correctOptionIndex": 1,
+        "explanation": "The angle can be calculated using the formula θ = arctan(Qy/Qx) = arctan(18.6/23.5) which gives approximately 38.4˚."
+      },
+      {
+        "id": "q10",
+        "text": "The components of vectors U and V are given as follows: Ux=−8.6, Vx=10.7, Uy=9.4, Vy=4.1. What is the magnitude of the vector sum U+V?",
+        "options": ["9.8", "13.7", "14.6", "15.3", "16.9"],
+        "correctOptionIndex": 3,
+        "explanation": "The vector sum U+V has components (−8.6 + 10.7, 9.4 + 4.1) = (2.1, 13.5). The magnitude is √(2.1² + 13.5²) ≈ 15.3."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following statements is true?",
+        "options": ["A scalar quantity can be added to a vector", "It is possible for the magnitude of a vector to equal zero even though one of its components is non-zero", "Scalar quantities are path dependent, while vectors are not", "Scalar quantities and vector quantities can both be added algebraically", "A scalar contains magnitude and direction while a vector does not"],
+        "correctOptionIndex": 3,
+        "explanation": "Scalar quantities and vector quantities can both be added algebraically, but they follow different rules."
+      },
+      {
+        "id": "q12",
+        "text": "Two vectors are given as follows: A=−3i+6j−5k, B=−2i+3j+k. The vector dot product A⋅B equals:",
+        "options": ["-12", "10", "14", "19", "20"],
+        "correctOptionIndex": 1,
+        "explanation": "The dot product A⋅B is calculated as (-3)(-2) + (6)(3) + (-5)(1) = 6 + 18 - 5 = 19."
+      },
+      {
+        "id": "q13",
+        "text": "The difference between vectors A and B is:",
+        "options": ["−i+9j−4k", "−i+3j−6k", "−3i+3j−6k", "−5i+9j−4k", "−6i+18j−5k"],
+        "correctOptionIndex": 0,
+        "explanation": "The difference A - B is calculated by subtracting the components of B from A."
+      },
+      {
+        "id": "q14",
+        "text": "The magnitude of the sum of the vectors A+B is most nearly:",
+        "options": ["6.8", "7.4", "9.0", "10.4", "11"],
+        "correctOptionIndex": 2,
+        "explanation": "The magnitude of the sum A+B can be calculated using the components of A and B."
+      },
+      {
+        "id": "q15",
+        "text": "The components of vector E are as follows: Ex=−34.8, Ey=−23.6. What is the measure of the angle, in degrees, formed by vector E and the +x-axis?",
+        "options": ["-145.9˚", "214.1˚", "34.1˚", "145.9˚", "195.7˚"],
+        "correctOptionIndex": 1,
+        "explanation": "The angle can be calculated using θ = arctan(Ey/Ex) which gives approximately 214.1˚."
+      }
+    ]
+  }

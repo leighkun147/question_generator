@@ -1,0 +1,87 @@
+{
+    "title": "Africa Since the 1960s",
+    "duration": 60,
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What was the former name of Ghana before independence?",
+        "options": ["Gold Coast", "Ivory Coast", "Upper Volta", "Dahomey"],
+        "correctOptionIndex": 0,
+        "explanation": "Ghana was formerly known as the Gold Coast before gaining independence."
+      },
+      {
+        "id": "q2",
+        "text": "Which Jamaican politician led the 'Back to Africa!' movement?",
+        "options": ["Malcolm X", "Marcus Garvey", "W.E.B. Du Bois", "Kwame Nkrumah"],
+        "correctOptionIndex": 1,
+        "explanation": "Marcus Garvey was a prominent Jamaican political leader who advocated for the 'Back to Africa!' movement."
+      },
+      {
+        "id": "q3",
+        "text": "Who was the first president of independent Algeria?",
+        "options": ["Houari Boumédiène", "Ahmed Ben Bella", "Ferhat Abbas", "Abdelaziz Bouteflika"],
+        "correctOptionIndex": 1,
+        "explanation": "Ahmed Ben Bella was the first president of Algeria after its independence."
+      },
+      {
+        "id": "q4",
+        "text": "Which country was the colonial master of Kenya?",
+        "options": ["France", "Britain", "Germany", "Belgium"],
+        "correctOptionIndex": 1,
+        "explanation": "Britain was the colonial power that ruled Kenya."
+      },
+      {
+        "id": "q5",
+        "text": "Which Pan-African Conference was well represented by African scholars?",
+        "options": ["1900 Pan-African Conference", "1945 Manchester Conference", "1919 Paris Peace Conference", "1963 OAU Summit"],
+        "correctOptionIndex": 1,
+        "explanation": "The 1945 Manchester Conference was notable for its representation of African scholars."
+      },
+      {
+        "id": "q6",
+        "text": "What was the first country to achieve independence in West Africa?",
+        "options": ["Ghana", "Guinea", "Nigeria", "Senegal"],
+        "correctOptionIndex": 0,
+        "explanation": "Ghana was the first country in West Africa to gain independence."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following pairs is incorrect?",
+        "options": ["Ahmed Ben Bella – Senegal", "Sékou Touré – Guinea", "Kwame Nkrumah – Gold Coast", "Nnamdi Azikiwe – Nigeria"],
+        "correctOptionIndex": 0,
+        "explanation": "Ahmed Ben Bella was the first president of Algeria, not Senegal."
+      },
+      {
+        "id": "q8",
+        "text": "When was the Algerian war of independence launched?",
+        "options": [
+          "An anti-colonial struggle that was officially launched in November 1954.",
+          "Led by former soldiers of the French army and Algerians of peasant origins.",
+          "The longest and most devastating anti-colonial struggle in northwestern Africa.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Algerian war of independence was officially launched in November 1954 and involved various factors."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following countries did not fall under military rule in the 1960s?",
+        "options": ["Nigeria", "Ghana", "Senegal", "Togo"],
+        "correctOptionIndex": 2,
+        "explanation": "Senegal did not experience military rule in the 1960s, unlike the other countries listed."
+      },
+      {
+        "id": "q10",
+        "text": "Which African ruler established a corrupt and tyrannical regime in their country?",
+        "options": [
+          "General 'Emperor' Jean-Bédel Bokassa of the Central African Republic",
+          "Field Marshal Idi Amin of Uganda",
+          "Francisco Macías Nguema of Equatorial Guinea",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the listed rulers are known for establishing corrupt and tyrannical regimes."
+      }
+    ]
+  }

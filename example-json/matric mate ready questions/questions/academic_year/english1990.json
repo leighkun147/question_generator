@@ -1,0 +1,576 @@
+{
+    "title": "English EUEE (ሙከራ)",
+    "duration": 60,
+    "constants": null,
+    "numberOfQuestions": 82,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Father: it's getting too cloudy but the forecast has it that the day will be dry. Daughter: dad!---------------- rain. let's rather rush home",
+        "options": ["when it is dry, there is no", "I heard it is unlikely to", "if the day is cloudy, it may not", "there is no doubt it will"],
+        "correctOptionIndex": 1,
+        "explanation": "The daughter is expressing doubt about the forecast and suggesting they rush home in case it rains."
+      },
+      {
+        "id": "q2",
+        "text": "YONAS:............. you seem to be busy. SOROME: my glasses! Have you seen them?",
+        "options": ["what are you looking for?", "haven't you found your glasses?", "What are you doing?", "where are your glasses"],
+        "correctOptionIndex": 3,
+        "explanation": "Yonas is asking Sorome what he is looking for, and Sorome responds that he is looking for his glasses."
+      },
+      {
+        "id": "q3",
+        "text": "Gelebo: I hope you give the money to mom. Dendero:...... it was stolen. it should be in a",
+        "options": ["how much was it? perhaps", "the thieves, and", "I hope you will forgive me, but", "Unfortunately, I didn't, so"],
+        "correctOptionIndex": 3,
+        "explanation": "Dendero is explaining that the money was stolen and expressing regret."
+      },
+      {
+        "id": "q4",
+        "text": "Aster: Is he your husband? I haven't met him before. Lidya: Come on, —------ how dare you?",
+        "options": ["I love my husband.", "Why do you ask?", "My husband is handsome.", "What do you mean?"],
+        "correctOptionIndex": 3,
+        "explanation": "Lidya is expressing surprise and disapproval at Aster's question."
+      },
+      {
+        "id": "q5",
+        "text": "Teacher: I don't know why but I'm feeling very dizzy. Friend:------- see your doctor immediately. Right now!",
+        "options": ["you had better", "you might", "it may be good to", "oh! Perhaps"],
+        "correctOptionIndex": 0,
+        "explanation": "The friend is strongly advising the teacher to see a doctor immediately."
+      },
+      {
+        "id": "q6",
+        "text": "Tutu: I'm leaving for US on Monday. US, California. Titi:------ could you repeat that, please?",
+        "options": ["sorry, I didn't catch that.", "Are you trying to fool me?", "are you living on Monday?", "that is too good to be true"],
+        "correctOptionIndex": 0,
+        "explanation": "Titi is asking Tutu to repeat what she said because she didn't hear it clearly."
+      },
+      {
+        "id": "q7",
+        "text": "Emebet:---- I have won scholarship to Germany. Genet: Are you serious? That's like a lottery.",
+        "options": ["I have been trying for long", "what a scholarship", "you won't believe this", "I like German universities"],
+        "correctOptionIndex": 2,
+        "explanation": "Emebet is expressing disbelief and excitement about winning a scholarship."
+      },
+      {
+        "id": "q8",
+        "text": "You: why should they go at this time of the year? Friend:----, the wizard is great now business is also recovering.",
+        "options": ["you may not take it", "to be certain", "the convincing reason", "give you an idea"],
+        "correctOptionIndex": 1,
+        "explanation": "The friend is explaining that it is a good time to go because the situation is improving."
+      },
+      {
+        "id": "q9",
+        "text": "Mamusha: You've got a nice car. it looks great. Yaya: sure, but—-----",
+        "options": ["it's not very good, I'm afraid", "it's brand new straight from Japan", "it's as fast as yours", "it's not as fast as yours"],
+        "correctOptionIndex": 0,
+        "explanation": "Yaya is expressing a reservation about the car despite its appearance."
+      },
+      {
+        "id": "q10",
+        "text": "Mom: why don't you buy yourself better shoes, son? Son:----- I will buy top quality ones.",
+        "options": ["if dad gives me more money", "all shoes in the town are bad, but", "I like these shoes, mom", "these ones are fine, but"],
+        "correctOptionIndex": 3,
+        "explanation": "The son is agreeing to buy better shoes but indicating that he will do so later."
+      },
+      {
+        "id": "q11",
+        "text": "Kenan: I've been to five different countries and they are all in Europe. Robel:----- is that true and why did you go?",
+        "options": ["let me see", "Pardon", "please wait", "I'm sorry"],
+        "correctOptionIndex": 1,
+        "explanation": "Robel is asking for clarification and more information about Kenan's travels."
+      },
+      {
+        "id": "q12",
+        "text": "Umod: I don't like raw meat. how does it taste? Shola:------. but most Ethiopians are enjoying it",
+        "options": ["I don't either", "so do I", "neither do I", "either do I"],
+        "correctOptionIndex": 2,
+        "explanation": "Shola is agreeing with Umod that she also does not like raw meat."
+      },
+      {
+        "id": "q13",
+        "text": "Tourist:---- in Your Country? Tour guide: you know, the altitude here is not very high",
+        "options": ["why is it so warm", "what is the altitude", "could it be very warm", "what is the weather"],
+        "correctOptionIndex": 0,
+        "explanation": "The tourist is asking why it is so warm despite the altitude."
+      },
+      {
+        "id": "q14",
+        "text": "Bultum:------- think of taking a break? Hagos: I was just about to say that. Let's go!",
+        "options": ["when do you", "what do you", "would you like to", "how do you"],
+        "correctOptionIndex": 2,
+        "explanation": "Bultum is suggesting taking a break, and Hagos agrees."
+      },
+      {
+        "id": "q15",
+        "text": "Ziyad: I hear they provide free lunch here. Mukerem: no!-----, nobody will do the public works.",
+        "options": ["despite lunch is free", "in my opinion", "If you have free lunch", "if there is free lunch"],
+        "correctOptionIndex": 2,
+        "explanation": "Mukerem is expressing doubt that providing free lunch will motivate people to do public works."
+      },
+      {
+        "id": "q16",
+        "text": "Chief: I think we should leave. I didn't like the atmosphere. Yared:------ things seem to be changing for positive. let's wait a bit",
+        "options": ["on the one hand however", "If you think that way", "even though that is the case", "I agree up to a point, but"],
+        "correctOptionIndex": 2,
+        "explanation": "Yared is suggesting to wait a bit as things seem to be improving."
+      },
+      {
+        "id": "q17",
+        "text": "Tadesse: why is the roof leaking? Carpenter:----- it hasn't been serviced for long",
+        "options": ["the reason as a fact is that", "yes it's because the reason that", "I think because of", "this is due to the fact that"],
+        "correctOptionIndex": 3,
+        "explanation": "The carpenter is explaining the reason for the leaking roof."
+      },
+      {
+        "id": "q18",
+        "text": "Manager: what do you think of buying a new vehicle for our office? Deputy:-----, we are short of budgets. Besides, there's no need for one.",
+        "options": ["to begin with", "I really feel", "if you ask me", "What I think is"],
+        "correctOptionIndex": 2,
+        "explanation": "The deputy is expressing his opinion against buying a new vehicle."
+      },
+      {
+        "id": "q19",
+        "text": "Biru:---- Going for a walk? Mamitu: a walk? you should be crazy. It's going to rain soon.",
+        "options": ["did I hear you like", "why are you", "how do you feel about", "do you enjoy"],
+        "correctOptionIndex": 1,
+        "explanation": "Biru is asking Mamitu if she is going for a walk, and Mamitu thinks it's a bad idea because it's going to rain."
+      },
+      {
+        "id": "q20",
+        "text": "Stranger: where is the nearest bank around? You:------- that tall building down there.",
+        "options": ["I don't think it could be", "the bank is far away from", "you should know", "it's on the corner of"],
+        "correctOptionIndex": 3,
+        "explanation": "You are giving directions to the nearest bank."
+      },
+      {
+        "id": "q21",
+        "text": "We all failed the recruitment exam. —-------------, none of accepted us. I think another round of advertisement is inevitable.",
+        "options": ["which means", "in effect", "consequently", "Accordingly"],
+        "correctOptionIndex": 2,
+        "explanation": "The sentence is explaining the consequence of failing the recruitment exam."
+      },
+      {
+        "id": "q22",
+        "text": "Let me go and check if the car is ready. it—-------------- when I came this morning.",
+        "options": ["was being fixed it", "might be fixed it", "will have to be fixed it", "intended to be fixed"],
+        "correctOptionIndex": 0,
+        "explanation": "The car was being fixed when the speaker came this morning."
+      },
+      {
+        "id": "q23",
+        "text": "We need an immediate restocking. did you know we were left with—--- food in the fridge?",
+        "options": ["Some", "Little", "scarce", "a little"],
+        "correctOptionIndex": 1,
+        "explanation": "The fridge has very little food left."
+      },
+      {
+        "id": "q24",
+        "text": "They had to get together at 6:00 in the morning and when we got up at 5:45 am, we thought we wouldn’t make it! we—--------- to get there before they left.",
+        "options": ["must be able", "are able", "could be able", "Were able"],
+        "correctOptionIndex": 3,
+        "explanation": "They were able to get there before the others left."
+      },
+      {
+        "id": "q25",
+        "text": "We are going to use this room—------------- a kitchen for the time being. Once the painting is done, however, we will get back there, for it's bigger and more comfortable.",
+        "options": ["For", "In", "like", "As"],
+        "correctOptionIndex": 3,
+        "explanation": "The room will be used as a kitchen temporarily."
+      },
+      {
+        "id": "q26",
+        "text": "When we were in Gambella, everyday after work, we—--------- sit by the river watching Fisher Scout the big fish called 'gur' and made a lot of money out of it.",
+        "options": ["Used to", "Are used to", "have you used to", "Were used to"],
+        "correctOptionIndex": 0,
+        "explanation": "They used to sit by the river and watch the fishermen."
+      },
+      {
+        "id": "q27",
+        "text": "These are—------ people. they don't even know what is good and what is not for them. First, give a thorough explanation then call me.",
+        "options": ["Confuse", "Confused", "confusion", "Confusing"],
+        "correctOptionIndex": 1,
+        "explanation": "The people are confused and need a thorough explanation."
+      },
+      {
+        "id": "q28",
+        "text": "I would like—------- her before she leaves. there is a big secret she didn't want to tell the family.",
+        "options": ["see", "seeing", "to be seeing", "to see"],
+        "correctOptionIndex": 3,
+        "explanation": "The speaker wants to see her before she leaves."
+      },
+      {
+        "id": "q29",
+        "text": "I would have married her—------ I had known her dad was one of the wealthiest in the town. I was just unlucky.",
+        "options": ["Unless", "Before", "because", "if only"],
+        "correctOptionIndex": 3,
+        "explanation": "The speaker regrets not marrying her because he didn't know her dad was wealthy."
+      },
+      {
+        "id": "q30",
+        "text": "Neither the staff members nor the police—------- on the premise that when the gangs robbed everything, I guess it wouldn't be easy to arrest them.",
+        "options": ["are", "is", "were", "was"],
+        "correctOptionIndex": 2,
+        "explanation": "Neither the staff members nor the police were on the premises."
+      },
+      {
+        "id": "q31",
+        "text": "We haven't done the job—------- but I know we will finish it by Monday next week.",
+        "options": ["Still", "Now", "up till", "Yet"],
+        "correctOptionIndex": 3,
+        "explanation": "They haven't done the job yet but will finish it by Monday."
+      },
+      {
+        "id": "q32",
+        "text": "I —-------- to that hotel so many times although I always get disappointed with their service.",
+        "options": ["had been", "Was", "have been", "like being"],
+        "correctOptionIndex": 2,
+        "explanation": "The speaker has been to that hotel many times."
+      },
+      {
+        "id": "q33",
+        "text": "Are you telling me he is ill? Sorry about that I—--- see him right after class.",
+        "options": ["Might", "Will", "am going to", "Could"],
+        "correctOptionIndex": 2,
+        "explanation": "The speaker will see him right after class."
+      },
+      {
+        "id": "q34",
+        "text": "The movie was—------ boring—------- I fell asleep while I was watching it.",
+        "options": ["so…… that", "such…… that", "so… as", "such a… that"],
+        "correctOptionIndex": 0,
+        "explanation": "The movie was so boring that the speaker fell asleep."
+      },
+      {
+        "id": "q35",
+        "text": "Obviously, the car is very expensive, —---- it is fuel economical. If I had the money, I would go for it.",
+        "options": ["in addition", "even though", "but on the other hand", "but unlike that"],
+        "correctOptionIndex": 1,
+        "explanation": "The car is expensive but it is fuel economical."
+      },
+      {
+        "id": "q36",
+        "text": "His suit is—------- mine but the color is boring. I would take it even for free.",
+        "options": ["rather expensive as", "almost the same as", "not as much costly as", "very different from"],
+        "correctOptionIndex": 1,
+        "explanation": "His suit is almost the same as the speaker's but the color is boring."
+      },
+      {
+        "id": "q37",
+        "text": "When I met her at the party, she told me she—-------- her salary for the previous month. I just couldn't believe her.",
+        "options": ["has collected", "Collected", "had collected", "did collect"],
+        "correctOptionIndex": 2,
+        "explanation": "She had collected her salary for the previous month."
+      },
+      {
+        "id": "q38",
+        "text": "- You—------ speak to him like that. After all, he is your elder brother and deserves some respect.",
+        "options": ["ought not to", "Will rather not", "will not", "might not"],
+        "correctOptionIndex": 0,
+        "explanation": "The speaker is advising not to speak to him like that."
+      },
+      {
+        "id": "q39",
+        "text": "They are talking about—- artists we saw as we were coming here. what he was doing tells that he was definitely mentally unstable.",
+        "options": ["Which", "an", "whom", "the"],
+        "correctOptionIndex": 2,
+        "explanation": "They are talking about an artist who was mentally unstable."
+      },
+      {
+        "id": "q40",
+        "text": "Your wife—------- since 9.00 am But you don't even call and apologize for not being able to arrive until now. What excuse do you have for this?",
+        "options": ["has been waiting", "is waiting", "would have been waiting", "was waiting"],
+        "correctOptionIndex": 0,
+        "explanation": "His wife has been waiting since 9:00 am."
+      },
+      {
+        "id": "q41",
+        "text": "We wish we—------- her home, but her mom is not in the court. Perhaps we can do that when she gets back next month.",
+        "options": ["will send", "Send", "would send", "have sent"],
+        "correctOptionIndex": 1,
+        "explanation": "They wish they could send her home."
+      },
+      {
+        "id": "q42",
+        "text": "Originally, the book—--------- in Spanish, and a few years ago, it—------- into English.",
+        "options": ["Were written/ were translated", "was written/ was translated", "are written/ are translated", "is written/ is translated"],
+        "correctOptionIndex": 1,
+        "explanation": "The book was originally written in Spanish and was translated into English."
+      },
+      {
+        "id": "q43",
+        "text": "It is—--------- hot to toil in this room. I suggest that we leave or switch the air conditioner on and work for an hour.",
+        "options": ["Too", "very", "pretty", "quite"],
+        "correctOptionIndex": 0,
+        "explanation": "It is too hot to work in the room."
+      },
+      {
+        "id": "q44",
+        "text": "I—------ come but it all depends on whether or not it rains. My advice is that you start right on time with whatever number of attendees you happen to have.",
+        "options": ["Shall", "Will", "must", "say"],
+        "correctOptionIndex": 1,
+        "explanation": "The speaker will come but it depends on the weather."
+      },
+      {
+        "id": "q45",
+        "text": "Don't give them time. —---- their playing arrives, have them under arrest and the rest of the process will continue.",
+        "options": ["soon before", "as soon as", "sooner after", "immediately soon"],
+        "correctOptionIndex": 1,
+        "explanation": "They should be arrested as soon as their playing arrives."
+      },
+      {
+        "id": "q46",
+        "text": "I didn't do it intentionally but I know she got very angry—------- me. I will apologize to her anyway.",
+        "options": ["At", "With", "by", "Upon"],
+        "correctOptionIndex": 1,
+        "explanation": "She got very angry with the speaker."
+      },
+      {
+        "id": "q47",
+        "text": "If you are not sure of how much he earns, —------ do you need to make a guess? After all, that will hurt his feelings.",
+        "options": ["for what", "Why", "what reason", "When"],
+        "correctOptionIndex": 1,
+        "explanation": "The speaker is asking why there is a need to make a guess."
+      },
+      {
+        "id": "q48",
+        "text": "Despite—-------- all the questions in this exam correctly, he's not one of my top students. He's just an average.",
+        "options": ["Answering", "answer", "has answered", "Answered"],
+        "correctOptionIndex": 2,
+        "explanation": "Despite having answered all the questions correctly, he is not one of the top students."
+      },
+      {
+        "id": "q49",
+        "text": "Where you go this time of the year is your decision but the weather is anything but sunny.",
+        "options": ["The weather is very sunny and could be warm.", "you can go there this year and enjoy the weather.", "the weather this time is terrible.", "the weather this is not sunny at all"],
+        "correctOptionIndex": 2,
+        "explanation": "The weather is terrible this time of the year."
+      },
+      {
+        "id": "q50",
+        "text": "Had we met him when he came, we could have convinced him.",
+        "options": ["I am happy we didn't meet him", "unfortunately we didn't meet him", "we were away when he came", "we were able to convince him"],
+        "correctOptionIndex": 1,
+        "explanation": "They regret not meeting him when he came."
+      },
+      {
+        "id": "q51",
+        "text": "They kept “trying hard” to bring him to the position of chairmanship. Unfortunately, however, the members chose someone else so unexpectedly.",
+        "options": ["Manipulating", "Working", "propagating", "Struggling"],
+        "correctOptionIndex": 3,
+        "explanation": "They were struggling to bring him to the position of chairmanship."
+      },
+      {
+        "id": "q52",
+        "text": "The troop “opened” an attack on the enemy in a bid to capture the Garrison. I know it's not going to take long.",
+        "options": ["Dropped", "Launched", "designed", "Realized"],
+        "correctOptionIndex": 1,
+        "explanation": "The troop launched an attack on the enemy."
+      },
+      {
+        "id": "q53",
+        "text": "The AU “meeting” to be held next month is expected to pass resolutions pertaining to the relationship between the two warring parties. we are looking forward to it.",
+        "options": ["Summit", "Mediation", "cluster", "Seminar"],
+        "correctOptionIndex": 0,
+        "explanation": "The AU summit is expected to pass resolutions."
+      },
+      {
+        "id": "q54",
+        "text": "AIDS patients are used to being “alienated” for having HIV in their blood. Today, however, things have changed in that they are treated like any healthy person.",
+        "options": ["Disappointed", "Preserve", "involved", "Stigmatized"],
+        "correctOptionIndex": 3,
+        "explanation": "AIDS patients are used to being stigmatized."
+      },
+      {
+        "id": "q55",
+        "text": "It appears the ‘combined effort’ exerted by the team significantly contributed to their success. In fact, we need to take a lesson and reshape our strategy.",
+        "options": ["synergy", "disarray", "dismay", "power"],
+        "correctOptionIndex": 0,
+        "explanation": "The combined effort (synergy) contributed to their success."
+      },
+      {
+        "id": "q56",
+        "text": "Unless “viable” solutions are sought for our development problems the people will keep suffering under poverty. So let us get together and find the way out.",
+        "options": ["promotable", "sensible", "sustainable", "productive"],
+        "correctOptionIndex": 2,
+        "explanation": "Unless sustainable solutions are sought, the people will keep suffering under poverty."
+      },
+      {
+        "id": "q57",
+        "text": "Clean: dirty; control:______",
+        "options": ["extended", "Rampant", "expanded", "stagnant"],
+        "correctOptionIndex": 1,
+        "explanation": "Control: rampant (out of control)."
+      },
+      {
+        "id": "q58",
+        "text": "Pain: write; rubber: ______",
+        "options": ["erase", "remove", "sweep", "eliminate"],
+        "correctOptionIndex": 0,
+        "explanation": "Rubber: erase."
+      },
+      {
+        "id": "q59",
+        "text": "Nowadays many vehicles are_____ in Ethiopia by importing parts from Europe and Asia however prices are still soaring from time to time.",
+        "options": ["purchased", "prepared", "assembled", "organized"],
+        "correctOptionIndex": 2,
+        "explanation": "Many vehicles are assembled in Ethiopia."
+      },
+      {
+        "id": "q60",
+        "text": "We tolerate no_________ of any kind on our premises. everybody is treated equally as human beings.",
+        "options": ["condemnation", "nepotism", "discrimination", "entertainment"],
+        "correctOptionIndex": 2,
+        "explanation": "We tolerate no discrimination."
+      },
+      {
+        "id": "q61",
+        "text": "The noise made by a group of revolting students_______ our discussion and we have to call the police.",
+        "options": ["stifled", "disrupted", "blocked", "endangered"],
+        "correctOptionIndex": 1,
+        "explanation": "The noise disrupted our discussion."
+      },
+      {
+        "id": "q62",
+        "text": "The government should take action on companies that_______ children under 18 by allowing their employment with them such as practice globally is unacceptable.",
+        "options": ["exploit", "entertain", "absorb", "sympathize"],
+        "correctOptionIndex": 0,
+        "explanation": "The government should take action on companies that exploit children under 18."
+      },
+      {
+        "id": "q63",
+        "text": "My friends are_______ all over the country and I don't have a problem wherever I go I have no worries of where to stay or what to eat.",
+        "options": ["disarrayed", "Located", "concentrated", "scattered"],
+        "correctOptionIndex": 3,
+        "explanation": "My friends are scattered all over the country."
+      },
+      {
+        "id": "q64",
+        "text": "We hardly have any college after all trains spiritual leaders to be assigned to the different of the country.",
+        "options": ["Divine", "secular", "specialty", "science"],
+        "correctOptionIndex": 0,
+        "explanation": "We hardly have any college that trains spiritual leaders."
+      },
+      {
+        "id": "q65",
+        "text": "These are commonly these referred to as the house cat.",
+        "options": ["cats are these as commonly referred to the house", "commonly referred our cats to the house are these", "these are commonly referred to as the house cat", "these are the cat as commonly referred to the house"],
+        "correctOptionIndex": 2,
+        "explanation": "These are commonly referred to as the house cat."
+      },
+      {
+        "id": "q66",
+        "text": "In can her and talk bring we.",
+        "options": ["we can talk her and bring in", "we and her talk can bring in", "we bring her in and can talk", "bring her in and we can talk"],
+        "correctOptionIndex": 2,
+        "explanation": "We bring her in and can talk."
+      },
+      {
+        "id": "q67",
+        "text": "Next them going do who is pick you know to.",
+        "options": ["do you know who is going to pick them up next?", "you know who is going to do to fix them up next?", "who is next going to pick them up to do you now?", "Do you know who is next going to pick up them?"],
+        "correctOptionIndex": 0,
+        "explanation": "Do you know who is going to pick them up next?"
+      },
+      {
+        "id": "q68",
+        "text": "Which alternative is correctly punctuated?",
+        "options": ["If you go to Mercato, you’ll need to buy the following: a shirt, a jacket and a coat.", "If you go to Mercato, you’ll need to buy the following a shirt, a jacket and a coat.", "If you go to Mercato, you’ll need to buy: the following , a shirt ,a jacket ,and a coat.", "If you go to Marcato, you’ll need to buy the following , a shirt: a jacket :and a coat."],
+        "correctOptionIndex": 0,
+        "explanation": "The first alternative is correctly punctuated."
+      },
+      {
+        "id": "q69",
+        "text": "When he went to visit the Sor River, he stayed at Khalifa hotel in the Metu.",
+        "options": ["when he went to visit the Sor river, he stayed at Khalifa hotel in the Metu.", "when he went to visit the sor River, he stayed at Khalifa Hotel in the Metu.", "when he went to visit the Sor river he stayed at Khalifa Hotel in the Metu."],
+        "correctOptionIndex": 2,
+        "explanation": "The third alternative is correctly punctuated."
+      },
+      {
+        "id": "q70",
+        "text": "Which one was the following words is correctly spelled?",
+        "options": ["decisive", "intengible", "execlusive", "sastainable"],
+        "correctOptionIndex": 0,
+        "explanation": "Decisive is correctly spelled."
+      },
+      {
+        "id": "q71",
+        "text": "Which one was the following words is correctly spelled?",
+        "options": ["Resolusion", "domenrium", "Conclusion", "arguement"],
+        "correctOptionIndex": 2,
+        "explanation": "Conclusion is correctly spelled."
+      },
+      {
+        "id": "q72",
+        "text": "a It is also a source of comfort in life b money is used to buy goods and service c it is used as a source to fulfill basic needs d this means you will not starve if you have it",
+        "options": ["d b a c", "c a d b", "b c d a", "a b d c"],
+        "correctOptionIndex": 2,
+        "explanation": "The correct order is b c d a."
+      },
+      {
+        "id": "q73",
+        "text": "a It helps break the cycle of poverty b this is particularly true in developing countries c in this context empowering Young through education is particularly critical d despite benefits of Education many people still lack access to Quality education",
+        "options": ["a b c d", "b a d c", "c d b a", "d b c a"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct order is a b c d."
+      },
+      {
+        "id": "q74",
+        "text": "a I saw your vacancy announcement for the marketing job. b in fact I have 5 years of experience as a marketing officer c I would be an asset to you if given employment opportunity d I am interested in the position and like your company's mission",
+        "options": ["A d b c", "b a c d", "c a d b", "d a c d"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct order is A d b c."
+      },
+      {
+        "id": "q75",
+        "text": "Which one of the following could be the right opening to a letter to your close friend?",
+        "options": ["First of all I would like to apologize for not being able to", "I would like to send you this letter hoping that everything is….", "Hi it has been a long time since you wrote", "I am writing this letter to express my greeting this and…."],
+        "correctOptionIndex": 2,
+        "explanation": "The third option is a casual and friendly opening suitable for a close friend."
+      },
+      {
+        "id": "q76",
+        "text": "Which one of the following could be an ending to your job application letter?",
+        "options": ["best wishes", "best", "yours truly", "warmly"],
+        "correctOptionIndex": 2,
+        "explanation": "Yours truly is a formal and appropriate ending for a job application letter."
+      },
+      {
+        "id": "q77",
+        "text": "Which one of the following could be an ending to your letter of complaint to a company?",
+        "options": ["sincerely", "best wishes", "all the best", "many things"],
+        "correctOptionIndex": 0,
+        "explanation": "Sincerely is a formal and appropriate ending for a letter of complaint."
+      },
+      {
+        "id": "q78",
+        "text": "Which one of the following sentences is most likely taken from an argumentative piece of writing?",
+        "options": ["we all enjoyed the scene particularly the greenery", "this is for producing a new type of medicine for acne", "Better stick to that old-fashioned view it's safe", "weather right or wrong it is up to you to decide"],
+        "correctOptionIndex": 2,
+        "explanation": "The sentence presents an argument for sticking to an old-fashioned view."
+      },
+      {
+        "id": "q79",
+        "text": "Which one of the following sentences is most likely taken from an expository piece of writing?",
+        "options": ["Computers are machines used to key in and save information", "I have this old but properly functioning computer in my office", "as soon as I get to the office I turn my computer on", "this kind of computer appears to be better in many ways"],
+        "correctOptionIndex": 0,
+        "explanation": "The sentence provides information about computers."
+      },
+      {
+        "id": "q80",
+        "text": "You would think you are dreaming when this strange creature a real human being walks right in front of your eyes. He has a broad chest and shoulders out of which two competing naked and heads emerge look at you with his four eyes he say this is taken from a piece of writing that is most likely",
+        "options": ["Descriptive", "narrative", "expository", "argumentative"],
+        "correctOptionIndex": 0,
+        "explanation": "The text provides a detailed description of a strange creature."
+      },
+      {
+        "id": "q81",
+        "text": "Which one of the following sentences is most likely taken from a narrative piece of writing?",
+        "options": ["As soon as I got to the office I turn my computer on", "this kind of computer appears to be better in many ways", "I have this old but properly functioning computer in my office", "Computers are machines used to key in and save information"],
+        "correctOptionIndex": 0,
+        "explanation": "The sentence describes an action in a sequence, typical of narrative writing."
+      }
+    ]
+  }
+  

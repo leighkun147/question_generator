@@ -1,0 +1,100 @@
+{
+    "title": "The Middle Ages and Early Modern World C.500",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 13,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The Byzantine Empire was:",
+        "options": ["an autocracy", "a theocracy", "a democracy", "an oligarchy"],
+        "correctOptionIndex": 0,
+        "explanation": "The Byzantine Empire was an autocracy, ruled by an emperor."
+      },
+      {
+        "id": "q2",
+        "text": "In 1453, the Ottoman Turks captured:",
+        "options": ["Constantinople", "London", "Paris", "Hungary"],
+        "correctOptionIndex": 0,
+        "explanation": "The Ottoman Turks captured Constantinople in 1453."
+      },
+      {
+        "id": "q3",
+        "text": "Under the emperor, imperial China was administered by:",
+        "options": ["Confucian priests", "Elected councils", "Feudal lords", "Civilian officials"],
+        "correctOptionIndex": 3,
+        "explanation": "Imperial China was administered by civilian officials under the emperor."
+      },
+      {
+        "id": "q4",
+        "text": "In Britain, the followers of Protestantism established their church during the Reformation known as:",
+        "options": ["Lutherans", "Jesuits", "Presbyterian", "Anglican"],
+        "correctOptionIndex": 3,
+        "explanation": "The Church of England, known as Anglican, was established during the Reformation."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following factors did not contribute to making Great Britain the starting place of the Industrial Revolution?",
+        "options": ["Presence of abundant natural resources", "Large labor force to work in the new factories", "The readiness of Britain to invest in the new industrial machine", "None of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All the mentioned factors contributed to the Industrial Revolution in Great Britain."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following explorers discovered America in 1492?",
+        "options": ["Vasco Da Gama", "Christopher Columbus", "Ferdinand Magellan", "Henry the Navigator"],
+        "correctOptionIndex": 1,
+        "explanation": "Christopher Columbus discovered America in 1492."
+      },
+      {
+        "id": "q7",
+        "text": "The infantry of the Ottoman army were known as:",
+        "options": ["Janissaries", "Spartans", "Crusaders", "Samurai"],
+        "correctOptionIndex": 0,
+        "explanation": "The infantry of the Ottoman army were known as Janissaries."
+      },
+      {
+        "id": "q8",
+        "text": "The ‘Dark Age’ was a period of West European history from:",
+        "options": ["500 AD to 1000 AD", "400 AD to 800 AD", "600 AD to 1100 AD", "700 AD to 1200 AD"],
+        "correctOptionIndex": 0,
+        "explanation": "The Dark Age spanned from 500 AD to 1000 AD."
+      },
+      {
+        "id": "q9",
+        "text": "The two leading European nations in exploration and discoveries during the 15th and 16th centuries were:",
+        "options": ["Spain and Portugal", "France and Italy", "England and Germany", "Italy and Spain"],
+        "correctOptionIndex": 0,
+        "explanation": "Spain and Portugal were the leading nations in exploration and discoveries during the 15th and 16th centuries."
+      },
+      {
+        "id": "q10",
+        "text": "The Reformation was a religious movement that led to the separation of Protestants from the Catholic Church at the beginning of the 16th century. It was led by:",
+        "options": ["Martin Luther", "John Calvin", "Henry VIII", "Erasmus"],
+        "correctOptionIndex": 0,
+        "explanation": "The Reformation was led by Martin Luther."
+      },
+      {
+        "id": "q11",
+        "text": "Who built the first steam locomotive?",
+        "options": ["George Stephenson", "Thomas Edison", "Nikola Tesla", "James Watt"],
+        "correctOptionIndex": 0,
+        "explanation": "George Stephenson built the first steam locomotive."
+      },
+      {
+        "id": "q12",
+        "text": "What were the contributions of the Renaissance to humankind?",
+        "options": ["Advancements in science and the arts", "The introduction of democracy", "The invention of the printing press", "The spread of monotheism"],
+        "correctOptionIndex": 0,
+        "explanation": "The Renaissance contributed to advancements in science and the arts."
+      },
+      {
+        "id": "q13",
+        "text": "How did the Renaissance influence the modern world?",
+        "options": ["By promoting humanism and the development of new scientific and artistic techniques", "By enforcing strict religious doctrines", "By increasing the dominance of monarchies", "By limiting intellectual freedom and exploration"],
+        "correctOptionIndex": 0,
+        "explanation": "The Renaissance influenced the modern world by promoting humanism and the development of new scientific and artistic techniques."
+      }
+    ]
+  }
+  

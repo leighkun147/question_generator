@@ -1,0 +1,93 @@
+{
+    "title": "States, population Movements Interaction",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 12,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which Muslim state reorganized the Muslim resistance against the Christian kingdom?",
+        "options": ["Ifat", "Shewa", "Adal", "Bali"],
+        "correctOptionIndex": 2,
+        "explanation": "Adal reorganized the Muslim resistance against the Christian kingdom."
+      },
+      {
+        "id": "q2",
+        "text": "At which battle did Imam Ahmed score a decisive victory over the Christian forces?",
+        "options": ["Lake Tana", "Woina Dega", "Wofla", "Shimbra Kure"],
+        "correctOptionIndex": 1,
+        "explanation": "Imam Ahmed scored a decisive victory over the Christian forces at the battle of Woina Dega."
+      },
+      {
+        "id": "q3",
+        "text": "What was the Oromo social, political, and military organization called?",
+        "options": ["Qallu institution", "Gadaa system", "Monarchy", "Gumi Gayo"],
+        "correctOptionIndex": 1,
+        "explanation": "The Oromo social, political, and military organization was called the Gadaa system."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is true under the Gadaa system?",
+        "options": ["The transfer of political power was hereditary.", "The Abba Dulas ruled over their people.", "The Abba Bokus exercised absolute power.", "The council of elders led the Oromo nation."],
+        "correctOptionIndex": 3,
+        "explanation": "Under the Gadaa system, the council of elders led the Oromo nation."
+      },
+      {
+        "id": "q5",
+        "text": "What role did the Qallus play?",
+        "options": ["They provided political leadership.", "They were intermediaries between the Oromo people and Waqa.", "They were advisors of the Abba Gadaa.", "They were leaders of the fighting age-group."],
+        "correctOptionIndex": 1,
+        "explanation": "The Qallus were intermediaries between the Oromo people and Waqa."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following was NOT a result of the Oromo population movement and expansion?",
+        "options": ["It weakened the Christian state.", "It led to the interaction of different people with the Oromos.", "It reduced the power of Muslim states.", "None of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "None of the above was NOT a result of the Oromo population movement and expansion."
+      },
+      {
+        "id": "q7",
+        "text": "What was the role of Abba-Dula?",
+        "options": ["Head of the assembly", "Father of law", "War leader", "Father of treasury"],
+        "correctOptionIndex": 2,
+        "explanation": "The Abba-Dula was the war leader."
+      },
+      {
+        "id": "q8",
+        "text": "What was the role of Abba Bokku?",
+        "options": ["Father of law", "War leader", "Father of scepter", "Judge"],
+        "correctOptionIndex": 0,
+        "explanation": "The Abba Bokku was the father of law."
+      },
+      {
+        "id": "q9",
+        "text": "What was the role of Abba Sa’a?",
+        "options": ["Head of the assembly", "Father of treasury", "Father of scepter", "Qallu"],
+        "correctOptionIndex": 2,
+        "explanation": "The Abba Sa’a was the father of scepter."
+      },
+      {
+        "id": "q10",
+        "text": "What was the role of Abba Sera?",
+        "options": ["Father of law", "Father of scepter", "Judge", "Chaffe"],
+        "correctOptionIndex": 0,
+        "explanation": "The Abba Sera was the father of law."
+      },
+      {
+        "id": "q11",
+        "text": "What was the role of Abba Alanga?",
+        "options": ["War leader", "Head of the assembly", "Father of treasury", "Father of law"],
+        "correctOptionIndex": 2,
+        "explanation": "The Abba Alanga was the father of treasury."
+      },
+      {
+        "id": "q12",
+        "text": "What was the role of Abba Chaffe?",
+        "options": ["Judge", "Qallu", "Chaffe", "Head of the assembly"],
+        "correctOptionIndex": 0,
+        "explanation": "The Abba Chaffe was the judge."
+      }
+    ]
+  }
+  

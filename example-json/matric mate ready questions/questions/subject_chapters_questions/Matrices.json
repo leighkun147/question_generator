@@ -1,0 +1,121 @@
+{
+    "title": "Matrices",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 16,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "If A is a square matrix such that A² = A, then (I – A)³ + A is equal to",
+        "options": ["I", "0", "I – A", "I + A"],
+        "correctOptionIndex": 0,
+        "explanation": "Given that A is a square matrix and A² = A. Consider (I + A)³, where I is the identity matrix. Using the identity of (a + b)³ = a³ + b³ + 3ab(a + b), we get; (I + A)³ = I³ + A³ + 3A²I + 3AI² = I + A²(A) + 3AI + 3A = I + A² + 3A + 3A = 7A + I {since it is given that A² = A}. So, (I + A)³ = 7A + I. Now, (I + A)³ – 7A = 7A + I – 7A = I."
+      },
+      {
+        "id": "q2",
+        "text": "If A = [aij] is a square matrix of order 2 such that aij = 1, when i ≠ j and aij = 0, when i = j, then A² is",
+        "options": ["A11=1  A12=0 A21=1 A22=0", "A11=1  A12=1 A21=0 A22=0", "A11=1  A12=1 A21=1 A22=0", "A11=1  A12=0 A21=0 A22=1"],
+        "correctOptionIndex": 3,
+        "explanation": "Given A = [aij] is a square matrix of order 2 such that aij = 1, when i ≠ j and aij = 0, when i = j. So, a11 = 0, a12 = 1, a21 = 1 and a22 = 0. Thus, A = [0110]. A² = A.A = [0110].[0110] = [0+10+00+01+0] = [1001]."
+      },
+      {
+        "id": "q3",
+        "text": "Total number of possible matrices of order 3 × 3 with each entry 2 or 0 is",
+        "options": ["9", "27", "81", "512"],
+        "correctOptionIndex": 3,
+        "explanation": "We know that a matrix 3×3 contains 9 elements. Given that each entry of this 3×3 matrix is either 0 or 2. Thus, by simple counting principle, we can calculate the total number of possible matrices as: Total number of possible matrices = Total number of ways in which 9 elements can take possible values = 2⁹ = 512."
+      },
+      {
+        "id": "q4",
+        "text": "If A and B are two matrices of the order 3 × m and 3 × n, respectively, and m = n, then the order of matrix (5A – 2B) is",
+        "options": ["m × 3", "3 × 3", "m × n", "3 × n"],
+        "correctOptionIndex": 3,
+        "explanation": "Given that the order of matrix A is 3 × m, and the order of B is 3 × n. Also, m = n. So, the order of matrix A and B is the same, i.e. 3 × m. Thus, subtraction of matrices is possible and (5A – 2B) also has the same order, i.e. 3 × n."
+      },
+      {
+        "id": "q5",
+        "text": "If [2p+q, p−2q, 5r–s, 4r+3s] = [4, −3, 11, 24], then the value of p + q – r + 2s is",
+        "options": ["8", "10", "4", "-8"],
+        "correctOptionIndex": 0,
+        "explanation": "Given [2p+q, p−2q, 5r–s, 4r+3s] = [4, −3, 11, 24]. Now, by equating the corresponding elements of these two matrices, we get; 2p + q = 4, p – 2q = -3, 5r – s = 11, 4r + 3s = 24. By solving these equations, we find p = 1, q = 2, r = 3, s = 4. Now, p + q – r + 2s = 1 + 2 – 3 + 2(4) = 8."
+      },
+      {
+        "id": "q6",
+        "text": "The matrix A = [1 0 0; 0 2 0; 0 0 4] is a",
+        "options": ["identity matrix", "symmetric matrix", "skew symmetric matrix", "none of these"],
+        "correctOptionIndex": 1,
+        "explanation": "Let the given matrix be A = [1 0 0; 0 2 0; 0 0 4]. Let us find the transpose of A. AT = [1 0 0; 0 2 0; 0 0 4]T = [1 0 0; 0 2 0; 0 0 4] = A. Therefore, A is a symmetric matrix."
+      },
+      {
+        "id": "q7",
+        "text": "For any two matrices A and B, we have",
+        "options": ["AB = BA", "AB ≠ BA", "AB = O", "None of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "For any two matrices A and B, AB = BA and AB ≠ BA are not valid unless they follow the condition of matrix multiplication. Also, AB = O is not true in all cases."
+      },
+      {
+        "id": "q8",
+        "text": "If A and B are symmetric matrices of the same order, then (AB′ – BA′) is a",
+        "options": ["Skew symmetric matrix", "Null matrix", "Symmetric matrix", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Given that A and B are symmetric matrices of the same order. Let’s find the transpose of (AB′ – BA′). (AB′ – BA′)′ = (AB′)′ – (BA′)′ = (BA′ – AB′) = – (AB′ – BA′). As (AB′ – BA′)′ = – (AB′ – BA′), the matrix (AB′ – BA′) is skew symmetric."
+      },
+      {
+        "id": "q9",
+        "text": "If A is a skew-symmetric matrix, then A² is a",
+        "options": ["Skew symmetric matrix", "Symmetric matrix", "Null matrix", "Cannot be determined"],
+        "correctOptionIndex": 1,
+        "explanation": "Given that A is a skew-symmetric matrix, so A′ = -A. Consider the transpose of A². (A²)′ = (AA)′ = A′A′ = (-A)(-A) = A². Therefore, A² is a symmetric matrix."
+      },
+      {
+        "id": "q10",
+        "text": "If A = [0 2; 3 -4] and B = [0 3a; 2b 24], then the values of k, a and b respectively are",
+        "options": ["-6, -12, -18", "-6, -4, -9", "-6, 4, 9", "-6, 12, 18"],
+        "correctOptionIndex": 1,
+        "explanation": "Given A = [0 2; 3 -4] and kA = [0 3a; 2b 24]. Now, kA = [0 2k; 3k -4k]. Thus, [0 2k; 3k -4k] = [0 3a; 2b 24]. By equating the corresponding elements, -4k = 24 ⇒ k = -6. Also, 2k = 3a ⇒ 2(-6) = 3a ⇒ a = -4. And 3k = 2b ⇒ 3(-6) = 2b ⇒ b = -9. Therefore, k = -6, a = -4, and b = -9."
+      },
+      {
+        "id": "q11",
+        "text": "Statement-1: If a matrix of order 2 × 2 commutes with every matrix of order 2 × 2, then it is a scalar matrix. Statement-2: A scalar matrix of order 2 × 2 commutes with every 2 × 2 matrix.",
+        "options": ["Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1", "Statement-1 is False, Statement-2 is True", "Statement-1 is True, Statement-2 is False", "Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1"],
+        "correctOptionIndex": 0,
+        "explanation": "Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1."
+      },
+      {
+        "id": "q12",
+        "text": "Statement-1: If A and B are two matrices such that AB = B, BA = A then A² + B² = A + B. Statement-2: A and B are idempotent matrices.",
+        "options": ["Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1", "Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1", "Statement-1 is False, Statement-2 is True", "Statement-1 is True, Statement-2 is False"],
+        "correctOptionIndex": 0,
+        "explanation": "Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1."
+      },
+      {
+        "id": "q13",
+        "text": "If a square matrix A is such that AAT = I = AT A, then |A| is equal to:",
+        "options": ["±1", "0", "±2", "none"],
+        "correctOptionIndex": 0,
+        "explanation": "If AAT = I = AT A, then A is an orthogonal matrix, and the determinant of an orthogonal matrix is ±1."
+      },
+      {
+        "id": "q14",
+        "text": "If A is a skew symmetric matrix of order n and C is a column matrix of order n × 1, then CT AC is:",
+        "options": ["a zero matrix of order 1", "none of these", "an identity matrix of order 1", "an identity matrix of order n"],
+        "correctOptionIndex": 0,
+        "explanation": "If A is a skew symmetric matrix, then AT = -A. Therefore, CT AC = CT (-C) = -CT C = 0, which is a zero matrix of order 1."
+      },
+      {
+        "id": "q15",
+        "text": "If A is a matrix of the order 3 and |A| = 8, then |adj A| is equal to",
+        "options": ["8²", "8³", "8", "1"],
+        "correctOptionIndex": 0,
+        "explanation": "The determinant of the adjugate of a matrix A is equal to the (n-1)th power of the determinant of A, where n is the order of the matrix. Therefore, |adj A| = |A|² = 8²."
+      },
+      {
+        "id": "q16",
+        "text": "Statement-1: If (a11, a22, ..., ann) is a diagonal matrix then A⁻¹ = dia (a11⁻¹, a22⁻¹, ..., ann⁻¹). Statement-2: If A = dia (2, 1, -3) and B = dia (1, 1, 2) then det (AB⁻¹) = 3.",
+        "options": ["Statement-1 is True, Statement-2 is False", "Statement-1 is False, Statement-2 is True", "Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1", "Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1"],
+        "correctOptionIndex": 0,
+        "explanation": "Statement-1 is True because the inverse of a diagonal matrix is another diagonal matrix with the reciprocals of the original diagonal elements. Statement-2 is False because det (AB⁻¹) = det (A) * det (B⁻¹) = (2 * 1 * -3) * (1/1 * 1/1 * 1/2) = -3 * 1/2 = -1.5, not 3."
+      }
+    ]
+  }
+  

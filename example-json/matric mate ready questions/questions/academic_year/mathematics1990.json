@@ -1,0 +1,608 @@
+{
+    "title": "Mathematics EUEE (ሙከራ)",
+    "duration": 120,
+    "constants": null,
+    "numberOfQuestions": 59,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Let f(x)=(x+1)/(x-1) and g(x)= be two functions. Which one of the following is true about the combination values of f and g at x=2?",
+        "options": [
+          "A (f.g)(2) = 6",
+          "B (f+g)(2) = 3",
+          "C (f/g)(2) = ⅔",
+          "D (f-g)(2) = -1"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct combination value is (f+g)(2) = 3."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following defines an exponential function?",
+        "options": [
+          "A f : R(0,) defined by f(x)=, where b>0 and b1",
+          "B f: R (0,) defined by f(x)=, where b>0 and b1",
+          "C f: (0,) defined by f(x)= where b>0 and b 1",
+          "D f:(0,)R defined by f(x)=(b) where b>0 and b1"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "An exponential function is defined as f: (0,) defined by f(x)= where b>0 and b 1."
+      },
+      {
+        "id": "q3",
+        "text": "Let f be differentiable function at a number ‘a’ for a Domain f. In the expression (f(a+h)-f(a))/ h for h, as h gets closer and closer to zero from both direction, the expression becomes closer to (a) which is equal to",
+        "options": [
+          "A the gradient of the normal line to the graph of f at a point (a, f(a))",
+          "B the gradient of the vertical line to the graph of a point (a,f(a))",
+          "C the gradient of the secant line to the graph of f at a point (a,f(a))",
+          "D the gradient of the tangent line to the graph of f at the point (a,f(a))"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The expression becomes closer to the gradient of the tangent line to the graph of f at the point (a,f(a))."
+      },
+      {
+        "id": "q4",
+        "text": "Let p and q be preposition. Which one the following proposition is tautology?",
+        "options": [
+          "A (p) (p",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The proposition (p) (p is a tautology."
+      },
+      {
+        "id": "q5",
+        "text": "If 180 individuals can complete a job to 15 days by working 10 hours a day, how many individuals are needed to complete the job in 10 days if they work 12 hours a day?",
+        "options": [
+          "A 200",
+          "B 144",
+          "C 225",
+          "D 220"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "144 individuals are needed to complete the job in 10 days if they work 12 hours a day."
+      },
+      {
+        "id": "q6",
+        "text": "If the measure of each interior angle of a regular polygon is , then which one of the following is the number of lines of symmetry of the polygon?",
+        "options": [
+          "A 7",
+          "B 6",
+          "C 9",
+          "D 8"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The number of lines of symmetry of the polygon is 6."
+      },
+      {
+        "id": "q8",
+        "text": "What is the perimeter of the regular hexagon 6 cm?",
+        "options": [
+          "A 18 cm",
+          "B 36",
+          "C 18",
+          "D 36.3 cm"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The perimeter of the regular hexagon is 36 cm."
+      },
+      {
+        "id": "q9",
+        "text": "Which one the following is a quantitative data?",
+        "options": [
+          "A measuring the heights of each students in the given class",
+          "B determining the taste of foods in a restaurant",
+          "C identifying the social status of individuals.",
+          "D checking the quality of a new product"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Measuring the heights of each student in the given class is quantitative data."
+      },
+      {
+        "id": "q11",
+        "text": "Which one of the following is true about the integral of function f(x) with respect to variable x?",
+        "options": [
+          "A (x)dx is the set of all anti-derivatives of f.",
+          "B (x)dx is the set of all derivatives of f.",
+          "C (x)dx is the set of all antiderivatives of f",
+          "D (x)dx is the set of all derivatives of f"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The integral of function f(x) with respect to variable x is the set of all antiderivatives of f."
+      },
+      {
+        "id": "q12",
+        "text": "Which one the following is not a valid reason for saving?",
+        "options": [
+          "A for betting in football",
+          "B for vacation",
+          "C to maximize interest",
+          "D for the time of retirement"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Betting in football is not a valid reason for saving."
+      },
+      {
+        "id": "q13",
+        "text": "Which one of the following statements is the polynomial division theorem?",
+        "options": [
+          "A let f is a non constant polynomial with integer coefficient. If the rational number  in its lowest terms is a root of f , then c is a factor of the constant term of f and d is a factor of the leading coefficient.",
+          "B if f(x) and d(x) are polynomial such that d(x) and degree ,then there exist unique polynomials q(x) and r(x) such that f(x)=d(x)q(x)+r(x), where r(x)=0 or degree of r(x)<degree of d(x)",
+          "C if f is a non constant polynomial and c is a real number, then the remainder when f(x) divided by x-c is f(c)",
+          "D if f is a non constant polynomial and c is a real number , then x-c is a factor of f(x) if and only if f(c)=0"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The polynomial division theorem states that if f is a non constant polynomial and c is a real number, then the remainder when f(x) divided by x-c is f(c)."
+      },
+      {
+        "id": "q15",
+        "text": "Which one of the following is equal to )?",
+        "options": [
+          "A",
+          "B 1",
+          "C",
+          "D -1"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct value is 1."
+      },
+      {
+        "id": "q16",
+        "text": "Let p and q be preposition with truth values true and false respectively. Which one following Statement is not correct?",
+        "options": [
+          "A is false",
+          "B is true",
+          "C is false",
+          "D is true"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The statement A is false is not correct."
+      },
+      {
+        "id": "q17",
+        "text": "Which one the following is equal to the sum ?",
+        "options": [
+          "A 2+8+16+32+64",
+          "B 2+4+8+16+32",
+          "C 2+4+6+8+10",
+          "D 2+8+18+32+50"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The sum is equal to 2+8+16+32+64."
+      },
+      {
+        "id": "q18",
+        "text": "A company produces shirts of black and white colors from polyester and cotton. The company has 6000 units of polyester and 300 units of cotton in its store. A black shirt requires 5 units of polyester and 4 units of cotton whereas a white shirt requires 3 units of cotton. If the factory gets a profit of birr 120 from each black shirt and birr 200 from each white shirt. What is the maximum profit of the company?",
+        "options": [
+          "A Birr 144,000",
+          "B Birr 344,000",
+          "C birr 120,000",
+          "D BIrr 200,000"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The maximum profit of the company is Birr 344,000."
+      },
+      {
+        "id": "q19",
+        "text": "Let S, R and T be any three sets. Which one of the following is not true about the union of the sets?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The statement A is not true about the union of the sets."
+      },
+      {
+        "id": "q20",
+        "text": "Which the following is equal to the equal to the polynomial function f(x)=+ ?",
+        "options": [
+          "A k(x)=(x-2) (x+2)",
+          "B l(x)=",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The polynomial function f(x)=+ is equal to k(x)=(x-2) (x+2)."
+      },
+      {
+        "id": "q21",
+        "text": "Which one of the following is true about the function f(x)=tan(x)?",
+        "options": [
+          "A f is a periodic function with periodic with period",
+          "B the graph of intersect y- axis at",
+          "C the domain is R \\ (,).",
+          "D the range of f is the set of the real numbers ,R ."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The domain of f(x)=tan(x) is R \\ (,)."
+      },
+      {
+        "id": "q22",
+        "text": "Which one of the following is a equation of the parabola with vertex V (0,0) and focus F (2,0)?",
+        "options": [
+          "A",
+          "B =8x",
+          "C =y",
+          "D x"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The equation of the parabola with vertex V (0,0) and focus F (2,0) is =8x."
+      },
+      {
+        "id": "q23",
+        "text": "Which one of the following is equal to the sum ) ?",
+        "options": [
+          "A 1088",
+          "B 1079",
+          "C 1093",
+          "D 1092"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The sum is equal to 1092."
+      },
+      {
+        "id": "q24",
+        "text": "What is the maximum value of z=2x+3y subjected to the constraints?",
+        "options": [
+          "A 18",
+          "B 22",
+          "C 12",
+          "D 14"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The maximum value of z=2x+3y subjected to the constraints is 22."
+      },
+      {
+        "id": "q25",
+        "text": "Which one of the following numbers is a common multiple of 324 and 1152?",
+        "options": [
+          "A 13824",
+          "B 20736",
+          "C 5184",
+          "D 7776"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The common multiple of 324 and 1152 is 20736."
+      },
+      {
+        "id": "q27",
+        "text": "Which one of the following is the solution of the equation  in the set of real numbers?",
+        "options": [
+          "A 2",
+          "B -2",
+          "C -1",
+          "D 1"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The solution of the equation in the set of real numbers is -2."
+      },
+      {
+        "id": "q28",
+        "text": "What is the total surface area of regular square pyramid with slant height 8 cm and base area?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The total surface area of the regular square pyramid with slant height 8 cm and base area is A."
+      },
+      {
+        "id": "q30",
+        "text": "What is the area of the region bounded by the graph of  and the axis on the interval [-4,-2]?",
+        "options": [
+          "A 120 SQUARE UNITS",
+          "B 60 SQUARE UNITS",
+          "C 136 SQUARE UNITS",
+          "D 68 SQUARE UNITS"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The area of the region bounded by the graph of  and the axis on the interval [-4,-2] is 136 SQUARE UNITS."
+      },
+      {
+        "id": "q31",
+        "text": "If  and , then which one of the following is true?",
+        "options": [
+          "A ab=36",
+          "B 11a",
+          "C a+b=5",
+          "D a-b =-1-"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct statement is ab=36."
+      },
+      {
+        "id": "q32",
+        "text": "A sector of circle diameter 8 cm is formed by central angle of . What is the area of the sector?",
+        "options": [
+          "A 8",
+          "B",
+          "C"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The area of the sector is 8."
+      },
+      {
+        "id": "q33",
+        "text": "Which one of the following intervals is the solution set of the inequality?",
+        "options": [
+          "A (-16,4)",
+          "B (-4,16)",
+          "C (-8,2)",
+          "D (-2,8)"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The solution set of the inequality is (-4,16)."
+      },
+      {
+        "id": "q34",
+        "text": "The altitude of a frustum of a regular square pyramid is 9 cm what is the volume of the frustum if the side length of the upper base is 6 cm and the side length of the lower base is 10 cm?",
+        "options": [
+          "A 108",
+          "B",
+          "C",
+          "D 196"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The volume of the frustum is 108."
+      },
+      {
+        "id": "q35",
+        "text": "Which one of the following numbers is the coefficient of  ?",
+        "options": [
+          "A 4860",
+          "B 210",
+          "C 1260",
+          "D 240"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The coefficient of  is 1260."
+      },
+      {
+        "id": "q36",
+        "text": "Which one of the following is true about the range and interquartile range of a given data?",
+        "options": [
+          "A both are considering only the middle 50% of the data",
+          "B both are measures of variation of the data",
+          "C both are affected by extreme values in the data .",
+          "D both are measures of the variability of each item in the data."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Both the range and interquartile range are measures of variation of the data."
+      },
+      {
+        "id": "q37",
+        "text": "Which one of the following is equal to the expression ?",
+        "options": [
+          "A",
+          "B",
+          "C 15",
+          "D"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The expression is equal to 15."
+      },
+      {
+        "id": "q38",
+        "text": "If the length of the sides of a triangle are 8 cm , 6 cm, 4 cm, then which one of the following is the area of the triangle?",
+        "options": [
+          "A",
+          "B 1.5",
+          "C",
+          "D 12"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The area of the triangle is 1.5."
+      },
+      {
+        "id": "q40",
+        "text": "Which one the following is an on to function from R onto R?",
+        "options": [
+          "A",
+          "B +1",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The function +1 is an on to function from R onto R."
+      },
+      {
+        "id": "q41",
+        "text": "Consider that a data set given below : 10,8,10,2,12,6,12,18,3,7,10,8,8 which one of the following is the coefficient of range of the data?",
+        "options": [
+          "A",
+          "B 20",
+          "C 16",
+          "D"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The coefficient of range of the data is 20."
+      },
+      {
+        "id": "q42",
+        "text": "Let be the roots of a quadratic equation a+bx+c =0, such that + =-2.5 And = 1.5 for a,b and c are real numbers and a which one the following can be the values of a,b and c respectively?",
+        "options": [
+          "A 1,6 and 5",
+          "B 1,5 and 6",
+          "C 2,3 and 5",
+          "D 2,5 and 3"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The values of a, b, and c respectively can be 1, 6, and 5."
+      },
+      {
+        "id": "q43",
+        "text": "The following data gives the score of 10 students in a mathematics examination: 6,10,8,5,9,8,5,10,10,9. Which one the following is the standard deviation of the given data?",
+        "options": [
+          "A 3.6",
+          "B",
+          "C 5.8",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The standard deviation of the given data is 3.6."
+      },
+      {
+        "id": "q44",
+        "text": "Which one of the following pairs of lines with the given equation are parallel?",
+        "options": [
+          "A : -x+4y-3=0",
+          "B : 3x+2y=4",
+          "C : 2x+3y=5 and  : 3x+2y=4",
+          "D : x+2y-1=0"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The lines 2x+3y=5 and 3x+2y=4 are parallel."
+      },
+      {
+        "id": "q45",
+        "text": "Which one of the following is the range of the function f(x)= ?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D R \\"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The range of the function f(x)= is R \\."
+      },
+      {
+        "id": "q46",
+        "text": "Let = 5-bi be two complex numbers, where and b a real numbers. If the following pairs of the numbers a equal to a and b respectively?",
+        "options": [
+          "A 5 and -2",
+          "B -5 and -2",
+          "C 5 and 2",
+          "D -5 and 2"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The values of a and b respectively are 5 and -2."
+      },
+      {
+        "id": "q47",
+        "text": "Which one of the following is the solution set of the equation ( = ( ?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The solution set of the equation ( = ( is A."
+      },
+      {
+        "id": "q48",
+        "text": "Which one ofthe following is a primary data?",
+        "options": [
+          "A the data obtained from a chart prepared by ministry of health regarding the spread of HIV/AIDS",
+          "B The data obtained by regarding a journal regarding the opinion of the society about holidays",
+          "C The data obtained by measuring the weights of students in a certain school",
+          "D the data obtained from a document prepared by the MOE regarding the achievements of students in national examination"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The data obtained by measuring the weights of students in a certain school is primary data."
+      },
+      {
+        "id": "q51",
+        "text": "Which one of the following ordered pairs of numbers gives the coordinates of the coordinates Of the point that divides a line segment with end points A (1,1) and B (-6,8) in the ratio of 3:4?",
+        "options": [
+          "A (2,-4)",
+          "B (-2,-4)",
+          "C (2,4)",
+          "D (-2,4)"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The coordinates of the point that divides the line segment with end points A (1,1) and B (-6,8) in the ratio of 3:4 are (-2,-4)."
+      },
+      {
+        "id": "q52",
+        "text": "Which one of the following pairs of function is inverse of each other in their respective domains?",
+        "options": [
+          "A f(x)= and g(x)=-9",
+          "B f(x)=",
+          "C f(x)=- 1 and g(x)=",
+          "D f(x)= and g(x)="
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The functions f(x)=- 1 and g(x)= are inverse of each other in their respective domains."
+      },
+      {
+        "id": "q54",
+        "text": "Which one of the following is simple random sampling?",
+        "options": [
+          "A first the population is divided into homogeneous groups and a sample is selected from each homogeneous groups and a sample is selected from each homogeneous group",
+          "B first divide a city into ten groups and choose the secondary school principles from the randomly selected 3 groups",
+          "C selecting five students from grade 12 students of the same school randomly.",
+          "D selecting a group randomly from groups formed by dividing the population into groups"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Selecting five students from grade 12 students of the same school randomly is simple random sampling."
+      },
+      {
+        "id": "q55",
+        "text": "Let A and B be two sets that contain 15 and 17 elements respectively. If contains 10 elements, in ?",
+        "options": [
+          "A 22",
+          "B 42",
+          "C 12",
+          "D 32"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct number of elements in the union of A and B is 42."
+      },
+      {
+        "id": "q56",
+        "text": "Which one of the following is the position vector of the vector with initial point A(1,-1) and B (2,-3)?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The position vector of the vector with initial point A(1,-1) and B(2,-3) is A."
+      },
+      {
+        "id": "q57",
+        "text": "Let be an angle in standard position and P(-3,4) be point on the terminal side of . Which one of the following is true about corresponding trigonometric function?",
+        "options": [
+          "A",
+          "B",
+          "C sin=",
+          "D"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The corresponding trigonometric function is sin=."
+      },
+      {
+        "id": "q58",
+        "text": "Which one of the following conic section is defined by “the set of is points in a plane such that the sum of the distance from two given points is constant”?",
+        "options": [
+          "A ellipse",
+          "B parabola",
+          "C hyperbola",
+          "D circle"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "An ellipse is defined by the set of points in a plane such that the sum of the distance from two given points is constant."
+      },
+      {
+        "id": "q59",
+        "text": "If the fifth and the tenth terms of a geometric sequence are 640 and 20 respectively, then which of the following numbers are the first term and the common ratio of the given geometric sequence respectively?",
+        "options": [
+          "A 1024 and 2",
+          "B 10240 and 2",
+          "C 1024 and",
+          "D 10240 and"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The first term and the common ratio of the given geometric sequence are 1024 and 2 respectively."
+      }
+    ]
+  }
+  

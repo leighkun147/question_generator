@@ -1,0 +1,197 @@
+{
+    "title": "Development of Capitalism and Nationalism 1815 191",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which was the first European country to be industrialized?",
+        "options": ["France", "Belgium", "Germany", "England"],
+        "correctOptionIndex": 3,
+        "explanation": "England was the first European country to be industrialized."
+      },
+      {
+        "id": "q2",
+        "text": "The two social classes formed as a result of the Industrial Revolution were:",
+        "options": ["The peasantry and the feudal lord", "The capitalist and the bourgeoisie", "The proletariat and the capitalist", "The feudal lord and the bourgeoisie"],
+        "correctOptionIndex": 2,
+        "explanation": "The two social classes formed were the proletariat and the capitalist."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is not a characteristic of capitalism?",
+        "options": ["Profit maximization", "Public property", "Market economy", "Competition"],
+        "correctOptionIndex": 1,
+        "explanation": "Public property is not a characteristic of capitalism."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is correct about capitalism? It is:",
+        "options": ["A system in which the government controls the entire business.", "An economic system in which factories are owned by the working class.", "A system guided by a command economy and controlled by a government.", "A system where productions are privately owned and operated for profit."],
+        "correctOptionIndex": 3,
+        "explanation": "Capitalism is a system where productions are privately owned and operated for profit."
+      },
+      {
+        "id": "q5",
+        "text": "Cavour was considered the architect of a united Italy because of:",
+        "options": ["His march to Rome", "His strong military victories against France and Austria", "His dispute with Germany", "His strong involvement in the eventual unification processes"],
+        "correctOptionIndex": 3,
+        "explanation": "Cavour was considered the architect of a united Italy due to his strong involvement in the unification processes."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following was among the main challenges of the Italian government after unification?",
+        "options": ["Religious civil war", "Tension between the North and the South", "Opposition from Austria", "Boundary problems with neighboring states"],
+        "correctOptionIndex": 1,
+        "explanation": "Tension between the North and the South was a significant challenge after Italian unification."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following did Otto Von Bismarck use to unify Germany?",
+        "options": ["Revolutionary movements", "The decision of the parliament", "Peaceful strategy", "“Blood and Iron” policy"],
+        "correctOptionIndex": 3,
+        "explanation": "Otto Von Bismarck used the “Blood and Iron” policy to unify Germany."
+      },
+      {
+        "id": "q8",
+        "text": "The two main rivals who competed to dominate a united Germany were:",
+        "options": ["Austria and Prussia", "Prussia and Bohemia", "Bavaria and Austria", "Prussia and Bavaria"],
+        "correctOptionIndex": 0,
+        "explanation": "Austria and Prussia were the two main rivals competing to dominate a united Germany."
+      },
+      {
+        "id": "q9",
+        "text": "Which one of the following is not a feature of capitalism?",
+        "options": ["Free market", "Profit motive", "Market price determined by government", "Private property"],
+        "correctOptionIndex": 2,
+        "explanation": "Market price determined by government is not a feature of capitalism."
+      },
+      {
+        "id": "q10",
+        "text": "During the struggle between the Ottoman Turks and the nationalists, Britain:",
+        "options": ["Supported independence of the Balkan states", "Favoured Russia to the Balkans", "Supported the Turks to suppress the nationalist movements", "Had a neutral position"],
+        "correctOptionIndex": 2,
+        "explanation": "Britain supported the Turks to suppress the nationalist movements."
+      },
+      {
+        "id": "q11",
+        "text": "Prussia’s defeat of Austria in the 1866 Austro-Prussian war resulted in the creation of:",
+        "options": ["Zollverein", "The North German Confederation", "The Reichstag", "The German Empire"],
+        "correctOptionIndex": 1,
+        "explanation": "The defeat of Austria resulted in the creation of the North German Confederation."
+      },
+      {
+        "id": "q12",
+        "text": "The American Civil War resulted in:",
+        "options": ["Equality between white and Black Americans", "End of slavery in the USA", "Expansion of plantation economy in the southern part of the USA", "Increase of political domination of the confederates"],
+        "correctOptionIndex": 1,
+        "explanation": "The American Civil War resulted in the end of slavery in the USA."
+      },
+      {
+        "id": "q13",
+        "text": "What was a significant factor in the development of the transatlantic economy during the early modern period?",
+        "options": ["Industrialization", "Slave trade and slavery", "European unification ", "Agricultural revolution"],
+        "correctOptionIndex": 1,
+        "explanation": "Slave trade and slavery were significant factors in the development of the transatlantic economy during the early modern period."
+      },
+      {
+        "id": "q14",
+        "text": "In the late 18th century, which country’s industrialization became a major part of the capitalistic enterprise?",
+        "options": ["Germany", "France", "Belgium", "Britain"],
+        "correctOptionIndex": 3,
+        "explanation": "Britain's industrialization became a major part of the capitalistic enterprise in the late 18th century."
+      },
+      {
+        "id": "q15",
+        "text": "Which region experienced similar economic transformations to Britain during the late 18th century?",
+        "options": ["Northern China and Japan", "France, Belgium, and the northern United States", "South America and the Caribbean", "Australia and New Zealand"],
+        "correctOptionIndex": 1,
+        "explanation": "France, Belgium, and the northern United States experienced similar economic transformations to Britain."
+      },
+      {
+        "id": "q16",
+        "text": "In the mid-1800s, what was the political situation in Italy and Germany?",
+        "options": ["They were unified into large empires", "Both countries were fragmented into smaller states", "They had established socialist governments", "Both countries had experienced successful revolutions"],
+        "correctOptionIndex": 1,
+        "explanation": "In the mid-1800s, both Italy and Germany were fragmented into smaller states."
+      },
+      {
+        "id": "q17",
+        "text": "What common traits did the states in Italy and Germany share, which helped foster nationalism?",
+        "options": ["Shared political leaders", "Same language, culture, history, and religion", "Common economic systems", "Similar military practices"],
+        "correctOptionIndex": 1,
+        "explanation": "The states in Italy and Germany shared the same language, culture, history, and religion, fostering nationalism."
+      },
+      {
+        "id": "q18",
+        "text": "What event triggered the American Civil War?",
+        "options": ["Economic crisis in the North", "The expansion of slavery into new territories", "A disagreement over foreign policy", "The secession of southern states from the Union"],
+        "correctOptionIndex": 3,
+        "explanation": "The secession of southern states from the Union triggered the American Civil War."
+      },
+      {
+        "id": "q19",
+        "text": "What was the outcome of the American Civil War?",
+        "options": ["Expansion of slavery to new territories", "The dissolution of the Union", "The abolition of slavery in the USA", "The establishment of a communist government"],
+        "correctOptionIndex": 2,
+        "explanation": "The outcome of the American Civil War was the abolition of slavery in the USA."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following events led to the secession of eleven southern states in the USA in 1860-1861?",
+        "options": ["The election of President Franklin Pierce", "The appointment of President Abraham Lincoln", "The Emancipation Proclamation", "The failure of the Missouri Compromise"],
+        "correctOptionIndex": 1,
+        "explanation": "The appointment of President Abraham Lincoln led to the secession of eleven southern states."
+      },
+      {
+        "id": "q21",
+        "text": "What was the primary reason for the secession of southern states during the American Civil War?",
+        "options": ["Economic competition with the North", "Disagreement over the institution of slavery", "Religious conflict", "Territorial disputes with Mexico"],
+        "correctOptionIndex": 1,
+        "explanation": "The primary reason for the secession was disagreement over the institution of slavery."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following was a consequence of the defeat of the Confederacy in the Civil War?",
+        "options": ["The formation of a new confederation in the South", "The end of slavery in the United States", "The dissolution of the Union", "The expansion of the plantation economy"],
+        "correctOptionIndex": 1,
+        "explanation": "A consequence of the defeat of the Confederacy was the end of slavery in the United States."
+      },
+      {
+        "id": "q23",
+        "text": "What caused the social and economic changes in the Balkans during the 19th century?",
+        "options": ["The rise of a global market economy", "Industrialization and nationalism", "Local states and Great Powers struggling to control the region", "The decline of European monarchies"],
+        " correctOptionIndex": 2,
+        "explanation": "Social and economic changes in the Balkans were caused by local states and Great Powers struggling to control the region."
+      },
+      {
+        "id": "q24",
+        "text": "What did the Balkan crises contribute to in the broader European context?",
+        "options": ["The unification of Italy and Germany", "Major social reforms in Western Europe", "A series of international conflicts with serious consequences for Europe", "The establishment of a pan-European union"],
+        "correctOptionIndex": 2,
+        "explanation": "The Balkan crises contributed to a series of international conflicts with serious consequences for Europe."
+      },
+      {
+        "id": "q25",
+        "text": "What was the impact of nationalism on the unification of Italy and Germany?",
+        "options": ["It divided the countries further into smaller states", "It created tensions with neighboring countries", "It fostered feelings of unity based on shared cultural and linguistic traits", "It led to the creation of a European federation"],
+        "correctOptionIndex": 2,
+        "explanation": "Nationalism fostered feelings of unity based on shared cultural and linguistic traits in Italy and Germany."
+      },
+      {
+        "id": "q26",
+        "text": "Which European country led the industrialization that influenced the capitalist growth of other nations?",
+        "options": ["France", "Germany", "Italy", "Britain"],
+        "correctOptionIndex": 3,
+        "explanation": "Britain led the industrialization that influenced the capitalist growth of other nations."
+      },
+      {
+        "id": "q27",
+        "text": "Which event was directly influenced by the outcomes of the American War of Independence?",
+        "options": ["The abolition of slavery in the South", "The French Revolution", "The outbreak of the Napoleonic Wars", "The establishment of the United Nations"],
+        "correctOptionIndex": 1,
+        "explanation": "The French Revolution was directly influenced by the outcomes of the American War of Independence."
+      }
+    ]
+  }

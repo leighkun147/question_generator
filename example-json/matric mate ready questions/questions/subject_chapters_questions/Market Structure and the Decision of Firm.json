@@ -1,0 +1,189 @@
+{
+    "title": "Market Structure and The Decision of Firms",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is a unique characteristic of oligopoly?",
+        "options": [
+          "Production of a standardized product",
+          "The use of advertising and product development",
+          "Mutual interdependence among firms in the industry",
+          "The existence of barriers to entry, including patents and copyrights"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Mutual interdependence among firms in the industry is a unique characteristic of oligopoly."
+      },
+      {
+        "id": "q2",
+        "text": "Under conditions of oligopoly, firms may collude in order to:",
+        "options": [
+          "Avoid the outcome associated with uncertainty of the other firm’s reaction.",
+          "Increase competition.",
+          "Increase market power.",
+          "Both A and C."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Firms may collude to avoid uncertainty and increase market power."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements about oligopoly is false?",
+        "options": [
+          "Under conditions of oligopoly, entry into the market is difficult.",
+          "Each firm in an oligopoly makes decisions without regard for the actions of other firms.",
+          "Game theory is used to analyze the behavior of firms in an oligopoly.",
+          "Firms in an oligopolistic market often have an incentive to collude."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Each firm in an oligopoly makes decisions with regard for the actions of other firms."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is not a characteristic of perfect competition?",
+        "options": [
+          "A large number of buyers and sellers.",
+          "The existence of only zero profit in the short run.",
+          "Uniform price.",
+          "The absence of transparent cost."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The absence of transparent cost is not a characteristic of perfect competition."
+      },
+      {
+        "id": "q5",
+        "text": "Product differentiation is a typical feature of:",
+        "options": [
+          "Oligopoly.",
+          "Monopoly.",
+          "Pure competition.",
+          "Monopolistic competition."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Product differentiation is a typical feature of monopolistic competition."
+      },
+      {
+        "id": "q6",
+        "text": "A monopoly is less preferable to a perfectly competitive market because:",
+        "options": [
+          "Without competition, there is no pressure on the firm to be efficient.",
+          "Under certain circumstances, different consumers are charged different prices for the same product or services.",
+          "The market price under monopoly is greater than the marginal cost of additional output.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All the reasons make a monopoly less preferable to a perfectly competitive market."
+      },
+      {
+        "id": "q7",
+        "text": "In a perfectly competitive market, the firm is in the long-run equilibrium when:",
+        "options": [
+          "MR = ATC = MC = P.",
+          "Price is stable.",
+          "The price is greater than the average cost.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "In a perfectly competitive market, the firm is in long-run equilibrium when MR = ATC = MC = P."
+      },
+      {
+        "id": "q8",
+        "text": "A profit-maximizing monopolist:",
+        "options": [
+          "Follows the same rules for profit maximization as the perfectly competitive firm.",
+          "Will set price equal to marginal cost in order to determine the maximizing output.",
+          "Will set marginal cost equal to average revenue in order to determine the maximizing output.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A profit-maximizing monopolist does not follow the same rules as a perfectly competitive firm."
+      },
+      {
+        "id": "q9",
+        "text": "Price discrimination by a monopolist can only be beneficial to it if:",
+        "options": [
+          "Advertising costs do not rise.",
+          "Price elasticity of demand is different in both markets.",
+          "It creates a barrier to entry.",
+          "Consumers can move freely from one market to another."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Price discrimination is beneficial if the price elasticity of demand is different in both markets."
+      },
+      {
+        "id": "q10",
+        "text": "If the marginal cost of a firm is rising and greater than its marginal revenue, the firm should:",
+        "options": [
+          "Shut down in the short run.",
+          "Increase output to increase revenue and profit.",
+          "Remain at the same level of output since any change would lead to larger losses.",
+          "Decrease output."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The firm should decrease output to minimize losses."
+      },
+      {
+        "id": "q11",
+        "text": "If a pure monopoly's profit-maximizing price is below average variable cost, how much output should the firm supply?",
+        "options": [
+          "The firm should stop producing because it cannot cover its variable costs.",
+          "The firm should increase its output to lower costs.",
+          "The firm should continue producing at any level of output.",
+          "The firm should reduce its output to maximize total revenue."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The firm should stop producing because it cannot cover its variable costs."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following best differentiates monopolistic competition from an oligopoly market?",
+        "options": [
+          "Monopolistic competition has many firms with differentiated products, while an oligopoly has a few large firms with interdependent pricing.",
+          "Monopolistic competition has a few firms with identical products, while an oligopoly has many firms with differentiated products.",
+          "Monopolistic competition is characterized by significant barriers to entry, while oligopoly is open to new firms.",
+          "Monopolistic competition has price-fixing behavior, while oligopoly competes strictly on price."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Monopolistic competition has many firms with differentiated products, while an oligopoly has a few large firms with interdependent pricing."
+      },
+      {
+        "id": "q13",
+        "text": "What is the equilibrium price and quantity for a monopolist with the cost function C = 1/2Q² and the demand curve Q = 12 - P?",
+        "options": [
+          "Price = 6, Quantity = 6",
+          "Price = 8, Quantity = 4",
+          "Price = 10, Quantity = 2",
+          "Price = 4, Quantity = 8"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The equilibrium price is 8 and the quantity is 4."
+      },
+      {
+        "id": "q14",
+        "text": "If the monopolist behaves as if it were in a perfectly competitive industry, what will the equilibrium price and quantity be?",
+        "options": [
+          "Price = 6, Quantity = 6",
+          "Price = 8, Quantity = 4",
+          "Price = 10, Quantity = 2",
+          "Price = 4, Quantity = 8"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The equilibrium price is 6 and the quantity is 6."
+      },
+      {
+        "id": "q15",
+        "text": "How much money would the firm need to give up monopoly profits and behave competitively instead?",
+        "options": [
+          "The firm would need to reduce profits by the area of the monopoly profit triangle.",
+          "The firm would need to reduce profits by the total cost of production.",
+          "The firm would need to reduce profits by the fixed costs alone.",
+          "The firm would need to reduce profits by the price elasticity of demand."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The firm would need to reduce profits by the area of the monopoly profit triangle."
+      }
+    ]
+  }
+  

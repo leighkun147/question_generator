@@ -1,0 +1,191 @@
+{
+    "title": "Important INORGANIC Compounds",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 26,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "When H₂S is passed through concentrated nitric acid, in which manner does the oxidation state of nitrogen change?",
+        "options": ["+5 to +2", "+5 to +3", "+3 to +5", "+5 to +4", "+3 to +4"],
+        "correctOptionIndex": 1,
+        "explanation": "The oxidation state of nitrogen changes from +5 to +3 when H₂S is passed through concentrated nitric acid."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following substances give CO₂ as the only gaseous product when heated?",
+        "options": ["ZnCO₃", "Ag₂CO₃", "(NH₄)₂CO₃", "Na₂CO₃ · 10H₂O", "KHCO₃"],
+        "correctOptionIndex": 0,
+        "explanation": "ZnCO₃ decomposes to give CO₂ as the only gaseous product when heated."
+      },
+      {
+        "id": "q3",
+        "text": "Which compound is the most acidic in an aqueous solution?",
+        "options": ["N₂O", "P₂O₅", "N₂O₃", "Br₂O", "Cl₂O"],
+        "correctOptionIndex": 4,
+        "explanation": "Cl₂O is the most acidic in an aqueous solution among the given options."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following compounds gives NO₂ when heated?",
+        "options": ["NO", "HNO₃", "NaNO₃", "NH₄NO₃", "(NH₄)₂Cr₂O₇"],
+        "correctOptionIndex": 3,
+        "explanation": "NH₄NO₃ decomposes to give NO₂ when heated."
+      },
+      {
+        "id": "q5",
+        "text": "P₂O₅ reacts with water to produce:",
+        "options": ["H₃PO₄", "HPO₃", "H₃PO₃", "HPO₂", "Equimolar mixture of H₃PO₄ and H₃PO₃"],
+        "correctOptionIndex": 0,
+        "explanation": "P₂O₅ reacts with water to produce H₃PO₄."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following can be used to differentiate between KBr and HI?",
+        "options": ["HBr", "KI", "NaI", "I₂ dissolved in chloroform", "None of these"],
+        "correctOptionIndex": 3,
+        "explanation": "I₂ dissolved in chloroform can be used to differentiate between KBr and HI."
+      },
+      {
+        "id": "q7",
+        "text": "In which of the following does chlorine act as a bleaching agent?",
+        "options": ["Dry air", "Moisture", "Sunlight", "Pure oxygen", "Dry ether"],
+        "correctOptionIndex": 1,
+        "explanation": "Chlorine acts as a bleaching agent in the presence of moisture."
+      },
+      {
+        "id": "q8",
+        "text": "The main reason for using hydrogen gas as a fuel is:",
+        "options": ["Hydrogen gas is light.", "Heat of combustion of hydrogen gas is high.", "Hydrogen gas is efficiently adsorbed by some metals.", "Combustion of hydrogen gas doesn’t pollute the environment.", "Hydrogen gas can be stored easily as it can be compressed to a great extent."],
+        "correctOptionIndex": 3,
+        "explanation": "Hydrogen gas is environmentally friendly as its combustion does not produce pollutants."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following gives a precipitate with a solution containing Ba(NO₃)₂, H₂O, and dilute HNO₃ in excess?",
+        "options": ["K₂SO₄", "K₂CO₃", "Na₂CO₃", "(NH₄)₂CO₃", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "K₂SO₄ reacts with Ba(NO₃)₂ to form a precipitate of BaSO₄."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following reacts with potassium (K)?",
+        "options": ["Benzene", "Carbon dioxide", "Water", "Chromium", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Potassium reacts with water to form potassium hydroxide and hydrogen gas."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following gives a precipitate with aqueous CaCl₂?",
+        "options": ["KI(aq)", "KNO₃(aq)", "Na₂CO₃", "CO₂ dissolved in water", "NO₂ dissolved in water"],
+        "correctOptionIndex": 2,
+        "explanation": "Na₂CO₃ reacts with CaCl₂ to form a precipitate of CaCO₃."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following cations is NOT precipitated by H₂S in acidic medium?",
+        "options": ["Pb²⁺", "Sn²⁺", "Sn⁴⁺", "Bi³⁺", "Zn²⁺"],
+        "correctOptionIndex": 2,
+        "explanation": "Sn⁴⁺ is not precipitated by H₂S in acidic medium."
+      },
+      {
+        "id": "q13",
+        "text": "Which compound does NOT show acidic properties?",
+        "options": ["SiO₂", "Cl₂O₇", "N₂O₅", "Mn₂O₇", "B₂O₃"],
+        "correctOptionIndex": 0,
+        "explanation": "SiO₂ does not show acidic properties."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following compounds does NOT undergo thermal decomposition easily?",
+        "options": ["RuO₂", "SrO", "Ag₂O", "BaCO₃", "PbO"],
+        "correctOptionIndex": 0,
+        "explanation": "RuO₂ does not undergo thermal decomposition easily."
+      },
+      {
+        "id": "q15",
+        "text": "What are the products of the reaction between carbon and hot concentrated HNO₃?",
+        "options": ["CO₂ + NO₂ + H₂O", "CO + NO₂ + H₂O", "CO₂ + NO + H₂O", "CO + NO + H₂O", "CO₂ + NO + NO₂ + H₂O"],
+        "correctOptionIndex": 0,
+        "explanation": "The reaction between carbon and hot concentrated HNO₃ produces CO₂, NO₂, and H₂O."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following does NOT react with NaOH?",
+        "options": ["Al₂O₃", "P₂O₅", "Cl₂O₇", "Cu", "Sn"],
+        "correctOptionIndex": 3,
+        "explanation": "Cu does not react with NaOH."
+      },
+      {
+        "id": "q17",
+        "text": "What are the products of the reaction between sulfur and cold concentrated HNO₃?",
+        "options": ["H₂SO₄ + NO₂ + H₂O", "H₂SO₄ + NO + H₂O", "SO₃ + NO + H₂O", "SO₂ + NO + H₂O", "H₂SO₄ + H₂S + NO + NO₂ + O₂"],
+        "correctOptionIndex": 0,
+        "explanation": "The reaction between sulfur and cold concentrated HNO₃ produces H₂SO₄, NO₂, and H₂O."
+      },
+      {
+        "id": "q18",
+        "text": "Cl₂O₇ reacts with water to produce:",
+        "options": ["HClO₄ and HClO₃", "HClO₄ and HCl", "HClO₃", "HClO₂", "HClO₄ and HCl"],
+        "correctOptionIndex": 0,
+        "explanation": "Cl₂O₇ reacts with water to produce HClO₄ and HClO₃."
+      },
+      {
+        "id": "q19",
+        "text": "Which reagent can be used to differentiate between Na₂S₂O₃ and Na₂SO₃?",
+        "options": ["Br₂(l)", "I₂/CCl₄", "Na₂CO₃", "K₂Cr₂O₇(aq)", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Br₂(l) can be used to differentiate between Na₂S₂O₃ and Na₂SO₃."
+      },
+      {
+        "id": "q20",
+        "text": "To store Potassium, which of the following can be used?",
+        "options": ["CHCl₃", "CCl₄", "Liquid NH₃", "CaI₂", "None of the above compounds can be used"],
+        "correctOptionIndex": 1,
+        "explanation": "CCl₄ can be used to store potassium."
+      },
+      {
+        "id": "q21",
+        "text": "When ICl is added to KI(aq) solution, which of the following is evolved/formed?",
+        "options": ["Cl₂", "I₂", "O₂", "KI", "KCl₂"],
+        "correctOptionIndex": 0,
+        "explanation": "Cl₂ is evolved when ICl is added to KI(aq) solution."
+      },
+      {
+        "id": "q22",
+        "text": "Formula of the oxide derived from the highest oxidation state of element M having atomic number 21 is:",
+        "options": ["MO", "MO₂", "M₂O₃", "MO₃", "MO₄"],
+        "correctOptionIndex": 2,
+        "explanation": "The highest oxidation state of element M (Scandium) with atomic number 21 is +3, forming M₂O₃."
+      },
+      {
+        "id": "q23",
+        "text": "A compound imparts golden yellow color in flame, reacts with Zn or Al forming H₂ gas, gives a white precipitate with ZnCl₂ or AlCl₃, but the precipitate dissolves in excess of A. A is:",
+        "options": ["KOH", "NaOH", "Ca(OH)₂", "Mg(OH)₂", "Ba(OH)₂"],
+        "correctOptionIndex": 0,
+        "explanation": "KOH fits the description of the compound A."
+      },
+      {
+        "id": "q24",
+        "text": "H₂S and SO₂ react in an aqueous solution to produce:",
+        "options": ["SO₂", "SO₃", "HSO₃", "H₂SO₃", "S"],
+        "correctOptionIndex": 3,
+        "explanation": "H₂S and SO₂ react in an aqueous solution to produce H₂SO₃."
+      },
+      {
+        "id": "q25",
+        "text": "When iodine is reacted with dilute aqueous NaOH, which of the following products are obtained?",
+        "options": ["NaI and NaIO₃", "NaI and NaIO₂", "NaI and NaIO", "NaIO₃ and NaIO₂", "NaI and NaIO₂"],
+        "correctOptionIndex": 0,
+        "explanation": "The reaction between iodine and dilute aqueous NaOH produces NaI and NaIO₃."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following compounds gives off gas when heated?",
+        "options": ["SnO", "Li", "NaNO₃", "CO", "BaO₂"],
+        "correctOptionIndex": 2,
+        "explanation": "NaNO₃ decomposes to give off gas when heated."
+      }
+    ]
+  }
+  

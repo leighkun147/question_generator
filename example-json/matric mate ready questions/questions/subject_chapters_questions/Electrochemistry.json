@@ -1,0 +1,590 @@
+{
+    "title": "Electrochemistry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 47,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "In an electrolytic cell the electrode at which the electrons enter the solution is called the ______ ; the chemical change that occurs at this electrode is called _______.",
+        "options": [
+          "anode, oxidation",
+          "anode, reduction",
+          "cathode, oxidation",
+          "cathode, reduction",
+          "cannot tell unless we know the species being oxidized and reduced"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The electrode at which electrons enter the solution is called the cathode, and the chemical change that occurs at this electrode is called reduction."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following statements is FALSE?",
+        "options": [
+          "Oxidation and reduction half-reactions occur at electrodes in electrochemical cells.",
+          "All electrochemical reactions involve the transfer of electrons.",
+          "Reduction occurs at the cathode.",
+          "Oxidation occurs at the anode.",
+          "All voltaic (galvanic) cells involve the use of electricity to initiate nonspontaneous chemical reactions."
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "Voltaic (galvanic) cells convert chemical energy into electrical energy, not the other way around."
+      },
+      {
+        "id": "q3",
+        "text": "The half-reaction that occurs at the anode during the electrolysis of molten sodium bromide is:",
+        "options": [
+          "2 Br-  Br2 + 2 e-",
+          "Br2 + 2 e-  2 Br-",
+          "Na+ + e-  Na",
+          "Na  Na+ + e-",
+          "2 H2O + 2 e-  2 OH- + H2"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "During the electrolysis of molten sodium bromide, bromide ions are oxidized to bromine gas at the anode."
+      },
+      {
+        "id": "q4",
+        "text": "During the electrolysis of aqueous KCl solution using inert electrodes, gaseous hydrogen is evolved at one electrode and gaseous chlorine at the other electrode. The solution around the electrode at which hydrogen gas is evolved becomes basic as the electrolysis proceeds. Which of the following responses describe or are applicable to the cathode and the reaction that occurs at the cathode?",
+        "options": [
+          "the positive electrode",
+          "the negative electrode",
+          "2 Cl-  Cl2 + 2 e-",
+          "Cl2 + 2 e-  2 Cl-",
+          "2 H2O  O2 + 4 H+ + 4 e-",
+          "2 H2O + 2 e- H2 + 2 OH-",
+          "electrons flow from the electrode to the external circuit",
+          "electrons flow into the electrode from the external circuit",
+          "oxidation",
+          "reduction"
+        ],
+        "correctOptionIndex": [1, 5, 7, 9],
+        "explanation": "The cathode is the negative electrode where reduction occurs. Hydrogen gas is produced by the reduction of water, and electrons flow into the electrode from the external circuit."
+      },
+      {
+        "id": "q5",
+        "text": "What mass (in grams) of nickel could be electroplated from a solution of nickel(II) chloride by a current of 0.25 amperes flowing for 10 hours?",
+        "options": [
+          "12 g",
+          "5.5 g",
+          "0.046 g",
+          "2.7 g",
+          "6.0 g"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using Faraday's laws of electrolysis, the mass of nickel deposited can be calculated."
+      },
+      {
+        "id": "q6",
+        "text": "Molten AlCl3 is electrolyzed for 5.0 hours with a current of 0.40 amperes. Metallic aluminum is produced at one electrode and chlorine gas, Cl2, is produced at the other. How many liters of Cl2 measured at STP are produced when the electrode efficiency is only 65%?",
+        "options": [
+          "0.55 L",
+          "0.63 L",
+          "0.84 L",
+          "0.98 L",
+          "1.02 L"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Using Faraday's laws and the ideal gas law, the volume of chlorine gas produced can be calculated."
+      },
+      {
+        "id": "q7",
+        "text": "How long (in hours) must a current of 5.0 amperes be maintained to electroplate 60 g of calcium from molten CaCl2?",
+        "options": [
+          "27 hours",
+          "8.3 hours",
+          "11 hours",
+          "16 hours",
+          "5.9 hours"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using Faraday's laws, the time required to deposit a certain mass of a substance can be calculated."
+      },
+      {
+        "id": "q8",
+        "text": "How long, in hours, would be required for the electroplating of 78 g of platinum from a solution of [PtCl6]2-, using an average current of 10 amperes at an 80% electrode efficiency?",
+        "options": [
+          "8.4",
+          "5.4",
+          "16.8",
+          "11.2",
+          "12.4"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Using Faraday's laws and considering the electrode efficiency, the time required can be calculated."
+      },
+      {
+        "id": "q9",
+        "text": "How many days are required to reduce 1.00 g of aluminum(III) to the aluminum metal?",
+        "options": [
+          "1.00",
+          "1.50",
+          "3.00",
+          "0.111",
+          "0.250"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using Faraday's laws, the time required to reduce a certain mass of a substance can be calculated."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is the strongest oxidizing agent?",
+        "options": [
+          "Pb2+",
+          "I2",
+          "Ag+",
+          "Pb",
+          "Cu2+"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Silver ion (Ag+) is a strong oxidizing agent due to its high standard reduction potential."
+      },
+      {
+        "id": "q11",
+        "text": "As the cell given below operates, the strip of silver gains mass (only silver) and the concentration of silver ions in the solution around the silver strip decreases, while the strip of lead loses mass and the concentration of lead increases in the solution around the lead strip. Which of the following represents the reaction that occurs at the negative electrode in the above cell? Pb / Pb(NO3)2 (1.0 M) || AgNO3 (1.0 M) / Ag",
+        "options": [
+          "Pb2+ + 2 e-  Pb",
+          "Pb  Pb2+ + 2 e-",
+          "Ag+ + e-  Ag",
+          "Ag  Ag+ + e-",
+          "none of the above"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "At the negative electrode (anode), lead is oxidized to lead ions."
+      },
+      {
+        "id": "q12",
+        "text": "For a voltaic (or galvanic) cell using Ag,Ag+ (1.0 M) and Zn,Zn2+ (1.0 M) half-cells, which of the following statements is incorrect?",
+        "options": [
+          "The zinc electrode is the anode.",
+          "Electrons will flow through the external circuit from the zinc electrode to the silver electrode.",
+          "Reduction occurs at the zinc electrode as the cell operates.",
+          "The mass of the zinc electrode will decrease as the cell operates.",
+          "The concentration of Ag+ will decrease as the cell operates."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Reduction occurs at the cathode, not the anode."
+      },
+      {
+        "id": "q13",
+        "text": "Consider the standard voltaic (or galvanic) cell: Fe,Fe2+ versus Au,Au3+. Which answer identifies the cathode and gives the Eo for the cell?",
+        "options": [
+          "Fe, -0.44 V",
+          "Au, 1.94 V",
+          "Fe, 1.06 V",
+          "Au, 1.06 V",
+          "Fe, 1.94 V"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Gold (Au) is the cathode where reduction occurs, and the standard cell potential (Eo) is 1.94 V."
+      },
+      {
+        "id": "q14",
+        "text": "What is the reduction potential for the half-reaction at 25o C: Al3+ + 3e-  Al, if [Al3+] = 0.10 M and Eo = -1.66 V ?",
+        "options": [
+          "-1.84 V",
+          "-1.60 V",
+          "-1.68 V",
+          "-1.66 V",
+          "-1.72 V"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Using the Nernst equation, the reduction potential can be calculated."
+      },
+      {
+        "id": "q15",
+        "text": "What is the value of E for the half-cell: MnO4- (0.010 M) + 8H+ (0.20 M) + 5e-  Mn2+ (0.020 M) + 4H2O ?",
+        "options": [
+          "1.50 V",
+          "1.86 V",
+          "1.44 V",
+          "1.58 V",
+          "1.52 V"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Using the Nernst equation, the cell potential can be calculated."
+      },
+      {
+        "id": "q16",
+        "text": "Calculate the potential (in volts) for the voltaic (or galvanic) cell indicated at 25oC. Ga / Ga3+ (10-6 M) || Ag+ (10-4 M) / Ag",
+        "options": [
+          "1.29 V",
+          "0.97 V",
+          "1.45 V",
+          "1.21 V",
+          "1.37 V"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using the Nernst equation, the cell potential can be calculated."
+      },
+      {
+        "id": "q17",
+        "text": "A concentration cell is constructed by placing identical Cu electrodes in two Cu2+ solutions. If the concentrations of the two Cu2+ solutions are 1.0 M and 0.0020 M, calculate the potential of the cell.",
+        "options": [
+          "0.020 V",
+          "1.2 V",
+          "0.030 V",
+          "1.0 V",
+          "0.080 V"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "Using the Nernst equation, the cell potential can be calculated."
+      },
+      {
+        "id": "q18",
+        "text": "What is Go per mole of dichromate ions for the reduction of dichromate ions, Cr2O72-, to Cr3+ by bromide ions, Br-, in acidic solution? (Hint: Use the standard cell potential.)",
+        "options": [
+          "+26.3 kJ",
+          "-145 kJ",
+          "+145 kJ",
+          "-26.3 kJ",
+          "-53.6 kJ"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Using the standard cell potential, the Gibbs free energy can be calculated."
+      },
+      {
+        "id": "q19",
+        "text": "Estimate the equilibrium constant for the system indicated at 25oC. 3 Mg2+ + 2Al  3Mg + 2Al3+",
+        "options": [
+          "~1069",
+          "~1023",
+          "~10-24",
+          "~10-36",
+          "~10-72"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "Using the standard cell potential, the equilibrium constant can be estimated."
+      },
+      {
+        "id": "q20",
+        "text": "In voltaic cells, such as those diagrammed in your text, the salt bridge _______ .",
+        "options": [
+          "is not necessary in order for the cell to work",
+          "acts as a mechanism to allow mechanical mixing of the solutions",
+          "allows charge balance to be maintained in the cell",
+          "is tightly plugged with firm agar gel through which ions cannot pass",
+          "drives free electrons from one half-cell to the other"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The salt bridge maintains electrical neutrality by allowing ions to flow between the half-cells."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following statements is(are) true for all voltaic (or galvanic) cells?",
+        "options": [
+          "only III",
+          "only II",
+          "only I",
+          "II and III",
+          "I, II, and III"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Reduction occurs at the cathode in all voltaic cells."
+      },
+      {
+        "id": "q22",
+        "text": "In the standard notation for a voltaic cell, the double vertical line '||' represents:",
+        "options": [
+          "a phase boundary",
+          "gas electrode",
+          "a wire (metal) connection",
+          "a salt bridge",
+          "a standard hydrogen electrode"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The double vertical line represents a salt bridge in the standard notation for a voltaic cell."
+      },
+      {
+        "id": "q23",
+        "text": "An electrochemical cell can only convert electrical energy to chemical energy.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "An electrochemical cell can convert electrical energy to chemical energy and vice versa."
+      },
+      {
+        "id": "q24",
+        "text": "An electrochemical cell generally consists of a cathode and an anode. Which of the following statements is correct with respect to the cathode?",
+        "options": [
+          "Oxidation occurs at the cathode",
+          "Electrons move into the cathode",
+          "Usually denoted by a negative sign",
+          "Is usually made up of insulating material"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Electrons move into the cathode where reduction occurs."
+      },
+      {
+        "id": "q25",
+        "text": "When equilibrium is reached inside the two half-cells of the electrochemical cells, what is the net voltage across the electrodes?",
+        "options": [
+          "> 1",
+          "< 1",
+          "= 0",
+          "Not defined"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "At equilibrium, the net voltage across the electrodes is zero."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following is not a generally used electrolyte in the salt bridges used to connect the two half-cells of an electrochemical cell?",
+        "options": [
+          "NaCl",
+          "KNO3",
+          "KCl",
+          "ZnSO4"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "ZnSO4 is not a strong electrolyte and is not generally used in salt bridges."
+      },
+      {
+        "id": "q27",
+        "text": "When no current is drawn through an electrochemical cell, the difference of the electrode potentials of the two electrodes is called cell emf. True or False?",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The difference in electrode potentials when no current is drawn is called the cell emf."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following statements is correct regarding Electrochemical cells?",
+        "options": [
+          "Cell potential is an extensive property",
+          "Cell potential is an intensive property",
+          "The Gibbs free energy of an electrochemical cell is an intensive property",
+          "Gibbs free energy is undefined for an electrochemical cell"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Cell potential is an intensive property as it is independent of the amount of material present."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following factors does not affect the electrode potential of an electrode?",
+        "options": [
+          "Nature of the electrode (metal)",
+          "Temperature of the solution",
+          "Molarity of the solution",
+          "Size of the electrode"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Electrode potential does not depend on the size of the electrode."
+      },
+      {
+        "id": "q30",
+        "text": "Why are the saturated solutions of electrolytes for the salt bridge prepared in agar-agar jelly or gelatin?",
+        "options": [
+          "The jelly acts as an electrolyte",
+          "It helps the electrolytes to mix with the contents of the half cells",
+          "It helps maintain the electrical polarity between the two half-cell solutions",
+          "It keeps the electrolyte in semi-solid phase and prevents it from mixing with the two half-cell solutions"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The agar-agar jelly or gelatin keeps the electrolyte in a semi-solid phase and prevents mixing with the half-cell solutions."
+      },
+      {
+        "id": "q31",
+        "text": "Which of the following is not a characteristic feature of a salt bridge?",
+        "options": [
+          "Salt bridge joins the two halves of an electrochemical cell",
+          "It completes the inner circuit",
+          "It is filled with a salt solution (or gel)",
+          "It does not maintain electrical neutrality of the electrolytic solutions of the half-cells"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The salt bridge maintains electrical neutrality of the electrolytic solutions of the half-cells."
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following is not a type of electrochemical cell?",
+        "options": [
+          "Voltaic cell",
+          "Photovoltaic cell",
+          "Electrolytic cell",
+          "Fuel Cell"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A photovoltaic cell converts light energy into electrical energy, not chemical energy."
+      },
+      {
+        "id": "q33",
+        "text": "What is the direction of flow of electrons in an electrolytic cell?",
+        "options": [
+          "Anode to cathode externally",
+          "Anode to cathode internally",
+          "Cathode to anode externally",
+          "Cathode to anode in the solution"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "In an electrolytic cell, electrons flow from the anode to the cathode through the external circuit."
+      },
+      {
+        "id": "q34",
+        "text": "Which of the following is a not a secondary cell?",
+        "options": [
+          "Nickel-cadmium cell",
+          "Lead storage cell",
+          "Mercury cell",
+          "Leclanche cell"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A Leclanche cell is a primary cell and cannot be recharged."
+      },
+      {
+        "id": "q35",
+        "text": "Which of the following statements regarding primary cells is false?",
+        "options": [
+          "Primary cells cannot be recharged",
+          "They have low internal resistance",
+          "They have an irreversible chemical reaction",
+          "Their initial cost is cheap"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Primary cells have high internal resistance."
+      },
+      {
+        "id": "q36",
+        "text": "What is the observation when the opposing external applied potential to an electrochemical cell is greater than the cell’s potential?",
+        "options": [
+          "The electrochemical cell behaves like an electrolytic cell",
+          "The electrochemical cell stops functioning",
+          "Only oxidation reactions occur in the cell",
+          "Only reduction reactions occur in the cell"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "When the external applied potential is greater than the cell’s potential, the cell behaves like an electrolytic cell."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following conditions are satisfied when the cell reaction in the electrochemical cell is spontaneous?",
+        "options": [
+          "ΔG° > 0",
+          "E°cell < 0",
+          "E°cell = 0",
+          "ΔG° < 0"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "For a spontaneous reaction, the change in Gibbs free energy (ΔG°) is negative."
+      },
+      {
+        "id": "q38",
+        "text": "The electrolyte in electrolysis is always in molten or liquid state.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Electrolysis requires the electrolyte to be in a molten or liquid state to conduct electricity."
+      },
+      {
+        "id": "q39",
+        "text": "What is the composition of aqua regia?",
+        "options": [
+          "1:3 of HCl and HNO3",
+          "1:3 of HNO3 and HCl",
+          "1:3 of HCl and H2SO4",
+          "1:3 of H2SO4 and HCl"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Aqua regia is a mixture of concentrated nitric acid and hydrochloric acid in the ratio 1:3."
+      },
+      {
+        "id": "q40",
+        "text": "What is the preferred electrode when it is not allowed to take part in the chemical reaction?",
+        "options": [
+          "Gold",
+          "Silver",
+          "Copper",
+          "Graphite"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Graphite is preferred as an inert electrode because it is cheaper than gold and silver."
+      },
+      {
+        "id": "q41",
+        "text": "What is the product formed at the cathode in the electrolysis of molten NaCl?",
+        "options": [
+          "Chlorine gas",
+          "Sodium metal",
+          "Hydrogen gas",
+          "Oxygen gas"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "In the electrolysis of molten NaCl, sodium ions are reduced to sodium metal at the cathode."
+      },
+      {
+        "id": "q42",
+        "text": "What is the product formed at the cathode in the electrolysis of aqueous Na2SO4?",
+        "options": [
+          "Sodium metal",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Sulphur"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "In the electrolysis of aqueous Na2SO4, water is reduced to hydrogen gas at the cathode."
+      },
+      {
+        "id": "q43",
+        "text": "What is the product formed at the cathode in the electrolysis of aqueous CuSO4?",
+        "options": [
+          "Copper metal",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Sulphur"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "In the electrolysis of aqueous CuSO4, copper ions are reduced to copper metal at the cathode."
+      },
+      {
+        "id": "q44",
+        "text": "In electroplating, the metal is dissolved from the cathode and plated on the anode.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "In electroplating, the metal is dissolved from the anode and plated on the cathode."
+      },
+      {
+        "id": "q45",
+        "text": "What is the electrolyte used in the electroplating of gold?",
+        "options": [
+          "Molten gold",
+          "[AgCN2]–",
+          "AuCN",
+          "AuCl3"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "AuCN is used as the electrolyte in the electroplating of gold because it is stable and allows the flow of Au+ ions."
+      },
+      {
+        "id": "q46",
+        "text": "What are the two electrodes used in Daniell cell?",
+        "options": [
+          "Pt and Cu",
+          "Al and Zn",
+          "Al and Pt",
+          "Zn and Cu"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Daniell cell uses zinc (anode) and copper (cathode) electrodes."
+      },
+      {
+        "id": "q47",
+        "text": "The voltage of the electrochemical cell depends on the distance between the two electrodes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The distance between the electrodes affects the resistance and thus the voltage of the electrochemical cell."
+      }
+    ]
+  }
+   

@@ -1,0 +1,471 @@
+{
+    "title": "Industrial Chemistry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 66,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which manner is a chemical or biochemical plant not operated in?",
+        "options": ["Continuous", "Batch-wise", "Semi-continuous", "Discontinuous"],
+        "correctOptionIndex": 3,
+        "explanation": "If a chemical plant is operated in a discontinuous manner, time will be illogically wasted."
+      },
+      {
+        "id": "q2",
+        "text": "When is a separation process not required in a manufacturing process?",
+        "options": ["When there is a decomposition reaction", "When there is a complete conversion", "When the byproducts are in form of gases", "When the reaction is reversible"],
+        "correctOptionIndex": 1,
+        "explanation": "If there is a complete conversion of reactants to products, there will be no need for separation since no reactants are left."
+      },
+      {
+        "id": "q3",
+        "text": "If only 5% of Ethylene is converted to Ethylene glycol, why is there a need of separation process?",
+        "options": ["To feed more reactant to the reacting mixture", "To remove the ethylene glycol formed", "To recover the unreacted Ethylene Glycol", "To start an intermediate reaction"],
+        "correctOptionIndex": 2,
+        "explanation": "If the unreacted reactant is reused the cost of the manufacturing in turn shall be reduced since there will be less requirement for feeding new reactant and near complete conversion could be achieved."
+      },
+      {
+        "id": "q4",
+        "text": "The reaction will not require separation process since there is complete conversion. Will the above reaction require a separation process?",
+        "options": ["Yes", "No"],
+        "correctOptionIndex": 1,
+        "explanation": "The above reaction will not require a separation process since there is a complete conversion of reactants to product."
+      },
+      {
+        "id": "q5",
+        "text": "How is the Diethyl Ether removed in the manufacturing of ethanol from ethylene?",
+        "options": ["Directly removed", "Crude distillation column", "Low pressure flash drum", "Light-ends tower"],
+        "correctOptionIndex": 3,
+        "explanation": "Diethyl ether is removed using a light ends tower easily."
+      },
+      {
+        "id": "q6",
+        "text": "Chemical reactions require feed mixtures from non-renewable resources like coal, petroleum. What is used in place of non-renewable sources?",
+        "options": ["Sunlight", "Biomass", "Biodiesel", "Microorganisms"],
+        "correctOptionIndex": 1,
+        "explanation": "Many of the products given by coal, petroleum are given by biomass too and it is less polluting."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is a condition of operation for biochemical plant?",
+        "options": ["Metallic catalyst", "Chemical catalyst", "Elevated temperature", "Non-pathologic state of the organism"],
+        "correctOptionIndex": 3,
+        "explanation": "If any condition is used in a biochemical plant then there are chances of the organisms dying. So a non-pathological state is preferred."
+      },
+      {
+        "id": "q8",
+        "text": "In a biochemical plant, what do the physiological conditions vary with?",
+        "options": ["The reaction", "State of the products", "The micro-organism", "The ambient conditions"],
+        "correctOptionIndex": 2,
+        "explanation": "The physiological condition has to be dependent on the micro-organism because micro-organism activity can be maximized at certain conditions only."
+      },
+      {
+        "id": "q9",
+        "text": "How can citric acid be produced other than from lemons?",
+        "options": ["Aerobic fermentation of starch", "Anaerobic fermentation of starch", "Aerobic fermentation of glucose", "Anaerobic fermentation of glucose"],
+        "correctOptionIndex": 0,
+        "explanation": "The aerobic fermentation gives a considerable amount of citric acid required in various chemical and biochemical reactions."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following separation techniques is NOT used in the process of manufacturing of citric acid?",
+        "options": ["Ultrafiltration", "Ion-exchange", "Crystallization", "Distillation"],
+        "correctOptionIndex": 3,
+        "explanation": "Distillation is not required in the manufacturing of citric acid since there are no two products forming which are needed to be separated having difference in boiling points."
+      },
+      {
+        "id": "q11",
+        "text": "What separation technique is used when a separation operation is accompanied by chemical reaction that facilitates separation?",
+        "options": ["Distillation", "Fractional distillation", "Reactive distillation", "Fractional crystallization"],
+        "correctOptionIndex": 2,
+        "explanation": "Reactive distillation is best employed in such conditions when the separation process is accompanied by chemical reaction like absorption of SO2 by limestone slurry."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following machines do not require a chemical separation technique?",
+        "options": ["The washing machine", "Refrigerator", "Coffee machine", "Water cooler"],
+        "correctOptionIndex": 2,
+        "explanation": "The coffee machine leaches oil from the coffee beans leaving behind the ingredients responsible for acidity and bitterness."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following is NOT an importance of separation process?",
+        "options": ["Reduces the operating cost", "Reduces the risk of explosion", "Reduces the probability of side reactions", "Increases the speed of the reaction"],
+        "correctOptionIndex": 3,
+        "explanation": "Separation process cannot accelerate a chemical reaction unless the byproduct is hindering the formation of product. Normally, a catalyst is used to accelerate a reaction."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following is NOT used to represent a chemical process?",
+        "options": ["Block flow diagram", "Process-flow diagram", "Flow chart", "Semantic diagram"],
+        "correctOptionIndex": 2,
+        "explanation": "A flow chart is used to represent a computer program and not a chemical reaction per se."
+      },
+      {
+        "id": "q15",
+        "text": "What are the basic raw materials for manufacture of sulfuric acid?",
+        "options": ["Sulfur and pyrites", "Oxygen", "Hydrogen", "Nitrogen"],
+        "correctOptionIndex": 0,
+        "explanation": "85 to 95% sulfuric acid is produced by mining and commercial oxidization of 80 to 90% sulfur containing and 10 to 15% pyrites containing raw materials. Nitrogen is used as raw materials in the production of ammonia, nitric acid etc."
+      },
+      {
+        "id": "q16",
+        "text": "Which phenomena is involved in the byproduct sulfuric acid production?",
+        "options": ["Elemental sulfur mining", "Oxidation-reduction", "Pyrolysis of pyrites", "Burning of fuel"],
+        "correctOptionIndex": 3,
+        "explanation": "Burning of fuel involves the production of waste gases which is used to produce sulfuric acid. This operation is known as byproduct sulfuric acid operation. Oxidation reduction and elemental sulfur mining is basically used to produced sulfur."
+      },
+      {
+        "id": "q17",
+        "text": "Which promoter mentioned below is used in the contact process?",
+        "options": ["Iron", "Alkali", "Acid", "Air"],
+        "correctOptionIndex": 1,
+        "explanation": "In contact process alkali is used as promoter in trace amounts to enhance activity of catalytic agent in order to decrease the reaction time for better economy."
+      },
+      {
+        "id": "q18",
+        "text": "Which one of the following catalysts used in contact process before the using of vanadium pentoxide?",
+        "options": ["Aluminium", "Zinc", "Copper", "Platinum"],
+        "correctOptionIndex": 3,
+        "explanation": "Platinum catalyst was previously used but suffers from easy poisoning, fragility, rapid heat deactivation and high initial investment. Except this other catalysts are not economical."
+      },
+      {
+        "id": "q19",
+        "text": "Which commercial product is produced by Frasch Process?",
+        "options": ["Sulfur", "Ammonia", "Nitric acid", "Sulfuric acid"],
+        "correctOptionIndex": 0,
+        "explanation": "Sulfur is produced by Frasch process from salt domes as a result of elemental sulfur mining. Sulfuric acid produced by contact process and the nitric acid is produced by ammonia oxidation process."
+      },
+      {
+        "id": "q20",
+        "text": "What is 1, 2, 3 represents in the following flow chart in production of sulfur?",
+        "options": ["1-steam, 2-H2S, 3-SO2", "1-H2S, 2-steam, 3-SO2", "1-steam, 2-SO2, 3-H2S", "1-SO2, 2-H2S, 3-steam"],
+        "correctOptionIndex": 2,
+        "explanation": "In the furnace H2S and air mixture burned by exothermic reaction and heat is liberated in the form of steam and two stage catalytic converter produced SO2 as final product from the furnace."
+      },
+      {
+        "id": "q21",
+        "text": "Which one of the following product is manufactured by Finnish Process?",
+        "options": ["Elemental sulfur", "Chlorine", "Pyrrhotite", "Sour gas"],
+        "correctOptionIndex": 0,
+        "explanation": "Elemental sulfur is produced by thermal dissociation and general combustion of pyrites in Finnish process and in general chlorine is produced by mercury cell electrolysis, diaphragm cell electrolysis and membrane cell electrolysis."
+      },
+      {
+        "id": "q22",
+        "text": "Which component of sulfur attacks the vanadium catalyst?",
+        "options": ["Platinum", "Zinc", "Arsenic", "Lead"],
+        "correctOptionIndex": 2,
+        "explanation": "In the contact process arsenic usually attacks the vanadium catalyst. It can be removed by contacting molten sulfur with milk of lime in a continuous autoclave. Lead and Zinc usually don’t react with vanadium under the conditions provide in the contact process."
+      },
+      {
+        "id": "q23",
+        "text": "Which Major Engineering problem is associated with Frasch process?",
+        "options": ["Grinding", "Corrosion", "Final clean-up of stack gases", "Pyrites ore beneficiation"],
+        "correctOptionIndex": 1,
+        "explanation": "Sulfur contain Shipment-insulated Barges and tank cars easily got corroded in the storage and handling process. Grinding and pyrites ore beneficiation are the major engineering problem of Finnish process, final clean-up of stock gas is related to oxidation reduction of H2S."
+      },
+      {
+        "id": "q24",
+        "text": "Why roasting of FeS is done?",
+        "options": ["Removal of arsenic", "Recovery of H2S", "Immune to poisons", "Recovery of SO2"],
+        "correctOptionIndex": 3,
+        "explanation": "Roasting of FeS is done in Finnish process to recovery of SO2 from pyrrhotite. Removal of arsenic is done in order to protect vanadium by contacting molten sulfur with milk of lime in a continuous autoclave."
+      },
+      {
+        "id": "q25",
+        "text": "What is the name of the reactor used in the below flow chart?",
+        "options": ["Hot reactor", "Wash tower", "Decomposition tower", "Fluidized roaster"],
+        "correctOptionIndex": 3,
+        "explanation": "In the production of sulfur from pyrites Fluidized roaster is used to produce SO2 gas which is cooled in wash tower and waste heat boiler. Hot reactor is used to maintain the reaction temperature."
+      },
+      {
+        "id": "q26",
+        "text": "Which component is used as end application of nitric acid for production of toluene-diisocyanate?",
+        "options": ["9% adipic acid", "3.5% dinitrotoluene", "3.5% nitrobenzene", "1% nitro-compounds"],
+        "correctOptionIndex": 1,
+        "explanation": "9% adipic acid used in order to produce fiber and plastics precursor while 3.5% nitrobenzene is used for the production of aniline 1% nitro compounds for the production of explosives. Thus 3.5% dinitrotoluene is for the production of toluene-diisocyanate."
+      },
+      {
+        "id": "q27",
+        "text": "Which step mentioned below is not considered as fundamental step for the production of nitric acid?",
+        "options": ["Oxidation of NH3 to NO", "Oxidation of NO to NO2", "Oxidation of NH3 to NO2", "Absorption of NO2 in water"],
+        "correctOptionIndex": 2,
+        "explanation": "All the steps including oxidation of NH3 to NO, oxidation of NO to NO2 and absorption of NO2 in water are the fundamental steps for the production of nitric acid."
+      },
+      {
+        "id": "q28",
+        "text": "Which process is involved in N2 fixation from air?",
+        "options": ["Wisconsin process", "2 NaNO3 + H2SO4 process", "Ammonia oxidation process", "Fission fragments process"],
+        "correctOptionIndex": 0,
+        "explanation": "In Wisconsin process production of NO and NO2 by high temperature (2,200 C) reaction using air in gas-fired pebble bed heater followed by quick quench. In fission fragments process air exposed to radiation in a nuclear reactor to form NO."
+      },
+      {
+        "id": "q29",
+        "text": "Which process is used in order to concentrate nitric acid?",
+        "options": ["Concentration by H3PO4", "Concentration by Mg(NO3)2", "Concentration by Ca(NO3)2", "Concentration by Ba(NO3)2"],
+        "correctOptionIndex": 1,
+        "explanation": "Magnesium nitrate solution containing 70-75% Mg(NO3)2 is fed to a dehydrating tray tower along with dilute HNO3 from the absorption system. The salt solution act as an extractive distillation agent, removing water at 100 C and the solution is again re-concentrated by evaporation."
+      },
+      {
+        "id": "q30",
+        "text": "Which are the factors favoured in the reaction kinetics in the NH3 oxidation stage?",
+        "options": ["High temperature, low pressure", "Low temperature, high pressure", "Low temperature, low pressure", "High temperature, high pressure"],
+        "correctOptionIndex": 3,
+        "explanation": "In ammonia oxidation process, the reaction to form NO is favoured by increasing temperature until an optimum is reached which increases with higher gas velocities. Increasing pressure favours physical absorption rates and shifts chemical equilibrium to produce higher acid strengths."
+      },
+      {
+        "id": "q31",
+        "text": "Which promoter used in the platinum catalyst in production of nitric acid?",
+        "options": ["Alkali promoted", "Metallic compounds promoted", "Rh promoted", "Arsenic promoted"],
+        "correctOptionIndex": 2,
+        "explanation": "Alkali and metallic compounds promoted promoters are used in the production of sulfuric acid. While alloying platinum with 2-10% rhodium promoted is used in order to improve yield at a given set of conditions in nitric acid production."
+      },
+      {
+        "id": "q32",
+        "text": "What is ‘X’ and ‘Y’ in the following flow chart? 10% NH3 & 10-12% NO is ‘X’ & ‘Y’ in the flow chart",
+        "options": ["10-12% NO, 10% NH3", "10% NH3, 10-12% NO", "10% NH3, 10-12% NO2", "10-12% NO2, 10% NH3"],
+        "correctOptionIndex": 1,
+        "explanation": "In nitric acid production, 90 vol % compressed air is mixed with 10 vol% anhydrous ammonia fed to a shell and tube converter, contain a steam heat recovery boiler- super heater at 800 C and gives output as producer gas containing 10-12% NO which is sent to heat recovery units."
+      },
+      {
+        "id": "q33",
+        "text": "In nitric acid concentration by H2SO4 which equipment is used for concentrating purpose?",
+        "options": ["Stoneware towers", "Dehydrating tray towers", "Cooling towers", "Chilling towers"],
+        "correctOptionIndex": 0,
+        "explanation": "In concentration by H2SO4 process, rectification by 93% can be obtain in silicon-iron or stoneware towers produces concentrated nitric acid and 75% concentrated H2SO4 which can be re-evaporated to 93%."
+      },
+      {
+        "id": "q34",
+        "text": "What is the major engineering problem associated with nitric acid production?",
+        "options": ["Complex heat balancing design", "Furnace design", "Thermodynamics and kinetic consideration", "Materials of construction"],
+        "correctOptionIndex": 2,
+        "explanation": "Furnace design is the major engineering problem associated with production of phosphoric acid, while complex heat balancing is directly related to cryogenics. Thus, thermodynamics and kinetic consideration is associated with nitric acid production."
+      },
+      {
+        "id": "q35",
+        "text": "What is the disadvantage of using high pressure?",
+        "options": ["Lower oxidation yield", "Higher acid strength", "Higher oxidation yield", "High reaction rates"],
+        "correctOptionIndex": 0,
+        "explanation": "Lower oxidation yield is one of the major disadvantages of using high pressure while others higher acid strength, high reaction rates are advantages of using higher process."
+      },
+      {
+        "id": "q36",
+        "text": "What are the basic raw materials for manufacture of sulfuric acid?",
+        "options": ["Sulfur and pyrites", "Oxygen", "Hydrogen", "Nitrogen"],
+        "correctOptionIndex": 0,
+        "explanation": "85 to 95% sulfuric acid is produced by mining and commercial oxidization of 80 to 90% sulfur containing and 10 to 15% pyrites containing raw materials. Nitrogen is used as raw materials in the production of ammonia, nitric acid etc."
+      },
+      {
+        "id": "q37",
+        "text": "Which phenomena is involved in the byproduct sulfuric acid production?",
+        "options": ["Elemental sulfur mining", "Oxidation-reduction", "Pyrolysis of pyrites", "Burning of fuel"],
+        "correctOptionIndex": 3,
+        "explanation": "Burning of fuel involves the production of waste gases which is used to produce sulfuric acid. This operation is known as byproduct sulfuric acid operation. Oxidation reduction and elemental sulfur mining is basically used to produced sulfur."
+      },
+      {
+        "id": "q38",
+        "text": "Which promoter mentioned below is used in the contact process?",
+        "options": ["Iron", "Alkali", "Acid", "Air"],
+        "correctOptionIndex": 1,
+        "explanation": "In contact process alkali is used as promoter in trace amounts to enhance activity of catalytic agent in order to decrease the reaction time for better economy."
+      },
+      {
+        "id": "q39",
+        "text": "Which one of the following catalysts used in contact process before the using of vanadium pentoxide?",
+        "options": ["Aluminium", "Zinc", "Copper", "Platinum"],
+        "correctOptionIndex": 3,
+        "explanation": "Platinum catalyst was previously used but suffers from easy poisoning, fragility, rapid heat deactivation and high initial investment. Except this other catalysts are not economical."
+      },
+      {
+        "id": "q40",
+        "text": "Which commercial product is produced by Frasch Process?",
+        "options": ["Sulfur", "Ammonia", "Nitric acid", "Sulfuric acid"],
+        "correctOptionIndex": 0,
+        "explanation": "Sulfur is produced by Frasch process from salt domes as a result of elemental sulfur mining. Sulfuric acid produced by contact process and the nitric acid is produced by ammonia oxidation process."
+      },
+      {
+        "id": "q41",
+        "text": "What is 1, 2, 3 represents in the following flow chart in production of sulfur?",
+        "options": ["1-steam, 2-H2S, 3-SO2", "1-H2S, 2-steam, 3-SO2", "1-steam, 2-SO2, 3-H2S", "1-SO2, 2-H2S, 3-steam"],
+        "correctOptionIndex": 2,
+        "explanation": "In the furnace H2S and air mixture burned by exothermic reaction and heat is liberated in the form of steam and two stage catalytic converter produced SO2 as final product from the furnace."
+      },
+      {
+        "id": "q42",
+        "text": "Which one of the following product is manufactured by Finnish Process?",
+        "options": ["Elemental sulfur", "Chlorine", "Pyrrhotite", "Sour gas"],
+        "correctOptionIndex": 0,
+        "explanation": "Elemental sulfur is produced by thermal dissociation and general combustion of pyrites in Finnish process and in general chlorine is produced by mercury cell electrolysis, diaphragm cell electrolysis and membrane cell electrolysis."
+      },
+      {
+        "id": "q43",
+        "text": "Which component of sulfur attacks the vanadium catalyst?",
+        "options": ["Platinum", "Zinc", "Arsenic", "Lead"],
+        "correctOptionIndex": 2,
+        "explanation": "In the contact process arsenic usually attacks the vanadium catalyst. It can be removed by contacting molten sulfur with milk of lime in a continuous autoclave. Lead and Zinc usually don’t react with vanadium under the conditions provide in the contact process."
+      },
+      {
+        "id": "q44",
+        "text": "Which Major Engineering problem is associated with Frasch process?",
+        "options": ["Grinding", "Corrosion", "Final clean-up of stack gases", "Pyrites ore beneficiation"],
+        "correctOptionIndex": 1,
+        "explanation": "Sulfur contain Shipment-insulated Barges and tank cars easily got corroded in the storage and handling process. Grinding and pyrites ore beneficiation are the major engineering problem of Finnish process, final clean-up of stock gas is related to oxidation reduction of H2S."
+      },
+      {
+        "id": "q45",
+        "text": "Why roasting of FeS is done?",
+        "options": ["Removal of arsenic", "Recovery of H2S", "Immune to poisons", "Recovery of SO2"],
+        "correctOptionIndex": 3,
+        "explanation": "Roasting of FeS is done in Finnish process to recovery of SO2 from pyrrhotite. Removal of arsenic is done in order to protect vanadium by contacting molten sulfur with milk of lime in a continuous autoclave."
+      },
+      {
+        "id": "q46",
+        "text": "What is the name of the reactor used in the below flow chart?",
+        "options": ["Hot reactor", "Wash tower", "Decomposition tower", "Fluidized roaster"],
+        "correctOptionIndex": 3,
+        "explanation": "In the production of sulfur from pyrites Fluidized roaster is used to produce SO2 gas which is cooled in wash tower and waste heat boiler. Hot reactor is used to maintain the reaction temperature."
+      },
+      {
+        "id": "q47",
+        "text": "Which type of cement is used for brick mortar composition?",
+        "options": ["Portland cement", "High alumina", "Hydraulic lime", "Pozzolana"],
+        "correctOptionIndex": 2,
+        "explanation": "Hydraulic lime is used only for brick mortar composition, low price and strength. Pozzolana cement is mixture of volcanic ash, burnt clay or shale in 2-4 parts with hydrated lime."
+      },
+      {
+        "id": "q48",
+        "text": "Which type of cement is manufactured by fusing limestone and bauxite?",
+        "options": ["Regular type portland cement", "High alumina", "Magnesium oxychloride", "Portland cement"],
+        "correctOptionIndex": 1,
+        "explanation": "High alumina cement is manufactured by fusing limestone’s and bauxite; rapid rate of high strength development to high values but with high heat rate liberation; superior resistance to sea and sulphate waters."
+      },
+      {
+        "id": "q49",
+        "text": "Which unit operation mentioned below is not involved in cement rock beneficiation?",
+        "options": ["Grinding", "Flotation", "Thickening", "Compression"],
+        "correctOptionIndex": 3,
+        "explanation": "The unit operations which are involved in cement beneficiation are grinding, classification, flotation, thickening etc. Rock is wet-ground, fed to a hydro separator where the overflow goes directly to the final thickener."
+      },
+      {
+        "id": "q50",
+        "text": "Why cement beneficiation is done?",
+        "options": ["To remove silica and iron content", "To remove silica and aluminum content", "To remove silica and sulfur content", "To remove silica and magnesium content"],
+        "correctOptionIndex": 0,
+        "explanation": "Much of the locally available limestone has too high a silica and iron content for direct use in cement manufacture. These undesirable constituents can be removed by ore dressing or beneficiation methods which are based on fluid mechanics and adsorption."
+      },
+      {
+        "id": "q51",
+        "text": "Why dry grinding process is preferred in the Portland cement production?",
+        "options": ["Savings in heat", "High pressure", "High grade", "Low pressure"],
+        "correctOptionIndex": 0,
+        "explanation": "Dry grinding process is predominant than wet grinding process because of savings in heat (less water to evaporate) and accurate control is possible. The sequence may include rough crushing."
+      },
+      {
+        "id": "q52",
+        "text": "Which lime has this criteria- Calcium>90%CaO?",
+        "options": ["Slaked lime", "Hydraulic lime", "Quicklime", "Only lime"],
+        "correctOptionIndex": 2,
+        "explanation": "Quicklime: high calcium(>90% CaO); low magnesium (5-25% MgO), dolomitic (25-40% MgO). Hydraulic lime and slaked lime contain Ca(OH)2 and MgO-Mg(OH)2 in varying percentage."
+      },
+      {
+        "id": "q53",
+        "text": "Which raw material is used in the hydrated lime process?",
+        "options": ["Quicklime", "Limestone", "Coal", "Gypsum"],
+        "correctOptionIndex": 0,
+        "explanation": "Pure quicklime is used as raw material in hydrated lime process. Quicklime lump, crushed to 2 cm or less, is added along with water or steam to a vertical cylindrical pug mill containing 18-24 extended horizontal arms."
+      },
+      {
+        "id": "q54",
+        "text": "CaO(s) + H2O -> Ca(OH)2 -where this chemical reaction occur?",
+        "options": ["Calcination limestone", "Portland cement production", "Cement rock beneficiation", "Hydrated lime"],
+        "correctOptionIndex": 3,
+        "explanation": "In hydrated lime process, quicklime reacts with water and the product from this complete reaction is light, dry slaked lime which is classified by screen or air separators to remove any overburned lime that did not hydrated."
+      },
+      {
+        "id": "q55",
+        "text": "Which one mentioned below is not a raw material used in the Portland cement production?",
+        "options": ["Clay", "Limestone", "Gypsum", "Quicklime"],
+        "correctOptionIndex": 3,
+        "explanation": "Quantitative requirements of Portland cement production are- clay-0.1 to 0.3 ton, limestone 1.2to1.3 tone, gypsum- 0.03 to 0.05, coal-0.25 to 0.40 and water is 3 tons required."
+      },
+      {
+        "id": "q56",
+        "text": "What is “x” in the following flow chart? Rotary kiln in Portland cement production when dry powdered feed or wet slurry is fed",
+        "options": ["Rotary kiln", "Pulverizer", "Waste- heat boiler", "Rake classifier"],
+        "correctOptionIndex": 0,
+        "explanation": "In Portland cement production, dry powdered feed or wet slurry is fed to the direct-fired counter-current rotary kiln. The residence time is 1-3 hours and the feed mixture is decarbonated and fused to form the cement compounds."
+      },
+      {
+        "id": "q57",
+        "text": "Which component of fertilizer is used in stimulates early growth purpose?",
+        "options": ["Phosphorus", "Nitrogen", "Potassium", "Oxygen"],
+        "correctOptionIndex": 0,
+        "explanation": "Phosphorus stimulates early growth and accelerates seeding or fruit formation in later stages of growth while potassium is essential to development of the starches of potatoes and grains."
+      },
+      {
+        "id": "q58",
+        "text": "Potassium is used as fertilizer for which purpose?",
+        "options": ["Development of stems and leaves", "Accelerating seeding", "To prevent disease", "Early stages of plant growth"],
+        "correctOptionIndex": 2,
+        "explanation": "Potassium is supplied in the soil to prevent disease and to lessen the effects of excessive nitrogen application. Accelerating seeding is done by phosphorus, early stages of plant growth and development of stems and leaves are done by nitrogen."
+      },
+      {
+        "id": "q59",
+        "text": "Which salt of potassium consist highest amount of Nacl?",
+        "options": ["Carnallite", "Sylvinite", "Hard salt", "Langbeinite"],
+        "correctOptionIndex": 1,
+        "explanation": "Sylvinite contain 69.5% Nacl, carnallite contain 21.5% Nacl, hard salt contain 44.5% Nacl and 22.6% potassium chloride."
+      },
+      {
+        "id": "q60",
+        "text": "How liquid NH3 fertilizer can be produced?",
+        "options": ["By the gypsum process", "By fauser process", "By solvay process", "From NH3 and HCL"],
+        "correctOptionIndex": 0,
+        "explanation": "Liquid NH3 fertilizer can be produced from gypsum process by double decomposition with ammonium nitrate. Solvay process and NH3-HCL are used to produce ammonium chloride which contains 24% nitrogen."
+      },
+      {
+        "id": "q61",
+        "text": "Which one is urea formaldehyde condensation fertilizer mentioned below?",
+        "options": ["Kalkammon", "Lime urea", "Cal-ka-nite", "Uramite"],
+        "correctOptionIndex": 3,
+        "explanation": "Uramite is the urea formaldehyde condensation products which have been introducing as fertilizer. It is a condensation product of 3 moles of urea and 1 moles of formaldehyde. It consists of 38% nitrogen."
+      },
+      {
+        "id": "q62",
+        "text": "How potassium nitrate salt is obtained?",
+        "options": ["From a mixture of KCl and NaNO3", "From a mixture of KCl and HNO3", "From a mixture of KCl and NH4NO3", "From a mixture of KCl and KNO3"],
+        "correctOptionIndex": 0,
+        "explanation": "Potassium nitrate salt is obtained by adding potassium chloride to hot solutions of sodium nitrate. After that sodium chloride got separated and KNO3 is crystallizes on cooling."
+      },
+      {
+        "id": "q63",
+        "text": "What is the organic raw material source of potash?",
+        "options": ["Hard coal", "Caliche", "Wool suint", "Sea water"],
+        "correctOptionIndex": 2,
+        "explanation": "The sheep secretes part of the potash from the grass it eats into the wool with it’s sweat. Crood wool contains about 50% suint of which 20% consists of potassium salts and remainder of fats."
+      },
+      {
+        "id": "q64",
+        "text": "Which component is remain as ‘final liquor’ in KCl recovery process?",
+        "options": ["Nacl", "K2O", "K2SO4", "Mgcl2"],
+        "correctOptionIndex": 3,
+        "explanation": "In KCl recovery process a high concentration of magnesium chloride solutions remain as ‘final liquor’ containing only small amount of alkali chloride. Mgcl2 is much more water soluble than KCl at low temperature."
+      },
+      {
+        "id": "q65",
+        "text": "From where K2SO4 is recovered?",
+        "options": ["Epsom salts", "Hard salts", "Baracite", "Rock salt"],
+        "correctOptionIndex": 0,
+        "explanation": "K2SO4 is recovered from epsom salts in recovery of byproducts of potassium industry. Pure epsom salt is obtained by crystallization from concentrated solution in wooden vats."
+      },
+      {
+        "id": "q66",
+        "text": "What is ‘X’ in the following flow chart? Urea in mixture of ammonia, carbon-di-oxide & steam heated in an autoclave",
+        "options": ["Urea", "Ammonium sulfate", "Ammonium chloride", "Only ammonia"],
+        "correctOptionIndex": 0,
+        "explanation": "If a mixture of ammonia, carbon -di- oxide and steam is heated in an autoclave to about 170 C and 140 atm urea can be obtained from the intermediate ammonium carbonate."
+      }
+    ]
+  }
+  

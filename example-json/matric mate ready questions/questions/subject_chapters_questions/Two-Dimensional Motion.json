@@ -1,0 +1,170 @@
+{
+    "title": "Two-Dimensional Motion",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 23,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What would happen to the range of a projectile if the acceleration due to gravity decreased?",
+        "options": ["It would increase", "It would decrease", "It would remain the same", "It would become zero"],
+        "correctOptionIndex": 0,
+        "explanation": "If the acceleration due to gravity decreased, the range of a projectile would increase because the projectile would experience less downward force."
+      },
+      {
+        "id": "q2",
+        "text": "If a projectile is launched at the same speed but at two different angles that add up to 90°, what can be said about their ranges?",
+        "options": ["The higher angle has more range", "The lower angle has more range", "Both have the same range", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "For complementary angles (angles that add up to 90°), the range of the projectile is the same."
+      },
+      {
+        "id": "q3",
+        "text": "Why do astronauts in orbit appear weightless?",
+        "options": ["There is no gravity in space", "They are in free fall", "Their mass is zero", "They are moving too fast"],
+        "correctOptionIndex": 1,
+        "explanation": "Astronauts in orbit appear weightless because they are in a state of free fall."
+      },
+      {
+        "id": "q4",
+        "text": "The speed of a planet in orbit around the Sun is affected by:",
+        "options": ["Its mass", "The distance from the Sun", "The temperature", "The shape of its orbit"],
+        "correctOptionIndex": 1,
+        "explanation": "The speed of a planet in orbit is affected by its distance from the Sun, according to Kepler's laws."
+      },
+      {
+        "id": "q5",
+        "text": "What is the term for the force that keeps a planet in orbit around the Sun?",
+        "options": ["Centripetal force", "Gravitational force", "Frictional force", "Electromagnetic force"],
+        "correctOptionIndex": 1,
+        "explanation": "Gravitational force keeps a planet in orbit around the Sun."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following equations relates linear motion to rotational motion?",
+        "options": ["s = rθ", "v = rω", "a = rα", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the equations (s = rθ, v = rω, a = rα) relate linear motion to rotational motion."
+      },
+      {
+        "id": "q7",
+        "text": "What is the primary force acting on a satellite in orbit?",
+        "options": ["Centrifugal force", "Gravitational force", "Tension", "Magnetic force"],
+        "correctOptionIndex": 1,
+        "explanation": "Gravitational force is the primary force acting on a satellite in orbit."
+      },
+      {
+        "id": "q8",
+        "text": "What is the total distance traveled by a cyclist if her wheel completes 320 rotations with a radius of 0.50 m?",
+        "options": ["160 m", "320 m", "640 m", "480 m"],
+        "correctOptionIndex": 2,
+        "explanation": "The total distance traveled is the circumference times the number of rotations: 320 × 2π × 0.50 = 640 m."
+      },
+      {
+        "id": "q9",
+        "text": "What is the relationship between angular velocity and linear velocity?",
+        "options": ["v = rω", "v = r", "v = r²", "v = +r"],
+        "correctOptionIndex": 0,
+        "explanation": "The relationship between angular velocity (ω) and linear velocity (v) is given by v = rω."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following quantities is NOT a rotational quantity?",
+        "options": ["Angular position", "Angular speed", "Linear speed", "Angular acceleration"],
+        "correctOptionIndex": 2,
+        "explanation": "Linear speed is not a rotational quantity."
+      },
+      {
+        "id": "q11",
+        "text": "According to Kepler's laws, a planet moves fastest when it is:",
+        "options": ["Furthest from the Sun", "Closest to the Sun", "At a constant distance from the Sun", "In a circular orbit"],
+        "correctOptionIndex": 1,
+        "explanation": "A planet moves fastest when it is closest to the Sun, according to Kepler's laws."
+      },
+      {
+        "id": "q12",
+        "text": "What does Newton's law of universal gravitation state?",
+        "options": ["Every object repels every other object", "Every object attracts every other object", "Objects only attract when they are in motion", "Gravitational force is only present on Earth"],
+        "correctOptionIndex": 1,
+        "explanation": "Newton's law of universal gravitation states that every object attracts every other object with a force proportional to their masses and inversely proportional to the square of the distance between them."
+      },
+      {
+        "id": "q13",
+        "text": "Torque is defined as:",
+        "options": ["The mass of an object", "The rotational effect of force", "The linear motion of an object", "The speed of light"],
+        "correctOptionIndex": 1,
+        "explanation": "Torque is the rotational effect of force."
+      },
+      {
+        "id": "q14",
+        "text": "A ball is thrown horizontally from a height of 45 m. How long does it take to reach the ground? (Use g = 9.81 m/s²)",
+        "options": ["3.0 s", "4.3 s", "2.5 s", "5.0 s"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the equation h = ½gt², solving for t gives t = √(2h/g) = √(2 × 45 / 9.81) ≈ 3.0 s."
+      },
+      {
+        "id": "q15",
+        "text": "A football is kicked at an angle of 30° with an initial velocity of 20 m/s. What is the horizontal component of the initial velocity?",
+        "options": ["10 m/s", "17.32 m/s", "20 m/s", "15 m/s"],
+        "correctOptionIndex": 1,
+        "explanation": "The horizontal component of the velocity is v cos(30°) = 20 × cos(30°) ≈ 17.32 m/s."
+      },
+      {
+        "id": "q16",
+        "text": "What is the range of a projectile launched at an angle of 45° with an initial speed of 20 m/s?",
+        "options": ["40 m", "20 m", "80 m", "60 m"],
+        "correctOptionIndex": 0,
+        "explanation": "The range of a projectile launched at 45° is given by R = v²sin(90°)/g = 20²/9.81 ≈ 40.8 m."
+      },
+      {
+        "id": "q17",
+        "text": "A car traveling at 80 km/h has wheels with a radius of 40 cm. What is the angular acceleration if the car stops in 30 revolutions?",
+        "options": ["-10 rad/s²", "-5.6 rad/s²", "-2.5 rad/s²", "-1.2 rad/s²"],
+        "correctOptionIndex": 1,
+        "explanation": "Angular acceleration can be calculated using the formula α = Δω/Δt, where Δω is the change in angular velocity and Δt is the time interval."
+      },
+      {
+        "id": "q18",
+        "text": "Titan has an orbital period of 15.95 days and a radius of 1.22 × 10^9 m. What is the predicted orbital period of Hyperion?",
+        "options": ["10.5 days", "22.3 days", "20.1 days", "18.7 days"],
+        "correctOptionIndex": 1,
+        "explanation": "The orbital period can be predicted using Kepler's third law, which relates the orbital period to the semi-major axis of the orbit."
+      },
+      {
+        "id": "q19",
+        "text": "If the launching speed of a projectile is five times the speed at its maximum height, what is the elevation angle at launching?",
+        "options": ["30°", "45°", "60°", "75°"],
+        "correctOptionIndex": 2,
+        "explanation": "Using kinematic equations and trigonometric identities, the elevation angle can be determined to be 60°."
+      },
+      {
+        "id": "q20",
+        "text": "A spinning wheel has a constant angular acceleration of -5.60 rad/s². If it rotates through 62.4 rad in 4.20 s, what is its final angular speed?",
+        "options": ["10 rad/s", "5 rad/s", "2 rad/s", "0 rad/s"],
+        "correctOptionIndex": 0,
+        "explanation": "Using the equation ωf = ωi + αt, where ωi is the initial angular velocity, α is the angular acceleration, and t is the time."
+      },
+      {
+        "id": "q21",
+        "text": "If two identical particles of mass 2 kg are separated by a distance of 30 cm, what is the magnitude of the gravitational force between them?",
+        "options": ["0.00053 N", "0.00153 N", "0.00253 N", "0.00353 N"],
+        "correctOptionIndex": 0,
+        "explanation": "Using Newton's law of universal gravitation, F = G(m1m2/r²), where G is the gravitational constant, m1 and m2 are the masses, and r is the distance between them."
+      },
+      {
+        "id": "q22",
+        "text": "A fan completes 1200 revolutions per minute. What is the linear speed of a point on the tip of a blade with a radius of 0.15 m?",
+        "options": ["3.0 m/s", "6.0 m/s", "12.0 m/s", "9.0 m/s"],
+        "correctOptionIndex": 2,
+        "explanation": "The linear speed is given by v = rω, where ω is the angular velocity in radians per second."
+      },
+      {
+        "id": "q23",
+        "text": "How does a plane move upwards against gravity?",
+        "options": ["By increasing its weight", "By generating lift through wing shape and angle", "By using less fuel", "By decreasing air pressure"],
+        "correctOptionIndex": 1,
+        "explanation": "A plane moves upwards against gravity by generating lift through the shape and angle of its wings."
+      }
+    ]
+  }
+  

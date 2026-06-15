@@ -1,0 +1,175 @@
+{
+    "title": "The Human Body System",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Density, distribution, and growth rate are characteristics used to classify which of the following?",
+        "options": ["Biomes", "Populations", "Limiting factors", "Age structure"],
+        "correctOptionIndex": 1,
+        "explanation": "Populations are classified using characteristics such as density, distribution, and growth rate."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following does not affect the spatial distribution of a population?",
+        "options": ["The carrying capacity of a population", "The distribution of food and other resources", "Abiotic conditions like rainfall and sunlight", "The existence of predators or parasites"],
+        "correctOptionIndex": 0,
+        "explanation": "The carrying capacity of a population does not directly affect the spatial distribution."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following involves a situation in which a density-dependent factor influences a population?",
+        "options": [
+          "Several seasons passed during which rainfall was ample, winters were not severe, and food for snow hares was in good supply.",
+          "A hurricane severely disrupted a salt marsh and uprooted most of the marsh grass in an estuary.",
+          "A forest fire on the north side of a mountain forced the white-tailed deer from the north side to move into the range of the white-tailed deer on the south side of the mountain, making food more scarce.",
+          "After a heavy rain, pesticides that were applied to a cotton crop to control weevils ran off into a waterway that flows next to a field."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A forest fire leading to increased competition for food is a density-dependent factor."
+      },
+      {
+        "id": "q4",
+        "text": "On ten acres of native forest, there are eight white-tailed deer, seven coyotes, 45 armadillos, and 231 loblolly pine trees. Which population has the highest density?",
+        "options": ["White-tailed deer", "Coyotes", "Armadillos", "Loblolly pine trees"],
+        "correctOptionIndex": 3,
+        "explanation": "Loblolly pine trees have the highest density per acre."
+      },
+      {
+        "id": "q5",
+        "text": "American bison, which are large grazing mammals, are most often found clumped in small groups. What might you infer about the spatial distribution of American bison?",
+        "options": [
+          "A clumped group provides better protection from predators.",
+          "A clumped group attracts more prey.",
+          "A clumped group can graze a larger area.",
+          "A clumped group takes better advantage of water resources."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Clumped groups provide better protection from predators."
+      },
+      {
+        "id": "q6",
+        "text": "A flowering plant has seeds that are carried by the wind. What is the most likely dispersion pattern of the plants that grow from these seeds?",
+        "options": ["Uniform", "Clumped groups", "Random", "Spatial"],
+        "correctOptionIndex": 2,
+        "explanation": "Wind-dispersed seeds often result in a random dispersion pattern."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following statements is correct?",
+        "options": [
+          "Population size of predators increases when their prey is scarce.",
+          "Competition for resources is density-independent when food is plentiful.",
+          "Disease is density-dependent because transmission occurs more easily when a population is large.",
+          "A change in average temperature is a density-dependent factor because fewer organisms can acclimate to variations in temperature."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Disease transmission is density-dependent."
+      },
+      {
+        "id": "q8",
+        "text": "Young adult male chimpanzees look for mates outside their own population and bring the females back to their group. What occurs in the females' original population?",
+        "options": ["Emigration", "Immigration", "Mortality", "Natality"],
+        "correctOptionIndex": 0,
+        "explanation": "The females leaving their original population is emigration."
+      },
+      {
+        "id": "q9",
+        "text": "To assess a population's growth rate, an ecologist must know how many individuals are born, how many died, and how many moved away in a given period of time. What else must the ecologist know?",
+        "options": [
+          "How many individuals find mates",
+          "How many individuals move in from somewhere else",
+          "How many individuals carry communicable diseases",
+          "How many individuals are young or old"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The ecologist must also know the number of individuals moving into the population."
+      },
+      {
+        "id": "q10",
+        "text": "You are an ecologist collecting data about the declining growth rate of the critically endangered Philippine eagle. The only known population is estimated to have about 350-650 individuals. Which of the following can you assume is zero?",
+        "options": ["Natality", "Mortality", "Emigration", "Immigration"],
+        "correctOptionIndex": 3,
+        "explanation": "Immigration is assumed to be zero for a critically endangered population with no known external additions."
+      },
+      {
+        "id": "q11",
+        "text": "A population's emigration in one month totaled three individuals. During the same period, immigration was 17 individuals. Natality was 12, and mortality was 26 due to a parasite infection. What was the net effect on the population size?",
+        "options": ["-14", "0", "+12", "+26"],
+        "correctOptionIndex": 1,
+        "explanation": "The net effect on population size is zero when emigration, immigration, natality, and mortality balance out."
+      },
+      {
+        "id": "q12",
+        "text": "How does the logistic model of population growth differ from the exponential model?",
+        "options": [
+          "The exponential model shows a restricted growth rate.",
+          "The logistic model considers the environment's carrying capacity.",
+          "The graph of the exponential model is S-shaped.",
+          "The graph of the logistic model has a longer lag phase."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The logistic model accounts for the environment's carrying capacity, unlike the exponential model."
+      },
+      {
+        "id": "q13",
+        "text": "A fruit fly that has a short lifespan and produces many offspring can be classified into which reproductive strategy?",
+        "options": ["r-strategist", "K-strategist", "A carrying-capacity strategist", "A logistic strategist"],
+        "correctOptionIndex": 0,
+        "explanation": "Fruit flies are r-strategists, characterized by short lifespans and many offspring."
+      },
+      {
+        "id": "q14",
+        "text": "Which characteristic is typical of a K-strategist?",
+        "options": ["Short lifespan", "Generally a small organism", "Produces many offspring", "Lengthy parental care"],
+        "correctOptionIndex": 3,
+        "explanation": "K-strategists typically exhibit lengthy parental care."
+      },
+      {
+        "id": "q15",
+        "text": "Agriculture led to an increase in the size of the human population. What was the most important impact of agriculture on human population size?",
+        "options": [
+          "It stabilized and increased available food supplies.",
+          "It made people better able to resist disease.",
+          "It reduced accidental deaths from hunting.",
+          "It decreased the negative impacts of storms."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Agriculture stabilized and increased food supplies, leading to population growth."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following methods might be used to decrease the rate of approach to carrying capacity by the developed world?",
+        "options": ["Increase birthrate", "Decrease death rate", "Decrease resource use", "Decrease emigration"],
+        "correctOptionIndex": 2,
+        "explanation": "Decreasing resource use can help manage the approach to carrying capacity."
+      },
+      {
+        "id": "q17",
+        "text": "What is likely to be true of a population with an age structure that is pyramid-shaped?",
+        "options": [
+          "It is expected to grow slowly in the future.",
+          "It is expected to decline in population size over time.",
+          "It has potential for rapid growth in the future.",
+          "This age structure is characteristic of zero population growth."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A pyramid-shaped age structure indicates potential for rapid future growth."
+      },
+      {
+        "id": "q18",
+        "text": "Which event is correlated with the beginning of exponential growth in the human population?",
+        "options": [
+          "The start of the Industrial Revolution",
+          "The invention of agriculture",
+          "The bubonic plague epidemic",
+          "The end of the Second World War"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Industrial Revolution marked the beginning of exponential human population growth."
+      }
+    ]
+  }
+  

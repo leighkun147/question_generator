@@ -1,0 +1,162 @@
+{
+    "title": "Africa Since 1960",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The first country that gained independence in North Africa was:",
+        "options": ["Tunisia", "Morocco", "Libya", "Algeria"],
+        "correctOptionIndex": 0,
+        "explanation": "Tunisia was the first country to gain independence in North Africa."
+      },
+      {
+        "id": "q2",
+        "text": "Which factor was the main cause of the mass killings in Rwanda in the mid-1990s?",
+        "options": ["Ethnic conflict", "Isolationist policies", "Dictatorial rule", "Religious fundamentalism"],
+        "correctOptionIndex": 0,
+        "explanation": "The main cause of the mass killings in Rwanda was ethnic conflict."
+      },
+      {
+        "id": "q3",
+        "text": "The wars that took place in the Democratic Republic of the Congo and Nigeria in the 1960s, and in Rwanda and Somalia in the early 1990s are similar in that these wars were caused in part by disputes:",
+        "options": ["Over water sources", "Over oil and mineral rights", "Between ethnic groups", "Between Communist and non-Communist forces"],
+        "correctOptionIndex": 2,
+        "explanation": "These wars were caused in part by disputes between ethnic groups."
+      },
+      {
+        "id": "q4",
+        "text": "The North African country which became independent after the guerrilla war of liberation was:",
+        "options": ["Algeria", "Tunisia", "Egypt", "Morocco"],
+        "correctOptionIndex": 0,
+        "explanation": "Algeria became independent after a guerrilla war of liberation."
+      },
+      {
+        "id": "q5",
+        "text": "The first British Colony that gained independence in sub-Saharan Africa was:",
+        "options": ["Gold Coast", "Nigeria", "South Rhodesia", "The Gambia"],
+        "correctOptionIndex": 0,
+        "explanation": "The Gold Coast was the first British colony to gain independence in sub-Saharan Africa."
+      },
+      {
+        "id": "q6",
+        "text": "Identify the odd one:",
+        "options": ["ANC - South Africa", "UGCC - Gold Coast", "MNC - Zimbabwe", "NCNC - Nigeria"],
+        "correctOptionIndex": 2,
+        "explanation": "MNC - Zimbabwe is the odd one out as it does not align with the others in terms of historical context."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following was not among the challenges that post-independence African countries faced?",
+        "options": ["Rapid population growth", "The HIV/AIDS Epidemic", "Ethnic conflicts", "Overproduction of food crops"],
+        "correctOptionIndex": 3,
+        "explanation": "Overproduction of food crops was not a significant challenge faced by post-independence African countries."
+      },
+      {
+        "id": "q8",
+        "text": "What was one of the major causes of the impoverishment of Africa?",
+        "options": ["Poor governance and corruption", "Exploitative colonial policies", "Civil wars and conflicts", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above factors contributed to the impoverishment of Africa."
+      },
+      {
+        "id": "q9",
+        "text": "What were some of the causes of the Rwandan genocide of 1994?",
+        "options": ["Colonial legacy and ethnic divisions", "Economic crisis and political instability", "Propaganda and incitement to violence", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above were causes of the Rwandan genocide."
+      },
+      {
+        "id": "q10",
+        "text": "What lesson should the world community and African countries learn from the Rwandan genocide?",
+        "options": ["The importance of early intervention in conflicts", "Strengthening international justice systems", "Promoting national reconciliation and unity", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above lessons should be learned from the Rwandan genocide."
+      },
+      {
+        "id": "q11",
+        "text": "What was Africa’s Second Independence/Liberation?",
+        "options": ["The end of apartheid in South Africa", "The wave of democratization in the 1990s", "Economic independence from Western powers", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Africa’s Second Independence/Liberation refers to all of the above events."
+      },
+      {
+        "id": "q12",
+        "text": "What are the functions and goals of the Organization of African Unity (OAU)?",
+        "options": ["Promoting African unity and cooperation", "Fighting against colonialism and apartheid", "Enhancing economic development", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The OAU aimed to promote unity, fight colonialism, and enhance economic development."
+      },
+      {
+        "id": "q13",
+        "text": "How did the goals of the OAU relate to the idea of Pan-Africanism?",
+        "options": ["Both aimed at uniting African nations", "Both sought to end foreign domination ", "Both promoted African self-reliance", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The goals of the OAU and the idea of Pan-Africanism both aimed at uniting African nations and promoting self-reliance."
+      },
+      {
+        "id": "q14",
+        "text": "What happened in Sharpeville on March 21, 1960?",
+        "options": ["A peaceful protest against pass laws turned into a massacre", "Nelson Mandela was elected as president", "South Africa declared independence", "The UN imposed sanctions on South Africa"],
+        "correctOptionIndex": 0,
+        "explanation": "In Sharpeville, a peaceful protest against pass laws turned into a massacre."
+      },
+      {
+        "id": "q15",
+        "text": "Who was Nelson Mandela?",
+        "options": ["The first Black president of South Africa", "A leader of the African National Congress (ANC)", "A Nobel Peace Prize winner", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Nelson Mandela was the first Black president of South Africa, a leader of the ANC, and a Nobel Peace Prize winner."
+      },
+      {
+        "id": "q16",
+        "text": "When did apartheid officially end in South Africa?",
+        "options": ["1985", "1990", "1994", "2000"],
+        "correctOptionIndex": 2,
+        "explanation": "Apartheid officially ended in South Africa in 1994."
+      },
+      {
+        "id": "q17",
+        "text": "The area that attempted to secede from Congo after independence is known as ____________.",
+        "options": ["Katanga", "Zanzibar", "Biafra", "Eritrea"],
+        "correctOptionIndex": 0,
+        "explanation": "Katanga attempted to secede from Congo after independence."
+      },
+      {
+        "id": "q18",
+        "text": "Who were the first prime minister and president of the former Belgian Congo?",
+        "options": ["Patrice Lumumba and Joseph Kasa-Vubu", "Jomo Kenyatta and Kwame Nkrumah", "Mobutu Sese Seko and Haile Selassie", "Julius Nyerere and Kenneth Kaunda"],
+        "correctOptionIndex": 0,
+        "explanation": "Patrice Lumumba was the first prime minister and Joseph Kasa-Vubu was the first president of the former Belgian Congo."
+      },
+      {
+        "id": "q19",
+        "text": "Why did the USA and Belgium collaborate with the Congolese authorities to assassinate Patrice Lumumba?",
+        "options": ["He was seen as a pro-Soviet leader", "He opposed Western interests in Congo", "They wanted to install a pro-Western government", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The USA and Belgium collaborated to assassinate Lumumba because he was seen as a pro-Soviet leader and opposed Western interests."
+      },
+      {
+        "id": "q20",
+        "text": "Why was the road to independence bumpier in Kenya compared to neighboring British colonies?",
+        "options": ["The Mau Mau uprising and British repression", "Strong white settler opposition", "Land disputes and ethnic tensions", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The road to independence in Kenya was bumpier due to the Mau Mau uprising, British repression, and strong white settler opposition."
+      },
+      {
+        "id": "q21",
+        "text": "The first British East African colony that gained independence was ____________.",
+        "options": ["Uganda", "Kenya", "Tanzania (Tanganyika)", "Malawi"],
+        "correctOptionIndex": 1,
+        "explanation": "Kenya was the first British East African colony to gain independence."
+      },
+      {
+        "id": "q22",
+        "text": "Milton Obote was to Uganda as ____________ was to Tanganyika.",
+        "options": ["Jomo Kenyatta", "Julius Nyerere", "Samora Machel", "Robert Mugabe"],
+        "correctOptionIndex": 1,
+        "explanation": "Julius Nyerere was to Tanganyika as Milton Obote was to Uganda."
+      }
+    ]
+  }

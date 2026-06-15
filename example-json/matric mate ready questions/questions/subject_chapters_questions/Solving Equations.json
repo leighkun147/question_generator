@@ -1,0 +1,142 @@
+{
+    "title": "Solving Equations",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 19,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A certain number of persons comprising adults and children went to an exhibition. Entry ticket for the children is Rs 1.50 and Rs 4.50 for the adults. Total cost of the tickets comes out to be Rs 600. Which of the following pairs of numbers can be the number of adults and children?",
+        "options": ["(a) 90, 70", "(b) 100, 60", "(c) 110, 50", "(d) 120, 40"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct pair of numbers for adults and children is (b) 100, 60."
+      },
+      {
+        "id": "q2",
+        "text": "Mean of five observations is 7, on excluding two observations, the mean reduces to 6. On adding, the difference of the two excluded observations, the mean of the four observations becomes 25/4. What are the two excluded observations?",
+        "options": ["(a) 2, 9", "(b) 6, 13", "(c) 5, 12", "(d) 8, 15"],
+        "correctOptionIndex": 2,
+        "explanation": "The two excluded observations are (c) 5, 12."
+      },
+      {
+        "id": "q3",
+        "text": "The sum of squares of 100 observations was calculated as 7961. Later, it was found that two values, 53 and 42, were wrongly read as 35 and 24, at the time of calculation. The corrected sum of squares is",
+        "options": ["(a) 10730", "(b) 10733", "(c) 11730", "(d) 11733"],
+        "correctOptionIndex": 1,
+        "explanation": "The corrected sum of squares is (b) 10733."
+      },
+      {
+        "id": "q4",
+        "text": "If a cone and a cylinder of same radii have the same volume, then what is the ratio of the heights of the cone and the cylinder?",
+        "options": ["(a) 1:1", "(b) 1:2", "(c) 2:1", "(d) 3:1"],
+        "correctOptionIndex": 1,
+        "explanation": "The ratio of the heights of the cone and the cylinder is (b) 1:2."
+      },
+      {
+        "id": "q5",
+        "text": "What is the length of the line segment joining the mid points of the diagonals of a trapezium that is parallel to each of the parallel sides having lengths 12 cm and 4 cm?",
+        "options": ["(a) 2 cm", "(b) 3 cm", "(c) 4 cm", "(d) 6 cm"],
+        "correctOptionIndex": 1,
+        "explanation": "The length of the line segment is (b) 3 cm."
+      },
+      {
+        "id": "q6",
+        "text": "The formula for the area of a rectangle is A = lw, where l represents the length and w represents the width. A rectangle whose length is 8 cm has an area of 104 cm². Determine the width of this rectangle.",
+        "options": ["(a) 10 cm", "(b) 13 cm", "(c) 14 cm", "(d) 18 cm"],
+        "correctOptionIndex": 1,
+        "explanation": "The width of the rectangle is (b) 13 cm."
+      },
+      {
+        "id": "q7",
+        "text": "Solve for x: 3⋅4⋅3=7⋅4⋅3⋅x",
+        "options": ["(a) x = 8", "(b) x = 3", "(c) x = 1", "(d) x = 2"],
+        "correctOptionIndex": 2,
+        "explanation": "The value of x is (c) x = 1."
+      },
+      {
+        "id": "q8",
+        "text": "Which expression is equivalent to 5 × 4?",
+        "options": ["(a) 5(x + 4)", "(b) (4) 5", "(c) x + 4 × 5", "(d) 5x + 0.8"],
+        "correctOptionIndex": 1,
+        "explanation": "The equivalent expression is (b) (4) 5."
+      },
+      {
+        "id": "q9",
+        "text": "The length of a rectangular field is 7 metres greater than its width. If you used w to represent the width, what expression would you use for the length?",
+        "options": ["(a) w + 7", "(b) w - 7", "(c) 7w", "(d) 7w"],
+        "correctOptionIndex": 0,
+        "explanation": "The expression for the length is (a) w + 7."
+      },
+      {
+        "id": "q10",
+        "text": "Solve: y+10=(−9)2−23+(−3)2. What is the value of y?",
+        "options": ["(a) 670", "(b) 1130", "(c) -490", "(d) -670"],
+        "correctOptionIndex": 3,
+        "explanation": "The value of y is (d) -670."
+      },
+      {
+        "id": "q11",
+        "text": "Solve: 3⋅3=x+5⋅5. What is the value of x?",
+        "options": ["(a) -3152", "(b) 3152", "(c) -3098", "(d) 3098"],
+        "correctOptionIndex": 3,
+        "explanation": "The value of x is (d) 3098."
+      },
+      {
+        "id": "q12",
+        "text": "Solve: x−11=4⋅6−6⋅6. What is the value of x?",
+        "options": ["(a) 468,160", "(b) -468,160", "(c) 74,272", "(d) -74,272"],
+        "correctOptionIndex": 3,
+        "explanation": "The value of x is (d) -74,272."
+      },
+      {
+        "id": "q13",
+        "text": "Solve: −12+9⋅2=50y−(−38)−49y. What is the value of y?",
+        "options": ["(a) -55", "(b) 55", "(c) 131", "(d) -131"],
+        "correctOptionIndex": 1,
+        "explanation": "The value of y is (b) 55."
+      },
+      {
+        "id": "q14",
+        "text": "Solve: 2⋅3⋅3=19⋅3⋅x2. What is the value of x?",
+        "options": ["(a) 12", "(b) 15", "(c) 57", "(d) 75"],
+        "correctOptionIndex": 0,
+        "explanation": "The value of x is (a) 12."
+      },
+      {
+        "id": "q15",
+        "text": "Solve: 3⋅1⋅4=2⋅x3. What is the value of x?",
+        "options": ["(a) 1", "(b) 14", "(c) 16", "(d) 5"],
+        "correctOptionIndex": 1,
+        "explanation": "The value of x is (b) 14."
+      },
+      {
+        "id": "q16",
+        "text": "Solve: 3⋅1⋅25=5⋅x3. What is the value of x?",
+        "options": ["(a) 32", "(b) 23", "(c) 23", "(d) 32"],
+        "correctOptionIndex": 0,
+        "explanation": "The value of x is (a) 32."
+      },
+      {
+        "id": "q17",
+        "text": "Solve: 3⋅1⋅2=4⋅16⋅x3. What is the value of x?",
+        "options": ["(a) 1", "(b) 32", "(c) 92", "(d) 5"],
+        "correctOptionIndex": 3,
+        "explanation": "The value of x is (d) 5."
+      },
+      {
+        "id": "q18",
+        "text": "Solve: 3⋅7⋅49=x3. What is the value of x?",
+        "options": ["(a) 16", "(b) 23", "(c) 32", "(d) 6"],
+        "correctOptionIndex": 2,
+        "explanation": "The value of x is (c) 32."
+      },
+      {
+        "id": "q19",
+        "text": "Solve: 4⋅1⋅5=125⋅x4. What is the value of x?",
+        "options": ["(a) 11", "(b) 14", "(c) 13", "(d) 13"],
+        "correctOptionIndex": 2,
+        "explanation": "The value of x is (c) 13."
+      }
+    ]
+  }
+  

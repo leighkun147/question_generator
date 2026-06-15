@@ -1,0 +1,198 @@
+{
+    "title": "Energy Changes and Electrochemistry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 27,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Chloroethane reacts with Na in the presence of dry ether. The product is:",
+        "options": ["Ethane", "Propane", "Butane", "Ethene"],
+        "correctOptionIndex": 2,
+        "explanation": "The reaction of chloroethane with sodium in dry ether produces butane."
+      },
+      {
+        "id": "q2",
+        "text": "Which represents an alkyne?",
+        "options": ["CH", "CII", "CH", "CH"],
+        "correctOptionIndex": null,
+        "explanation": "No correct option provided, likely a typo."
+      },
+      {
+        "id": "q3",
+        "text": "If sodium propionate is heated with sodium propionate, what will be the product?",
+        "options": ["Ethane", "Propane", "Propionic acid", "Propene"],
+        "correctOptionIndex": 1,
+        "explanation": "Heating sodium propionate with sodium propionate produces propane."
+      },
+      {
+        "id": "q4",
+        "text": "Electrolysis of an aqueous solution of sodalime gives:",
+        "options": ["Methane", "Ethane", "Propane", "Butane"],
+        "correctOptionIndex": 0,
+        "explanation": "Electrolysis of an aqueous solution of sodalime produces methane."
+      },
+      {
+        "id": "q5",
+        "text": "The preparation of ethane by electrolysis of an aqueous solution of sodium acetate is known as:",
+        "options": ["Grignard reaction", "Wurtz reaction", "Kolbe's synthesis", "Frankland reaction"],
+        "correctOptionIndex": 2,
+        "explanation": "The preparation of ethane by electrolysis of sodium acetate is known as Kolbe's synthesis."
+      },
+      {
+        "id": "q6",
+        "text": "The highest boiling point is expected for:",
+        "options": ["n-Butane", "n-Pentane", "iso-Pentane", "neo-Pentane"],
+        "correctOptionIndex": 1,
+        "explanation": "n-Pentane has the highest boiling point among the options."
+      },
+      {
+        "id": "q7",
+        "text": "Which one of the following has the lowest boiling point?",
+        "options": ["n-Butane", "2-Methylbutane", "2-Methylpropane", "n-Pentane"],
+        "correctOptionIndex": 2,
+        "explanation": "2-Methylpropane has the lowest boiling point among the options."
+      },
+      {
+        "id": "q8",
+        "text": "Halogenation of alkanes is an example of:",
+        "options": ["Electrophilic substitution", "Nucleophilic substitution", "Free radical substitution", "Addition reaction"],
+        "correctOptionIndex": 2,
+        "explanation": "Halogenation of alkanes is an example of free radical substitution."
+      },
+      {
+        "id": "q9",
+        "text": "When ethyl iodide and propyl iodide react with sodium in the presence of ether, they form:",
+        "options": ["Only one alkane", "Mixture of two alkanes", "Mixture of three alkanes", "Mixture of four alkanes"],
+        "correctOptionIndex": 3,
+        "explanation": "The reaction forms a mixture of four alkanes."
+      },
+      {
+        "id": "q10",
+        "text": "The reaction: CH₂CH₂OH + CH₃MgBr → Product. The product is:",
+        "options": ["Methane", "Ethane", "Propane", "Butane"],
+        "correctOptionIndex": 2,
+        "explanation": "The product of the reaction is propane."
+      },
+      {
+        "id": "q11",
+        "text": "LPG is a mixture of:",
+        "options": ["CH₄ + C₂H₆", "C₃H₈ + CH₄", "C₃H₈ + C₄H₁₀", "CH₄ + CH₆"],
+        "correctOptionIndex": 2,
+        "explanation": "LPG is a mixture of propane and butane."
+      },
+      {
+        "id": "q12",
+        "text": "Aqueous solution of which of the following compounds on electrolysis gives ethane?",
+        "options": ["Sodium formate", "Sodium acetate", "Ethanoic acid", "Ethyl acetate"],
+        "correctOptionIndex": 1,
+        "explanation": "Electrolysis of sodium acetate gives ethane."
+      },
+      {
+        "id": "q13",
+        "text": "As the number of branches in a chain increases, the boiling point of an alkane:",
+        "options": ["Increases", "Decreases", "Remains the same", "May increase or decrease"],
+        "correctOptionIndex": 1,
+        "explanation": "The boiling point of an alkane decreases as the number of branches increases."
+      },
+      {
+        "id": "q14",
+        "text": "Which conformational isomer of ethane is more stable?",
+        "options": ["Skew", "Staggered (Anti)", "Partially eclipsed", "Fully eclipsed"],
+        "correctOptionIndex": 1,
+        "explanation": "The staggered (anti) conformation of ethane is more stable."
+      },
+      {
+        "id": "q15",
+        "text": "Which conformational isomer of cyclohexane is more stable?",
+        "options": ["Chair", "Twist boat", "Boat", "Half chair"],
+        "correctOptionIndex": 0,
+        "explanation": "The chair conformation of cyclohexane is more stable."
+      },
+      {
+        "id": "q16",
+        "text": "The number of possible structural isomers of heptane is:",
+        "options": ["8", "9", "10", "12"],
+        "correctOptionIndex": 3,
+        "explanation": "Heptane has 12 possible structural isomers."
+      },
+      {
+        "id": "q17",
+        "text": "Formation of alkane by the action of Zn on alkyl halide is called:",
+        "options": ["Frankland's reaction", "Wurtz reaction", "Cannizzaro reaction", "Kolbe's reaction"],
+        "correctOptionIndex": 0,
+        "explanation": "The formation of alkane by the action of Zn on alkyl halide is called Frankland's reaction."
+      },
+      {
+        "id": "q18",
+        "text": "C₂H₂Cl + H₂ → Product. The product is:",
+        "options": ["Ethene", "Ethane", "Ethyne", "Methane + Methane"],
+        "correctOptionIndex": 1,
+        "explanation": "The product of the reaction is ethane."
+      },
+      {
+        "id": "q19",
+        "text": "When ethene is treated with Br₂ in the presence of CCl₄, which compound is formed?",
+        "options": ["1,2-Dibromoethane", "1-Bromo-2-chloroethane", "Both (A) and (B)", "1-Bromoethane"],
+        "correctOptionIndex": 0,
+        "explanation": "The compound formed is 1,2-dibromoethane."
+      },
+      {
+        "id": "q20",
+        "text": "The major product when CH₃CH=CH₂ reacts with HCl is:",
+        "options": ["Propane", "1-Chloropropane", "2-Chloropropane", "Propanol"],
+        "correctOptionIndex": 2,
+        "explanation": "The major product is 2-chloropropane."
+      },
+      {
+        "id": "q21",
+        "text": "When 3-phenyl propene reacts with HBr in the presence of peroxide, the major product formed is:",
+        "options": ["2-Bromo-1-phenylpropane", "1,2-Dibromo-3-phenylpropane", "3-(o-Bromo phenyl)propane", "1-Bromo-3-phenylpropane"],
+        "correctOptionIndex": 3,
+        "explanation": "The major product formed is 1-bromo-3-phenylpropane."
+      },
+      {
+        "id": "q22",
+        "text": "Baeyer's test is used in the laboratory for:",
+        "options": ["Detection of alcohol", "Detection of double bonds", "Detection of glucose", "Detection of amines"],
+        "correctOptionIndex": 1,
+        "explanation": "Baeyer's test is used for the detection of double bonds."
+      },
+      {
+        "id": "q23",
+        "text": "The number of chiral compounds possible on monochlorination of 2-methylbutane is:",
+        "options": ["2", "4", "6", "8"],
+        "correctOptionIndex": 1,
+        "explanation": "There are 4 chiral compounds possible on monochlorination of 2-methylbutane."
+      },
+      {
+        "id": "q24",
+        "text": "How many moles of O₂ are required for complete combustion of one mole of propane?",
+        "options": ["3", "10", "5", "6"],
+        "correctOptionIndex": 2,
+        "explanation": "5 moles of O₂ are required for complete combustion of one mole of propane."
+      },
+      {
+        "id": "q25",
+        "text": "The reagent used to test for unsaturation in an alkene is:",
+        "options": ["Conc. H₂SO₄", "Ammoniacal Cu₂Cl₂", "Ammoniacal AgNO₃", "Bromine solution in CCl₄"],
+        "correctOptionIndex": 3,
+        "explanation": "Bromine solution in CCl₄ is used to test for unsaturation in an alkene."
+      },
+      {
+        "id": "q26",
+        "text": "The gas that gives benzene on passing through a red hot iron tube is:",
+        "options": ["CH₄", "CH₃CH₃", "CH₂=CH₂", "C₂H₂"],
+        "correctOptionIndex": 3,
+        "explanation": "Acetylene (C₂H₂) gives benzene when passed through a red hot iron tube."
+      },
+      {
+        "id": "q27",
+        "text": "Addition of HBr to ethyne finally gives:",
+        "options": ["CH₂=CH-Br", "Br-CH₂-CH₂-Br", "CH₃-CHBr₂", "CH=C-Br"],
+        "correctOptionIndex": 2,
+        "explanation": "The final product of the addition of HBr to ethyne is CH₃-CHBr₂."
+      }
+    ]
+  }
+  

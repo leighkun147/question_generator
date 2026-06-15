@@ -1,0 +1,78 @@
+{
+    "title": "Population and Demographic Character of Ethiop",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "One of the following is a branch of human geography that deals with the number, composition and distribution of human population in relation to the environment:",
+        "options": ["Climatology", "Population geography", "Morphology", "Map reading", "Biogeography"],
+        "correctOptionIndex": 1,
+        "explanation": "Population geography focuses on the number, composition, and distribution of human populations in relation to their environment."
+      },
+      {
+        "id": "q2",
+        "text": "People living in rural settlements are mainly engaged in:",
+        "options": ["Industry", "Trade", "Mining", "Agriculture", "Tourism"],
+        "correctOptionIndex": 3,
+        "explanation": "Agriculture is the primary occupation for people living in rural areas."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following areas is in the most sparsely populated areas of Ethiopia?",
+        "options": ["Kembata", "Sidama", "Borena", "Hadiya", "B and D"],
+        "correctOptionIndex": 2,
+        "explanation": "Borena is known for its sparse population density compared to other regions."
+      },
+      {
+        "id": "q4",
+        "text": "Rapid population growth results in:",
+        "options": ["Food sufficiency", "Food shortage", "Shortage of housing", "B and C", "None of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Rapid population growth can lead to both food shortages and housing shortages."
+      },
+      {
+        "id": "q5",
+        "text": "What is the graphic representation of the age distribution of a given population by sex?",
+        "options": ["Population pyramid", "Population density", "Age structure", "Migration pattern"],
+        "correctOptionIndex": 0,
+        "explanation": "A population pyramid visually represents the age distribution of a population by sex."
+      },
+      {
+        "id": "q6",
+        "text": "The major human factors which have influenced population distribution in Ethiopia are:",
+        "options": ["Climate, religion, and resources", "Education, healthcare, and economy", "Social services, infrastructure, and climate", "Employment opportunities, housing, and migration"],
+        "correctOptionIndex": 2,
+        "explanation": "Social services, infrastructure, and climate are significant human factors affecting population distribution."
+      },
+      {
+        "id": "q7",
+        "text": "What is the relationship between the working or economically active population and the non-working population?",
+        "options": ["Dependency ratio", "Population pyramid", "Growth rate", "Fertility rate"],
+        "correctOptionIndex": 0,
+        "explanation": "The dependency ratio measures the relationship between the working population and those who are not working."
+      },
+      {
+        "id": "q8",
+        "text": "In the pastoralist areas of Ethiopia, population densities are:",
+        "options": ["High", "Moderate", "Low", "Fluctuating"],
+        "correctOptionIndex": 2,
+        "explanation": "Population densities in pastoralist areas are generally low due to the nature of their livelihoods."
+      },
+      {
+        "id": "q9",
+        "text": "What refers to any undesirable change in natural conditions of water, air, and other components of the natural environment?",
+        "options": ["Pollution", "Erosion", "Deforestation", "Climate change"],
+        "correctOptionIndex": 0,
+        "explanation": "Pollution is defined as any undesirable change in the natural environment."
+      },
+      {
+        "id": "q10",
+        "text": "What is the number of people per unit area?",
+        "options": ["Population growth", "Population density", "Mortality rate", "Birth rate"],
+        "correctOptionIndex": 1,
+        "explanation": "Population density is defined as the number of people living per unit area."
+      }
+    ]
+  }

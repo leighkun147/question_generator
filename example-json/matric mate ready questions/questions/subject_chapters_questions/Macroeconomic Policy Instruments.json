@@ -1,0 +1,141 @@
+{
+    "title": "Macroeconomic Policy Instruments",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A reduction in bank rate is:",
+        "options": [
+          "A contractionary fiscal policy.",
+          "An expansionary fiscal policy.",
+          "An expansionary monetary policy.",
+          "A contractionary monetary policy."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A reduction in bank rate is an expansionary monetary policy."
+      },
+      {
+        "id": "q2",
+        "text": "To control the situation of excess demand, the central bank:",
+        "options": [
+          "Reduces discount rate.",
+          "Sells government securities.",
+          "Decreases RRR.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "To control excess demand, the central bank sells government securities."
+      },
+      {
+        "id": "q3",
+        "text": "To control the situation of deficient demand:",
+        "options": [
+          "Government expenditure is reduced.",
+          "Tax rates are increased.",
+          "The bank rate is reduced.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "To control deficient demand, the bank rate is reduced."
+      },
+      {
+        "id": "q4",
+        "text": "Fiscal policy refers to:",
+        "options": [
+          "Government spending and taxation decisions.",
+          "Control of the money supply.",
+          "Decisions to alter market interest rates.",
+          "Control of the producer price index."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fiscal policy refers to government spending and taxation decisions."
+      },
+      {
+        "id": "q5",
+        "text": "An appreciation of the Ethiopian Birr relative to the US dollar would result in all of the following except:",
+        "options": [
+          "Increase net exports.",
+          "Increase AD.",
+          "A reduction in the price of imported resources.",
+          "An increase in the price of exported resources."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "An appreciation of the Ethiopian Birr relative to the US dollar would not increase net exports."
+      },
+      {
+        "id": "q6",
+        "text": "What is the difference between fiscal policy and monetary policy?",
+        "options": [
+          "Fiscal policy deals with government spending and taxation, while monetary policy deals with the money supply and interest rates.",
+          "Fiscal policy controls inflation, while monetary policy controls unemployment.",
+          "Fiscal policy is managed by the central bank, while monetary policy is managed by the government.",
+          "Fiscal policy is related to international trade, while monetary policy is related to domestic production."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fiscal policy deals with government spending and taxation, while monetary policy deals with the money supply and interest rates."
+      },
+      {
+        "id": "q7",
+        "text": "What is the meaning of fiscal policy? WHAT affect demand in an economy: Change in government expenditure.",
+        "options": [
+          "An increase in government expenditure will increase aggregate demand.",
+          "An increase in government expenditure will decrease aggregate demand.",
+          "A decrease in government expenditure will have no effect on aggregate demand.",
+          "A decrease in government expenditure will increase aggregate demand."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "An increase in government expenditure will increase aggregate demand."
+      },
+      {
+        "id": "q8",
+        "text": "What is the meaning of fiscal policy? WHAT affect demand in an economy: Change in tax rates.",
+        "options": [
+          "A decrease in tax rates will decrease aggregate demand.",
+          "A decrease in tax rates will have no effect on aggregate demand.",
+          "A decrease in tax rates will increase aggregate demand.",
+          "A decrease in tax rates will reduce aggregate demand."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A decrease in tax rates will increase aggregate demand."
+      },
+      {
+        "id": "q9",
+        "text": "What is the difference between excess and deficient aggregate demand?",
+        "options": [
+          "Excess aggregate demand is when the supply of goods and services exceeds demand, while deficient aggregate demand is when demand exceeds supply.",
+          "Excess aggregate demand is when demand exceeds supply, while deficient aggregate demand is when supply exceeds demand.",
+          "Excess aggregate demand occurs during inflation, while deficient aggregate demand occurs during deflation.",
+          "Excess aggregate demand is caused by low interest rates, while deficient aggregate demand is caused by high interest rates."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Excess aggregate demand is when demand exceeds supply, while deficient aggregate demand is when supply exceeds demand."
+      },
+      {
+        "id": "q10",
+        "text": "Explain the various monetary policy instruments by which excess demand in an economy can be controlled.",
+        "options": [
+          "Changing the government expenditure.",
+          "Adjusting interest rates and changing the reserve requirements for banks.",
+          "Increasing taxes to reduce consumption.",
+          "Increasing government expenditure to stimulate demand."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Excess demand in an economy can be controlled by adjusting interest rates and changing the reserve requirements for banks."
+      },
+      {
+        "id": "q11",
+        "text": "Why do we need a foreign exchange market?",
+        "options": [
+          "To regulate the supply and demand for money within a country.",
+          "To facilitate the exchange of currencies for international trade and investment.",
+          "To help control inflation in the domestic economy.",
+          "To stabilize the interest rates within a country."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "We need a foreign exchange market to facilitate the exchange of currencies for international trade and investment."
+      }
+    ]
+  }
+  

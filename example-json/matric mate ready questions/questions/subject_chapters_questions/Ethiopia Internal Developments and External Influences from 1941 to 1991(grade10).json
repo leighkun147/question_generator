@@ -1,0 +1,184 @@
+{
+    "title": "Ethiopian Internal Development and External",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following political groups did not support the independence of Eritrea in the immediate post-WWII period?",
+        "options": ["The Muslim League", "The Unionist Party", "The Liberal Progressive Party", "The Pro-Italian Party"],
+        "correctOptionIndex": 3,
+        "explanation": "The Pro-Italian Party did not support the independence of Eritrea in the immediate post-WWII period."
+      },
+      {
+        "id": "q2",
+        "text": "Eritreans who served in the colonial army were known as:",
+        "options": ["Askaris", "Arbegnoch", "Mahal Safari", "Qagnew tor"],
+        "correctOptionIndex": 0,
+        "explanation": "Eritreans who served in the colonial army were known as Askaris."
+      },
+      {
+        "id": "q3",
+        "text": "The leading export item of Ethiopia in the post-liberation period was:",
+        "options": ["Gold", "Coffee", "Skin and Hides", "Oil seeds and spices"],
+        "correctOptionIndex": 1,
+        "explanation": "The leading export item of Ethiopia in the post-liberation period was coffee."
+      },
+      {
+        "id": "q4",
+        "text": "By the end of the 1970s, the overall industrial base of Ethiopia:",
+        "options": ["Played the dominant role compared to the agricultural sector", "Was characterized by primary small-scale industries", "Was uniformly distributed in all provinces", "Was the main source of income"],
+        "correctOptionIndex": 1,
+        "explanation": "The overall industrial base of Ethiopia was characterized by primary small-scale industries."
+      },
+      {
+        "id": "q5",
+        "text": "From 1942 to 1954, the modern Ethiopian education system was highly influenced by:",
+        "options": ["The British", "The Church", "The Americans", "The French"],
+        "correctOptionIndex": 2,
+        "explanation": "The modern Ethiopian education system was highly influenced by the Americans."
+      },
+      {
+        "id": "q6",
+        "text": "The First Five-Year Plan (1957-61) in Ethiopia sought to develop a strong infrastructure in transportation and communication aimed at:",
+        "options": ["To get access to the mining sector", "To accelerate agricultural development", "To establish regional economic integration with neighboring countries", "To serve the urban population"],
+        "correctOptionIndex": 1,
+        "explanation": "The First Five-Year Plan aimed to accelerate agricultural development."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following countries was not a major Ethiopian partner in imports in the 1960s and 70s?",
+        "options": ["The USA", "Italy", "Japan", "China"],
+        "correctOptionIndex": 3,
+        "explanation": "China was not a major Ethiopian partner in imports in the 1960s and 70s."
+      },
+      {
+        "id": "q8",
+        "text": "Which one of the following radical measures by the Derg brought the collapse of the feudal economy in Ethiopia?",
+        "options": ["Development through Cooperative Campaign", "Nationalization of foreign investments", "Nationalization of rural land", "Resettlement and villagization programs"],
+        "correctOptionIndex": 2,
+        "explanation": "The nationalization of rural land brought the collapse of the feudal economy in Ethiopia."
+      },
+      {
+        "id": "q9",
+        "text": "The main cause for the defeat of the abortive coup of 1960 was:",
+        "options": ["The support of Britain to the imperial regime", "Growing opposition to the coup-makers from university students", "Lack of support from the army", "Division among the leaders"],
+        "correctOptionIndex": 2,
+        "explanation": "The main cause for the defeat of the abortive coup of 1960 was the lack of support from the army."
+      },
+      {
+        "id": "q10",
+        "text": "The documentary film by Jonatan Dimbleby, entitled 'The Hidden Hunger,' exposed:",
+        "options": ["The brutality of the Derg to the international community", "The agricultural reforms of the imperial regime", "The idea that Ethiopia is a source of ancient civilization", "The famine and drought of Wollo to the world"],
+        "correctOptionIndex": 3,
+        "explanation": "The documentary film exposed the famine and drought of Wollo to the world."
+      },
+      {
+        "id": "q11",
+        "text": "The famous slogan of Ethiopian student movements during the struggle against the imperial regime was:",
+        "options": ["All things to the war front!", "Down to American Imperialism!", "Land to the Tiller!", "Revolutionary motherland or death!"],
+        "correctOptionIndex": 2,
+        "explanation": "The famous slogan was 'Land to the Tiller!'"
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following events came first in chronological order from earliest to most recent?",
+        "options": ["The Referendum of Eritrea during the Imperial period", "A proclamation of nationalization of rural land", "The resignation of Aklilu Habtewold", "Launch of the Ediget Behberet Zemecha"],
+        "correctOptionIndex": 0,
+        "explanation": "The Referendum of Eritrea during the Imperial period came first."
+      },
+      {
+        "id": "q13",
+        "text": "Rist-Gult:",
+        "options": ["Tribute-paying peasant", "The right to collect tributes", "Cultivated land", "Land measurement"],
+        "correctOptionIndex": 1,
+        "explanation": "Rist-Gult is the right to collect tributes."
+      },
+      {
+        "id": "q14",
+        "text": "Qalad system:",
+        "options": ["Land measurement", "The right to collect tributes", "Tribute-paying peasant", "Cultivated land"],
+        "correctOptionIndex": 3,
+        "explanation": "The Qalad system refers to cultivated land."
+      },
+      {
+        "id": "q15",
+        "text": "Lem:",
+        "options": ["Tribute-paying peasant", "The right to collect tributes", "Cultivated land", "Tribute"],
+        "correctOptionIndex": 0,
+        "explanation": "Lem refers to a tribute-paying peasant."
+      },
+      {
+        "id": "q16",
+        "text": "Gibir:",
+        "options": ["Tribute", "Cultivated land", "The right to collect tributes", "Tribute-paying peasant"],
+        "correctOptionIndex": 0,
+        "explanation": "Gibir refers to tribute."
+      },
+      {
+        "id": "q17",
+        "text": "Gebbar:",
+        "options": ["Tribute-paying peasant", "The right to collect tributes", "Land measurement", "Cultivated land"],
+        "correctOptionIndex": 0,
+        "explanation": "Gebbar refers to a tribute-paying peasant."
+      },
+      {
+        "id": "q18",
+        "text": "The intellectual leader of the 1960 coup d’état was:",
+        "options": ["Mengistu Haile Mariam", "Germame Neway", "Tafari Benti", "Haile Selassie"],
+        "correctOptionIndex": 1,
+        "explanation": "Germame Neway was the intellectual leader of the 1960 coup d’état."
+      },
+      {
+        "id": "q19",
+        "text": "The most important slogan of the early Ethiopian student movement was:",
+        "options": ["Land to the Tiller", "Down with Imperialism", "Revolution and Socialism", "Equality for All"],
+        "correctOptionIndex": 0,
+        "explanation": "The most important slogan was 'Land to the Tiller.'"
+      },
+      {
+        "id": "q20",
+        "text": "___________ was the motto or philosophy of the Derg:",
+        "options": ["Democracy and Freedom", "Revolutionary Democracy", "Capitalism and Reform", "Social Justice and Equality"],
+        "correctOptionIndex": 1,
+        "explanation": "The motto or philosophy of the Derg was 'Revolutionary Democracy.'"
+      },
+      {
+        "id": "q21",
+        "text": "The two superpowers that engaged in the 1977 war between Ethiopia and Somalia were ____________ and ____________:",
+        "options": ["USA and China", "Soviet Union and USA", "Soviet Union and Cuba", "China and USSR"],
+        "correctOptionIndex": 2,
+        "explanation": "The Soviet Union and Cuba engaged in the 1977 war between Ethiopia and Somalia."
+      },
+      {
+        "id": "q22",
+        "text": "The two provinces which had a strong tradition of peasant uprisings in Ethiopia before the 1974 revolution were __________ and __________:",
+        "options": ["Wollo and Tigray", "Oromia and Sidama", "Amhara and Harar", "Afar and Somali"],
+        "correctOptionIndex": 0,
+        "explanation": "Wollo and Tigray had a strong tradition of peasant uprisings."
+      },
+      {
+        "id": "q23",
+        "text": "What was one of the major causes of peasant rebellions against the Imperial regime?",
+        "options": ["High taxation and land tenure system", "Lack of religious freedom", "Expansion of urbanization", "Foreign intervention"],
+        "correctOptionIndex": 0,
+        "explanation": "High taxation and the land tenure system were major causes of peasant rebellions."
+      },
+      {
+        "id": "q24",
+        "text": "What was one of the internal factors for the decline of the Derg regime?",
+        "options": ["Military coups within the government", "Lack of strong foreign alliances", "Economic decline and famine", "All of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "Economic decline and famine were internal factors for the decline of the Derg regime."
+      },
+      {
+        "id": "q25",
+        "text": "What was one of the external factors for the decline of the Derg regime?",
+        "options": ["The rise of Western-backed opposition groups", "The collapse of the Soviet Union and loss of support", "Pressure from neighboring African countries", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The collapse of the Soviet Union and loss of support were external factors for the decline of the Derg regime."
+      }
+    ]
+  }
+  

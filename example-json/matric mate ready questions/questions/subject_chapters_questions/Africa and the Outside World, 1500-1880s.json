@@ -1,0 +1,148 @@
+{
+    "title": "Africa and the outside World  1500-1880S",
+    "duration": 60,
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Who was Al-Mansur?",
+        "options": ["Founder of the Rozwi state", "Moroccan Sultanate", "Founder of Mwene Mutapa state", "Ndongo Kingdom"],
+        "correctOptionIndex": 1,
+        "explanation": "Al-Mansur was part of the Moroccan Sultanate."
+      },
+      {
+        "id": "q2",
+        "text": "Who was Usman dan Fodio?",
+        "options": ["Founder of the Rozwi state", "Moroccan Sultanate", "Founder of Mwene Mutapa state", "The Sokoto Caliphate"],
+        "correctOptionIndex": 3,
+        "explanation": "Usman dan Fodio was the founder of the Sokoto Caliphate."
+      },
+      {
+        "id": "q3",
+        "text": "Who was Mutota?",
+        "options": ["Founder of the Rozwi state", "Moroccan Sultanate", "Founder of Mwene Mutapa state", "Ndongo Kingdom"],
+        "correctOptionIndex": 2,
+        "explanation": "Mutota was the founder of the Mwene Mutapa state."
+      },
+      {
+        "id": "q4",
+        "text": "Who was Changamire?",
+        "options": ["Founder of the Rozwi state", "Moroccan Sultanate", "Founder of Mwene Mutapa state", "Ndongo Kingdom"],
+        "correctOptionIndex": 0,
+        "explanation": "Changamire was the founder of the Rozwi state."
+      },
+      {
+        "id": "q5",
+        "text": "Who was Queen Nzinga Mbande?",
+        "options": ["Founder of the Rozwi state", "Moroccan Sultanate", "The Sokoto Caliphate", "Ndongo Kingdom"],
+        "correctOptionIndex": 3,
+        "explanation": "Queen Nzinga Mbande was part of the Ndongo Kingdom."
+      },
+      {
+        "id": "q6",
+        "text": "What are the changes and continuities in African and European relations between the 15th and 19th centuries?",
+        "options": ["The rise of trade networks and political alliances", "The expansion of African empires and European colonialism", "The decline of African kingdoms and the spread of Christianity", "The growth of European influence through diplomatic means"],
+        "correctOptionIndex": 1,
+        "explanation": "The changes and continuities in African and European relations between the 15th and 19th centuries include the expansion of African empires and European colonialism."
+      },
+      {
+        "id": "q7",
+        "text": "How did the slave trade affect Africa?",
+        "options": ["It led to the development of new trade routes", "It caused the depopulation of major African regions", "It strengthened African political systems and economies", "It promoted the unification of African kingdoms"],
+        "correctOptionIndex": 1,
+        "explanation": "The slave trade caused the depopulation of major African regions."
+      },
+      {
+        "id": "q8",
+        "text": "What are the reasons behind the coming of European explorers to Africa in the 19th century?",
+        "options": ["The search for new trade routes and wealth", "The spread of Christianity and scientific research", "The desire for territorial expansion and colonization", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above reasons brought European explorers to Africa in the 19th century."
+      },
+      {
+        "id": "q9",
+        "text": "How did the Trans-Saharan trade compare to the Trans-Atlantic slave trade in the context of Africa’s interaction with Europe during the period from 1500 to the 1880s?",
+        "options": ["The Trans-Saharan trade continued to flourish, overshadowing the Trans-Atlantic slave trade.", "The Trans-Saharan trade was eventually overshadowed by the Trans-Atlantic slave trade as European demand for African slaves increased.", "The Trans-Saharan trade became more important after the abolition of the Trans-Atlantic slave trade.", "Both the Trans-Saharan and Trans-Atlantic trades were equally significant and operated independently."],
+        "correctOptionIndex": 1,
+        "explanation": "The Trans-Saharan trade was eventually overshadowed by the Trans-Atlantic slave trade as European demand for African slaves increased."
+      },
+      {
+        "id": "q10",
+        "text": "How did the rise and fall of African states such as Morocco, Benin, and Ashante impact their interactions with European powers between 1500 and the 1880s?",
+        "options": ["These states played a crucial role in resisting European colonization through military and diplomatic means.", "They were neutral in their interactions with Europe, refusing to participate in trade or military conflicts.", "Their decline and fall resulted in the complete domination of European powers in Africa.", "Their engagement in trade led to the emergence of powerful European settler colonies in Africa."],
+        "correctOptionIndex": 0,
+        "explanation": "These states played a crucial role in resisting European colonization through military and diplomatic means."
+      },
+      {
+        "id": "q11",
+        "text": "What role did the blockade of eastern trade routes by the Ottoman Turks play in bringing Africa to the center of international trade between the 15th and 19th centuries?",
+        "options": ["It forced African states to develop alternative trade routes, increasing their commercial ties with Europe.", "It caused Africa to be isolated from international trade networks.", "It led to the establishment of stronger trade relations with the Ottoman Empire.", "It weakened Africa’s involvement in global trade as European powers bypassed the continent."],
+        "correctOptionIndex": 0,
+        "explanation": "The blockade of eastern trade routes by the Ottoman Turks forced African states to develop alternative trade routes, increasing their commercial ties with Europe."
+      },
+      {
+        "id": "q12",
+        "text": "How did the development of the Industrial Revolution influence the abolition of the Trans-Atlantic slave trade in the early 19th century?",
+        "options": ["The Industrial Revolution reduced the demand for labor, leading to the decline of slavery.", "Industrialization made slavery more profitable, thus strengthening the practice.", "The abolition was unrelated to industrial development and was driven by moral and political movements alone.", "The Industrial Revolution led to the expansion of the slave trade to meet the growing labor demands in industrialized nations."],
+        "correctOptionIndex": 0,
+        "explanation": "The Industrial Revolution reduced the demand for labor, leading to the decline of slavery."
+      },
+      {
+        "id": "q13",
+        "text": "What was meant by the term “legitimate trade” in the context of Africa’s trade with Europe in the 19th century?",
+        "options": ["It referred to trade in slaves, which remained profitable despite abolition efforts.", "It was the trade in other goods, such as minerals, agricultural products, and raw materials, after the end of the slave trade.", "It marked the complete cessation of all trade between Africa and Europe.", "It referred to trade that was officially sanctioned by African governments."],
+        "correctOptionIndex": 1,
+        "explanation": "Legitimate trade referred to the trade in other goods, such as minerals, agricultural products, and raw materials, after the end of the slave trade."
+      },
+      {
+        "id": "q14",
+        "text": "How did the emergence of new classes of merchants and plantation owners in West Africa affect the continent’s social and political dynamics?",
+        "options": ["It led to greater political unity and a resistance to European colonial expansion.", "It contributed to the destabilization of African kingdoms as class tensions intensified.", "It had no significant impact on local societies, which remained largely unaffected by European trade.", "It helped consolidate European control over African economies and resources."],
+        "correctOptionIndex": 1,
+        "explanation": "The emergence of new classes of merchants and plantation owners in West Africa contributed to the destabilization of African kingdoms as class tensions intensified."
+      },
+      {
+        "id": "q15",
+        "text": "What was the significance of the European settlements in regions like South Africa, Angola, Mozambique, and Algeria during the 19th century?",
+        "options": ["These settlements marked the beginning of a peaceful coexistence between Europeans and Africans.", "They facilitated the spread of European industrialization and modernization in Africa.", "These areas became focal points for European imperial expansion and the exploitation of African resources.", "They helped strengthen indigenous African states by fostering diplomatic relations with European settlers."],
+        "correctOptionIndex": 2,
+        "explanation": "These areas became focal points for European imperial expansion and the exploitation of African resources."
+      },
+      {
+        "id": "q16",
+        "text": "How did the arrival of European explorers in the interior regions of Africa during the 19th century contribute to the eventual colonization of the continent?",
+        "options": ["The explorers forged alliances with African rulers to resist European colonization.", "The explorers documented Africa’s resources and geographical features, opening the continent to exploitation.", "They isolated Africa from European influences by focusing solely on internal African affairs.", "The explorers undermined European colonial efforts by promoting African unity."],
+        "correctOptionIndex": 1,
+        "explanation": "The explorers documented Africa’s resources and geographical features, opening the continent to exploitation."
+      },
+      {
+        "id": "q17",
+        "text": "In what way did European missionaries play a role in the preparation of Africa for colonization?",
+        "options": ["Missionaries resisted European colonization, advocating for the protection of African sovereignty.", "They built educational and medical institutions that were instrumental in colonizing efforts.", "Missionaries played no role, as they focused exclusively on religious conversion.", "They established military alliances with African kingdoms to fight European colonization."],
+        "correctOptionIndex": 1,
+        "explanation": "European missionaries built educational and medical institutions that were instrumental in colonizing efforts."
+      },
+      {
+        "id": "q18",
+        "text": "How did the export of African slaves to Arabia and the Ottoman Empire continue well into the 20th century, despite the abolition of the Trans-Atlantic slave trade?",
+        "options": ["It was due to the demand for labor in the rapidly industrializing Ottoman Empire.", "Slavery persisted because it was not legislated against in the Ottoman Empire and parts of the Arabian Peninsula.", "The abolition of the Trans-Atlantic slave trade had no effect on other forms of slavery.", "It was a result of European powers supporting the practice to maintain control over the region."],
+        "correctOptionIndex": 1,
+        "explanation": "Slavery persisted because it was not legislated against in the Ottoman Empire and parts of the Arabian Peninsula."
+      },
+      {
+        "id": "q19",
+        "text": "How did the interactions between the Kingdom of Morocco and European powers differ from those of other African states like the Kingdom of Benin or Oyo?",
+        "options": ["Morocco aggressively sought European alliances to expand its territorial control.", "Morocco resisted European influence and even expelled Europeans from its territory.", "Morocco participated fully in the Trans-Atlantic slave trade, unlike other African states.", "Morocco became a strong European colony, unlike other independent African kingdoms."],
+        "correctOptionIndex": 1,
+        "explanation": "Morocco resisted European influence and even expelled Europeans from its territory."
+      },
+      {
+        "id": "q20",
+        "text": "The emergence of plantation economies in some parts of West Africa led to the establishment of new social classes. How did this impact traditional African societal structures?",
+        "options": ["It reinforced traditional class systems and maintained social stability.", "It introduced a capitalist structure that undermined the existing feudal social order.", "It resulted in the collapse of traditional African societies.", "It had no significant impact, as traditional systems remained intact."],
+        "correctOptionIndex": 1,
+        "explanation": "It introduced a capitalist structure that undermined the existing feudal social order."
+      }
+    ]
+  }
+  

@@ -1,0 +1,169 @@
+{
+    "title": "Peoples and States of Africa to 1500",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following was the main factor that contributed to the greatness of Ghana?",
+        "options": ["The Trans-Saharan trade", "Agricultural wealth", "Tax income from conquered peoples", "The Trans-Atlantic trade"],
+        "correctOptionIndex": 0,
+        "explanation": "The Trans-Saharan trade was the main factor that contributed to the greatness of Ghana."
+      },
+      {
+        "id": "q2",
+        "text": "Who ruled Egypt between 969 and 1171?",
+        "options": ["Fatimids", "Ottoman Turks", "Mamluks", "The British"],
+        "correctOptionIndex": 0,
+        "explanation": "The Fatimids ruled Egypt between 969 and 1171."
+      },
+      {
+        "id": "q3",
+        "text": "Which European country was the first to reach the Congo?",
+        "options": ["Belgium", "Spain", "Portugal", "Germany"],
+        "correctOptionIndex": 2,
+        "explanation": "Portugal was the first European country to reach the Congo."
+      },
+      {
+        "id": "q4",
+        "text": "Since 1000 AD, the Khoi-Khoi mainly practiced:",
+        "options": ["Hunting and gathering", "Cattle breeding", "Farming", "Fishing"],
+        "correctOptionIndex": 1,
+        "explanation": "The Khoi-Khoi mainly practiced cattle breeding since 1000 AD."
+      },
+      {
+        "id": "q5",
+        "text": "Mansa Musa →",
+        "options": ["The first phase of the Atlantic slave trade", "Hausa city-state", "King of Mali Empire", "King of Songhai Empire"],
+        "correctOptionIndex": 2,
+        "explanation": "Mansa Musa was the King of the Mali Empire."
+      },
+      {
+        "id": "q6",
+        "text": "Kano →",
+        "options": ["The first phase of the Atlantic slave trade", "Hausa city-state", "King of Mali Empire", "King of Songhai Empire"],
+        "correctOptionIndex": 1,
+        "explanation": "Kano is a Hausa city-state."
+      },
+      {
+        "id": "q7",
+        "text": "Mwene Mutapa →",
+        "options": ["The first phase of the Atlantic slave trade", "Hausa city-state", "King of Mali Empire", "Great Zimbabwe"],
+        "correctOptionIndex": 3,
+        "explanation": "Mwene Mutapa is associated with Great Zimbabwe."
+      },
+      {
+        "id": "q8",
+        "text": "Khoisan →",
+        "options": ["The first phase of the Atlantic slave trade", "Hausa city-state", "Language spoken by the Khoi-Khoi and San people", "Great Zimbabwe"],
+        "correctOptionIndex": 2,
+        "explanation": "Khoisan refers to the language spoken by the Khoi-Khoi and San people."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following language families are spoken by the peoples of Africa?",
+        "options": ["Indo-European, Afro-Asiatic, Niger-Congo", "Niger-Congo, Afro-Asiatic, Nilo-Saharan, Khoisan", "Nilo-Saharan, Indo-European, Dravidian", "Khoisan, Bantu, Sino-Tibetan"],
+        "correctOptionIndex": 1,
+        "explanation": "The languages spoken in Africa belong to the Niger-Congo, Afro-Asiatic, Nilo-Saharan, and Khoisan families."
+      },
+      {
+        "id": "q10",
+        "text": "Which languages spoken in Africa are not native to the continent?",
+        "options": ["Arabic, English, French, Spanish, and Portuguese", "Swahili, Yoruba, Zulu, and Amharic", "Hausa, Xhosa, Somali, and Shona", "Arabic, Berber, Wolof, and Maasai"],
+        "correctOptionIndex": 0,
+        "explanation": "Arabic, English, French, Spanish, and Portuguese are not native to the African continent."
+      },
+      {
+        "id": "q11",
+        "text": "What significant event occurred in Egypt before 1500 AD under Mamluk rule?",
+        "options": ["Egypt established the first democratic government", "Egypt became a great empire under Turkish-origin Mamluks", "Egypt was ruled by a Christian dynasty", "Egypt was conquered by the Songhay Empire"],
+        "correctOptionIndex": 1,
+        "explanation": "Under Mamluk rule, Egypt became a great empire."
+      },
+      {
+        "id": "q12",
+        "text": "What was the nature of the Funj state?",
+        "options": ["A highly centralized and powerful kingdom", "A loosely united sultanate", "A military dictatorship", "A theocratic state ruled by religious leaders"],
+        "correctOptionIndex": 1,
+        "explanation": "The Funj state was a loosely united sultanate."
+      },
+      {
+        "id": "q13",
+        "text": "Which two states fought over trade routes during the Mamluk period in Egypt?",
+        "options": ["Egypt and the Kingdom of Mali", "Egypt and the Funj Sultanate", "Egypt and the Hausa States", "Egypt and the Songhay Empire"],
+        " correctOptionIndex": 3,
+        "explanation": "Egypt and the Songhay Empire fought over trade routes during the Mamluk period."
+      },
+      {
+        "id": "q14",
+        "text": "What was the key factor in the revival of Islam in North Africa in the 11th century?",
+        "options": ["Political instability", "The expansion of the West African Empires", "The rise of the Mamluks", "Political and religious rivalries"],
+        "correctOptionIndex": 3,
+        "explanation": "Political and religious rivalries were key in the revival of Islam in North Africa."
+      },
+      {
+        "id": "q15",
+        "text": "Which West African empires controlled the Trans-Saharan trade and grew powerful before 1500 AD?",
+        "options": ["Ancient Ghana, Mali, Songhay, Hausa States, Kanem Bornu", "Egypt, Carthage, and Nubia", "Zimbabwe, Ethiopia, and Aksum", "Kingdom of Axum, Zulu Kingdom, and Kush"],
+        "correctOptionIndex": 0,
+        "explanation": "The empires of Ancient Ghana, Mali, Songhay, Hausa States, and Kanem Bornu controlled the Trans-Saharan trade."
+      },
+      {
+        "id": "q16",
+        "text": "What was the significance of Great Zimbabwe in southern Africa before 1450 AD?",
+        "options": ["It was the birthplace of Christianity in Africa", "It was a major center of military power", "It was known for its high standard of civilization", "It was the first African kingdom to establish a centralized government"],
+        "correctOptionIndex": 2,
+        "explanation": "Great Zimbabwe was known for its high standard of civilization."
+      },
+      {
+        "id": "q17",
+        "text": "Which African empire did the Portuguese conquer in the late 16th century?",
+        "options": ["Ancient Ghana", "Mwene Mutapa", "The Mali Empire", "The Songhay Empire"],
+        "correctOptionIndex": 1,
+        "explanation": "The Portuguese conquered the Mwene Mutapa empire in the late 16th century."
+      },
+      {
+        "id": "q18",
+        "text": "What was one of the main contributions of the Trans-Saharan trade to Africa?",
+        "options": ["The development of a common African language", "The growth of small states into powerful empires", "The spread of Christianity", "The establishment of a united African federation"],
+        "correctOptionIndex": 1,
+        "explanation": "The Trans-Saharan trade contributed to the growth of small states into powerful empires."
+      },
+      {
+        "id": "q19",
+        "text": "How did the spread of Islam influence Africa?",
+        "options": ["It led to widespread political unity across the continent", "It created religious wars between Islamic and Christian states", "It strengthened the relationship between Africa and North Africa", "It hindered trade and development"],
+        "correctOptionIndex": 2,
+        "explanation": "The spread of Islam strengthened the relationship between Africa and North Africa."
+      },
+      {
+        "id": "q20",
+        "text": "What is the main factor that shaped Africa’s relations with the outside world?",
+        "options": ["The spread of Christianity and Islam", "The exchange of artistic knowledge", "The discovery of new gold mines", "The diplomatic alliances with Asian countries"],
+        "correctOptionIndex": 0,
+        "explanation": "The spread of Christianity and Islam shaped Africa’s relations with the outside world."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following events marked the beginning of the Atlantic slave trade?",
+        "options": ["The discovery of the Americas", "The fall of African empires", "The Portuguese conquest of Mwene Mutapa", "The introduction of Christianity to Africa"],
+        "correctOptionIndex": 0,
+        "explanation": "The discovery of the Americas marked the beginning of the Atlantic slave trade."
+      },
+      {
+        "id": "q22",
+        "text": "Which European nations were particularly determined to dominate Africa?",
+        "options": ["England and France", "Portugal and Spain", "Germany and Belgium", "Italy and Russia"],
+        "correctOptionIndex": 0,
+        "explanation": "England and France were particularly determined to dominate Africa."
+      },
+      {
+        "id": "q23",
+        "text": "By the 16th century, most of the kingdoms and empires of Africa had:",
+        "options": ["Expanded their territory to Asia", "Declined or come to an end", "Formed a united African alliance", "Converted to Christianity"],
+        "correctOptionIndex": 1,
+        "explanation": "By the  16th century, most of the kingdoms and empires of Africa had declined or come to an end."
+      }
+    ]
+  }

@@ -1,0 +1,85 @@
+{
+    "title": "Introduction to Production and cost",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The process of using different factors of production in order to make goods and services available is known as:",
+        "options": ["Investment", "Production", "Consumption", "Resource"],
+        "correctOptionIndex": 1,
+        "explanation": "The process of using different factors of production to create goods and services is known as production."
+      },
+      {
+        "id": "q2",
+        "text": "Any good or service that comes out of a production process is known as:",
+        "options": ["Output", "Input", "Labour", "Economic resource"],
+        "correctOptionIndex": 0,
+        "explanation": "Output refers to the goods and services produced from a production process."
+      },
+      {
+        "id": "q3",
+        "text": "When the short-run marginal product of labor is negative:",
+        "options": ["Total product is also negative.", "Total products are rising, but at a diminishing rate.", "Total products are rising at an increasing rate.", "Total products are declining."],
+        "correctOptionIndex": 3,
+        "explanation": "When the marginal product of labor is negative, it indicates that total products are declining."
+      },
+      {
+        "id": "q4",
+        "text": "Suppose the average product of 6 workers is 150 units of a good and that of 7 workers is 170 units. The marginal product (MP) of the seventh worker equals:",
+        "options": ["200", "270", "290", "220"],
+        "correctOptionIndex": 0,
+        "explanation": "The marginal product of the seventh worker is calculated as 170 - 150 = 20 units."
+      },
+      {
+        "id": "q5",
+        "text": "What is a production function?",
+        "options": ["A mathematical relationship that shows the output produced from different combinations of inputs.", "A function that determines market price.", "A financial model used for pricing goods.", "A law stating that input always equals output."],
+        "correctOptionIndex": 0,
+        "explanation": "A production function mathematically represents the output produced from various combinations of inputs."
+      },
+      {
+        "id": "q6",
+        "text": "What are the two types of production functions based on the time period of production?",
+        "options": ["Short-run and long-run production functions.", "Fixed and variable cost functions.", "Supply and demand functions.", "Profit and loss functions."],
+        "correctOptionIndex": 0,
+        "explanation": "The two types of production functions based on time are short-run and long-run production functions."
+      },
+      {
+        "id": "q7",
+        "text": "Explain the relationship between the average product and the marginal product with the help of a graph.",
+        "options": ["When marginal product is greater than average product, the average product rises; when marginal product is less than average product, the average product falls.", "Average product and marginal product are unrelated.", "The average product always remains higher than the marginal product.", "The marginal product decreases when the average product increases."],
+        "correctOptionIndex": 0,
+        "explanation": "The relationship indicates that when marginal product exceeds average product, the average product increases, and vice versa."
+      },
+      {
+        "id": "q8",
+        "text": "Explain the relationship between marginal product and total product with the help of a graph.",
+        "options": ["When marginal product is positive, total product increases; when marginal product is zero, total product is maximized.", "Marginal product and total product are always equal.", "Marginal product does not affect total product.", "When marginal product is negative, total product continues to rise indefinitely."],
+        "correctOptionIndex": 0,
+        "explanation": "When marginal product is positive, total product increases; when marginal product is zero, total product is at its maximum."
+      },
+      {
+        "id": "q9",
+        "text": "Explain the explicit and implicit costs.",
+        "options": ["Explicit costs are direct monetary payments, while implicit costs represent opportunity costs of using owned resources.", "Explicit costs are hidden, while implicit costs are direct expenses.", "Both explicit and implicit costs involve only monetary payments.", "Implicit costs are more important than explicit costs."],
+        "correctOptionIndex": 0,
+        "explanation": "Explicit costs are direct payments made, while implicit costs represent the opportunity costs of using owned resources."
+      },
+      {
+        "id": "q10",
+        "text": "Explain the average total cost curve, average variable cost curve, and marginal cost curve.",
+        "options": ["The average total cost curve shows total cost per unit, the average variable cost curve shows variable cost per unit, and the marginal cost curve shows the cost of producing an additional unit.", "The average total cost curve always stays constant, while the marginal cost curve fluctuates randomly.", "The marginal cost curve is unrelated to the other cost curves.", "The average variable cost curve includes fixed costs."],
+        "correctOptionIndex": 0,
+        "explanation": "The average total cost curve, average variable cost curve, and marginal cost curve each represent different aspects of production costs."
+      },
+      {
+        "id": "q11",
+        "text": "Explain the relationship among the average total cost curve, average variable cost curve, and marginal cost curve with the help of a graph.",
+        "options": ["The marginal cost curve intersects both the average total cost curve and the average variable cost curve at their minimum points.", "The average total cost curve is always below the marginal cost curve.", "The average variable cost curve is always higher than the average total cost curve.", "There is no relationship between these cost curves."],
+        "correctOptionIndex": 0,
+        "explanation": "The marginal cost curve intersects the average total cost and average variable cost curves at their minimum points, indicating the optimal production level." 
+      }
+    ]
+  }

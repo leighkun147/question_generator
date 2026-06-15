@@ -1,0 +1,470 @@
+{
+    "title": "Human Biology",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 58,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following enzymes breaks down starch into maltose?",
+        "options": ["Pepsin", "Amylase", "Lipase", "Trypsin"],
+        "correctOptionIndex": 1,
+        "explanation": "Amylase breaks down starch into maltose."
+      },
+      {
+        "id": "q2",
+        "text": "What is the function of bile in digestion?",
+        "options": ["Breaking down proteins", "Emulsifying fats", "Digesting carbohydrates", "Producing insulin"],
+        "correctOptionIndex": 1,
+        "explanation": "Bile emulsifies fats to aid in their digestion."
+      },
+      {
+        "id": "q3",
+        "text": "Which part of the digestive system absorbs the most nutrients?",
+        "options": ["Stomach", "Large intestine", "Small intestine", "Pancreas"],
+        "correctOptionIndex": 2,
+        "explanation": "The small intestine is the primary site of nutrient absorption."
+      },
+      {
+        "id": "q4",
+        "text": "The gastric glands in the stomach produce:",
+        "options": ["Bile", "Pepsin and hydrochloric acid", "Amylase", "Insulin"],
+        "correctOptionIndex": 1,
+        "explanation": "Gastric glands produce pepsin and hydrochloric acid."
+      },
+      {
+        "id": "q5",
+        "text": "If a person’s pancreas stops producing lipase, which type of food will be difficult to digest?",
+        "options": ["Proteins", "Carbohydrates", "Fats", "Vitamins"],
+        "correctOptionIndex": 2,
+        "explanation": "Lipase is essential for fat digestion."
+      },
+      {
+        "id": "q6",
+        "text": "What blood type can be donated to anyone?",
+        "options": ["Type A", "Type B", "Type AB", "Type O"],
+        "correctOptionIndex": 3,
+        "explanation": "Type O blood can be donated to anyone."
+      },
+      {
+        "id": "q7",
+        "text": "A person with blood type AB can receive blood from:",
+        "options": ["Only type AB", "Only type A and B", "Any blood type", "Only type O"],
+        "correctOptionIndex": 2,
+        "explanation": "Type AB individuals can receive blood from any type."
+      },
+      {
+        "id": "q8",
+        "text": "The main function of platelets is to:",
+        "options": ["Transport oxygen", "Produce antibodies", "Clot blood", "Digest bacteria"],
+        "correctOptionIndex": 2,
+        "explanation": "Platelets are essential for blood clotting."
+      },
+      {
+        "id": "q9",
+        "text": "Why is the left ventricle of the heart thicker than the right ventricle?",
+        "options": [
+          "It pumps blood to the whole body",
+          "It receives blood from the lungs",
+          "It carries oxygen-poor blood",
+          "It stores extra blood"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The left ventricle pumps oxygenated blood to the body."
+      },
+      {
+        "id": "q10",
+        "text": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+        "options": ["Pulmonary artery", "Pulmonary vein", "Aorta", "Vena cava"],
+        "correctOptionIndex": 1,
+        "explanation": "The pulmonary vein carries oxygenated blood from the lungs to the heart."
+      },
+      {
+        "id": "q11",
+        "text": "Which structure prevents food from entering the trachea?",
+        "options": ["Larynx", "Epiglottis", "Bronchus", "Alveolus"],
+        "correctOptionIndex": 1,
+        "explanation": "The epiglottis covers the trachea during swallowing."
+      },
+      {
+        "id": "q12",
+        "text": "The exchange of oxygen and carbon dioxide occurs in the:",
+        "options": ["Trachea", "Alveoli", "Bronchi", "Pharynx"],
+        "correctOptionIndex": 1,
+        "explanation": "Alveoli are the primary sites of gas exchange in the lungs."
+      },
+      {
+        "id": "q13",
+        "text": "What muscle plays a major role in inhalation?",
+        "options": ["Liver", "Diaphragm", "Stomach", "Kidney"],
+        "correctOptionIndex": 1,
+        "explanation": "The diaphragm contracts to facilitate inhalation."
+      },
+      {
+        "id": "q14",
+        "text": "If carbon dioxide levels in the blood increase, what happens to the breathing rate?",
+        "options": ["It decreases", "It stops", "It increases", "It remains the same"],
+        "correctOptionIndex": 2,
+        "explanation": "Increased carbon dioxide levels stimulate breathing."
+      },
+      {
+        "id": "q15",
+        "text": "In what form is most carbon dioxide transported in the blood?",
+        "options": ["As bicarbonate ions", "Dissolved in plasma", "Attached to hemoglobin", "As carbonic acid"],
+        "correctOptionIndex": 0,
+        "explanation": "Most carbon dioxide is transported as bicarbonate ions."
+      },
+      {
+        "id": "q16",
+        "text": "Which organ filters blood and removes waste?",
+        "options": ["Liver", "Kidney", "Pancreas", "Small intestine"],
+        "correctOptionIndex": 1,
+        "explanation": "The kidneys filter blood and remove waste products."
+      },
+      {
+        "id": "q17",
+        "text": "Which blood vessel carries blood into the kidney for filtration?",
+        "options": ["Renal artery", "Renal vein", "Ureter", "Vena cava"],
+        "correctOptionIndex": 0,
+        "explanation": "The renal artery carries blood into the kidney."
+      },
+      {
+        "id": "q18",
+        "text": "What is the function of nephrons in the kidney?",
+        "options": ["Store urine", "Absorb glucose", "Filter waste from blood", "Regulate heart rate"],
+        "correctOptionIndex": 2,
+        "explanation": "Nephron filters waste from blood and produces urine."
+      },
+      {
+        "id": "q19",
+        "text": "What waste product is removed by the kidneys?",
+        "options": ["Oxygen", "Urea", "Glucose", "Bile"],
+        "correctOptionIndex": 1,
+        "explanation": "The kidneys remove urea from the blood."
+      },
+      {
+        "id": "q20",
+        "text": "If the kidneys fail, what medical treatment is needed to remove waste from the blood?",
+        "options": ["Insulin therapy", "Dialysis", "Blood transfusion", "Vaccination"],
+        "correctOptionIndex": 1,
+        "explanation": "Dialysis is used to remove waste from the blood when kidneys fail."
+      },
+      {
+        "id": "q21",
+        "text": "Dr. Abebe Bekele is well known for his contributions in:",
+        "options": ["Neurosurgery", "Cardiothoracic surgery", "Public health and education", "Genetics"],
+        "correctOptionIndex": 2,
+        "explanation": "Dr. Abebe Bekele is known for his work in public health and education."
+      },
+      {
+        "id": "q22",
+        "text": "Dr. Bogale Worku is recognized for his work in:",
+        "options": ["Cancer treatment", "Pediatric medicine", "Brain surgery", "Organ transplantation"],
+        "correctOptionIndex": 1,
+        "explanation": "Dr. Bogale Worku is recognized for his work in pediatric medicine."
+      },
+      {
+        "id": "q23",
+        "text": "Dr. Fikre Abebe is a leading Ethiopian physician in:",
+        "options": ["Blood disorders", "Kidney disease and dialysis", "Artificial intelligence in medicine", "Malaria research"],
+        "correctOptionIndex": 1,
+        "explanation": "Dr. Fikre Abebe is known for his work in kidney disease and dialysis."
+      },
+      {
+        "id": "q24",
+        "text": "Dr. Mehret Mandefro is best known for her contributions to:",
+        "options": ["Cancer treatment", "Women’s health and HIV research", "Organ transplantation", "Robotic surgery"],
+        "correctOptionIndex": 1,
+        "explanation": "Dr. Mehret Mandefro is known for her work in women’s health and HIV research."
+      },
+      {
+        "id": "q25",
+        "text": "Dr. Tewabech Bishaw is famous for her role in:",
+        "options": ["Neurosurgery", "Public health and disease prevention", "Artificial limb development", "Brain tumor research"],
+        "correctOptionIndex": 1,
+        "explanation": "Dr. Tewabech Bishaw is known for her work in public health and disease prevention."
+      },
+      {
+        "id": "q26",
+        "text": "What part of the kidney collects urine before it enters the ureter?",
+        "options": ["Cortex", "Medulla", "Renal pelvis", "Nephron"],
+        "correctOptionIndex": 2,
+        "explanation": "The renal pelvis collects urine before it enters the ureter."
+      },
+      {
+        "id": "q27",
+        "text": "Which component of gastric juice kills bacteria?",
+        "options": ["Amylase", "Pepsin", "Hydrochloric acid", "Bile"],
+        "correctOptionIndex": 2,
+        "explanation": "Hydrochloric acid in gastric juice kills bacteria."
+      },
+      {
+        "id": "q28",
+        "text": "What is the main cause of kidney stones?",
+        "options": ["Low sugar levels", "Lack of exercise", "High salt and calcium buildup", "Low protein diet"],
+        "correctOptionIndex": 2,
+        "explanation": "High salt and calcium buildup can lead to kidney stones."
+      },
+      {
+        "id": "q29",
+        "text": "The part of the brain that controls breathing rate is:",
+        "options": ["Cerebellum", "Hypothalamus", "Medulla oblongata", "Pituitary gland"],
+        "correctOptionIndex": 2,
+        "explanation": "The medulla oblongata controls breathing rate."
+      },
+      {
+        "id": "q30",
+        "text": "Which organ stores bile?",
+        "options": ["Stomach", "Liver", "Pancreas", "Gallbladder"],
+        "correctOptionIndex": 3,
+        "explanation": "The gallbladder stores bile produced by the liver."
+      },
+      {
+        "id": "q31",
+        "text": "Which organ is responsible for the highest absorption of nutrients in the human body?",
+        "options": ["Stomach", "Small intestine", "Large intestine", "Liver"],
+        "correctOptionIndex": 1,
+        "explanation": "The small intestine is responsible for most nutrient absorption."
+      },
+      {
+        "id": "q32",
+        "text": "Why does the stomach produce hydrochloric acid (HCl)?",
+        "options": ["To neutralize food", "To kill bacteria and activate enzymes", "To absorb nutrients", "To digest carbohydrates"],
+        "correctOptionIndex": 1,
+        "explanation": "Hydrochloric acid kills bacteria and activates digestive enzymes."
+      },
+      {
+        "id": "q33",
+        "text": "Which enzyme is incorrectly paired with its function?",
+        "options": [
+          "Amylase – Breaks down starch",
+          "Pepsin – Breaks down proteins",
+          "Lipase – Breaks down fats",
+          "Trypsin – Breaks down starch"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Trypsin breaks down proteins, not starch."
+      },
+      {
+        "id": "q34",
+        "text": "What would happen if the pancreas stopped producing digestive enzymes?",
+        "options": [
+          "Stomach acid would increase",
+          "Protein digestion would increase",
+          "Nutrient absorption would decrease",
+          "The gallbladder would stop functioning"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Digestive enzymes are crucial for nutrient absorption."
+      },
+      {
+        "id": "q35",
+        "text": "Why does the small intestine have villi?",
+        "options": ["To store food", "To produce enzymes", "To increase surface area for absorption", "To regulate stomach acid"],
+        "correctOptionIndex": 2,
+        "explanation": "Villi increase the surface area for nutrient absorption."
+      },
+      {
+        "id": "q36",
+        "text": "Which blood type is considered the universal donor?",
+        "options": ["A+", "O+", "AB-", "O-"],
+        "correctOptionIndex": 3,
+        "explanation": "Type O- blood can be donated to anyone."
+      },
+      {
+        "id": "q37",
+        "text": "Why can't a person with type B blood receive type A blood?",
+        "options": [
+          "Type A blood lacks hemoglobin",
+          "Type B blood cells will be destroyed by antibodies",
+          "Type A blood is less oxygenated",
+          "Blood transfusion does not depend on blood type"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Type B blood has antibodies against type A blood."
+      },
+      {
+        "id": "q38",
+        "text": "Why is it important to match Rh factors in blood transfusions?",
+        "options": ["To prevent clotting", "To prevent immune reactions", "To increase oxygen levels", "To decrease heart rate"],
+        "correctOptionIndex": 1,
+        "explanation": "Mismatched Rh factors can cause immune reactions."
+      },
+      {
+        "id": "q39",
+        "text": "What would happen if a person received the wrong blood type?",
+        "options": [
+          "The blood cells would function normally",
+          "The immune system would attack the transfused cells",
+          "The new blood would replace all old blood",
+          "Nothing would happen"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The immune system attacks incompatible blood cells."
+      },
+      {
+        "id": "q40",
+        "text": "Why are regular blood donations encouraged for certain individuals?",
+        "options": [
+          "To balance body fluids",
+          "To prevent excessive iron buildup",
+          "To increase red blood cell production",
+          "To improve digestion"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Regular blood donations help prevent iron overload."
+      },
+      {
+        "id": "q41",
+        "text": "What is the primary muscle involved in breathing?",
+        "options": ["Intercostal muscles", "Diaphragm", "Abdominal muscles", "Trachea"],
+        "correctOptionIndex": 1,
+        "explanation": "The diaphragm is the primary muscle for breathing."
+      },
+      {
+        "id": "q42",
+        "text": "Why do we breathe out more carbon dioxide than we breathe in?",
+        "options": [
+          "The lungs convert oxygen into carbon dioxide",
+          "The body produces carbon dioxide as a waste product",
+          "The body absorbs carbon dioxide from the air",
+          "Carbon dioxide is produced in the stomach"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The body produces carbon dioxide as a metabolic waste product."
+      },
+      {
+        "id": "q43",
+        "text": "What happens to the ribcage when we inhale?",
+        "options": ["It moves up and out", "It moves down and in", "It collapses", "It does not move"],
+        "correctOptionIndex": 0,
+        "explanation": "The ribcage expands to allow air into the lungs."
+      },
+      {
+        "id": "q44",
+        "text": "What is the function of alveoli in the lungs?",
+        "options": ["To store air", "To exchange oxygen and carbon dioxide", "To filter dust from the air", "To pump air to the heart"],
+        "correctOptionIndex": 1,
+        "explanation": "Alveoli facilitate gas exchange between the lungs and blood."
+      },
+      {
+        "id": "q45",
+        "text": "Why do people at high altitudes breathe faster?",
+        "options": [
+          "To increase carbon dioxide levels",
+          "To maintain oxygen levels in the blood",
+          "To decrease heart rate",
+          "To prevent dehydration"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Faster breathing helps maintain oxygen levels at high altitudes."
+      },
+      {
+        "id": "q46",
+        "text": "Which organ filters waste from the blood?",
+        "options": ["Liver", "Kidney", "Bladder", "Pancreas"],
+        "correctOptionIndex": 1,
+        "explanation": "The kidneys filter waste from the blood."
+      },
+      {
+        "id": "q47",
+        "text": "What is the main function of the nephron?",
+        "options": ["To store urine", "To filter blood and produce urine", "To break down proteins", "To absorb oxygen"],
+        "correctOptionIndex": 1,
+        "explanation": "Nephron filters blood and produces urine."
+      },
+      {
+        "id": "q48",
+        "text": "Why do kidneys help regulate blood pressure?",
+        "options": [
+          "By increasing oxygen levels",
+          "By controlling the amount of water in the blood",
+          "By producing red blood cells",
+          "By absorbing proteins"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Kidneys regulate blood pressure by controlling water and salt levels."
+      },
+      {
+        "id": "q49",
+        "text": "What would happen if the kidneys stopped working?",
+        "options": [
+          "The body would stop producing urine",
+          "Toxins would build up in the blood",
+          "The stomach would stop digesting food",
+          "The heart would stop beating"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Kidney failure leads to the buildup of toxins in the blood."
+      },
+      {
+        "id": "q50",
+        "text": "Which part of the urinary system stores urine before excretion?",
+        "options": ["Ureter", "Kidney", "Bladder", "Urethra"],
+        "correctOptionIndex": 2,
+        "explanation": "The bladder stores urine before excretion."
+      },
+      {
+        "id": "q51",
+        "text": "Catherine Hamlin is famous for her work in treating which medical condition?",
+        "options": ["Malaria", "Obstetric fistula", "HIV/AIDS", "Diabetes"],
+        "correctOptionIndex": 1,
+        "explanation": "Catherine Hamlin is known for her work in treating obstetric fistula."
+      },
+      {
+        "id": "q52",
+        "text": "Which Ethiopian physician contributed significantly to improving maternal health care?",
+        "options": ["Richard Dawkins", "Dr. Senait Fisseha", "Gregor Mendel", "Edward Jenner"],
+        "correctOptionIndex": 1,
+        "explanation": "Dr. Senait Fisseha contributed significantly to improving maternal health care."
+      },
+      {
+        "id": "q53",
+        "text": "Why is obstetric fistula a major concern in Ethiopia?",
+        "options": [
+          "Due to poor diet",
+          "Due to lack of proper maternal healthcare",
+          "Due to high levels of pollution",
+          "Due to excessive vaccination"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Obstetric fistula is a major concern due to lack of proper maternal healthcare."
+      },
+      {
+        "id": "q54",
+        "text": "Which medical field did Dr. Fisseha specialize in?",
+        "options": ["Dentistry", "Neurosurgery", "Reproductive health and gynecology", "Cardiology"],
+        "correctOptionIndex": 2,
+        "explanation": "Dr. Fisseha specialized in reproductive health and gynecology."
+      },
+      {
+        "id": "q55",
+        "text": "Which hospital in Ethiopia is famous for treating obstetric fistula?",
+        "options": ["Black Lion Hospital", "Hamlin Fistula Hospital", "Tikur Anbessa Hospital", "St. Paul’s Hospital"],
+        "correctOptionIndex": 1,
+        "explanation": "Hamlin Fistula Hospital is famous for treating obstetric fistula."
+      },
+      {
+        "id": "q56",
+        "text": "Which Ethiopian physician is known for advancing surgical procedures in Ethiopia?",
+        "options": ["Dr. Tedros Adhanom", "Dr. Belay Abegaz", "Dr. Anthony Fauci", "Dr. Louis Pasteur"],
+        "correctOptionIndex": 1,
+        "explanation": "Dr. Belay Abegaz is known for advancing surgical procedures in Ethiopia."
+      },
+      {
+        "id": "q57",
+        "text": "What was Dr. Tedros Adhanom's contribution to global health?",
+        "options": ["Developing vaccines", "Leading WHO in global health policies", "Discovering DNA", "Curing malaria"],
+        "correctOptionIndex": 1,
+        "explanation": "Dr. Tedros Adhanom led the WHO in global health policies."
+      },
+      {
+        "id": "q58",
+        "text": "What is Ethiopia’s biggest health challenge today?",
+        "options": ["Tuberculosis", "Malnutrition and maternal health", "Space research", "Aging population"],
+        "correctOptionIndex": 1,
+        "explanation": "Malnutrition and maternal health are major health challenges in Ethiopia."
+      }
+    ]
+  }
+  

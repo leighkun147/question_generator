@@ -1,0 +1,664 @@
+{
+    "title": "Physics EUEE (ሙከራ)",
+    "duration": 120,
+    "constants":  {
+      "Acceleration due to gravity (g)": "10 m/s²",
+      "Mass of proton (mp)": "1.67 × 10⁻²⁷ kg",
+      "Charge of electron (e)": "-1.6 × 10⁻¹⁹ C",
+      "Mass of electron (me)": "9.11 × 10⁻³¹ kg",
+      "Universal gravitational constant (G)": "6.67 × 10⁻¹¹ Nm²/kg²",
+      "Mass of Earth (ME)": "6 × 10²⁴ kg",
+      "Radius of Earth (RE)": "6.4 × 10⁶ m",
+      "Density of water (ρ)": "1000 kg/m³",
+      "Molar gas constant (R)": "8.314 J/(mol·K)",
+      "Permittivity of vacuum (ε₀)": "8.85 × 10⁻¹² F/m",
+      "Magnetic permeability of free space (μ₀)": "4π × 10⁻⁷ Tm/A",
+      "Coulomb's constant (K)": "9 × 10⁹ Nm²/C²",
+      "Planck's constant (h)": "6.63 × 10⁻³⁴ Js",
+      "Trigonometric values": {
+        "sin 30° = cos 60°": "0.5",
+        "sin 60° = cos 30°": "0.87",
+        "sin 37° = cos 53°": "0.6",
+        "sin 53° = cos 37°": "0.8" }
+      }, 
+    "numberOfQuestions": 53,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Lens law states that the direction of the induced current in a loop is in such a way that the current",
+        "options": [
+          "A is in an opposite direction to that of the applied magnetic field that is causing it",
+          "B creates a magnetic field that reinforces the change in magnetic flux through the loop",
+          "C is in the same direction as that of the applied magnetic field that is causing it",
+          "D creates a magnetic field that opposes the change in magnetic flux through the loop"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Lens law states that the direction of the induced current in a loop is in such a way that the current creates a magnetic field that opposes the change in magnetic flux through the loop."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following statements is correct about the resistance of a conducting wire? The resistance of the wire is",
+        "options": [
+          "A directly proportional to the square of its length",
+          "B directly proportional to the square of its cross-sectional area",
+          "C inversely proportional to its cross-sectional area",
+          "D inversely proportional to its length"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The resistance of the wire is inversely proportional to its cross-sectional area."
+      },
+      {
+        "id": "q3",
+        "text": "Consider an ideal transformer having Np and Ns turns in its primary and secondary coils, respectively, and Vp and Vs in its primary and secondary coils, respectively. Which one of the following is the correct ideal transformer equation?",
+        "options": [
+          "A =",
+          "B",
+          "C =",
+          "D"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct ideal transformer equation is C =."
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following statements is correct about the electrical conductivity of materials? Materials in which all the",
+        "options": [
+          "A outermost shell electrons are tightly bound to its parent atom are conductors",
+          "B outermost shell electrons are free to move within the material are semiconductors",
+          "C inner and outermost shell electrons are free to move within the material are conductors",
+          "D inner and outermost shell electrons are tightly bound to its parent atom are insulators"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Materials in which inner and outermost shell electrons are tightly bound to its parent atom are insulators."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following statements distinguishes precision from accuracy?",
+        "options": [
+          "A Precision indicates how close a measured value is to the true value, whereas accuracy refers to the closeness of repeatedly measured values to each other",
+          "B Accuracy measures how exact a value is, whereas precision indicates how close a measured value is to the true value",
+          "C Precision is a measure of the closeness of repeatedly measured values to each other, whereas accuracy is related to the number of significant figures",
+          "D Precision is a measure of the closeness of repeatedly measured values to each other, whereas accuracy refers to the closeness of measured values to the true value"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Precision is a measure of the closeness of repeatedly measured values to each other, whereas accuracy refers to the closeness of measured values to the true value."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following statements about nature's electromagnetic waves is correct? Electromagnetic waves are transverse waves produced when",
+        "options": [
+          "A electric field and magnetic fields are oscillating perpendicular to each other",
+          "B charges are placed at rest in an electric field and magnetic fields that are perpendicular to each other",
+          "C electric and magnetic fields are oscillating parallel to each other",
+          "D charges are placed at rest in an electric and magnetic field that are parallel to each other"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Electromagnetic waves are transverse waves produced when electric field and magnetic fields are oscillating perpendicular to each other."
+      },
+      {
+        "id": "q7",
+        "text": "A concave mirror has a radius of curvature of 3 centimeters. It is positioned so that the upright image of an object is 2 times the size of the object. How far is the object from the mirror?",
+        "options": [
+          "A 10 cm",
+          "B 15 cm",
+          "C 22.5 cm",
+          "D 7.5 cm"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The object is 22.5 cm from the mirror."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is correct about the four basic forces in nature?",
+        "options": [
+          "A Electromagnetic force is the weakest of all the forces in nature",
+          "B Gravitational force is an attractive force that acts on a scale of the atomic nucleus",
+          "C Strong nuclear force is a short-range force that holds protons and neutrons together inside the nucleus",
+          "D Weak nuclear force keeps the electrons in their orbit around the nucleus"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Strong nuclear force is a short-range force that holds protons and neutrons together inside the nucleus."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is correct about impulse?",
+        "options": [
+          "A The direction of the impulse is the same direction as the change in the momentum of the object",
+          "B During momentum change, final momentum of an object is along the impulse on the object",
+          "C Impulse due to a force exerted for a short time is equal to impulse due to the same force exerted for a long time",
+          "D Impulse is smaller than the change of momentum which caused by the applied force"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The direction of the impulse is the same direction as the change in the momentum of the object."
+      },
+      {
+        "id": "q10",
+        "text": "A person walked 10 m in a direction 53 degrees north of East, 10 m North and finally 20 meters in a direction 37° north of West. The magnitude of the person's displacement is?",
+        "options": [
+          "A 30 m",
+          "B 31.6 m",
+          "C 40.0 m",
+          "D 20.0 m"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The magnitude of the person's displacement is 31.6 m."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following pairs of vectors is collinear?",
+        "options": [
+          "A C=i+j and D=i-j",
+          "B A= and B=",
+          "C E=-i+j and F=3i-3j",
+          "D G=2i+3j and F=3i+2j"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The pair of vectors E=-i+j and F=3i-3j is collinear."
+      },
+      {
+        "id": "q12",
+        "text": "A ball is thrown vertically apart with 12 m/s from the ground. Its speed when the ball is 4 m above the ground is",
+        "options": [
+          "A 8 m/s",
+          "B 15 m/s",
+          "C 10 m/s",
+          "D 12 m/s"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The speed of the ball when it is 4 m above the ground is 10 m/s."
+      },
+      {
+        "id": "q13",
+        "text": "An object is projected at an angle from the horizontal with initial velocity v0. Which one of the following expressions represents the relationship between maximum height and range of the projectile, R?",
+        "options": [
+          "A R=Hmax (tan)/2",
+          "B R=",
+          "C R=",
+          "D R="
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct expression is B R=."
+      },
+      {
+        "id": "q14",
+        "text": "A 0.5 kg block moving with an initial speed of 5.0 m/s slides 2.5 m on a rough horizontal surface before coming to rest. The coefficient of kinetic friction is",
+        "options": [
+          "A 0.5",
+          "B 0.3",
+          "C 0.1",
+          "D 0.4"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The coefficient of kinetic friction is 0.3."
+      },
+      {
+        "id": "q15",
+        "text": "A 0.2 kg ball is kicked from the ground at 16 m/s in a direction making an angle from above the horizontal. Neglecting air resistance, the magnitude of velocity of the ball when it is 3 meters above the ground is?",
+        "options": [
+          "A 7 m/s",
+          "B 2 m/s",
+          "C 14 m/s",
+          "D 16 m/s"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The magnitude of velocity of the ball when it is 3 meters above the ground is 14 m/s."
+      },
+      {
+        "id": "q16",
+        "text": "The angular speed of a disc rotating about its axis increases by 2,000 rad/s in a time interval of 3.0 s. If the moment of inertia of the disc is 0.6 kg m2, what is the average torque on the disc?",
+        "options": [
+          "A 670 NM",
+          "B 1200 NM",
+          "C 6000 NM",
+          "D 400 NM"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The average torque on the disc is 400 NM."
+      },
+      {
+        "id": "q17",
+        "text": "What do you call the sound wave that is heard after reflection from a hard surface?",
+        "options": [
+          "A Loudness",
+          "B Timbre",
+          "C Echo",
+          "D Pitch"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The sound wave that is heard after reflection from a hard surface is called an echo."
+      },
+      {
+        "id": "q18",
+        "text": "The angular momentum of a rotating object is defined as the product of its",
+        "options": [
+          "A mass and the angular velocity",
+          "B moment of inertia and the square of angular velocity",
+          "C moment of inertia and angular velocity",
+          "D mass and one half of the square of the angular velocity"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The angular momentum of a rotating object is defined as the product of its moment of inertia and angular velocity."
+      },
+      {
+        "id": "q19",
+        "text": "Which one of the following waves is identified as a longitudinal wave?",
+        "options": [
+          "A Deep water wave",
+          "B Wave on a vibrating string",
+          "C Sound wave",
+          "D S-wave of earthquake"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A sound wave is identified as a longitudinal wave."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following statements is correct about the components of the velocity of a ball projected up at an angle of with the horizontal? Neglecting air resistance,",
+        "options": [
+          "A The vertical component of the velocity remains constant throughout its journey",
+          "B The vertical component of velocity increases while the horizontal component of velocity decreases",
+          "C The horizontal component of the velocity remains constant throughout its journey",
+          "D The horizontal velocity of the ball is equal to zero at the maximum point"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The horizontal component of the velocity remains constant throughout its journey."
+      },
+      {
+        "id": "q21",
+        "text": "Which one of the following statements is correct about the electric field due to the charge of its spherical solid conductor?",
+        "options": [
+          "A It's zero inside the sphere",
+          "B It is non-zero constant outside the sphere",
+          "C It's non-zero constant inside the sphere",
+          "D It's parallel to the surface of the sphere"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The electric field due to the charge of its spherical solid conductor is zero inside the sphere."
+      },
+      {
+        "id": "q22",
+        "text": "A metal wire made of coefficient of linear expansion is heated so that its temperature is changed by T. If the length of the wire before heating is, which one of the following expressions is correct for the final length of the wire after heating?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct expression for the final length of the wire after heating is C."
+      },
+      {
+        "id": "q23",
+        "text": "What amount of heat energy is required to completely melt 200g of ice at? (Take specific heat latent heat of melting for ice lf = 3.3 x 10^5 J/kg)",
+        "options": [
+          "A 1.65 * 10^7 J",
+          "B 0",
+          "C 6.6 * 10^4 J",
+          "D 1.65 * 10^3 J"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The amount of heat energy required to completely melt 200g of ice at is 6.6 * 10^4 J."
+      },
+      {
+        "id": "q24",
+        "text": "The orbital speed of a satellite at a height of 780 km from the surface of the Earth is 7,465 m/s. What is the period of the satellite?",
+        "options": [
+          "A 6.04 * 10^2 s",
+          "B 6.04 * 10^3 s",
+          "C 6.6 * 10^3 s",
+          "D 6.6 * 10^2 s"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The period of the satellite is 6.04 * 10^3 s."
+      },
+      {
+        "id": "q25",
+        "text": "The charge of 20 is stored on a capacitor when a potential difference between its two parallel plates is 200 volts. What is the capacitance of the capacitor?",
+        "options": [
+          "A 1F",
+          "B 10",
+          "C 0.1",
+          "D 4.0"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The capacitance of the capacitor is 0.1."
+      },
+      {
+        "id": "q26",
+        "text": "An air field parallel plate capacitor is connected to a potential difference V to store electric charge. If the area of the plates is and the separation between the plates is d, then the electrical energy stored on a capacitor is",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The electrical energy stored on a capacitor is C."
+      },
+      {
+        "id": "q27",
+        "text": "When a force F is applied to a wire L fixed at one end, the wire extends by X. The tensile strain of the wire is",
+        "options": [
+          "A The extension X divided by the length L",
+          "B The length L divided by the extension X",
+          "C The applied force F divided by the extension",
+          "D The product of the force F and the extension X"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The tensile strain of the wire is the extension X divided by the length L."
+      },
+      {
+        "id": "q28",
+        "text": "Which one of the following factors does not affect the moment of inertia of an object?",
+        "options": [
+          "A The axis about which the object is rotating",
+          "B The size of the object",
+          "C The angular speed of the object",
+          "D The mass of the object"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The angular speed of the object does not affect the moment of inertia of an object."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following describes the difference between static and dynamic equilibrium?",
+        "options": [
+          "A An object is at rest, whereas in dynamic equilibrium, the object moves with a constant velocity",
+          "B An object moves with a constant acceleration, whereas in dynamic equilibrium, the object is at rest",
+          "C Acceleration is zero, whereas in dynamic equilibrium acceleration increases uniformly",
+          "D An object moves with a constant velocity whereas in dynamic equilibrium the object is at rest"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "An object is at rest in static equilibrium, whereas in dynamic equilibrium, the object moves with a constant velocity."
+      },
+      {
+        "id": "q30",
+        "text": "About an axis of rotation perpendicular to a plane of a couple, the forces in a couple produce",
+        "options": [
+          "A No torque",
+          "B Non-zero resultant force",
+          "C Torques in opposite direction",
+          "D Torques in the same direction"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The forces in a couple produce torques in opposite directions."
+      },
+      {
+        "id": "q31",
+        "text": "Which one of the following statements describes the difference between heat and temperature?",
+        "options": [
+          "A Heat is the transfer of energy due to temperature difference, whereas temperature is a measure of the average kinetic energy",
+          "B Heat is measured with a thermometer in Kelvin, whereas temperature is measured with a calorimeter in joule",
+          "C Heat is a measure of the average kinetic energy, whereas temperature is a flow of energy from hotter to colder object",
+          "D Heat is an energy that flows spontaneously from colder to hotter object, whereas temperature is the degree of hotness and coldness"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Heat is the transfer of energy due to temperature difference, whereas temperature is a measure of the average kinetic energy."
+      },
+      {
+        "id": "q32",
+        "text": "Which one of the following statements does not describe the relationship of physics with biology?",
+        "options": [
+          "A Physics and biology are interrelated to each other in the study of vision and color detection",
+          "B Physics and biology used to study how air vibrates in vocal cords",
+          "C Most physics and biology are mainly concerned in the interaction of large number of particles",
+          "D Newtonian mechanics and biology are used to explain why cheetah is the fastest animal"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Most physics and biology are mainly concerned in the interaction of large number of particles does not describe the relationship of physics with biology."
+      },
+      {
+        "id": "q33",
+        "text": "Which one of the following is the correct relation of physics with medicine?",
+        "options": [
+          "A Modern medical imaging instruments are developed with knowledge of medicine and later used by physics",
+          "B Medicine is a branch of physics dealing with nuclear reaction",
+          "C Physics is a branch of medicine that sets standards during medical diagnosis",
+          "D A discipline called medical physics deals with principles of physics in medical diagnosis"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A discipline called medical physics deals with principles of physics in medical diagnosis."
+      },
+      {
+        "id": "q34",
+        "text": "A ball is released from a height h. It then rises to a maximum height of h/2 after collision with the ground neglecting air resistance. Which one of the following statements is correct about the ball's mechanical energy?",
+        "options": [
+          "A Mechanical energy after collision is less than mechanical energy before the collision",
+          "B Mechanical energy of the ball increases while moving downward, but decreases while moving upward",
+          "C Mechanical energy after collision is greater than mechanical energy before the collision",
+          "D Mechanical energy before collision is equal to after collision"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Mechanical energy before collision is equal to after collision."
+      },
+      {
+        "id": "q35",
+        "text": "A glass tube of radius 30 millimeters is inserted in a bowl which contains mercury iodide of density 2.28 kg. If the contact angle of the mercury iodide in the tube is 30°, and the surface tension is 0.26 N/m, how much height does the mercury iodide rise through the tube?",
+        "options": [
+          "A 0.52m",
+          "B 6.6 m",
+          "C 0.66 m",
+          "D 0.066 m"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The mercury iodide rises 0.066 m through the tube."
+      },
+      {
+        "id": "q36",
+        "text": "Two rods, one made of brass and the other made of copper are joined end to end. The length of the brass section is 0.2 m and the length of the copper section is 0.8 meters. Each segment has a cross-sectional area 0.005 m2. The free end of the brass segment is kept at 100°C and the free end of the copper segment is kept at 0°C. If the rate of heat flow is the same for both rods, what is the temperature of a point where the two segments are joined? (= 385 W/m =109w/m.k)",
+        "options": [
+          "A 50°C",
+          "B 100°C",
+          "C 10.2°C",
+          "D 53°C"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The temperature of a point where the two segments are joined is 10.2°C."
+      },
+      {
+        "id": "q37",
+        "text": "A pressure applied to one point in an enclosed incompressible fluid is transmitted to all parts of the fluid without reducing in value. This is the principle of",
+        "options": [
+          "A Bernoulli",
+          "B Pascal",
+          "C Continuity",
+          "D Archimedes"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "This is the principle of Pascal."
+      },
+      {
+        "id": "q38",
+        "text": "Which of the following statements describes uniform motion?",
+        "options": [
+          "A An object, starting from rest, moving in a straight line to a time and velocity of 30 m/s",
+          "B An object moving with a constant speed of 30 meters per second in a straight line",
+          "C An object moving around a circular track with a constant speed of 30 m/s",
+          "D An object moving 30m/s towards East and 30m/s toward North"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "An object moving with a constant speed of 30 meters per second in a straight line describes uniform motion."
+      },
+      {
+        "id": "q39",
+        "text": "Which of the following statements describes inertia of an object?",
+        "options": [
+          "A Is a physical quantity which has a unit of mass",
+          "B Next to change state of rest of the object",
+          "C Increases with an increasing velocity of the object",
+          "D Increases with an increasing mass of the objects"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Inertia of an object increases with an increasing mass of the objects."
+      },
+      {
+        "id": "q40",
+        "text": "Two objects, object A of mass m and object B of mass 2m are placed at height of H1 and H2, respectively from the surface of the Earth. Assuming that the gravitational field strength is constant, the potential energy of object A is twice that of object B if",
+        "options": [
+          "A H1= 4H2",
+          "B H1=2H2",
+          "C H1=H2 /4",
+          "D H1 = H2 / 2"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The potential energy of object A is twice that of object B if H1= 4H2."
+      },
+      {
+        "id": "q41",
+        "text": "A car travels 60 meters North and then 80 meters West. What is the magnitude of the resultant displacement of the car from its starting point?",
+        "options": [
+          "A 4800 m",
+          "B 140 m",
+          "C 20m",
+          "D 100m"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The magnitude of the resultant displacement of the car from its starting point is 100m."
+      },
+      {
+        "id": "q42",
+        "text": "A person of mass 75 kg experiences a net force of 400 Newton when placed in an upward accelerating lift. What is its apparent weight?",
+        "options": [
+          "A 750 N",
+          "B 1150N",
+          "C 400N",
+          "D 350N"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The apparent weight is 1150N."
+      },
+      {
+        "id": "q43",
+        "text": "A block of mass 20 kg is pushed horizontally at constant speed along a rough horizontal floor over a distance of 5 m. If the coefficient of kinetic friction between the block and the surface is 0.4, what is the amount of work done by friction?",
+        "options": [
+          "A -400J",
+          "B -100J",
+          "C -40J",
+          "D -1000J"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The amount of work done by friction is -40J."
+      },
+      {
+        "id": "q44",
+        "text": "A 200 Newton force is required to be applied at one end of 1 meter long lever, 80 cm from its fulcrum, in order to lift a load of 600N placed at the other end. What is the efficiency of the lever?",
+        "options": [
+          "A 25%",
+          "B 75%",
+          "C 17%",
+          "D 83%"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The efficiency of the lever is 25%."
+      },
+      {
+        "id": "q45",
+        "text": "A substance with a mass of 2 kg has a volume of 2.5. What is the relative density of the substance?",
+        "options": [
+          "A 80",
+          "B 0.8",
+          "C 8.0",
+          "D 1.25"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The relative density of the substance is 0.8."
+      },
+      {
+        "id": "q46",
+        "text": "The gauge pressure at a point in a fluid at rest is defined as",
+        "options": [
+          "A The actual pressure at a given point relative to absolute vacuum",
+          "B The sum of that absolute pressure and atmospheric pressure",
+          "C The pressure difference between the solid pressure and atmospheric pressure",
+          "D The atmospheric pressure difference between sea level and local area which the fluid exists"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The gauge pressure at a point in a fluid at rest is defined as the actual pressure at a given point relative to absolute vacuum."
+      },
+      {
+        "id": "q47",
+        "text": "How do we use a manometer to measure pressure in a given gas? We use it in such a way that",
+        "options": [
+          "A The principle of hydrostatic equilibrium is considered to measure the pressure of unknown gas",
+          "B The pressure at the surface of open end manometer is the same as the gas pressure in enclosed tube",
+          "C The gauge pressure equals the atmospheric pressure",
+          "D The pressure in a fluid in the open end equals the gas pressure in enclosed tube"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The pressure at the surface of open end manometer is the same as the gas pressure in enclosed tube."
+      },
+      {
+        "id": "q48",
+        "text": "Consider two balls A and B are projected with the same velocity, v0 at angles, respectively, 0<<45 and 45<<90. Which one of the following statements is correct about the motion of the balls?",
+        "options": [
+          "A The range of the ball A is smaller than its maximum height",
+          "B But it takes longer time than will be to reach its maximum height",
+          "C Both balls have equal speed at their respective maximum height",
+          "D The two balls cover equal range when"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Both balls have equal speed at their respective maximum height."
+      },
+      {
+        "id": "q49",
+        "text": "A car initially traveling at the speed of 20 m/s undergoes a constant deceleration of magnitude 1.5 m/s^2. If the radius of each tire is 0.3 m, how many revolutions does each tire make, without slipping, before the car comes to rest?",
+        "options": [
+          "A 444.4 rev",
+          "B 44.44 rev",
+          "C 70.77rev",
+          "D 133.33 rev"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Each tire makes 70.77 revolutions before the car comes to rest."
+      },
+      {
+        "id": "q50",
+        "text": "A constant tangential force is applied on a rim of uniform solid disk of mass m= 50 kg time in radius r = 0.5 m. If the angular speed of the disc changes by 1 rev/s within 2 seconds, what is the magnitude of the torque produced by the force?",
+        "options": [
+          "A 19.6 NM",
+          "B 3.125 NM",
+          "C 39.3 NM",
+          "D 8.25 NM"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The magnitude of the torque produced by the force is 3.125 NM."
+      },
+      {
+        "id": "q51",
+        "text": "A loop 0.1 meters wide in diameter is placed in an XY plane field of 0.6 T that is perpendicular to the plane of the loop. What is the net magnetic flux through the coil?",
+        "options": [
+          "A 1.9 * 10^-2 Wb",
+          "B 4.7 * 10^-3 Wb",
+          "C 5.6 * 10^-2 Wb",
+          "D 9.4 * 10^-3 Wb"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The net magnetic flux through the coil is 9.4 * 10^-3 Wb."
+      },
+      {
+        "id": "q52",
+        "text": "A 12 V voltage source is connected across the primary coil of a transformer having 600 turns. If the secondary coil of a transformer has 1000 turns, what voltage appears across the secondary coil?",
+        "options": [
+          "A 72 V",
+          "B 12 V",
+          "C 7.2 V",
+          "D 20.0 V"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The voltage that appears across the secondary coil is 20.0 V."
+      },
+      {
+        "id": "q53",
+        "text": "Which one of the following statements differentiates emitter, collector, and base of the transistor?",
+        "options": [
+          "A The collector region is heavily doped as compared with emitter in the base",
+          "B The emitter region is heavily doped as compared with base and collector",
+          "C The three parts in emitter base and collector are equally doped",
+          "D The base region is heavily doped as compared to his base and collector"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The emitter region is heavily doped as compared with base and collector."
+      }
+    ]
+  }
+  

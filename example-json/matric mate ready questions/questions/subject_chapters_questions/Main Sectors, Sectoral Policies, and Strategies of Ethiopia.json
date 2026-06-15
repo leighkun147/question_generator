@@ -1,0 +1,120 @@
+{
+    "title": "Main Sectors, Sectorial Policies and Strategies",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 8,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The bimodal approach pursues:",
+        "options": [
+          "the intensification of the smallholder farm system",
+          "the promotion of large-scale farming",
+          "the promotion of exportable agricultural products",
+          "all of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The bimodal approach pursues the intensification of the smallholder farm system, the promotion of large-scale farming, and the promotion of exportable agricultural products."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following is true about the policy reform during the early transitional government (1991-1994)?",
+        "options": [
+          "Declared collectivization and villagization as undesirable.",
+          "Agricultural Development Led Industrialization (ADLI) strategy was endorsed during this period.",
+          "Removal of substantial taxation of agriculture, market liberalization, and devaluation.",
+          "The FDRE constitution was endorsed during this period.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "All of the above statements are true about the policy reform during the early transitional government (1991-1994)."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is odd:",
+        "options": [
+          "Chilalo Agricultural Development Unit",
+          "Welayita Agricultural Development Unit",
+          "Arsi Rural Development Unit",
+          "none of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "None of the above options is odd."
+      },
+      {
+        "id": "q4",
+        "text": "The first poverty reduction strategy to be introduced by the EPRDF was:",
+        "options": [
+          "Plan for Accelerated and Sustainable Development to End Poverty",
+          "Peasant Agricultural Development Extension Projects",
+          "Poverty Reduction Strategy Paper",
+          "Agricultural Development Led Industrialization",
+          "All of the above"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The first poverty reduction strategy to be introduced by the EPRDF was the Poverty Reduction Strategy Paper."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is false about GTP II?",
+        "options": [
+          "It is operated within the framework of the ADLI.",
+          "It recognizes the wider developmental needs of rural areas.",
+          "It promotes agricultural sector development.",
+          "GTP II’s main objectives and pillars are different from that of GTP I.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "GTP II’s main objectives and pillars are not different from that of GTP I."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following is considered a shortcoming of the industrial development strategy of the EPRDF?",
+        "options": [
+          "Overemphasis on agriculture at the expense of industrial development.",
+          "Limited focus on technology and innovation.",
+          "Heavy reliance on foreign investments without fostering local industries.",
+          "Lack of a strong legal framework for industrial growth."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A shortcoming of the industrial development strategy of the EPRDF is the overemphasis on agriculture at the expense of industrial development."
+      },
+      {
+        "id": "q7",
+        "text": "What are the major objectives of Agricultural Development Led Industrialization?",
+        "options": [
+          "To promote industrialization by relying on foreign technology and expertise.",
+          "To increase agricultural productivity as a foundation for industrial growth.",
+          "To shift the economy completely from agriculture to manufacturing.",
+          "To reduce agricultural productivity in favor of urbanization."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The major objective of Agricultural Development Led Industrialization is to increase agricultural productivity as a foundation for industrial growth."
+      },
+      {
+        "id": "q8",
+        "text": "What are the major problems and possible remedies for the education sector?",
+        "options": [
+          "Lack of funding for schools, with a remedy of increasing government investment in infrastructure.",
+          "High dropout rates due to outdated curricula, with a remedy of improving teacher training and updating curricula.",
+          "Limited access to education in rural areas, with a remedy of building more schools in urban areas.",
+          "Inequality in education outcomes, with a remedy of focusing only on higher education."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Lack of funding for schools can be remedied by increasing government investment in infrastructure."
+      },
+      {
+        "id": "q9",
+        "text": "What are the major problems and possible remedies for the education sector?",
+        "options": [
+          "Lack of funding for schools, with a remedy of increasing government investment in infrastructure.",
+          "High dropout rates due to outdated curricula, with a remedy of improving teacher training and updating curricula.",
+          "Limited access to education in rural areas, with a remedy of building more schools in urban areas.",
+          "Inequality in education outcomes, with a remedy of focusing only on higher education."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "High dropout rates due to outdated curricula can be remedied by improving teacher training and updating curricula."
+      }
+    ]
+  }
+  

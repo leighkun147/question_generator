@@ -1,0 +1,58 @@
+{
+    "title": "Indigenous Knowledge Systems and Heritages of ETH",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 8,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What has contributed to the weakening of the Gada system over the last century?",
+        "options": ["Loss of traditional values", "Modernization and political changes", "Influence of colonial powers", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The weakening of the Gada system over the last century has been contributed to by loss of traditional values, modernization and political changes, and the influence of colonial powers."
+      },
+      {
+        "id": "q2",
+        "text": "What was Kumsa Moreda's role before his kingdom was incorporated by the forces of Negus Menelik of Shewa?",
+        "options": ["A military leader", "A king", "A religious figure", "A merchant"],
+        "correctOptionIndex": 1,
+        "explanation": "Kumsa Moreda was a king before his kingdom was incorporated by the forces of Negus Menelik of Shewa."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following has been registered by UNESCO as a World Heritage Property?",
+        "options": ["The Irrecha ceremony", "Timket", "Meskel", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above (The Irrecha ceremony, Timket, and Meskel) have been registered by UNESCO as World Heritage Properties."
+      },
+      {
+        "id": "q4",
+        "text": "Which Ethiopian holidays are recognized by UNESCO as World Heritage Properties?",
+        "options": ["Timket and Meskel", "Enkutatash and Fasika", "Adwa Victory and Hidar Tsion", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Timket and Meskel are Ethiopian holidays recognized by UNESCO as World Heritage Properties."
+      },
+      {
+        "id": "q5",
+        "text": "Why is it important to preserve heritage sites even after they are designated as World Heritage Sites by UNESCO?",
+        "options": ["To protect their cultural significance", "To ensure they remain accessible to the public", "To pass them on to future generations", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "It is important to preserve heritage sites even after they are designated as World Heritage Sites by UNESCO to protect their cultural significance, ensure they remain accessible to the public, and pass them on to future generations."
+      },
+      {
+        "id": "q6",
+        "text": "Does Ethiopia have valuable heritage that has not yet been registered by UNESCO?",
+        "options": ["Yes", "No", "Not sure", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Yes, Ethiopia has valuable heritage that has not yet been registered by UNESCO."
+      },
+      {
+        "id": "q7",
+        "text": "Which church is believed to be the first church in Ethiopia?",
+        "options": ["The Church of St. Mary of Zion in Aksum", "The Church of St. George in Lalibela", "The Church of the Holy Sepulchre in Addis Ababa", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The Church of St. Mary of Zion in Aksum is believed to be the first church in Ethiopia."
+      }
+    ]
+  }
+  

@@ -1,0 +1,195 @@
+{
+    "title": "Trigonometric Function",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 26,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is the period of the trigonometric function given by f(x) = 2sin(5x)?",
+        "options": ["π/5", "2π/5", "5π", "π"],
+        "correctOptionIndex": 0,
+        "explanation": "Period = 2π/|B|, where B = 5."
+      },
+      {
+        "id": "q2",
+        "text": "What is the amplitude of the function f(x) = -3cos(πx)?",
+        "options": ["3", "-3", "π", "2"],
+        "correctOptionIndex": 0,
+        "explanation": "Amplitude = |-3| = 3."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following functions has the greatest period?",
+        "options": [
+          "f(x) = 20sin(2x − π/2)",
+          "f(x) = −sin(πx)",
+          "f(x) = 2sin(0.1x)",
+          "f(x) = −sin(0.1πx)"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The period of sin(0.1x) is 2π/0.1 = 20π, which is the greatest."
+      },
+      {
+        "id": "q4",
+        "text": "What is the range of the function f(x) = −4cos(2x − 3)?",
+        "options": ["(0, 4)", "[0, 4]", "(−4, 4)", "[−4, 4]"],
+        "correctOptionIndex": 3,
+        "explanation": "The range with a coefficient of −4 becomes [−4, 4]."
+      },
+      {
+        "id": "q5",
+        "text": "What is the phase shift of the function f(x) = 7sin(2x − π/3)?",
+        "options": ["π/3", "π/6", "−π/6", "−π/3"],
+        "correctOptionIndex": 2,
+        "explanation": "Phase shift is calculated by solving (bx - c) = 0."
+      },
+      {
+        "id": "q6",
+        "text": "What is the range of the function f(x) = −6cos(πx − π/2) + 2?",
+        "options": ["[−6, 6]", "[−4, 8]", "[0, 8]", "[−6, 0]"],
+        "correctOptionIndex": 1,
+        "explanation": "Shifting the range from [−6, 6] by adding 2 gives [−4, 8]."
+      },
+      {
+        "id": "q7",
+        "text": "What is the amplitude of f(x) = 4sin(x)cos(x)?",
+        "options": ["4", "3", "2", "1"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the identity sin(2x) = 2sin(x)cos(x) gives an amplitude of 2."
+      },
+      {
+        "id": "q8",
+        "text": "What is the period of f(x) = 0.5sin(x)cos(x)?",
+        "options": ["0.5", "2π", "π", "π/2"],
+        "correctOptionIndex": 2,
+        "explanation": "The period of sin(x)cos(x) is π."
+      },
+      {
+        "id": "q9",
+        "text": "What is the amplitude of f(x) = sin(x) + cos(x)?",
+        "options": ["2", "√2", "√2", "2"],
+        "correctOptionIndex": 1,
+        "explanation": "The amplitude is √(1^2 + 1^2) = √2."
+      },
+      {
+        "id": "q10",
+        "text": "1 – cos(2A) is equal to:",
+        "options": ["sin²A", "tan²A", "1 – sin²A", "sec²A"],
+        "correctOptionIndex": 0,
+        "explanation": "1 – cos²A = sin²A."
+      },
+      {
+        "id": "q11",
+        "text": "sin(90° – A) and cos A are:",
+        "options": ["Different", "Same", "Not related", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "sin(90° - A) = cos A."
+      },
+      {
+        "id": "q12",
+        "text": "If cos X = ⅔ then tan X is equal to:",
+        "options": ["5/2", "√(5/2)", "√5/2", "2/√5"],
+        "correctOptionIndex": 2,
+        "explanation": "Using identities gives tan X = √5/2."
+      },
+      {
+        "id": "q13",
+        "text": "If cos X = a/b, then sin X is equal to:",
+        "options": ["(b²-a²)/b", "(b-a)/b", "√(b²-a²)/b", "√(b-a)/b"],
+        "correctOptionIndex": 2,
+        "explanation": "sin²X = 1 - cos²X leads to sin X = √(b²-a²)/b."
+      },
+      {
+        "id": "q14",
+        "text": "The value of sin 60° cos 30° + sin 30° cos 60° is:",
+        "options": ["0", "1", "2", "4"],
+        "correctOptionIndex": 1,
+        "explanation": "Calculating gives (√3/2)(√3/2) + (1/2)(1/2) = 1."
+      },
+      {
+        "id": "q15",
+        "text": "2 tan 30°/(1 + tan²30°) =",
+        "options": ["sin 60°", "cos 60°", "tan 60°", "sin 30°"],
+        "correctOptionIndex": 0,
+        "explanation": "This simplifies to sin 60°."
+      },
+      {
+        "id": "q16",
+        "text": "sin 2A = 2 sin A is true when A =",
+        "options": ["30°", "45°", "0°", "60°"],
+        "correctOptionIndex": 2,
+        "explanation": "sin 2A = 0 when A = 0°."
+      },
+      {
+        "id": "q17",
+        "text": "The value of (sin 45° + cos 45°) is:",
+        "options": ["1/√2", "√2", "√3/2", "1"],
+        "correctOptionIndex": 1,
+        "explanation": "sin 45° + cos 45° = 2/√2 = √2."
+      },
+      {
+        "id": "q18",
+        "text": "If sin A = 1/2, then the value of cot A is:",
+        "options": ["√3", "1/√3", "√3/2", "1"],
+        "correctOptionIndex": 0,
+        "explanation": "cot A = cos A/sin A = √3."
+      },
+      {
+        "id": "q19",
+        "text": "If ∆ABC is right angled at C, then the value of cos(A+B) is:",
+        "options": ["0", "1", "1/2", "√3/2"],
+        "correctOptionIndex": 0,
+        "explanation": "Since A + B = 90°, cos(A+B) = cos 90° = 0."
+      },
+      {
+        "id": "q20",
+        "text": "The value of (tan 1° tan 2° tan 3° … tan 89°) is:",
+        "options": ["0", "1", "2", "1/2"],
+        "correctOptionIndex": 1,
+        "explanation": "The product simplifies to 1."
+      },
+      {
+        "id": "q21",
+        "text": "The value of the expression [cosec(75° + θ) – sec(15° – θ) – tan(55° + θ) + cot(35° – θ)] is:",
+        "options": ["-1", "0", "1", "3/2"],
+        "correctOptionIndex": 1,
+        "explanation": "The expression simplifies to 0."
+      },
+      {
+        "id": "q22",
+        "text": "If cos(α + β) = 0, then sin(α – β) can be reduced to:",
+        "options": ["cos β", "cos 2β", "sin α", "sin 2α"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the identity gives sin(α – β) = cos 2β."
+      },
+      {
+        "id": "q23",
+        "text": "If sin A + sin²A = 1, then the value of the expression (cos²A + cos⁴A) is:",
+        "options": ["1", "1/2", "2", "3"],
+        "correctOptionIndex": 0,
+        "explanation": "The expression simplifies to 1."
+      },
+      {
+        "id": "q24",
+        "text": "If cos(9α) = sin(α) and 9α < 90°, then the value of tan(5α) is:",
+        "options": ["1/√3", "√3", "1", "0"],
+        "correctOptionIndex": 2,
+        "explanation": "Evaluating gives tan(5α) = tan(45°) = 1."
+      },
+      {
+        "id": "q25",
+        "text": "The value of the expression [sin²(22°)+sin²(68°)cos²(22°)+cos²(68°)+sin²(63°)+cos(63°)sin(27°)] is:",
+        "options": ["3", "2", "1", "0"],
+        "correctOptionIndex": 1,
+        "explanation": "The expression simplifies to 2."
+      },
+      {
+        "id": "q26",
+        "text": "The value of the expression sin⁶θ + cos⁶θ + 3sin²θcos²θ is:",
+        "options": ["0", "3", "2", "1"],
+        "correctOptionIndex": 3,
+        "explanation": "The expression simplifies to 1."
+      }
+    ]
+  }

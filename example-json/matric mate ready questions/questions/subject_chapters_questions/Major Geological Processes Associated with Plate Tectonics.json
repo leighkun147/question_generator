@@ -1,0 +1,169 @@
+{
+    "title": "Major Geological Processes with Plate Tectonics",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following is part of the old Gondwanaland?",
+        "options": ["North America", "Asia", "Europe", "Australia"],
+        "correctOptionIndex": 3,
+        "explanation": "Australia is part of the old Gondwanaland."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following was proposed by Alfred Wegener?",
+        "options": ["Plate Tectonics", "Continental Drift", "Ocean floor spreading", "All"],
+        "correctOptionIndex": 1,
+        "explanation": "Alfred Wegener proposed the theory of Continental Drift."
+      },
+      {
+        "id": "q3",
+        "text": "What is the name of the huge sea that existed around Pangea?",
+        "options": ["Atlantic Ocean", "Tethys", "Amazon", "Antarctica", "None"],
+        "correctOptionIndex": 1,
+        "explanation": "The Tethys Sea existed around the supercontinent Pangea."
+      },
+      {
+        "id": "q4",
+        "text": "The sudden shaking of the ground that occurs when masses of rock change their position below the Earth’s surface is called:",
+        "options": ["An earthquake", "Volcano", "Magma", "None"],
+        "correctOptionIndex": 0,
+        "explanation": "An earthquake is the shaking of the ground caused by the movement of rock masses."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the features given below is associated with the work of wind action in different areas?",
+        "options": ["Sand dunes", "Barkhan", "Loess deposits", "All", "None"],
+        "correctOptionIndex": 3,
+        "explanation": "All listed features are associated with wind action."
+      },
+      {
+        "id": "q6",
+        "text": "A crack on the Earth’s crust formed by the forces of tension and compression is:",
+        "options": ["A fault", "A fold", "Volcano", "All"],
+        "correctOptionIndex": 0,
+        "explanation": "A fault is a crack in the Earth's crust caused by tectonic forces."
+      },
+      {
+        "id": "q7",
+        "text": "Instruments that can detect earthquake waves are called:",
+        "options": ["Thermographs", "Seismographs", "Wind vane", "None"],
+        "correctOptionIndex": 1,
+        "explanation": "Seismographs are instruments used to detect and record earthquake waves."
+      },
+      {
+        "id": "q8",
+        "text": "What does the continental drift theory propose?",
+        "options": ["Continents were once joined and have since drifted apart", "Continents have always been in their current positions", "Continents are fixed and do not move", "Continents are shrinking due to erosion"],
+        "correctOptionIndex": 0,
+        "explanation": "The continental drift theory suggests that continents were once a single landmass and have drifted apart over time."
+      },
+      {
+        "id": "q9",
+        "text": "What is the main idea behind the plate tectonic theory?",
+        "options": ["Earth's lithosphere is divided into plates that move", "The Earth's surface is static and unchanging", "Continents expand over time", "Volcanoes are not related to plate movements"],
+        "correctOptionIndex": 0,
+        "explanation": "The plate tectonic theory states that the Earth's lithosphere is divided into moving plates."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is NOT a major geological process?",
+        "options": ["Weathering", "Plate tectonics", "Evaporation", "Erosion"],
+        "correctOptionIndex": 2,
+        "explanation": "Evaporation is a physical process, not a geological process."
+      },
+      {
+        "id": "q11",
+        "text": "What landform is commonly associated with volcanic activity?",
+        "options": ["Mountains", "Deltas", "Plains", "Plateaus"],
+        "correctOptionIndex": 0,
+        "explanation": "Mountains are commonly formed by volcanic activity."
+      },
+      {
+        "id": "q12",
+        "text": "What is a major effect of endogenic processes on Earth’s surface?",
+        "options": ["Mountain formation", "Soil erosion", "River meandering", "Desert expansion"],
+        "correctOptionIndex": 0,
+        "explanation": "Endogenic processes, such as tectonic activity, lead to mountain formation."
+      },
+      {
+        "id": "q13",
+        "text": "What is a common landform found along the upper course of a river?",
+        "options": ["Waterfalls", "Deltas", "Floodplains", "Meanders"],
+        "correctOptionIndex": 0,
+        "explanation": "Waterfalls are commonly found in the upper course of rivers due to steep gradients."
+      },
+      {
+        "id": "q14",
+        "text": "Which landform is typically found in the middle course of a river?",
+        "options": ["Meanders", "Delta", "Waterfalls", "Gorges"],
+        "correctOptionIndex": 0,
+        "explanation": "Meanders are characteristic of the middle course of a river, where the flow is slower and the river begins to curve."
+      },
+      {
+        "id": "q15",
+        "text": "What landform is associated with the lower course of a river?",
+        "options": ["Delta", "Canyon", "Waterfall", "Rapids"],
+        "correctOptionIndex": 0,
+        "explanation": "Deltas are formed at the lower course of rivers where they deposit sediment as they enter a larger body of water."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following is NOT a type of plate boundary?",
+        "options": ["Transform", "Convergent", "Stationary", "Divergent"],
+        "correctOptionIndex": 2,
+        "explanation": "Stationary is not recognized as a type of plate boundary in tectonic theory."
+      },
+      {
+        "id": "q17",
+        "text": "What occurs at a divergent plate boundary?",
+        "options": ["Plates move apart", "Plates collide", "Plates slide past each other", "Plates remain stationary"],
+        "correctOptionIndex": 0,
+        "explanation": "At divergent boundaries, tectonic plates move away from each other, creating new crust."
+      },
+      {
+        "id": "q18",
+        "text": "Which plate boundary is responsible for mountain formation?",
+        "options": ["Convergent", "Divergent", "Transform", "Passive"],
+        "correctOptionIndex": 0,
+        "explanation": "Convergent boundaries occur when plates collide, leading to mountain formation."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following plates is oceanic?",
+        "options": ["Pacific Plate", "African Plate", "Eurasian Plate", "North American Plate"],
+        "correctOptionIndex": 0,
+        "explanation": "The Pacific Plate is an oceanic plate, while the others are continental."
+      },
+      {
+        "id": "q20",
+        "text": "Which of these tectonic plates is continental?",
+        "options": ["African Plate", "Nazca Plate", "Pacific Plate", "Philippine Sea Plate"],
+        "correctOptionIndex": 0,
+        "explanation": "The African Plate is a continental plate, while the others are primarily oceanic."
+      },
+      {
+        "id": "q21",
+        "text": "What kind of plate is the Indian Plate classified as?",
+        "options": ["Both oceanic and continental", "Only oceanic", "Only continental", "Neither oceanic nor continental"],
+        "correctOptionIndex": 0,
+        "explanation": "The Indian Plate includes both oceanic and continental crust."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following is NOT an example of an oceanic plate?",
+        "options": ["South American Plate", "Pacific Plate", "Nazca Plate", "Cocos Plate"],
+        "correctOptionIndex": 0,
+        "explanation": "The South American Plate is primarily a continental plate."
+      },
+      {
+        "id": "q23",
+        "text": "What is a key difference between oceanic and continental plates?",
+        "options": ["Oceanic plates are denser and thinner", "Continental plates are denser and thinner", "Oceanic plates do not move", "Continental plates are made of basalt"],
+        "correctOptionIndex": 0,
+        "explanation": "Oceanic plates are generally denser and thinner compared to continental plates."
+      }
+    ]
+  }

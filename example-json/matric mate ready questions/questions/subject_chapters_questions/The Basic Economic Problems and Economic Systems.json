@@ -1,0 +1,142 @@
+{
+    "title": "The Basic Economic problems and Economic systems",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 19,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The concept of opportunity cost is based upon the principle of:",
+        "options": ["People’s need", "Consumption", "Scarcity", "Profit"],
+        "correctOptionIndex": 2,
+        "explanation": "The concept of opportunity cost is based on the principle of scarcity."
+      },
+      {
+        "id": "q2",
+        "text": "The concept of choice would become irrelevant if:",
+        "options": ["A very simple economy is considered", "Poverty were eliminated", "Capital was eliminated", "Scarcity was eliminated"],
+        "correctOptionIndex": 3,
+        "explanation": "The concept of choice would become irrelevant if scarcity was eliminated."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements best describes the economic problem?",
+        "options": ["The fact that economies often go into decline.", "The presence of a high level of unemployment.", "Matching endless wants with limited resources.", "The problem that high exchange rates discourage exports."],
+        "correctOptionIndex": 2,
+        "explanation": "The economic problem is best described as matching endless wants with limited resources."
+      },
+      {
+        "id": "q4",
+        "text": "The production possibility frontier can be considered as a measure of:",
+        "options": ["Potential output", "Real output", "Nominal output", "Total output"],
+        "correctOptionIndex": 0,
+        "explanation": "The production possibility frontier can be considered as a measure of potential output."
+      },
+      {
+        "id": "q5",
+        "text": "Any point lying on a production possibility curve indicates:",
+        "options": ["Inefficient utilization of resources", "Unattainable goods to be produced", "Full utilization of resources", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "Any point lying on a production possibility curve indicates full utilization of resources."
+      },
+      {
+        "id": "q6",
+        "text": "A production possibility curve is:",
+        "options": ["A horizontal straight line", "A vertical straight line", "An upward sloping curve", "A downward sloping curve"],
+        "correctOptionIndex": 3,
+        "explanation": "A production possibility curve is a downward sloping curve."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is not a feature of a capitalist economy?",
+        "options": ["Right to private property", "Inequality of income", "Collective ownership", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "Collective ownership is not a feature of a capitalist economy."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is a feature of a command economy?",
+        "options": ["Maximum social welfare", "Collective ownership", "Central economic planning", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above are features of a command economy."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following features persist in a mixed economy?",
+        "options": ["All resources are allocated through the price mechanism.", "Resources are allocated through the price mechanism and the government.", "There is a big income inequality between the rich and the poor.", "The government commands how all resources are used."],
+        "correctOptionIndex": 1,
+        "explanation": "In a mixed economy, resources are allocated through the price mechanism and the government."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following best captures the three basic economic questions of every society?",
+        "options": ["What, when, and why?", "What, how, and for whom?", "How much, how often, and for whom?", "When, where, and why?"],
+        "correctOptionIndex": 1,
+        "explanation": "The three basic economic questions are: What, how, and for whom?"
+      },
+      {
+        "id": "q11",
+        "text": "What are the central problems of an economy? Discuss them in detail.",
+        "options": ["What to produce, how to produce, and for whom to produce.", "How to increase population growth.", "How to eliminate all economic problems.", "How to distribute resources equally among all citizens."],
+        "correctOptionIndex": 0,
+        "explanation": "The central problems of an economy are what to produce, how to produce, and for whom to produce."
+      },
+      {
+        "id": "q12",
+        "text": "Define scarcity, choice, and opportunity cost. Can you link them to your day-to-day lives?",
+        "options": ["Scarcity means unlimited resources, choice is selecting one option, and opportunity cost is the benefit of the next best alternative forgone.", "Scarcity means resources are limited, choice is making decisions, and opportunity cost is the value of the best alternative given up.", "Scarcity does not exist, choice is not necessary, and opportunity cost is not relevant.", "Scarcity means everything is available in abundance, choice is always easy, and opportunity cost does not exist."],
+        "correctOptionIndex": 1,
+        "explanation": "Scarcity means resources are limited, choice is making decisions, and opportunity cost is the value of the best alternative given up."
+      },
+      {
+        "id": "q13",
+        "text": "What do you understand by the term economic system? How can economic systems be classified on the basis of ownership of resources?",
+        "options": ["An economic system is the way a country manages its resources, classified as capitalist, socialist, and mixed.", "An economic system is a method of taxation.", "An economic system is based only on government control.", "An economic system has no impact on resource allocation."],
+        "correctOptionIndex": 0,
+        "explanation": "An economic system is the way a country manages its resources, classified as capitalist, socialist, and mixed."
+      },
+      {
+        "id": "q14",
+        "text": "Discuss the economic systems in Ethiopia during the FDRE, Military, and Imperial regimes.",
+        "options": ["The Imperial regime followed a feudal economy, the Military regime adopted socialism, and the FDRE follows a mixed economy.", "All three regimes had the same economic system.", "The FDRE economy is fully controlled by the government.", "The Military regime encouraged free market policies."],
+        "correctOptionIndex": 0,
+        "explanation": "The Imperial regime followed a feudal economy, the Military regime adopted socialism, and the FDRE follows a mixed economy."
+      },
+      {
+        "id": "q15",
+        "text": "What is capitalism? Describe its main features.",
+        "options": ["Capitalism is an economic system where private individuals own resources and businesses.", "Capitalism is an economic system where the government controls all economic activities.", "Capitalism eliminates all economic problems.", "Capitalism is based on complete public ownership of resources."],
+        "correctOptionIndex": 0,
+        "explanation": "Capitalism is an economic system where private individuals own resources and businesses."
+      },
+      {
+        "id": "q16",
+        "text": "What are the basic characteristics of a command economy?",
+        "options": ["Government ownership of resources and centralized economic planning.", "Private ownership and free-market operations.", "Complete absence of government involvement in the economy.", "An economy where individuals make all production decisions."],
+        "correctOptionIndex": 0,
+        "explanation": "The basic characteristics of a command economy are government ownership of resources and centralized economic planning."
+      },
+      {
+        "id": "q17",
+        "text": "Explain the concept of a mixed economy, giving its main features.",
+        "options": ["A mixed economy includes both private and government control over resources.", "A mixed economy is completely controlled by private individuals.", "A mixed economy does not involve government intervention at all.", "A mixed economy only allows public enterprises to operate."],
+        "correctOptionIndex": 0,
+        "explanation": "A mixed economy includes both private and government control over resources."
+      },
+      {
+        "id": "q18",
+        "text": "Which economic system provides the right to private property?",
+        "options": ["Capitalism.", "Socialism.", "Command economy.", "No economic system allows private property rights."],
+        "correctOptionIndex": 0,
+        "explanation": "Capitalism provides the right to private property."
+      },
+      {
+        "id": "q19",
+        "text": "Distinguish between labour-intensive and capital-intensive production techniques.",
+        "options": ["Labour-intensive techniques use more human labor, while capital-intensive techniques use more machinery and technology.", "Labour-intensive techniques use only machines, while capital-intensive techniques use only human labor.", "Labour-intensive and capital-intensive techniques are identical.", "Labour-intensive techniques require no human effort, while capital-intensive techniques require a lot of human input."],
+        "correctOptionIndex": 0,
+        "explanation": "Labour-intensive techniques use more human labor, while capital-intensive techniques use more machinery and technology."
+      }
+    ]
+  }
+  

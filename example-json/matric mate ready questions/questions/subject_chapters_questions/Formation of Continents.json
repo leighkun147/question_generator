@@ -1,0 +1,141 @@
+{
+    "title": "Formation of the Continents",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 19,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which relative dating principle applies to conditions where younger rocks cut across older rocks?",
+        "options": ["Original horizontality", "Radioactive decay", "Cross-cutting relationship", "Superposition"],
+        "correctOptionIndex": 2,
+        "explanation": "The principle of cross-cutting relationships states that younger rocks cut across older rocks."
+      },
+      {
+        "id": "q2",
+        "text": "The Mariana Trench (Challenger Deep) forms the lowest part of the Earth in the:",
+        "options": ["Atlantic Ocean", "Arctic Ocean", "Pacific Ocean", "Indian Ocean"],
+        "correctOptionIndex": 2,
+        "explanation": "The Mariana Trench is located in the Pacific Ocean."
+      },
+      {
+        "id": "q3",
+        "text": "Which is correct about the distribution of continents and ocean basins?",
+        "options": ["Continents and oceans account for equal size on Earth", "Continents occupy more area in the southern hemisphere", "There is wider ocean coverage in the northern hemisphere", "More continental coverage is found north of the equator compared to the south"],
+        "correctOptionIndex": 2,
+        "explanation": "There is wider ocean coverage in the northern hemisphere compared to the southern hemisphere."
+      },
+      {
+        "id": "q4",
+        "text": "Which two supercontinents evolved at approximately 200 million years ago?",
+        "options": ["Rodinia and Pangaea", "Laurasia and Gondwana", "Pangaea and Pannotia", "Columbia and Kenorland"],
+        "correctOptionIndex": 1,
+        "explanation": "Laurasia and Gondwana are the two supercontinents that evolved around 200 million years ago."
+      },
+      {
+        "id": "q5",
+        "text": "What is Pangaea?",
+        "options": ["A modern tectonic plate", "A supercontinent that existed 335–175 million years ago", "A type of oceanic crust", "A mountain range in Asia"],
+        "correctOptionIndex": 1,
+        "explanation": "Pangaea was a supercontinent that existed approximately 335 to 175 million years ago."
+      },
+      {
+        "id": "q6",
+        "text": "How have continents and oceanic basins changed positions over geological time?",
+        "options": ["Through volcanic eruptions alone", "Via plate tectonics and continental drift", "Due to asteroid impacts", "Because of climate change"],
+        "correctOptionIndex": 1,
+        "explanation": "Continents and oceanic basins have changed positions primarily through plate tectonics and continental drift."
+      },
+      {
+        "id": "q7",
+        "text": "Match the event to its geological era: Modern humans",
+        "options": ["Precambrian", "Paleozoic", "Mesozoic", "Cenozoic"],
+        "correctOptionIndex": 3,
+        "explanation": "Modern humans appeared during the Cenozoic era."
+      },
+      {
+        "id": "q8",
+        "text": "The formation of Pangaea occurred during which geological era?",
+        "options": ["Precambrian", "Paleozoic", "Mesozoic", "Cenozoic"],
+        "correctOptionIndex": 1,
+        "explanation": "Pangaea formed during the Paleozoic era."
+      },
+      {
+        "id": "q9",
+        "text": "What is the difference between relative and absolute dating?",
+        "options": ["Relative uses isotopes; absolute uses rock layers", "Relative compares sequences; absolute assigns numerical ages", "Absolute dating is only for fossils", "Relative dating requires radioactive decay"],
+        "correctOptionIndex": 1,
+        "explanation": "Relative dating compares sequences of rock layers, while absolute dating assigns numerical ages to those layers."
+      },
+      {
+        "id": "q10",
+        "text": "Which process directly explains the movement of continents over Earth’s history?",
+        "options": ["Oceanic subduction", "Continental drift", "Mantle plumes", "Seafloor spreading"],
+        "correctOptionIndex": 1,
+        "explanation": "Continental drift directly explains the movement of continents over geological time."
+      },
+      {
+        "id": "q11",
+        "text": "Rodinia is most closely associated with which geological time period?",
+        "options": ["Cambrian", "Neoproterozoic", "Jurassic", "Devonian"],
+        "correctOptionIndex": 1,
+        "explanation": "Rodinia is associated with the Neoproterozoic era."
+      },
+      {
+        "id": "q12",
+        "text": "Which term describes the large-scale horizontal movement of Earth’s lithospheric plates?",
+        "options": ["Orogenesis", "Plate tectonics", "Isostasy", "Epeirogeny"],
+        "correctOptionIndex": 1,
+        "explanation": "Plate tectonics describes the large-scale horizontal movement of Earth's lithospheric plates."
+      },
+      {
+        "id": "q13",
+        "text": "The breakup of Rodinia contributed to the formation of:",
+        "options": ["The Atlantic Ocean", "The Pacific Ocean", "Paleozoic mountain belts", "The supercontinent Columbia"],
+        "correctOptionIndex": 2,
+        " explanation": "The breakup of Rodinia contributed to the formation of Paleozoic mountain belts."
+      },
+      {
+        "id": "q14",
+        "text": "Which feature is not evidence for continental drift?",
+        "options": ["Matching fossil distributions", "Glacial striations in tropical regions", "Similar rock sequences on separate continents", "Uniform oceanic salinity levels"],
+        "correctOptionIndex": 3,
+        "explanation": "Uniform oceanic salinity levels do not provide evidence for continental drift."
+      },
+      {
+        "id": "q15",
+        "text": "The oldest oceanic crust is approximately:",
+        "options": ["200 million years old", "500 million years old", "1 billion years old", "4 billion years old"],
+        "correctOptionIndex": 0,
+        "explanation": "The oldest oceanic crust is about 200 million years old."
+      },
+      {
+        "id": "q16",
+        "text": "Which supercontinent predated Pangaea?",
+        "options": ["Rodinia", "Gondwana", "Laurasia", "Pannotia"],
+        "correctOptionIndex": 3,
+        "explanation": "Pannotia is the supercontinent that existed before Pangaea."
+      },
+      {
+        "id": "q17",
+        "text": "The Wilson Cycle describes the:",
+        "options": ["Evolution of species in isolated continents", "Opening and closing of ocean basins", "Formation of mid-ocean ridges", "Movement of mantle plumes"],
+        "correctOptionIndex": 1,
+        "explanation": "The Wilson Cycle describes the cyclical opening and closing of ocean basins."
+      },
+      {
+        "id": "q18",
+        "text": "Which mechanism is least associated with plate tectonics?",
+        "options": ["Slab pull", "Ridge push", "Mantle convection", "Solar radiation"],
+        "correctOptionIndex": 3,
+        "explanation": "Solar radiation is not a mechanism associated with plate tectonics."
+      },
+      {
+        "id": "q19",
+        "text": "The 'Ring of Fire' is primarily a result of:",
+        "options": ["Continental collisions", "Transform boundaries", "Subduction zones", "Rift valleys"],
+        "correctOptionIndex": 2,
+        "explanation": "The 'Ring of Fire' is primarily associated with subduction zones around the Pacific Ocean."
+      }
+    ]
+  }

@@ -1,0 +1,266 @@
+{
+    "title": "Plants",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 28,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is a characteristic of anemophilous (wind-pollinated) flowers?",
+        "options": [
+          "Large, brightly colored petals",
+          "Heavy, sticky pollen",
+          "Small, inconspicuous flowers with feathery stigmas",
+          "Nectar production to attract insects"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Anemophilous flowers are typically small and inconspicuous with feathery stigmas."
+      },
+      {
+        "id": "q2",
+        "text": "What is the primary evolutionary advantage of cross-pollination over self-pollination?",
+        "options": [
+          "Faster seed germination",
+          "Genetic variability and disease resistance",
+          "Lower energy requirement for pollinators",
+          "Increased seed production in harsh environments"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Cross-pollination promotes genetic variability and disease resistance."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following mechanisms prevents self-fertilization in plants?",
+        "options": ["Cleistogamy", "Geitonogamy", "Dichogamy", "Vegetative propagation"],
+        "correctOptionIndex": 2,
+        "explanation": "Dichogamy prevents self-fertilization by separating the timing of male and female reproductive phases."
+      },
+      {
+        "id": "q4",
+        "text": "The pollination of fig trees is carried out by:",
+        "options": ["Beetles", "Wasps", "Butterflies", "Moths"],
+        "correctOptionIndex": 1,
+        "explanation": "Fig trees are pollinated by wasps."
+      },
+      {
+        "id": "q5",
+        "text": "In plants with heterostyly, such as Primula, pollination is ensured by:",
+        "options": [
+          "A single type of flower structure",
+          "Differences in stigma and anther height in different flowers",
+          "Self-pollination",
+          "Production of multiple pollen types"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Heterostyly involves differences in stigma and anther height to promote cross-pollination."
+      },
+      {
+        "id": "q6",
+        "text": "Which enzyme catalyzes the first step of carbon fixation in the Calvin cycle?",
+        "options": ["RuBisCO", "PEP carboxylase", "ATP synthase", "NADP reductase"],
+        "correctOptionIndex": 0,
+        "explanation": "RuBisCO catalyzes the first step of carbon fixation in the Calvin cycle."
+      },
+      {
+        "id": "q7",
+        "text": "The Z-scheme in photosynthesis refers to:",
+        "options": [
+          "The movement of electrons from water to NADP+",
+          "The shape of chloroplasts in C4 plants",
+          "The energy transfer between ATP and glucose",
+          "The transport of water in xylem"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Z-scheme describes the movement of electrons from water to NADP+ in photosynthesis."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is not a direct product of the light-dependent reactions?",
+        "options": ["ATP", "NADPH", "Oxygen", "Glucose"],
+        "correctOptionIndex": 3,
+        "explanation": "Glucose is a product of the Calvin cycle, not the light-dependent reactions."
+      },
+      {
+        "id": "q9",
+        "text": "In C4 plants, the function of the Kranz anatomy is to:",
+        "options": [
+          "Reduce photorespiration",
+          "Enhance light absorption",
+          "Increase transpiration",
+          "Store carbon dioxide"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Kranz anatomy helps reduce photorespiration in C4 plants."
+      },
+      {
+        "id": "q10",
+        "text": "The photorespiration pathway mainly occurs under:",
+        "options": [
+          "High oxygen and low carbon dioxide conditions",
+          "Low oxygen and high carbon dioxide conditions",
+          "Low temperature and high humidity",
+          "Nighttime when stomata close"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Photorespiration occurs under high oxygen and low carbon dioxide conditions."
+      },
+      {
+        "id": "q11",
+        "text": "The structure in which pollen grains develop is called:",
+        "options": ["Ovule", "Anther", "Carpel", "Filament"],
+        "correctOptionIndex": 1,
+        "explanation": "Pollen grains develop in the anther."
+      },
+      {
+        "id": "q12",
+        "text": "The process of double fertilization in angiosperms results in the formation of:",
+        "options": [
+          "One diploid embryo",
+          "One diploid embryo and one triploid endosperm",
+          "Two diploid embryos",
+          "Two triploid endosperms"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Double fertilization results in one diploid embryo and one triploid endosperm."
+      },
+      {
+        "id": "q13",
+        "text": "Parthenocarpy refers to the development of:",
+        "options": [
+          "Seedless fruits without fertilization",
+          "Fruits with only one seed",
+          "Flowers without petals",
+          "Hybrid plant species"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Parthenocarpy is the development of seedless fruits without fertilization."
+      },
+      {
+        "id": "q14",
+        "text": "In gymnosperms, seeds develop from:",
+        "options": ["Megasporangium", "Ovary", "Endosperm", "Cotyledon"],
+        "correctOptionIndex": 0,
+        "explanation": "Gymnosperm seeds develop from the megasporangium."
+      },
+      {
+        "id": "q15",
+        "text": "The dominant phase in the life cycle of mosses is:",
+        "options": [
+          "Diploid sporophyte",
+          "Haploid gametophyte",
+          "Triploid endosperm",
+          "Polyploid rhizome"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The dominant phase in mosses is the haploid gametophyte."
+      },
+      {
+        "id": "q16",
+        "text": "The cohesion-tension theory explains:",
+        "options": [
+          "The movement of sugar in phloem",
+          "Water transport in xylem",
+          "Active transport of minerals",
+          "Stomatal opening and closing"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The cohesion-tension theory explains water transport in xylem."
+      },
+      {
+        "id": "q17",
+        "text": "Root pressure occurs due to:",
+        "options": [
+          "Active transport of ions into the xylem",
+          "Transpiration pull",
+          "Passive diffusion of water into the roots",
+          "High atmospheric pressure"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Root pressure is caused by the active transport of ions into the xylem."
+      },
+      {
+        "id": "q18",
+        "text": "In phloem transport, the source refers to:",
+        "options": [
+          "Any part of the plant where sugar is actively transported",
+          "Only leaves",
+          "Only roots",
+          "The xylem vessels"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The source in phloem transport is any part of the plant where sugar is actively transported."
+      },
+      {
+        "id": "q19",
+        "text": "The term guttation refers to:",
+        "options": [
+          "Loss of water as vapor through stomata",
+          "Loss of liquid water through hydathodes",
+          "Water loss due to evaporation",
+          "Water absorption by root hairs"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Guttation is the loss of liquid water through hydathodes."
+      },
+      {
+        "id": "q20",
+        "text": "Which structure in plant cells is responsible for controlling the opening and closing of stomata?",
+        "options": ["Guard cells", "Palisade cells", "Xylem vessels", "Companion cells"],
+        "correctOptionIndex": 0,
+        "explanation": "Guard cells control the opening and closing of stomata."
+      },
+      {
+        "id": "q21",
+        "text": "The Darwin and Darwin experiment with coleoptiles demonstrated that:",
+        "options": [
+          "Light-sensitive substances control plant growth",
+          "Gravity affects seed germination",
+          "Temperature influences flowering",
+          "Roots grow away from light"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The experiment demonstrated that light-sensitive substances control plant growth."
+      },
+      {
+        "id": "q22",
+        "text": "Which hormone is primarily responsible for fruit ripening?",
+        "options": ["Auxin", "Ethylene", "Cytokinin", "Gibberellin"],
+        "correctOptionIndex": 1,
+        "explanation": "Ethylene is primarily responsible for fruit ripening."
+      },
+      {
+        "id": "q23",
+        "text": "The response of plants to touch is called:",
+        "options": ["Gravitropism", "Thigmotropism", "Phototropism", "Hydrotropism"],
+        "correctOptionIndex": 1,
+        "explanation": "Thigmotropism is the response of plants to touch."
+      },
+      {
+        "id": "q24",
+        "text": "Florigen is a hypothetical hormone that controls:",
+        "options": ["Root elongation", "Leaf expansion", "Flowering", "Seed germination"],
+        "correctOptionIndex": 2,
+        "explanation": "Florigen controls flowering in plants."
+      },
+      {
+        "id": "q25",
+        "text": "Which Ethiopian botanist is famous for research on medicinal plants?",
+        "options": ["Ensermu Kelbessa", "Aklilu Lemma", "Sebsebe Demissew", "Gebisa Ejeta"],
+        "correctOptionIndex": 2,
+        "explanation": "Sebsebe Demissew is known for his research on medicinal plants."
+      },
+      {
+        "id": "q26",
+        "text": "Aklilu Lemma is best known for his discovery related to:",
+        "options": [
+          "Anti-malarial drugs",
+          "Endod (phytochemical for controlling schistosomiasis)",
+          "Drought-resistant crops",
+          "Hybrid maize"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Aklilu Lemma discovered Endod, a phytochemical for controlling schistosomiasis."
+      }
+    ]
+  }
+  

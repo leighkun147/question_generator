@@ -1,0 +1,71 @@
+{
+    "title": "Theory of Consumer Behavior and Demand",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 9,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following is not a property of a standard indifference curve?",
+        "options": ["Indifference curves are downward sloping.", "Indifference curves do not cross.", "Indifference curves are convex to the origin.", "Indifference curves have a constant slope."],
+        "correctOptionIndex": 3,
+        "explanation": "Indifference curves do not have a constant slope; they are typically convex to the origin."
+      },
+      {
+        "id": "q2",
+        "text": "Indifference curves that intersect would violate:",
+        "options": ["The diminishing marginal utility assumption.", "The transitivity property of indifference theory.", "The completeness of preference theory.", "None of the above."],
+        "correctOptionIndex": 1,
+        "explanation": "Intersecting indifference curves would violate the transitivity property of indifference theory."
+      },
+      {
+        "id": "q3",
+        "text": "When a consumer wants to maximize his/her utility, he/she can do that by:",
+        "options": ["Maximizing the marginal utility obtained from only one good.", "Saving more money and spending less on the goods.", "Consuming outside his/her budget line.", "Finding a point of tangency between his/her budget line and his/her indifference curve."],
+        "correctOptionIndex": 3,
+        "explanation": "Utility is maximized at the point of tangency between the budget line and the indifference curve."
+      },
+      {
+        "id": "q4",
+        "text": "Given two commodities X and Y and level of income M, if the price of good X increases (money income and price of Y remaining the same), which of the following is true?",
+        "options": ["The budget line rotates to the right.", "The budget line rotates inward for the X commodity.", "The slope of the budget line remains the same.", "Both the X and Y intercept change together."],
+        "correctOptionIndex": 1,
+        "explanation": "The budget line rotates inward for the X commodity when its price increases."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following curves shows the relationship between equilibrium quantities of two goods and the various levels of income?",
+        "options": ["Income consumption curve (ICC).", "Price consumption curve (PCC).", "Demand curve.", "Indifference curve (IC)."],
+        "correctOptionIndex": 0,
+        "explanation": "The Income Consumption Curve (ICC) shows the relationship between equilibrium quantities of two goods at various income levels."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following is true regarding agricultural and industrial development?",
+        "options": ["Agricultural development is more important than industrial development.", "Industrial development is more important than agricultural development.", "Both agricultural and industrial developments are equally important.", "Agricultural development and industrial development are not related."],
+        "correctOptionIndex": 2,
+        "explanation": "Both agricultural and industrial developments are equally important for economic growth."
+      },
+      {
+        "id": "q7",
+        "text": "What is the current developmental strategy adopted in Ethiopia?",
+        "options": ["Agricultural Development-Led Industrial Strategy (ADLI).", "Industrial Development-Led Agriculture Strategy (IDLA).", "Sustainable Development Strategy (SDS).", "Green Growth Strategy (GGS)."],
+        "correctOptionIndex": 0,
+        "explanation": "Ethiopia's current developmental strategy is the Agricultural Development-Led Industrial Strategy (ADLI)."
+      },
+      {
+        "id": "q8",
+        "text": "In terms of output volume, which of the following is true about cereal production?",
+        "options": ["Cereal production ranks second, next to oil seed production.", "Cereal production ranks first, followed by oil seed production.", "Oil seed production ranks second, followed by cereal production.", "Cereal and oil seed production are equal in volume."],
+        "correctOptionIndex": 1,
+        "explanation": "Cereal production ranks first in output volume, followed by oil seed production."
+      },
+      {
+        "id": "q9",
+        "text": "What is the effect of European demand on Ethiopian floriculture?",
+        "options": ["The European demand for cut flowers has little effect on the promotion of floriculture in Ethiopia.", "The European demand has a significant effect on the promotion of floriculture in Ethiopia.", "The European demand for cut flowers has no effect on Ethiopian floriculture.", "European demand affects only oil seed production, not floriculture."],
+        "correctOptionIndex": 1,
+        "explanation": "European demand has a significant effect on the promotion of floriculture in Ethiopia."
+      }
+    ]
+  }

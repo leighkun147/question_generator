@@ -1,0 +1,898 @@
+{
+    "title": "Human Anatomy, Physiology, and Health Quiz",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 127,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The human vertebrae are classified as which type of bone?",
+        "options": ["Long", "Irregular", "Flat", "Short"],
+        "correctOptionIndex": 1,
+        "explanation": "Vertebrae are irregular bones that form the spinal column."
+      },
+      {
+        "id": "q2",
+        "text": "Which bone is the longest and strongest bone in the human body?",
+        "options": ["Cranium", "Femur", "Tibia", "Radius"],
+        "correctOptionIndex": 1,
+        "explanation": "The femur is the longest and strongest bone in the human body."
+      },
+      {
+        "id": "q3",
+        "text": "The ribs, sternum, and scapulae are all what type of bone?",
+        "options": ["Long", "Flat", "Short", "Irregular"],
+        "correctOptionIndex": 1,
+        "explanation": "Ribs, sternum, and scapulae are flat bones."
+      },
+      {
+        "id": "q4",
+        "text": "Tendons hold muscle to bone.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Tendons connect muscles to bones."
+      },
+      {
+        "id": "q5",
+        "text": "How many bones make up the human spine?",
+        "options": ["7", "33", "20", "25"],
+        "correctOptionIndex": 1,
+        "explanation": "The human spine consists of 33 vertebrae."
+      },
+      {
+        "id": "q6",
+        "text": "The Appendicular skeleton is comprised of _____ bones.",
+        "options": ["126", "100", "80", "110"],
+        "correctOptionIndex": 0,
+        "explanation": "The appendicular skeleton consists of 126 bones."
+      },
+      {
+        "id": "q7",
+        "text": "Ligaments hold bone to bone.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Ligaments connect bones to bones."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following bones listed is an example of a 'long' bone?",
+        "options": ["Ribs", "Ulna", "Phalanges", "Mandible"],
+        "correctOptionIndex": 1,
+        "explanation": "The ulna is a long bone in the forearm."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following bones listed is an example of a short bone?",
+        "options": ["Femur", "Cranium", "Carpals", "Radius"],
+        "correctOptionIndex": 2,
+        "explanation": "Carpals are short bones in the wrist."
+      },
+      {
+        "id": "q10",
+        "text": "The 'sternum' is a very important bone that protects the _____________.",
+        "options": ["Brain", "Heart", "Lungs", "Liver"],
+        "correctOptionIndex": 1,
+        "explanation": "The sternum protects the heart."
+      },
+      {
+        "id": "q11",
+        "text": "Division of joints allowing ample movement between 2 or more specific heads of bones are grouped as",
+        "options": ["diarthrosis", "tendons and tibia", "synarthroses", "ligaments and femur"],
+        "correctOptionIndex": 0,
+        "explanation": "Diarthrosis joints allow for free movement."
+      },
+      {
+        "id": "q12",
+        "text": "Ligaments restrict this action",
+        "options": ["cartilage junction", "hyper extension", "hyper flexion", "both (b) and (c)"],
+        "correctOptionIndex": 3,
+        "explanation": "Ligaments restrict both hyper extension and hyper flexion."
+      },
+      {
+        "id": "q13",
+        "text": "In muscle contraction, this ion is essential",
+        "options": ["Cl", "Ca", "K", "Na"],
+        "correctOptionIndex": 1,
+        "explanation": "Calcium ions are essential for muscle contraction."
+      },
+      {
+        "id": "q14",
+        "text": "This is an example of stretch reflex stimulated by passive muscle movement",
+        "options": ["patellar reflex", "tendon reflex", "flexor reflex", "ipsilateral reflex"],
+        "correctOptionIndex": 0,
+        "explanation": "The patellar reflex is a stretch reflex."
+      },
+      {
+        "id": "q15",
+        "text": "This is a major energy source in a hurdle race to the leg muscles",
+        "options": ["glycolysis", "lactate and pyruvate", "performed ATP", "oxidative metabolism"],
+        "correctOptionIndex": 3,
+        "explanation": "Oxidative metabolism is a major energy source for sustained muscle activity."
+      },
+      {
+        "id": "q16",
+        "text": "This event occurs during muscular contraction",
+        "options": ["H-zone disappears", "A band widens", "I band shortens", "Width of A band is unaffected", "M line and Z line get closer"],
+        "correctOptionIndex": 1,
+        "explanation": "During muscle contraction, the H-zone disappears, the A band widens, the I band shortens, the width of the A band is unaffected, and the M line and Z line get closer."
+      },
+      {
+        "id": "q17",
+        "text": "Muscles utilized for controlling the flow of all substances within lumen are grouped as",
+        "options": ["hormonal system", "skeletal system", "cardiac muscles", "smooth muscles"],
+        "correctOptionIndex": 3,
+        "explanation": "Smooth muscles control the flow of substances within lumen."
+      },
+      {
+        "id": "q18",
+        "text": "Division of joints fibrous in nature permitting no movement is",
+        "options": ["tendons and tibia", "ligaments and femur", "diarthrosis", "synarthroses"],
+        "correctOptionIndex": 3,
+        "explanation": "Synarthroses are fibrous joints that permit no movement."
+      },
+      {
+        "id": "q19",
+        "text": "A small band of dense, white and fibrous elastic tissue is grouped as",
+        "options": ["ligament", "muscle junction", "muscle filament", "muscle cartilage"],
+        "correctOptionIndex": 0,
+        "explanation": "A ligament is a small band of dense, white, and fibrous elastic tissue."
+      },
+      {
+        "id": "q20",
+        "text": "In the striated muscles, the functional unit of contractile system is",
+        "options": ["Z band", "cross bridges", "sarcomere", "myofibril"],
+        "correctOptionIndex": 2,
+        "explanation": "The sarcomere is the functional unit of the contractile system in striated muscles."
+      },
+      {
+        "id": "q21",
+        "text": "'Synapse' is also known as",
+        "options": ["tendon junction", "cartilage junction", "ligament junction", "neuromuscular junction"],
+        "correctOptionIndex": 3,
+        "explanation": "A synapse is also known as a neuromuscular junction."
+      },
+      {
+        "id": "q22",
+        "text": "Electrical current from nervous system are conducted in the body with the help of",
+        "options": ["cartilage", "tendons", "nerves", "ligaments"],
+        "correctOptionIndex": 2,
+        "explanation": "Electrical currents from the nervous system are conducted by nerves."
+      },
+      {
+        "id": "q23",
+        "text": "Small band of white, dense and fibrous elastic tissue is classified as",
+        "options": ["muscle junction", "muscle cartilage", "muscle filament", "ligament"],
+        "correctOptionIndex": 3,
+        "explanation": "A ligament is a small band of white, dense, and fibrous elastic tissue."
+      },
+      {
+        "id": "q24",
+        "text": "Small fluid filled sac made of fibrous tissues which provides cushion between bones is classified as",
+        "options": ["junction", "filament", "bursa", "cartilage"],
+        "correctOptionIndex": 2,
+        "explanation": "A bursa is a small fluid-filled sac made of fibrous tissues that provides cushioning between bones."
+      },
+      {
+        "id": "q25",
+        "text": "Diarthrosis and synarthroses are classified as divisions of",
+        "options": ["femur and ulna", "tibia and ulna", "Joints", "cartilage"],
+        "correctOptionIndex": 2,
+        "explanation": "Diarthrosis and synarthroses are types of joints."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following statements is true about sexual reproduction?",
+        "options": ["Germ cells are involved", "There is a fusion of gametes", "This process takes a longer time", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "Sexual reproduction involves germ cells, fusion of gametes, and typically takes longer than asexual reproduction."
+      },
+      {
+        "id": "q27",
+        "text": "During embryonic development, the baby starts moving, and hair starts appearing on the head during embryonic development.",
+        "options": ["Fourth month", "Fifth month", "Eighth month", "Ninth month"],
+        "correctOptionIndex": 1,
+        "explanation": "The baby starts moving and hair starts appearing on the head during the fifth month of embryonic development."
+      },
+      {
+        "id": "q28",
+        "text": "The biological process involved in the formation of gametes is called______.",
+        "options": ["Oogenesis", "Gametogenesis", "Spermatogenesis", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "Gametogenesis is the biological process involved in the formation of gametes."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following hormones are involved in the process of oogenesis?",
+        "options": ["Estrogen", "Testosterone", "Follicle-stimulating hormone (FSH)", "Both (A) and (C)"],
+        "correctOptionIndex": 3,
+        "explanation": "Estrogen and Follicle-stimulating hormone (FSH) are involved in the process of oogenesis."
+      },
+      {
+        "id": "q30",
+        "text": "The biological process involved in the formation of sperms is known as ______.",
+        "options": ["Oogenesis", "Gametogenesis", "Spermatogenesis", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Spermatogenesis is the biological process involved in the formation of sperms."
+      },
+      {
+        "id": "q31",
+        "text": "The fusion of haploid male and female gametes to form a zygote is called____.",
+        "options": ["Fertilisation", "Pre-fertilisation", "Post-fertilisation", "All of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Fertilisation is the fusion of haploid male and female gametes to form a zygote."
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following is a primary organ of the female reproductive system?",
+        "options": ["Vagina", "Uterus", "Ovary", "Testes"],
+        "correctOptionIndex": 2,
+        "explanation": "The ovary is a primary organ of the female reproductive system."
+      },
+      {
+        "id": "q33",
+        "text": "During embryonic development, which of the following organs is formed first?",
+        "options": ["Skin", "Brain", "Heart", "Neural tube"],
+        "correctOptionIndex": 3,
+        "explanation": "The neural tube is formed first during embryonic development."
+      },
+      {
+        "id": "q34",
+        "text": "A complete pregnancy period lasts for______.",
+        "options": ["30 to 40 weeks", "32 to 42 weeks", "35 to 40 weeks", "38 to 40 weeks"],
+        "correctOptionIndex": 3,
+        "explanation": "A complete pregnancy period lasts for 38 to 40 weeks."
+      },
+      {
+        "id": "q35",
+        "text": "In the female reproductive organ, the fetus develops in ______.",
+        "options": ["Ovary", "Vagina", "Uterus", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "The fetus develops in the uterus."
+      },
+      {
+        "id": "q36",
+        "text": "Which of the following are accessory glands found in the human male reproductive system?",
+        "options": ["Prostate gland", "Cowper’s gland", "Seminal vesicles", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "The prostate gland, Cowper’s gland, and seminal vesicles are accessory glands in the human male reproductive system."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following are the functions of the female reproductive system?",
+        "options": ["Manufacture eggs", "Nourish the developing baby not only before birth but after", "Provide an environment conducive to fertilisation and implantation", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "The female reproductive system manufactures eggs, nourishes the developing baby, and provides an environment conducive to fertilisation and implantation."
+      },
+      {
+        "id": "q38",
+        "text": "The formation of gametes and the transfer of gametes occurs in_______.",
+        "options": ["Fertilisation", "Pre-fertilisation", "Post-fertilisation", "External-fertilisation"],
+        "correctOptionIndex": 1,
+        "explanation": "The formation and transfer of gametes occur during pre-fertilisation."
+      },
+      {
+        "id": "q39",
+        "text": "The cell differentiates and modifies accordingly during ______.",
+        "options": ["Fertilisation", "Embryogenesis", "Post-fertilisation", "External-fertilisation"],
+        "correctOptionIndex": 1,
+        "explanation": "The cell differentiates and modifies accordingly during embryogenesis."
+      },
+      {
+        "id": "q40",
+        "text": "How many hours are required for a sperm cell to fertilise an egg?",
+        "options": ["12 hours", "14 hours", "24 hours", "36 hours"],
+        "correctOptionIndex": 2,
+        "explanation": "It takes about 24 hours for a sperm cell to fertilise an egg."
+      },
+      {
+        "id": "q41",
+        "text": "During this stage, the mammalian embryo is embedded in the uterus.",
+        "options": ["The dilation stage", "The blastocyst stage", "The expulsion stage", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The mammalian embryo is embedded in the uterus during the blastocyst stage."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following statements is true about the ampullary-isthmic junction?",
+        "options": ["It is located between the ovary and the uterus", "It is the site where fertilisation of the ovum takes place", "It is a site where the first cleavage division of the zygote", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "The ampullary-isthmic junction is located between the ovary and the uterus, is the site where fertilisation of the ovum takes place, and is a site where the first cleavage division of the zygote occurs."
+      },
+      {
+        "id": "q43",
+        "text": "Androgens increase in both males and females during puberty. Which of the following secretes androgen in the testes?",
+        "options": ["Leydig cells", "Accessory ducts", "Bulbourethral glands", "All of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Leydig cells in the testes secrete androgens."
+      },
+      {
+        "id": "q44",
+        "text": "Which of the following statements is true about the sperm concentration?",
+        "options": ["The number of sperm in millions per milliliter of semen", "The analysis of the size, shape, and appearance of sperm", "The total percentage of sperm in a sample that is moving", "All of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Sperm concentration is measured as the number of sperm in millions per milliliter of semen."
+      },
+      {
+        "id": "q45",
+        "text": "_______ is also known as the proliferative phase.",
+        "options": ["Luteal phase", "Menstrual phase", "Follicular phase", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "The follicular phase is also known as the proliferative phase."
+      },
+      {
+        "id": "q46",
+        "text": "Which of the following reproductive organs is the copulatory organ in males?",
+        "options": ["Penis", "Urethra", "Epididymis", "Vas deferens"],
+        "correctOptionIndex": 0,
+        "explanation": "The penis is the copulatory organ in males."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following hormones provides the hormonal trigger to cause ovulation and the release of eggs from the ovary?",
+        "options": ["Estrogen", "Testosterone", "Luteinizing hormone (LH)", "All of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Luteinizing hormone (LH) provides the hormonal trigger to cause ovulation and the release of eggs from the ovary."
+      },
+      {
+        "id": "q48",
+        "text": "Which of the following hormones are only produced at the time of pregnancy?",
+        "options": ["Relaxin", "Human placental lactogen", "Human chorionic gonadotropin", "Both (B) and (C)"],
+        "correctOptionIndex": 3,
+        "explanation": "Relaxin, human placental lactogen, and human chorionic gonadotropin are hormones produced during pregnancy."
+      },
+      {
+        "id": "q49",
+        "text": "What is fetal development in the third month or first trimester?",
+        "options": ["The heart is formed", "Limbs and digits are formed", "Eyelashes and eyelids develop", "All the major organs are developed"],
+        "correctOptionIndex": 3,
+        "explanation": "All the major organs are developed by the third month or first trimester."
+      },
+      {
+        "id": "q50",
+        "text": "Which of the following statements is true about the colostrum - first formed (yellowish) milk from the mammary gland?",
+        "options": ["Colostrum has a high amount of bioactive compounds", "Colostrum helps in the activation of a newborn’s immune system", "Colostrum contains antibodies to protect the newborn against disease and infections", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "Colostrum has a high amount of bioactive compounds, helps in the activation of a newborn’s immune system, and contains antibodies to protect the newborn against disease and infections."
+      },
+      {
+        "id": "q51",
+        "text": "According to the World Health Organization (WHO), adolescence is from _____ to ____ years of age.",
+        "options": ["8 to 16", "10 to 18", "10 to 19", "10 to 20"],
+        "correctOptionIndex": 2,
+        "explanation": "According to the World Health Organization (WHO), adolescence is from 10 to 19 years of age."
+      },
+      {
+        "id": "q52",
+        "text": "Which of the following male reproductive organs stores spermatozoa?",
+        "options": ["Penis", "Urethra", "Epididymis", "Vas deferens"],
+        "correctOptionIndex": 2,
+        "explanation": "The epididymis stores spermatozoa."
+      },
+      {
+        "id": "q53",
+        "text": "Which of the following hormones are responsible for forming and maturing of sperms and eggs in humans?",
+        "options": ["Estrogen", "Testosterone", "Luteinizing hormone (LH)", "Both (A) and (B)"],
+        "correctOptionIndex": 3,
+        "explanation": "Estrogen and testosterone are responsible for forming and maturing of sperms and eggs in humans."
+      },
+      {
+        "id": "q54",
+        "text": "Which of the following female reproductive organs is called the site of fertilisation?",
+        "options": ["Ovary", "Uterus", "Vagina", "Oviduct"],
+        "correctOptionIndex": 3,
+        "explanation": "The oviduct is the site of fertilisation."
+      },
+      {
+        "id": "q55",
+        "text": "The onset of menstruation in a female is called______.",
+        "options": ["Menarche", "Menopause", "Menstrual cycle", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The onset of menstruation in a female is called menarche."
+      },
+      {
+        "id": "q56",
+        "text": "This fixing of the embryo in the wall of the uterus is called_____.",
+        "options": ["Copulation", "Implantation", "Fertilisation", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The fixing of the embryo in the wall of the uterus is called implantation."
+      },
+      {
+        "id": "q57",
+        "text": "The female reproductive system consists of _________",
+        "options": ["Testes", "Urethra", "A pair of epididymis", "A pair of Fallopian tubes"],
+        "correctOptionIndex": 3,
+        "explanation": "The female reproductive system consists of a pair of Fallopian tubes."
+      },
+      {
+        "id": "q58",
+        "text": "Which of the following fluid is found surrounding the developing embryo?",
+        "options": ["Seminal fluid", "Alkaline fluid", "Amniotic fluid", "Both (A) and (B)"],
+        "correctOptionIndex": 2,
+        "explanation": "Amniotic fluid is found surrounding the developing embryo."
+      },
+      {
+        "id": "q59",
+        "text": "Which of the following hormones are responsible for attaining reproductive maturity?",
+        "options": ["Estrogen", "Luteinizing hormone (LH)", "Follicle-stimulating hormone (FSH)", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "Estrogen, luteinizing hormone (LH), and follicle-stimulating hormone (FSH) are responsible for attaining reproductive maturity."
+      },
+      {
+        "id": "q60",
+        "text": "Which of the following hormones are secreted by the testes and ovary?",
+        "options": ["Estrogen", "Testosterone", "Luteinizing hormone (LH)", "Both (A) and (C)"],
+        "correctOptionIndex": 3,
+        "explanation": "Estrogen and luteinizing hormone (LH) are secreted by the testes and ovary."
+      },
+      {
+        "id": "q61",
+        "text": "Which of the following are functions of vas deferens?",
+        "options": ["Developing embryo", "Transports mature sperm to the urethra in preparation for ejaculation", "Transporting spermatozoa from the epididymis to the ejaculatory ducts", "Both (B) and (C)"],
+        "correctOptionIndex": 3,
+        "explanation": "The vas deferens transports mature sperm to the urethra in preparation for ejaculation and transports spermatozoa from the epididymis to the ejaculatory ducts."
+      },
+      {
+        "id": "q62",
+        "text": "Which of the following hormones is involved in the maturation of the egg?",
+        "options": ["Estrogen", "Testosterone", "Luteinizing hormone", "All of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Luteinizing hormone is involved in the maturation of the egg."
+      },
+      {
+        "id": "q63",
+        "text": "Which of the following hormones is involved in the contractions of the uterus during delivery of the baby?",
+        "options": ["Estrogen", "Oxytocin", "Testosterone", "Both (A) and (C)"],
+        "correctOptionIndex": 1,
+        "explanation": "Oxytocin is involved in the contractions of the uterus during delivery of the baby."
+      },
+      {
+        "id": "q64",
+        "text": "Which of the following hormones stimulates the maturation of primordial germ cells in both males and females?",
+        "options": ["Estrogen", "Testosterone", "Luteinizing hormone", "Follicle-stimulating hormone"],
+        "correctOptionIndex": 3,
+        "explanation": "Follicle-stimulating hormone stimulates the maturation of primordial germ cells in both males and females."
+      },
+      {
+        "id": "q65",
+        "text": "How many blastomeres are found in the morula?",
+        "options": ["8 to 10 blastomeres", "8 to 12 blastomeres", "8 to 15 blastomeres", "8 to 16 blastomeres"],
+        "correctOptionIndex": 3,
+        "explanation": "The morula consists of 8 to 16 blastomeres."
+      },
+      {
+        "id": "q66",
+        "text": "Most of the major organ systems are usually developed by the end of ____ weeks.",
+        "options": ["12", "14", "16", "20"],
+        "correctOptionIndex": 0,
+        "explanation": "Most of the major organ systems are usually developed by the end of 12 weeks."
+      },
+      {
+        "id": "q67",
+        "text": "Sperm production begins in the",
+        "options": ["seminiferous tubules", "epididymis", "vas deferens", "ejaculatory duct"],
+        "correctOptionIndex": 0,
+        "explanation": "Sperm production begins in the seminiferous tubules."
+      },
+      {
+        "id": "q68",
+        "text": "The cell produced by fertilization is called",
+        "options": ["gamete", "embryo", "fetus", "zygote"],
+        "correctOptionIndex": 3,
+        "explanation": "The cell produced by fertilization is called a zygote."
+      },
+      {
+        "id": "q69",
+        "text": "The production of testosterone in the interstitial cells is stimulated by",
+        "options": ["inhibin", "luteinizing hormone", "follicle-stimulating hormone", "Progesterone"],
+        "correctOptionIndex": 1,
+        "explanation": "The production of testosterone in the interstitial cells is stimulated by luteinizing hormone."
+      },
+      {
+        "id": "q70",
+        "text": "Sperm maturation occurs in the",
+        "options": ["seminiferous tubules", "epididymis", "vas deferens", "urethra"],
+        "correctOptionIndex": 1,
+        "explanation": "Sperm maturation occurs in the epididymis."
+      },
+      {
+        "id": "q71",
+        "text": "The layer of the uterine wall that is shed during menstruation is the",
+        "options": ["Endometrium", "myometrium", "epimetrium", "none of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The endometrium is the layer of the uterine wall that is shed during menstruation."
+      },
+      {
+        "id": "q72",
+        "text": "The external genitalia of the female are collectively called the",
+        "options": ["labia", "vulva", "clitoris", "mons pubis"],
+        "correctOptionIndex": 1,
+        "explanation": "The external genitalia of the female are collectively called the vulva."
+      },
+      {
+        "id": "q73",
+        "text": "The hormone that works with estrogen to prepare the endometrium for implantation of a fertilized egg is",
+        "options": ["LH", "FSH", "ADH", "progesterone"],
+        "correctOptionIndex": 3,
+        "explanation": "Progesterone works with estrogen to prepare the endometrium for implantation of a fertilized egg."
+      },
+      {
+        "id": "q74",
+        "text": "The average menstrual cycle is",
+        "options": ["14 days", "18 days", "24 days", "28 days"],
+        "correctOptionIndex": 3,
+        "explanation": "The average menstrual cycle is 28 days."
+      },
+      {
+        "id": "q75",
+        "text": "The structure between the uterus and the vagina is the",
+        "options": ["uterine tube", "cervix", "vulva", "hymen"],
+        "correctOptionIndex": 1,
+        "explanation": "The structure between the uterus and the vagina is the cervix."
+      },
+      {
+        "id": "q76",
+        "text": "The hormone that stimulates uterine contractions is",
+        "options": ["oxytocin", "estrogen", "gonadotropin-releasing hormone", "Progesterone"],
+        "correctOptionIndex": 0,
+        "explanation": "Oxytocin stimulates uterine contractions."
+      },
+      {
+        "id": "q77",
+        "text": "Seven days after ovulation, pituitary secretion of luteinizing hormone (LH) decreases rapidly. What is the cause of this decrease in secretion?",
+        "options": ["The anterior pituitary gland becomes unresponsive to the stimulatory effect of gonadotropin-releasing hormone (GnRH)", "Estrogen from the developing follicles exerts a feedback inhibition on the hypothalamus", "The rise in body temperature inhibits hypothalamic release of GnRH", "Secretion of estrogen and progesterone by the corpus luteum suppresses hypothalamic secretion of GnRH and pituitary secretion of LH", "None of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Secretion of estrogen and progesterone by the corpus luteum suppresses hypothalamic secretion of GnRH and pituitary secretion of LH."
+      },
+      {
+        "id": "q78",
+        "text": "Within minutes following a normal delivery, flow through the foramen ovale decreases dramatically. What is the cause of this change?",
+        "options": ["Increased formation of prostaglandin E2 in the endocardium", "Increased rate of flow through the pulmonary artery", "Increased left atrial pressure", "Increased right atrial pressure", "Increased Po2"],
+        "correctOptionIndex": 2,
+        "explanation": "Increased left atrial pressure causes a decrease in flow through the foramen ovale."
+      },
+      {
+        "id": "q79",
+        "text": "One treatment for erectile dysfunction requires the injection of a substance into the corpora cavernosa of the penis. The injection of which of the following causes an erection?",
+        "options": ["Norepinephrine", "A substance that inhibits formation of nitric oxide", "Thromboxane A2, which is a vasoconstrictor prostaglandin", "Angiotensin II", "None of the above"],
+        "correctOptionIndex": 4,
+        "explanation": "None of the listed substances cause an erection; instead, substances that increase blood flow to the penis, such as nitric oxide, are used."
+      },
+      {
+        "id": "q80",
+        "text": "A young woman is given daily injections of a substance beginning on the 16th day of her normal menstrual cycle and continuing for 3 weeks. As long as the injections continue, she does not menstruate. The injected substance could be which of the following?",
+        "options": ["Testosterone", "FSH", "An inhibitor of progesterone’s actions", "A prostaglandin E2 inhibitor", "HCG"],
+        "correctOptionIndex": 4,
+        "explanation": "HCG has the same stimulatory effect as LH on the corpus luteum, preventing menstruation."
+      },
+      {
+        "id": "q81",
+        "text": "After birth, the pressure in the pulmonary artery decreases greatly. What is the cause of this?",
+        "options": ["Systemic arterial pressure increases", "Ductus arteriosus closes", "Left ventricular pressure increases", "Pulmonary vascular resistance decreases"],
+        "correctOptionIndex": 3,
+        "explanation": "Pulmonary vascular resistance decreases after birth, leading to a decrease in pulmonary artery pressure."
+      },
+      {
+        "id": "q82",
+        "text": "If a radioimmunoassay is properly conducted and the amount of radioactive hormone bound to antibody is low, this would indicate which of the following?",
+        "options": ["Plasma levels of endogenous hormone are high", "Plasma levels of endogenous hormone are low", "More antibody is needed", "Less radioactive hormone is needed"],
+        "correctOptionIndex": 0,
+        "explanation": "A low amount of radioactive hormone bound to antibody indicates high plasma levels of endogenous hormone."
+      },
+      {
+        "id": "q83",
+        "text": "Spermatogenesis is regulated by a negative feedback control system in which follicle-stimulating hormone (FSH) stimulates the steps in sperm cell formation. What is the negative feedback signal associated with sperm cell production that inhibits pituitary formation of FSH?",
+        "options": ["Testosterone", "Inhibin", "Estrogen", "Luteinizing hormone"],
+        "correctOptionIndex": 1,
+        "explanation": "Inhibin provides the negative feedback signal that inhibits pituitary formation of FSH."
+      },
+      {
+        "id": "q84",
+        "text": "During the 12-hr period preceding ovulation, which of the following is true?",
+        "options": ["The plasma concentration of estrogen is rising", "A surge of luteinizing hormone is secreted from the pituitary", "The surge occurs immediately after the formation of the corpus luteum", "The surge followed immediately by a fall in the plasma concentration of progesterone", "The number of developing follicles is increasing"],
+        "correctOptionIndex": 1,
+        "explanation": "A surge of luteinizing hormone is secreted from the pituitary during the 12-hr period preceding ovulation."
+      },
+      {
+        "id": "q85",
+        "text": "When do progesterone levels rise to their highest point during the female hormonal cycle?",
+        "options": ["Between ovulation and the beginning of menstruation", "Immediately before ovulation", "When the blood concentration of luteinizing hormone is at its highest point", "When 12 primary follicles are developing to the antral stage"],
+        "correctOptionIndex": 0,
+        "explanation": "Progesterone levels rise to their highest point between ovulation and the beginning of menstruation."
+      },
+      {
+        "id": "q86",
+        "text": "Estrogen is required for normal reproductive function in the male. Where is the principal site of estrogen synthesis in the male?",
+        "options": ["Leydig cells", "Osteoblasts", "Liver cells", "Prostate cells"],
+        "correctOptionIndex": 2,
+        "explanation": "The principal site of estrogen synthesis in the male is the liver cells."
+      },
+      {
+        "id": "q87",
+        "text": "A professional athlete in her mid-20s has not had a menstrual cycle for 5 years, although a bone density scan revealed normal skeletal mineralization. Which of the following facts elicited during the taking of her medical history may explain these observations?",
+        "options": ["She consumes a high-carbohydrate diet", "Her grandmother suffered a hip fracture at age 79", "Her blood pressure is greater than normal", "Her plasma estrogen concentration is very low", "She has been taking anabolic steroid supplements for 5 years"],
+        "correctOptionIndex": 4,
+        "explanation": "Anabolic steroid supplements can disrupt the menstrual cycle."
+      },
+      {
+        "id": "q88",
+        "text": "In the circulatory system of a fetus, which of the following is greater before birth than after birth?",
+        "options": ["Arterial Po2", "Right atrial pressure", "Aortic pressure", "Left ventricular pressure"],
+        "correctOptionIndex": 1,
+        "explanation": "Right atrial pressure is greater before birth than after birth."
+      },
+      {
+        "id": "q89",
+        "text": "In the following figure, which lines most likely reflect the responses in a patient with nephrogenic diabetes insipidus?",
+        "options": ["A and C", "A and D", "B and C", "B and D"],
+        "correctOptionIndex": 1,
+        "explanation": "Lines A and D most likely reflect the responses in a patient with nephrogenic diabetes insipidus."
+      },
+      {
+        "id": "q90",
+        "text": "Which of the following is greater after birth than before birth?",
+        "options": ["Flow through the foramen ovale", "Pressure in the right atrium", "Flow through the ductus arteriosus", "Aortic pressure"],
+        "correctOptionIndex": 3,
+        "explanation": "Aortic pressure is greater after birth than before birth."
+      },
+      {
+        "id": "q91",
+        "text": "In order for male differentiation to occur during embryonic development, testosterone must be secreted from the testes. What stimulates the secretion of testosterone during embryonic development?",
+        "options": ["Luteinizing hormone from the maternal pituitary gland", "Human chorionic gonadotropin", "Inhibin from the corpus luteum", "Gonadotropin-releasing hormone from the embryo’s hypothalamus"],
+        "correctOptionIndex": 1,
+        "explanation": "Human chorionic gonadotropin stimulates the secretion of testosterone during embryonic development."
+      },
+      {
+        "id": "q92",
+        "text": "As menstruation ends estrogen levels in the blood rise rapidly. What is the source of the estrogen?",
+        "options": ["Corpus luteum", "Developing follicles", "Endometrium", "Stromal cells of the ovaries", "Anterior pituitary gland"],
+        "correctOptionIndex": 1,
+        "explanation": "The source of the estrogen is the developing follicles."
+      },
+      {
+        "id": "q93",
+        "text": "A female athlete who took testosterone-like steroids for several months stopped having normal menstrual cycles. What is the best explanation for this observation?",
+        "options": ["Testosterone stimulates inhibin production from the corpus luteum", "Testosterone binds to receptors in the endometrium, resulting in the endometrium’s failure to develop during the normal cycle", "Testosterone binds to receptors in the anterior pituitary that stimulate the secretion of follicle-stimulating hormone (FSH) and luteinizing hormone (LH)", "Testosterone inhibits the hypothalamic secretion of gonadotropin-releasing hormone and the pituitary secretion of LH and FSH"],
+        "correctOptionIndex": 3,
+        "explanation": "Testosterone inhibits the hypothalamic secretion of gonadotropin-releasing hormone and the pituitary secretion of LH and FSH."
+      },
+      {
+        "id": "q94",
+        "text": "Which of the following decreases the resistance in the arteries leading to the sinuses of the penis?",
+        "options": ["Stimulation of the sympathetic nerves innervating the arteries", "Nitric oxide", "Inhibition of activity of the parasympathetic nerves leading to the arteries", "All of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Nitric oxide decreases the resistance in the arteries leading to the sinuses of the penis."
+      },
+      {
+        "id": "q95",
+        "text": "A man is taking a number of medications, one of which appears to be interfering with the emission phase of the sexual act. Which of the following medications could cause this problem?",
+        "options": ["A medication that prolongs the duration of action of nitric oxide", "A medication that blocks the smooth muscle receptors for nitric oxide", "A medication that increases the release of nitric oxide", "A testosterone-like androgen compound", "An inhibitor of beta-adrenergic nervous system receptors"],
+        "correctOptionIndex": 4,
+        "explanation": "An inhibitor of beta-adrenergic nervous system receptors could interfere with the emission phase of the sexual act."
+      },
+      {
+        "id": "q96",
+        "text": "Why is milk produced only after delivery, not before?",
+        "options": ["Levels of luteinizing hormone and follicle-stimulating hormone are too low during pregnancy to support milk production", "High levels of progesterone and estrogen during pregnancy suppress milk production", "The alveolar cells of the breast do not reach maturity until after delivery", "High levels of oxytocin are required for milk production to begin, and oxytocin is not secreted until the baby stimulates the nipple"],
+        "correctOptionIndex": 1,
+        "explanation": "High levels of progesterone and estrogen during pregnancy suppress milk production."
+      },
+      {
+        "id": "q97",
+        "text": "If a woman has a tumor secreting large amounts of estrogen from the adrenal gland, which of the following will occur?",
+        "options": ["Progesterone levels in the blood will be very low", "Her luteinizing hormone secretion rate will be totally suppressed", "She will not have normal menstrual cycles", "Her bones will be normally calcified", "All of the above"],
+        "correctOptionIndex": 4,
+        "explanation": "All of the above will occur if a woman has a tumor secreting large amounts of estrogen from the adrenal gland."
+      },
+      {
+        "id": "q98",
+        "text": "Why is it important to feed newborn infants every few hours?",
+        "options": ["The hepatic capacity to store and synthesize glycogen and glucose is not adequate to maintain the plasma glucose concentration in a normal range for more than a few hours after feeding", "If adequate fluid is not ingested frequently, the plasma protein concentration will rise to greater than normal levels within a few hours", "The function of the gastrointestinal system is poorly developed and can be improved by keeping food in the stomach at all times", "The hepatic capacity to form plasma proteins is minimal and requires the constant availability of amino acids from food to avoid hypoproteinemic edema"],
+        "correctOptionIndex": 0,
+        "explanation": "The hepatic capacity to store and synthesize glycogen and glucose is not adequate to maintain the plasma glucose concentration in a normal range for more than a few hours after feeding."
+      },
+      {
+        "id": "q99",
+        "text": "A 20-year-old woman is not having menstrual cycles. Her plasma progesterone concentration is found to be minimal. What is the explanation for the low level of progesterone?",
+        "options": ["LH secretion rate is elevated", "LH secretion rate is suppressed", "FSH secretion rate is suppressed", "No corpus luteum is present", "High inhibin concentration in the plasma has suppressed progesterone synthesis"],
+        "correctOptionIndex": 3,
+        "explanation": "No corpus luteum is present, leading to a minimal plasma progesterone concentration."
+      },
+      {
+        "id": "q100",
+        "text": "Which organ is most often damaged by regularly drinking too much alcohol?",
+        "options": ["Heart", "Liver", "Pancreas", "Stomach"],
+        "correctOptionIndex": 1,
+        "explanation": "The liver is most often damaged by regularly drinking too much alcohol."
+      },
+      {
+        "id": "q101",
+        "text": "Which organ breaks down heroin and alcohol?",
+        "options": ["Bladder", "Brain", "Kidney", "Liver"],
+        "correctOptionIndex": 3,
+        "explanation": "The liver breaks down heroin and alcohol."
+      },
+      {
+        "id": "q102",
+        "text": "Capillaries near the surface of the skin become wider after drinking large amounts of alcohol. Why does this cause the body temperature to drop?",
+        "options": ["It allows heat to be lost rapidly from the skin", "It causes vasoconstriction", "It prevents vasodilation", "It stops the person from sweating"],
+        "correctOptionIndex": 0,
+        "explanation": "Widening of capillaries near the surface of the skin allows heat to be lost rapidly from the skin, causing the body temperature to drop."
+      },
+      {
+        "id": "q103",
+        "text": "Cilia are present on the surface of the cells of the trachea. The cilia of a smoker work less effectively than those of a non-smoker. How does this affect the smoker?",
+        "options": ["Less carbon dioxide is released", "Less oxygen is released", "More bacteria enter the lungs", "More mucus is removed from the lungs"],
+        "correctOptionIndex": 2,
+        "explanation": "Less effective cilia in the trachea allow more bacteria to enter the lungs."
+      },
+      {
+        "id": "q104",
+        "text": "Which component of cigarette smoke is most likely to cause lung cancer?",
+        "options": ["Carbon dioxide", "Carbon monoxide", "Nicotine", "Tar"],
+        "correctOptionIndex": 3,
+        "explanation": "Tar is most likely to cause lung cancer."
+      },
+      {
+        "id": "q105",
+        "text": "Which statement about antibiotics is NOT correct?",
+        "options": ["Antibiotics are used to treat diseases caused by viruses", "Some antibiotics are produced by fungi", "Some bacteria are resistant to antibiotics", "When taking antibiotics for an infection, the treatment should be completed"],
+        "correctOptionIndex": 0,
+        "explanation": "Antibiotics are not used to treat diseases caused by viruses."
+      },
+      {
+        "id": "q106",
+        "text": "Possible effects of drug abuse include:",
+        "options": ["Addiction", "Reduced self-control", "Severe withdrawal symptoms"],
+        "correctOptionIndex": 0,
+        "explanation": "Possible effects of drug abuse include addiction, reduced self-control, and severe withdrawal symptoms."
+      },
+      {
+        "id": "q107",
+        "text": "A woman has been smoking heavily for many years. Which statement could NOT be correct?",
+        "options": ["Her arteries are blocked with tar", "She is addicted to nicotine", "The cilia in the trachea have been destroyed", "The surface area of the lungs is reduced"],
+        "correctOptionIndex": 0,
+        "explanation": "Her arteries are not blocked with tar."
+      },
+      {
+        "id": "q108",
+        "text": "The oxygen-carrying capacity of the blood of smokers is less than that of non-smokers. Which component of cigarette smoke causes this?",
+        "options": ["Nicotine", "Smoke particles", "Tar", "Carbon monoxide"],
+        "correctOptionIndex": 3,
+        "explanation": "Carbon monoxide reduces the oxygen-carrying capacity of the blood."
+      },
+      {
+        "id": "q109",
+        "text": "What conclusion can be drawn from the graph showing the effect of an antibiotic treatment on bacterial populations?",
+        "options": ["Antibiotics are effective against viral and bacterial infections", "Antibiotics cause reduction division in bacteria", "Antibiotics take ten days to kill all bacteria", "Before the start of antibiotic treatment, the bacterial population was rising"],
+        "correctOptionIndex": 3,
+        "explanation": "Before the start of antibiotic treatment, the bacterial population was rising."
+      },
+      {
+        "id": "q110",
+        "text": "Which two statements describe the effects of smoking cigarettes?",
+        "options": ["Cilia beat more quickly", "Cilia beat more slowly", "Goblet cells stop producing mucus", "Goblet cells produce more mucus"],
+        "correctOptionIndex": 3,
+        "explanation": "Cilia beat more slowly and goblet cells produce more mucus."
+      },
+      {
+        "id": "q111",
+        "text": "In which part of the body do drugs break down?",
+        "options": ["Brain", "Heart", "Kidneys", "Liver"],
+        "correctOptionIndex": 3,
+        "explanation": "Drugs break down in the liver."
+      },
+      {
+        "id": "q112",
+        "text": "In which organ is alcohol broken down?",
+        "options": ["Brain", "Kidney", "Liver", "Stomach"],
+        "correctOptionIndex": 2,
+        "explanation": "Alcohol is broken down in the liver."
+      },
+      {
+        "id": "q113",
+        "text": "Capillaries near the surface of the skin become wider after drinking large amounts of alcohol. Why does this cause the body temperature to drop?",
+        "options": ["It allows heat to be lost rapidly from the skin", "It causes vasoconstriction", "It prevents vasodilation", "It stops the person from sweating"],
+        "correctOptionIndex": 0,
+        "explanation": "Widening of capillaries near the surface of the skin allows heat to be lost rapidly from the skin, causing the body temperature to drop."
+      },
+      {
+        "id": "q114",
+        "text": "Cilia are present on the surface of the cells of the trachea. The cilia of a smoker work less effectively than those of a non-smoker. How does this affect the smoker?",
+        "options": ["Less carbon dioxide is released", "Less oxygen is released", "More bacteria enter the lungs", "More mucus is removed from the lungs"],
+        "correctOptionIndex": 2,
+        "explanation": "Less effective cilia in the trachea allow more bacteria to enter the lungs."
+      },
+      {
+        "id": "q115",
+        "text": "Which component of cigarette smoke is most likely to cause lung cancer?",
+        "options": ["Carbon dioxide", "Carbon monoxide", "Nicotine", "Tar"],
+        "correctOptionIndex": 3,
+        "explanation": "Tar is most likely to cause lung cancer."
+      },
+      {
+        "id": "q116",
+        "text": "Besides chlamydia, which sexually transmitted infection can result in burning or painful sensation during urination?",
+        "options": ["Herpes simplex virus", "Human papilloma virus", "Gonorrhea", "Syphilis"],
+        "correctOptionIndex": 2,
+        "explanation": "Gonorrhea can result in burning or painful sensation during urination."
+      },
+      {
+        "id": "q117",
+        "text": "Which sexually transmitted infection can result in warts?",
+        "options": ["Herpes simplex virus", "Pubic lice", "Syphilis", "Human papilloma virus"],
+        "correctOptionIndex": 3,
+        "explanation": "Human papilloma virus can result in warts."
+      },
+      {
+        "id": "q118",
+        "text": "Regarding sexually transmitted diseases",
+        "options": ["Shigella species can be spread by sexual contact", "The initial site of infection for a sexually transmitted infection may be the oropharynx", "The organisms responsible tend to be short-lived outside the host", "Neonatal herpes simplex virus infection is much more likely to cause visceral disease than is infection acquired later in life", "All of the above are true"],
+        "correctOptionIndex": 4,
+        "explanation": "All of the above statements are true regarding sexually transmitted diseases."
+      },
+      {
+        "id": "q119",
+        "text": "Which of the following best describes the replication strategy of retroviruses like HIV?",
+        "options": ["Directly translating viral RNA into proteins", "Using reverse transcriptase to convert RNA into DNA before integration into the host genome", "Replicating in the cytoplasm without a DNA intermediate", "Using host ribosomes to transcribe DNA into viral RNA"],
+        "correctOptionIndex": 1,
+        "explanation": "Retroviruses like HIV use reverse transcriptase to convert RNA into DNA before integration into the host genome."
+      },
+      {
+        "id": "q120",
+        "text": "Which of the following viruses is primarily transmitted through the fecal-oral route?",
+        "options": ["Hepatitis B virus", "Human immunodeficiency virus (HIV)", "Hepatitis A virus", "Human papillomavirus (HPV)"],
+        "correctOptionIndex": 2,
+        "explanation": "Hepatitis A virus is primarily transmitted through the fecal-oral route."
+      },
+      {
+        "id": "q121",
+        "text": "What is the primary function of the HIV protein gp120?",
+        "options": ["Reverse transcription of viral RNA", "Integration of viral DNA into the host genome", "Recognition and binding to the CD4 receptor on host cells", "Cleavage of viral polyproteins"],
+        "correctOptionIndex": 2,
+        "explanation": "The HIV protein gp120 is responsible for recognition and binding to the CD4 receptor on host cells."
+      },
+      {
+        "id": "q122",
+        "text": "Which viral infection is associated with the development of cervical cancer?",
+        "options": ["Epstein-Barr virus", "Human papillomavirus (HPV)", "Hepatitis C virus", "Influenza virus"],
+        "correctOptionIndex": 1,
+        "explanation": "Human papillomavirus (HPV) is associated with the development of cervical cancer."
+      },
+      {
+        "id": "q123",
+        "text": "Why is it difficult to develop a vaccine against HIV?",
+        "options": ["HIV does not have a protein coat that can be targeted", "HIV rapidly integrates into the host genome and remains latent", "HIV lacks a reverse transcriptase enzyme", "HIV only infects animals, not humans"],
+        "correctOptionIndex": 1,
+        "explanation": "HIV rapidly integrates into the host genome and remains latent, making it difficult to develop a vaccine."
+      },
+      {
+        "id": "q124",
+        "text": "Which of the following best explains why influenza viruses can cause seasonal epidemics?",
+        "options": ["They have a stable genome with little genetic variation", "Antigenic drift and antigenic shift lead to immune evasion", "They infect only immunocompromised individuals", "Their transmission is strictly limited to direct blood contact"],
+        "correctOptionIndex": 1,
+        "explanation": "Antigenic drift and antigenic shift lead to immune evasion, allowing influenza viruses to cause seasonal epidemics."
+      },
+      {
+        "id": "q125",
+        "text": "Which type of viral hepatitis is most commonly associated with chronic liver disease and hepatocellular carcinoma?",
+        "options": ["Hepatitis A", "Hepatitis B", "Hepatitis D", "Hepatitis E"],
+        "correctOptionIndex": 1,
+        "explanation": "Hepatitis B is most commonly associated with chronic liver disease and hepatocellular carcinoma."
+      },
+      {
+        "id": "q126",
+        "text": "What is the mechanism of action of nucleoside reverse transcriptase inhibitors (NRTIs) in HIV treatment?",
+        "options": ["They bind directly to the reverse transcriptase enzyme and inhibit its function", "They prevent viral RNA from entering the host cell", "They mimic natural nucleotides and cause premature termination of DNA synthesis", "They inhibit viral protease, preventing the maturation of viral particles"],
+        "correctOptionIndex": 2,
+        "explanation": "NRTIs mimic natural nucleotides and cause premature termination of DNA synthesis."
+      },
+      {
+        "id": "q127",
+        "text": "What is the major role of HA (hemagglutinin) in influenza virus infection?",
+        "options": ["It facilitates viral genome replication", "It cleaves sialic acid residues for viral release", "It binds to host cell receptors, enabling viral entry", "It integrates viral DNA into the host genome"],
+        "correctOptionIndex": 2,
+        "explanation": "HA binds to host cell receptors, enabling viral entry."
+      }
+    ]
+  }
+  

@@ -1,0 +1,751 @@
+{
+    "title": "Evolution",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 107,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Who is considered the father of evolution?",
+        "options": ["Gregor Mendel", "Charles Darwin", "Jean-Baptiste Lamarck", "Alfred Wallace"],
+        "correctOptionIndex": 1,
+        "explanation": "Charles Darwin is considered the father of evolution."
+      },
+      {
+        "id": "q2",
+        "text": "What is the primary mechanism of evolution according to Darwin?",
+        "options": ["Mutation", "Natural selection", "Genetic drift", "Artificial selection"],
+        "correctOptionIndex": 1,
+        "explanation": "Natural selection is the primary mechanism of evolution according to Darwin."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is NOT a type of natural selection?",
+        "options": ["Directional selection", "Stabilizing selection", "Random selection", "Disruptive selection"],
+        "correctOptionIndex": 2,
+        "explanation": "Random selection is not a type of natural selection."
+      },
+      {
+        "id": "q4",
+        "text": "The theory that organisms can pass on traits acquired during their lifetime was proposed by:",
+        "options": ["Darwin", "Mendel", "Lamarck", "Wallace"],
+        "correctOptionIndex": 2,
+        "explanation": "Lamarck proposed the theory of inheritance of acquired characteristics."
+      },
+      {
+        "id": "q5",
+        "text": "What is genetic drift?",
+        "options": ["The movement of genes between populations", "Random changes in allele frequency", "A type of natural selection", "The formation of new species"],
+        "correctOptionIndex": 1,
+        "explanation": "Genetic drift refers to random changes in allele frequency."
+      },
+      {
+        "id": "q6",
+        "text": "Which type of evidence supports evolution by comparing structures in different species?",
+        "options": ["Fossil evidence", "Comparative anatomy", "Biogeography", "Molecular biology"],
+        "correctOptionIndex": 1,
+        "explanation": "Comparative anatomy supports evolution by comparing structures in different species."
+      },
+      {
+        "id": "q7",
+        "text": "Structures that have the same function but evolved independently are called:",
+        "options": ["Homologous structures", "Vestigial structures", "Analogous structures", "Transitional structures"],
+        "correctOptionIndex": 2,
+        "explanation": "Analogous structures have the same function but evolved independently."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following provides the strongest molecular evidence for evolution?",
+        "options": ["Comparing fossils", "Studying embryonic development", "Analyzing DNA sequences", "Observing behavioral changes"],
+        "correctOptionIndex": 2,
+        "explanation": "Analyzing DNA sequences provides the strongest molecular evidence for evolution."
+      },
+      {
+        "id": "q9",
+        "text": "A vestigial structure is:",
+        "options": ["A structure that has no function in a species but was useful in ancestors", "A structure that has been recently evolved", "A highly specialized structure for survival", "A structure used for movement"],
+        "correctOptionIndex": 0,
+        "explanation": "A vestigial structure has no function in a species but was useful in ancestors."
+      },
+      {
+        "id": "q10",
+        "text": "Fossils provide evidence for evolution by showing:",
+        "options": ["The age of the Earth", "A record of past life forms and transitional species", "The genetic mutations of living organisms", "That evolution does not occur"],
+        "correctOptionIndex": 1,
+        "explanation": "Fossils provide a record of past life forms and transitional species."
+      },
+      {
+        "id": "q11",
+        "text": "A sudden change in allele frequency due to a natural disaster is an example of:",
+        "options": ["Gene flow", "Founder effect", "Genetic drift", "Artificial selection"],
+        "correctOptionIndex": 2,
+        "explanation": "A sudden change in allele frequency due to a natural disaster is an example of genetic drift."
+      },
+      {
+        "id": "q12",
+        "text": "When individuals migrate and introduce new alleles into a population, it is called:",
+        "options": ["Natural selection", "Gene flow", "Genetic drift", "Bottleneck effect"],
+        "correctOptionIndex": 1,
+        "explanation": "Gene flow occurs when individuals migrate and introduce new alleles into a population."
+      },
+      {
+        "id": "q13",
+        "text": "What is the primary source of genetic variation in populations?",
+        "options": ["Natural selection", "Gene flow", "Mutation", "Artificial selection"],
+        "correctOptionIndex": 2,
+        "explanation": "Mutation is the primary source of genetic variation in populations."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following is NOT necessary for natural selection to occur?",
+        "options": ["Variation in traits", "Heritability of traits", "Equal survival rates for all individuals", "Differential reproductive success"],
+        "correctOptionIndex": 2,
+        "explanation": "Equal survival rates for all individuals is not necessary for natural selection to occur."
+      },
+      {
+        "id": "q15",
+        "text": "The founder effect occurs when:",
+        "options": ["A new species evolves in a large population", "A small group starts a new population with limited genetic diversity", "Mutations create new genetic information", "Two species interbreed"],
+        "correctOptionIndex": 1,
+        "explanation": "The founder effect occurs when a small group starts a new population with limited genetic diversity."
+      },
+      {
+        "id": "q16",
+        "text": "When two populations can no longer interbreed and produce fertile offspring, it is called:",
+        "options": ["Genetic drift", "Natural selection", "Speciation", "Gene flow"],
+        "correctOptionIndex": 2,
+        "explanation": "Speciation occurs when two populations can no longer interbreed and produce fertile offspring."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following is an example of adaptive radiation?",
+        "options": ["A population goes extinct due to environmental changes", "A single species evolves into multiple species adapted to different environments", "Two species merge into one due to genetic similarities", "A mutation spreads evenly across a population"],
+        "correctOptionIndex": 1,
+        "explanation": "Adaptive radiation occurs when a single species evolves into multiple species adapted to different environments."
+      },
+      {
+        "id": "q18",
+        "text": "Geographic isolation can lead to:",
+        "options": ["Gene flow", "Sympatric speciation", "Allopatric speciation", "Artificial selection"],
+        "correctOptionIndex": 2,
+        "explanation": "Geographic isolation can lead to allopatric speciation."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following is an example of coevolution?",
+        "options": ["A predator and its prey evolving together", "A species adapting to a new environment", "Two unrelated species developing similar traits", "A mutation spreading through a population"],
+        "correctOptionIndex": 0,
+        "explanation": "Coevolution occurs when a predator and its prey evolve together."
+      },
+      {
+        "id": "q20",
+        "text": "The process in which humans selectively breed organisms for specific traits is called:",
+        "options": ["Natural selection", "Artificial selection", "Genetic drift", "Gene flow"],
+        "correctOptionIndex": 1,
+        "explanation": "Artificial selection is the process in which humans selectively breed organisms for specific traits."
+      },
+      {
+        "id": "q21",
+        "text": "Convergent evolution occurs when:",
+        "options": ["Different species evolve similar traits due to similar environments", "A single species evolves into multiple new species", "Traits disappear due to lack of use", "A species goes extinct"],
+        "correctOptionIndex": 0,
+        "explanation": "Convergent evolution occurs when different species evolve similar traits due to similar environments."
+      },
+      {
+        "id": "q22",
+        "text": "The first hominins appeared approximately:",
+        "options": ["10,000 years ago", "1 million years ago", "6 million years ago", "65 million years ago"],
+        "correctOptionIndex": 2,
+        "explanation": "The first hominins appeared approximately 6 million years ago."
+      },
+      {
+        "id": "q23",
+        "text": "The closest living relative to humans is:",
+        "options": ["Gorillas", "Chimpanzees", "Orangutans", "Lemurs"],
+        "correctOptionIndex": 1,
+        "explanation": "Chimpanzees are the closest living relatives to humans."
+      },
+      {
+        "id": "q24",
+        "text": "Which feature is most associated with bipedalism?",
+        "options": ["Large brain size", "Opposable thumbs", "Changes in the pelvis and spine", "Development of language"],
+        "correctOptionIndex": 2,
+        "explanation": "Changes in the pelvis and spine are most associated with bipedalism."
+      },
+      {
+        "id": "q25",
+        "text": "Which of the following hominin species was the first to use tools?",
+        "options": ["Homo sapiens", "Homo habilis", "Australopithecus afarensis", "Neanderthals"],
+        "correctOptionIndex": 1,
+        "explanation": "Homo habilis was the first hominin species to use tools."
+      },
+      {
+        "id": "q26",
+        "text": "The concept of punctuated equilibrium suggests that evolution:",
+        "options": ["Happens gradually over long periods of time", "Happens in rapid bursts followed by long periods of stability", "Occurs only through genetic drift", "Cannot be observed in real time"],
+        "correctOptionIndex": 1,
+        "explanation": "Punctuated equilibrium suggests that evolution happens in rapid bursts followed by long periods of stability."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following is an example of microevolution?",
+        "options": ["The emergence of mammals from reptiles", "The evolution of whales from land-dwelling ancestors", "The development of antibiotic resistance in bacteria", "The formation of new species in the Galápagos Islands"],
+        "correctOptionIndex": 2,
+        "explanation": "The development of antibiotic resistance in bacteria is an example of microevolution."
+      },
+      {
+        "id": "q28",
+        "text": "Which statement about evolution is FALSE?",
+        "options": ["Evolution is a scientific theory supported by evidence", "Individuals evolve during their lifetime", "Evolution can be observed in microorganisms", "Natural selection acts on genetic variation"],
+        "correctOptionIndex": 1,
+        "explanation": "Individuals do not evolve during their lifetime; populations evolve over generations."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following best describes the role of mutations in evolution?",
+        "options": ["They always have harmful effects", "They create genetic diversity that natural selection can act upon", "They prevent evolution from occurring", "They always lead to new species formation"],
+        "correctOptionIndex": 1,
+        "explanation": "Mutations create genetic diversity that natural selection can act upon."
+      },
+      {
+        "id": "q30",
+        "text": "Evolutionary biology helps in understanding:",
+        "options": ["The development of antibiotic-resistant bacteria", "The origin of genetic diseases", "The adaptation of species to climate change", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Evolutionary biology helps in understanding all of the above."
+      },
+      {
+        "id": "q31",
+        "text": "What is the most important element for the origin of life?",
+        "options": ["Water", "Oxygen", "Carbon", "Nitrogen"],
+        "correctOptionIndex": 0,
+        "explanation": "Water is essential for the origin of life, as the first life originated in the water of oceans."
+      },
+      {
+        "id": "q32",
+        "text": "The theory of spontaneous generation was rejected by which scientist?",
+        "options": ["Pasteur", "Lavoisier", "Kuhn", "Lamarck"],
+        "correctOptionIndex": 0,
+        "explanation": "Pasteur disproved spontaneous generation with his Germ Theory."
+      },
+      {
+        "id": "q33",
+        "text": "Which among the compounds were formed during the origin of life?",
+        "options": ["Urea, amino acid", "Urea, nucleic acid", "Proteins, nucleic acid", "Proteins, amino acid"],
+        "correctOptionIndex": 2,
+        "explanation": "Proteins and nucleic acid were the main compounds formed during the origin of life."
+      },
+      {
+        "id": "q34",
+        "text": "The name of the theory given by Louis Pasteur was called as _______",
+        "options": ["Cellular theory", "Recapitulation theory", "Germ theory of disease", "Pasteurization"],
+        "correctOptionIndex": 2,
+        "explanation": "Louis Pasteur proposed the Germ theory of disease."
+      },
+      {
+        "id": "q35",
+        "text": "Life originated on earth about _____",
+        "options": ["8 billion years ago", "5 billion years ago", "4 billion years ago", "3 billion years ago"],
+        "correctOptionIndex": 2,
+        "explanation": "Life originated on earth about 4 billion years ago."
+      },
+      {
+        "id": "q36",
+        "text": "What did Stanley Miller synthesize in his evolution experiment?",
+        "options": ["Virus", "Protein", "Cell", "Amino acid"],
+        "correctOptionIndex": 3,
+        "explanation": "Stanley Miller synthesized amino acids in his evolution experiment."
+      },
+      {
+        "id": "q37",
+        "text": "Nucleoproteins were the first substance to give sign of ______",
+        "options": ["Species", "Evolution", "Life", "Genes"],
+        "correctOptionIndex": 2,
+        "explanation": "Nucleoproteins were the first substance to give sign of life."
+      },
+      {
+        "id": "q38",
+        "text": "Life first originated in ______",
+        "options": ["Earth", "Air", "Water", "Soil"],
+        "correctOptionIndex": 2,
+        "explanation": "Life first originated in water."
+      },
+      {
+        "id": "q39",
+        "text": "Miller and Urey had performed an experiment to prove the origin of life. They took gases H2O and CH4 along with _______",
+        "options": ["N2 and H2O", "NH3 and H2", "CH4 and N2", "CO2 and NH3"],
+        "correctOptionIndex": 1,
+        "explanation": "Miller and Urey used NH3 and H2 along with H2O and CH4 in their experiment."
+      },
+      {
+        "id": "q40",
+        "text": "It is due to the phenomenon of the Big bang; the origin of life took place.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "The Big Bang theory explains the origin of the universe, not life."
+      },
+      {
+        "id": "q41",
+        "text": "At what temperature was the flask maintained in Miller’s experiment?",
+        "options": ["900°C", "800°C", "700°C", "600°C"],
+        "correctOptionIndex": 1,
+        "explanation": "The flask was maintained at 800°C in Miller’s experiment."
+      },
+      {
+        "id": "q42",
+        "text": "During the time of evolution, the possible energy sources were ______",
+        "options": ["Chlorophyll", "Green plants", "Bacteria", "U.V rays and lightning"],
+        "correctOptionIndex": 3,
+        "explanation": "U.V rays and lightning were possible energy sources during the time of evolution."
+      },
+      {
+        "id": "q43",
+        "text": "The first living form named protocell originated in the primitive oceans.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "The first living form named protocell originated in the primitive oceans."
+      },
+      {
+        "id": "q44",
+        "text": "During which period, origin of life took place?",
+        "options": ["Devonian", "Cenozoic", "Precambrian", "Mesozoic"],
+        "correctOptionIndex": 2,
+        "explanation": "The origin of life took place during the Precambrian period."
+      },
+      {
+        "id": "q45",
+        "text": "During which period, life didn’t exist?",
+        "options": ["Mesozoic", "Cambrian period", "Paleozoic period", "Azoic period"],
+        "correctOptionIndex": 3,
+        "explanation": "Life didn’t exist during the Azoic period."
+      },
+      {
+        "id": "q46",
+        "text": "During the origin of life, which of the following was absent in the atmosphere?",
+        "options": ["Methane", "Oxygen", "Hydrogen", "Ammonia"],
+        "correctOptionIndex": 1,
+        "explanation": "Oxygen was absent in the atmosphere during the origin of life."
+      },
+      {
+        "id": "q47",
+        "text": "“The organic compounds were the basis of life” were proved by?",
+        "options": ["Lamarck", "Darwin", "Mendel", "Stanley Miller and Harold C. Urey"],
+        "correctOptionIndex": 3,
+        "explanation": "Stanley Miller and Harold C. Urey proved that organic compounds were the basis of life."
+      },
+      {
+        "id": "q48",
+        "text": "What is the time gap between formation of Earth and origin of life?",
+        "options": ["1 billion years", "0.5 billion years", "4 billion years", "4.5 billion years"],
+        "correctOptionIndex": 1,
+        "explanation": "The time gap between the formation of Earth and the origin of life is about 0.5 billion years."
+      },
+      {
+        "id": "q49",
+        "text": "The primitive atmosphere was reducing since ______",
+        "options": ["Hydrogen atoms are very few", "Hydrogen atoms were active and many in number", "Helium atoms were more", "Oxygen atoms were more"],
+        "correctOptionIndex": 1,
+        "explanation": "The primitive atmosphere was reducing since hydrogen atoms were active and many in number."
+      },
+      {
+        "id": "q50",
+        "text": "Which among the biologists, gave the most acceptable biochemical theory ______",
+        "options": ["Oparin", "Urey", "Darwin", "Lamarck"],
+        "correctOptionIndex": 0,
+        "explanation": "Oparin gave the most acceptable biochemical theory."
+      },
+      {
+        "id": "q51",
+        "text": "Absence of oxygen in earth, made the atmosphere reducing. But it later became oxidizing in nature due to the emergence of ________",
+        "options": ["Angiosperms", "Gymnosperms", "Eukaryotic algae", "Cyanobacteria"],
+        "correctOptionIndex": 3,
+        "explanation": "The atmosphere became oxidizing in nature due to the emergence of cyanobacteria."
+      },
+      {
+        "id": "q52",
+        "text": "Which scientist called water of the primitive sea as pre biotic soup?",
+        "options": ["Haldane", "Oparin", "Mendel", "Stevens"],
+        "correctOptionIndex": 0,
+        "explanation": "Haldane called water of the primitive sea as pre biotic soup."
+      },
+      {
+        "id": "q53",
+        "text": "Which of the following was not included in theory of special creation?",
+        "options": ["All the living organisms that see today were created as such", "The diversity was always the same since creation and will be the same in future", "The earth is about 4000 years old", "The solar system came from a massive body"],
+        "correctOptionIndex": 3,
+        "explanation": "The theory of special creation did not include that the solar system came from a massive body."
+      },
+      {
+        "id": "q54",
+        "text": "Who supported the theory of special creation?",
+        "options": ["Father Suarez", "Father Darwin", "Lamarck", "Abbe Lemaitre"],
+        "correctOptionIndex": 0,
+        "explanation": "Father Suarez supported the theory of special creation."
+      },
+      {
+        "id": "q55",
+        "text": "_______ was the name of the ship in which Darwin sailed around the world.",
+        "options": ["H.S.S Beagle", "H.M.S Beagle", "H.P.S Beagle", "H.M.S Eagle"],
+        "correctOptionIndex": 1,
+        "explanation": "H.M.S Beagle was the name of the ship in which Darwin sailed around the world."
+      },
+      {
+        "id": "q56",
+        "text": "_______ fitness was the fitness referred by Darwin for natural selection?",
+        "options": ["Reproductive", "Health", "Survival", "Physical"],
+        "correctOptionIndex": 0,
+        "explanation": "Reproductive fitness was the fitness referred by Darwin for natural selection."
+      },
+      {
+        "id": "q57",
+        "text": "The scientist who divided the whole world into six major biogeographical regions called realms is _______",
+        "options": ["Hugo de Vries", "Charles Darwin", "Alfred Russel Wallace", "Mathew Morgan"],
+        "correctOptionIndex": 2,
+        "explanation": "Alfred Russel Wallace divided the world into six major biogeographical regions called realms."
+      },
+      {
+        "id": "q58",
+        "text": "Darwin found his finches in Galapagos Island.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Darwin found his finches in Galapagos Island."
+      },
+      {
+        "id": "q59",
+        "text": "Evolution is a ______ process.",
+        "options": ["quick", "stochastic", "slow", "fast"],
+        "correctOptionIndex": 1,
+        "explanation": "Evolution is a stochastic process."
+      },
+      {
+        "id": "q60",
+        "text": "It is said to believe that all the continents were present in the form of a single land mass called as ______",
+        "options": ["Pangaea", "Globe", "Echidna", "Prion"],
+        "correctOptionIndex": 0,
+        "explanation": "All the continents were present in the form of a single land mass called Pangaea."
+      },
+      {
+        "id": "q61",
+        "text": "Survival of fittest was the original idea of ________",
+        "options": ["Charles Darwin", "Lamarck", "Gregor Mendel", "Herbert Spencer"],
+        "correctOptionIndex": 3,
+        "explanation": "Herbert Spencer gave the original idea of survival of the fittest."
+      },
+      {
+        "id": "q62",
+        "text": "The drawback of Darwinism was that it couldn’t explain _______",
+        "options": ["Variations", "Large rate of production", "Struggle for existence", "Reproductive fitness"],
+        "correctOptionIndex": 0,
+        "explanation": "Darwinism couldn’t explain variations."
+      },
+      {
+        "id": "q63",
+        "text": "The industrial revolution phenomenon demonstrate ______",
+        "options": ["Gene mutation", "Genetic drift", "Natural selection", "Migration"],
+        "correctOptionIndex": 2,
+        "explanation": "The industrial revolution phenomenon demonstrates natural selection."
+      },
+      {
+        "id": "q64",
+        "text": "In the ancestry line of Tyrannosaurus, which ancestor is present?",
+        "options": ["Crocodile", "Triceratops", "Archaeopteryx", "Brachiosaurus"],
+        "correctOptionIndex": 3,
+        "explanation": "Brachiosaurus is present in the ancestry line of Tyrannosaurus."
+      },
+      {
+        "id": "q65",
+        "text": "In some animals, the same structures develop along different directions due to adaptations to different needs, this is called as ______",
+        "options": ["Divergent evolution", "Convergent evolution", "Parallel evolution", "Saltation"],
+        "correctOptionIndex": 0,
+        "explanation": "This is called divergent evolution."
+      },
+      {
+        "id": "q66",
+        "text": "The given figure shows an example of _____",
+        "explanation": "The given figure is an example of analogous organs of butterflies & bird.",
+        "options": ["Analogous organs", "Homologous organs", "Vestigial organs", "Divergent evolution"],
+        "correctOptionIndex": 0
+      },
+      {
+        "id": "q67",
+        "text": "Which among the following are examples of homologous organs?",
+        "options": ["Wings of butterfly and bird", "Flippers of penguins and dolphins", "Eye of octopus and mammals", "Forelimbs of whales, bats, cheetah and humans"],
+        "correctOptionIndex": 3,
+        "explanation": "Forelimbs of whales, bats, cheetah and humans are examples of homologous organs."
+      },
+      {
+        "id": "q68",
+        "text": "The fossils are evidences buried deep inside the soil; they can occur where _______",
+        "options": ["Animals are destroyed by natural disasters", "Animals are buried and preserved by natural process", "Animals are eaten by predators", "Animals die themselves"],
+        "correctOptionIndex": 1,
+        "explanation": "Fossils can occur where animals are buried and preserved by natural process."
+      },
+      {
+        "id": "q69",
+        "text": "Sweet potato and radish are examples of analogous organs.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "Sweet potato and potato are examples of analogous organs."
+      },
+      {
+        "id": "q70",
+        "text": "What is the scientific name of moth that demonstrated industrial melanism?",
+        "options": ["Biston betularia", "Biston formalia", "Biston mothis", "Periplaneta americana"],
+        "correctOptionIndex": 0,
+        "explanation": "Biston betularia is the scientific name of the moth that demonstrated industrial melanism."
+      },
+      {
+        "id": "q71",
+        "text": "Which among the following are the characteristics of lichens?",
+        "options": ["They can survive in polluted areas", "They can eat insects", "They can indicate industrial pollution", "They can self-pollinate"],
+        "correctOptionIndex": 2,
+        "explanation": "Lichens can indicate industrial pollution."
+      },
+      {
+        "id": "q72",
+        "text": "Dinosaurs are ________",
+        "options": ["Not extinct", "Extinct", "Becoming extinct", "Myths"],
+        "correctOptionIndex": 1,
+        "explanation": "Dinosaurs are extinct."
+      },
+      {
+        "id": "q73",
+        "text": "Dinosaurs originated during the period _______",
+        "options": ["Triassic", "Jurassic", "Cretaceous", "Cambrian"],
+        "correctOptionIndex": 0,
+        "explanation": "Dinosaurs originated during the Triassic period."
+      },
+      {
+        "id": "q74",
+        "text": "_______ was the island where Darwin visited and discovered adaptive radiation?",
+        "options": ["Archipelago", "Galapagos", "Port Blair", "Lakshadweep"],
+        "correctOptionIndex": 1,
+        "explanation": "Galapagos was the island where Darwin visited and discovered adaptive radiation."
+      },
+      {
+        "id": "q75",
+        "text": "Which food habit of Darwin’s finches lead to the development of many other varieties?",
+        "options": ["Fruiteater", "Cactus eater", "Insect eater", "Seedeater"],
+        "correctOptionIndex": 3,
+        "explanation": "The seed-eating finches led to the development of many other varieties."
+      },
+      {
+        "id": "q76",
+        "text": "Species which have diverged after origin from common ancestor giving rise to new species adapted to new habitats and ways of life is called as _______",
+        "options": ["Adaptive radiation", "Divergent evolution", "Convergent evolution", "Mutation"],
+        "correctOptionIndex": 0,
+        "explanation": "Adaptive radiation refers to species diverging after origin from a common ancestor."
+      },
+      {
+        "id": "q77",
+        "text": "_______ marsupials were taken as examples of adaptive radiation.",
+        "options": ["American", "Australian", "Indian", "African"],
+        "correctOptionIndex": 1,
+        "explanation": "Australian marsupials were taken as examples of adaptive radiation."
+      },
+      {
+        "id": "q78",
+        "text": "What do we call the process when more than one adaptive radiation occurs in a single geological place?",
+        "options": ["Divergent evolution", "Convergent evolution", "Saltation", "Overproduction"],
+        "correctOptionIndex": 1,
+        "explanation": "Convergent evolution occurs when more than one adaptive radiation occurs in a single geological place."
+      },
+      {
+        "id": "q79",
+        "text": "Placental mammals in Australia had similarity with the marsupials.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Placental mammals in Australia had similarity with the marsupials."
+      },
+      {
+        "id": "q80",
+        "text": "Lemur is a placental mammal that resembles _______ of Australian marsupials.",
+        "options": ["Bobcat", "Numbat", "Spotted cuscus", "Flying phalanger"],
+        "correctOptionIndex": 2,
+        "explanation": "Lemur resembles the spotted cuscus of Australian marsupials."
+      },
+      {
+        "id": "q81",
+        "text": "Tasmanian wolf is an example of ________",
+        "options": ["Australian marsupial", "Placental mammal", "American marsupial", "Placental wolves"],
+        "correctOptionIndex": 0,
+        "explanation": "Tasmanian wolf is an example of an Australian marsupial."
+      },
+      {
+        "id": "q82",
+        "text": "Adaptive radiation does not confirm _______",
+        "options": ["Divergent evolution", "Homology", "Convergent evolution", "Evolution of new forms"],
+        "correctOptionIndex": 2,
+        "explanation": "Adaptive radiation does not confirm convergent evolution."
+      },
+      {
+        "id": "q83",
+        "text": "Which of the following is not an example of placental mammals?",
+        "options": ["Mole", "Anteater", "Mouse", "Tasmanian tiger cat"],
+        "correctOptionIndex": 3,
+        "explanation": "Tasmanian tiger cat is not an example of placental mammals."
+      },
+      {
+        "id": "q84",
+        "text": "Which of the following is a vestigial organ in animals?",
+        "options": ["Nictitating membrane", "Scrotum", "Tail", "Eyelashes"],
+        "correctOptionIndex": 0,
+        "explanation": "The nictitating membrane is a vestigial organ in animals."
+      },
+      {
+        "id": "q85",
+        "text": "________ is the evolution from coacervates to simple cell structure.",
+        "options": ["Chemical evolution", "Biological evolution", "Organic evolution", "Inorganic evolution"],
+        "correctOptionIndex": 1,
+        "explanation": "Biological evolution is the evolution from coacervates to simple cell structure."
+      },
+      {
+        "id": "q86",
+        "text": "Which of the following is related to protobionts?",
+        "options": ["Large colloidal drop like structures", "Formed from micro molecules", "Do not absorb molecules from the atmosphere", "Does not contain proteins, nucleic acids, etc."],
+        "correctOptionIndex": 0,
+        "explanation": "Protobionts are large colloidal drop-like structures."
+      },
+      {
+        "id": "q87",
+        "text": "Protobiont was formed by a cluster of ______",
+        "options": ["micro molecules", "nucleic acids", "lipids", "macro molecules"],
+        "correctOptionIndex": 3,
+        "explanation": "Protobiont was formed by a cluster of macromolecules."
+      },
+      {
+        "id": "q88",
+        "text": "Protobionts were unable to reproduce.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Protobionts were unable to reproduce."
+      },
+      {
+        "id": "q89",
+        "text": "What were the first sole living molecules according to Oparin?",
+        "options": ["Diploid", "Coacervates", "Mycoplasma", "Bacteria"],
+        "correctOptionIndex": 1,
+        "explanation": "Coacervates were the first sole living molecules according to Oparin."
+      },
+      {
+        "id": "q90",
+        "text": "Who discovered proteinoid microspheres with a primitive membrane?",
+        "options": ["Oparin", "Haldane", "Fox", "Thomas"],
+        "correctOptionIndex": 2,
+        "explanation": "Fox discovered proteinoid microspheres with a primitive membrane."
+      },
+      {
+        "id": "q91",
+        "text": "Who among the scientist did not prove that RNA molecules have enzymatic activity?",
+        "options": ["Zaug", "Thomas Cech", "Altman", "Oparin"],
+        "correctOptionIndex": 3,
+        "explanation": "Oparin did not prove that RNA molecules have enzymatic activity."
+      },
+      {
+        "id": "q92",
+        "text": "Life originated millions of years ago as ________",
+        "options": ["protobionts", "eobionts", "coacervates", "bacteria"],
+        "correctOptionIndex": 1,
+        "explanation": "Life originated millions of years ago as eobionts."
+      },
+      {
+        "id": "q93",
+        "text": "What was the mode of respiration for the prokaryotes during biological evolution?",
+        "options": ["Aerobic", "Anaerobic", "Cellular", "External"],
+        "correctOptionIndex": 1,
+        "explanation": "The mode of respiration for the prokaryotes during biological evolution was anaerobic."
+      },
+      {
+        "id": "q94",
+        "text": "The organisms that perform chemosynthesis for survival are called _____",
+        "options": ["Chemoautotrophs", "Chemoheterotrophs", "Chemical organisms", "Photoautotrophs"],
+        "correctOptionIndex": 0,
+        "explanation": "Chemoautotrophs perform chemosynthesis for survival."
+      },
+      {
+        "id": "q96",
+        "text": "What was utilized by photoautotrophs during photosynthesis when H2O was absent?",
+        "options": ["HF", "HCl", "H2S", "H2N2"],
+        "correctOptionIndex": 2,
+        "explanation": "Photoautotrophs utilized H2S during photosynthesis when H2O was absent."
+      },
+      {
+        "id": "q97",
+        "text": "Who is the author of the book “The Principle of population”?",
+        "options": ["Thomas Malthus", "Charles Darwin", "Hugo de Vries", "Thomas Mathew"],
+        "correctOptionIndex": 0,
+        "explanation": "Thomas Malthus is the author of the book 'The Principle of Population'."
+      },
+      {
+        "id": "q98",
+        "text": "The two key concepts branching descent and natural selection belong to ______ theory of evolution.",
+        "options": ["Mendel", "Darwinian", "Lamarck", "Miller"],
+        "correctOptionIndex": 1,
+        "explanation": "Branching descent and natural selection belong to Darwinian theory of evolution."
+      },
+      {
+        "id": "q99",
+        "text": "Lamarck was a _______ naturalist.",
+        "options": ["French", "German", "England", "Latin"],
+        "correctOptionIndex": 0,
+        "explanation": "Lamarck was a French naturalist."
+      },
+      {
+        "id": "q100",
+        "text": "Use and disuse theory was given by _______ to prove biological evolution.",
+        "options": ["Ernst Haeckel", "Louis Pasteur", "Charles Darwin", "Lamarck"],
+        "correctOptionIndex": 3,
+        "explanation": "Use and disuse theory was given by Lamarck to prove biological evolution."
+      },
+      {
+        "id": "q101",
+        "text": "Lamarck used _______ as examples of use and disuse theory.",
+        "options": ["Giraffes", "Elephants", "Ostriches", "Lions"],
+        "correctOptionIndex": 0,
+        "explanation": "Lamarck used giraffes as examples of use and disuse theory."
+      },
+      {
+        "id": "q102",
+        "text": "Which of the following were not among the basic concepts of Lamarckism?",
+        "options": ["Internal vital forces", "Use and disuse of organs", "Struggle for existence", "Inheritance of acquired characters"],
+        "correctOptionIndex": 2,
+        "explanation": "Struggle for existence was not among the basic concepts of Lamarckism."
+      },
+      {
+        "id": "q103",
+        "text": "Fitness is the end result to get adapted and get selected by nature.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Fitness is the end result to get adapted and get selected by nature."
+      },
+      {
+        "id": "q104",
+        "text": "During biological evolution, the first living organisms were _______",
+        "options": ["Autotrophs", "Heterotrophs", "Bacteria", "Mycoplasma"],
+        "correctOptionIndex": 1,
+        "explanation": "Heterotrophs were the first living organisms during biological evolution."
+      },
+      {
+        "id": "q105",
+        "text": "Which among the following are not included in the concept of inheritance of acquired characters?",
+        "options": ["Melanism in the peppered moth", "Absence of limbs in snakes", "The long neck of giraffes", "Retractile claws of carnivorous animals"],
+        "correctOptionIndex": 0,
+        "explanation": "Melanism in the peppered moth is not included in the concept of inheritance of acquired characters."
+      },
+      {
+        "id": "q106",
+        "text": "From Lamarck’s theory, giraffes have long necks because ______",
+        "options": ["nature selected long trees", "humans preferred only long-necked ones", "of the sudden change of short to long necks", "stretching of necks over many years by short-necked ones"],
+        "correctOptionIndex": 3,
+        "explanation": "From Lamarck’s theory, giraffes have long necks because of the stretching of necks over many years by short-necked ones."
+      },
+      {
+        "id": "q107",
+        "text": "Which of the following is correctly matched?",
+        "options": ["Darwin – Theory of myogenesis", "Pasteur – Theory of pasteurization", "Weismann – Theory of continuity of germplasm", "Hugo de Vries – Use and disuse theory"],
+        "correctOptionIndex": 2,
+        "explanation": "Weismann is correctly matched with the Theory of continuity of germplasm."
+      }
+    ]
+  }
+  

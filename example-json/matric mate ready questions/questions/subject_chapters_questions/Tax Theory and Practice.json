@@ -1,0 +1,106 @@
+{
+    "title": "Tax Theory and Practice",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Suppose Ayele has an income of 4,000 birr and pays a tax of 300 birr, while Atote has an income of 20,000 birr and pays a tax of 1,400 birr. This tax is:",
+        "options": ["Regressive.", "Proportional.", "Progressive.", "None of the above."],
+        "correctOptionIndex": 0,
+        "explanation": "The tax is regressive because the tax rate decreases as income increases."
+      },
+      {
+        "id": "q2",
+        "text": "A tax imposed on imported or exported goods is known as:",
+        "options": ["Withholding tax", "Stamp duty", "Custom Duty", "All of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "Custom Duty is a tax imposed on imported or exported goods."
+      },
+      {
+        "id": "q3",
+        "text": "A good tax system is characterized by:",
+        "options": ["Simple, financially adequate, and elastic.", "Administratively efficient.", "Balanced and harmonious.", "Ensures the reduction of economic inequalities.", "All of the above."],
+        "correctOptionIndex": 4,
+        "explanation": "A good tax system should be simple, financially adequate, elastic, administratively efficient, balanced, harmonious, and ensure the reduction of economic inequalities."
+      },
+      {
+        "id": "q4",
+        "text": "What are the objectives of taxation?",
+        "options": ["To generate government revenue, reduce income inequality, and stabilize the economy.", "To control inflation, regulate international trade, and increase employment.", "To boost business profits, lower government debt, and regulate consumer spending.", "To control the supply of money, balance foreign trade, and encourage investment."],
+        "correctOptionIndex": 0,
+        "explanation": "The objectives of taxation are to generate government revenue, reduce income inequality, and stabilize the economy."
+      },
+      {
+        "id": "q5",
+        "text": "Define progressive, proportional, and regressive taxation.",
+        "subQuestions": [
+          {
+            "id": "q5a",
+            "text": "Progressive Taxation:",
+            "options": ["Tax rate increases as income increases.", "Tax rate remains the same regardless of income.", "Tax rate decreases as income increases.", "Tax rate is applied equally to all income levels."],
+            "correctOptionIndex": 0,
+            "explanation": "Progressive taxation means the tax rate increases as income increases."
+          },
+          {
+            "id": "q5b",
+            "text": "Proportional Taxation:",
+            "options": ["Tax rate increases as income increases.", "Tax rate remains the same regardless of income.", "Tax rate decreases as income increases.", "Tax rate is applied to specific goods only."],
+            "correctOptionIndex": 1,
+            "explanation": "Proportional taxation means the tax rate remains the same regardless of income."
+          },
+          {
+            "id": "q5c",
+            "text": "Regressive Taxation:",
+            "options": ["Tax rate increases as income increases.", "Tax rate remains the same regardless of income.", "Tax rate decreases as income increases.", "Tax rate is applied to luxury items only."],
+            "correctOptionIndex": 2,
+            "explanation": "Regressive taxation means the tax rate decreases as income increases."
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "What is tax incidence?",
+        "options": ["The final burden of the tax on consumers or producers.", "The legal responsibility of paying the tax.", "The total amount of tax collected by the government.", "The changes in government spending due to taxation."],
+        "correctOptionIndex": 0,
+        "explanation": "Tax incidence refers to the final burden of the tax on consumers or producers."
+      },
+      {
+        "id": "q7",
+        "text": "What is tax impact?",
+        "options": ["The effect of the tax on the behavior of consumers or producers.", "The amount of money the government collects through taxation.", "The allocation of tax revenues to different sectors.", "The legal responsibility of paying the tax."],
+        "correctOptionIndex": 0,
+        "explanation": "Tax impact refers to the effect of the tax on the behavior of consumers or producers."
+      },
+      {
+        "id": "q8",
+        "text": "What is tax effect?",
+        "options": ["The changes in economic behavior resulting from taxes.", "The amount of money the government collects from consumers.", "The tax rate imposed on consumers.", "The legal documentation of tax payment."],
+        "correctOptionIndex": 0,
+        "explanation": "Tax effect refers to the changes in economic behavior resulting from taxes."
+      },
+      {
+        "id": "q9",
+        "text": "What are the main types of taxes in Ethiopia?",
+        "options": ["Income tax, value-added tax (VAT), property tax, and excise tax.", "Sales tax, customs duties, inheritance tax, and capital gains tax.", "Luxury tax, corporate tax, environmental tax, and capital tax.", "Employment tax, production tax, import tax, and export tax."],
+        "correctOptionIndex": 0,
+        "explanation": "The main types of taxes in Ethiopia are income tax, value-added tax (VAT), property tax, and excise tax."
+      },
+      {
+        "id": "q10",
+        "text": "Write two major problems associated with taxation in Ethiopia.",
+        "options": ["Tax evasion and inefficient tax collection systems.", "High tax rates and complex tax structures.", "Lack of government awareness and poor international trade agreements.", "Insufficient tax reforms and unemployment."],
+        "correctOptionIndex": 0,
+        "explanation": "The two major problems associated with taxation in Ethiopia are tax evasion and inefficient tax collection systems."
+      },
+      {
+        "id": "q11",
+        "text": "Calculate an employment income tax for an employee with a monthly income of 10,000 Birr.",
+        "options": ["5% of the income.", "10% of the income.", "15% of the income.", "20% of the income."],
+        "correctOptionIndex": 2,
+        "explanation": "The employment income tax for an employee with a monthly income of 10,000 Birr is 15% of the income."
+      }
+    ]
+  }
+  

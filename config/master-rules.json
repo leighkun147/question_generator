@@ -1,0 +1,206 @@
+{
+    "subject_analysis": {
+        "Economics": {
+            "file_analyzed": "economics1990.json",
+            "euee_question_origin_and_format": {
+                "question_types": [
+                    "Theoretical definitions of macroeconomic indicators (Aggregate Demand, Real Balance Effect).",
+                    "Calculations of market equilibrium, price elasticity, and utility.",
+                    "Analyses of monetary/fiscal policy impacts on inflation and employment."
+                ],
+                "structural_characteristics": "Highly standardized questions focusing heavily on definitions. Multiple-choice structure with single correct answer. Options are typically full sentences explaining economic concepts."
+            },
+            "trickiness_and_common_pitfalls": {
+                "conceptual_traps": "Confusing 'change in demand' (shift of the curve) with 'change in quantity demanded' (movement along the curve).",
+                "effect_distinctions": "Distinguishing between the Real Balance Effect, Interest Rate Effect, and Net Export Effect, which have very similar-sounding descriptions.",
+                "distractor_design": "Distractors use inverted relationships (e.g., stating that depreciation makes imports cheaper instead of exports cheaper)."
+            },
+            "overall_behavioral_patterns": {
+                "cognitive_level": "Mostly recall and basic application of definitions.",
+                "phrasing_style": "Formally academic, utilizing standard macroeconomic terminology, but often contextualized to developing country economic challenges."
+            },
+            "ethiopian_local_context_markers": {
+                "currency_references": "Frequent questions centered on the depreciation, appreciation, or devaluation of the 'Ethiopian Birr'.",
+                "trade_dynamics": "Scenarios involving 'Ethiopian exports' and 'Ethiopian imports' (e.g., impacts of foreign income decreases on domestic AD).",
+                "developmental_focus": "Rote focus on domestic inflation, savings constraints, and national economic policies."
+            },
+            "json_data_schema_and_anomalies": {
+                "schema_details": "Includes standard 'title', 'duration', 'numberOfQuestions', and 'questions' array.",
+                "anomalies": "Explanations field is omitted entirely from the questions in this file, unlike the biology files."
+            }
+        },
+        "Biology": {
+            "file_analyzed": "biology1990.json",
+            "euee_question_origin_and_format": {
+                "question_types": [
+                    "Taxonomy and classification of organisms (binomial naming, kingdoms).",
+                    "Ecological interactions and environmental cycles (carbon cycle, food chains).",
+                    "Human physiology, reproductive health, and disease vectors (HIV, malaria, nervous system).",
+                    "Practical laboratory skills and research methodology."
+                ],
+                "structural_characteristics": "Combines scientific definitions with practical, real-world biology problems (e.g., blood transfusions, farming scenarios)."
+            },
+            "trickiness_and_common_pitfalls": {
+                "terminological_confusion": "Close pairing of functions in options (e.g., matching the correct neuron part with its exact sub-function).",
+                "translation_artifacts": "Sentences often have odd English phrasings resulting from direct translation of classroom notes (e.g., 'He told you in germination of hippocotyl').",
+                "spelling_errors": "OCR errors or manual typos in scientific terms (e.g., 'candidaaiblcans' for Candida albicans, 'dendrite' vs 'appendixes')."
+            },
+            "overall_behavioral_patterns": {
+                "cognitive_level": "High level of rote memorization for taxonomy and anatomy, combined with scenario-based analysis for genetics and ecology.",
+                "phrasing_style": "Colloquial and conversational in scenarios (e.g., 'Suppose you have a friend who is HIV positive... how can you support them?')."
+            },
+            "ethiopian_local_context_markers": {
+                "endemic_species": "Questions on endemic flora and fauna (e.g., Walia Ibex, Guizota abyssinica / Noog).",
+                "national_parks": "References to national parks such as Bale Mountains National Park, Simien Mountains, and Rift Valley parks.",
+                "local_institutes": "References to local research bodies (e.g., Armauer Hansen Research Institute - AHRI).",
+                "socio_cultural_topics": "Questions explicitly tackling local health/societal issues, such as Female Genital Mutilation (FGM) and HIV/AIDS social support.",
+                "athletic_references": "Scenarios referring to high-altitude training of Ethiopian athletes and its physiological impact on Red Blood Cells."
+            },
+            "json_data_schema_and_anomalies": {
+                "schema_details": "Contains 'title', 'duration', 'constants', 'numberOfQuestions', and 'questions' array.",
+                "anomalies": "The 'explanation' key is present in all questions but is left as an empty string (\"\") in almost all cases."
+            }
+        },
+        "Mathematics": {
+            "file_analyzed": "mathematics1990.json",
+            "euee_question_origin_and_format": {
+                "question_types": [
+                    "Calculus (limits, derivatives, anti-derivatives, and integrals).",
+                    "Algebra and functions (exponential, logarithmic, rational, onto/one-to-one functions).",
+                    "Mathematical logic (propositions, tautologies, truth values).",
+                    "Geometry (lines of symmetry, regular polygons, perimeter/area).",
+                    "Statistics and probability (quantitative vs qualitative data)."
+                ],
+                "structural_characteristics": "Highly conceptual with mathematical symbols. Formulas are heavily used but frequently corrupted during parsing."
+            },
+            "trickiness_and_common_pitfalls": {
+                "corrupted_math_notation": "Major OCR parsing gaps where mathematical equations are blank (e.g., 'f(x)=, where b>0' or '(p) (p').",
+                "option_formatting": "Options frequently embed the letter prefixes directly inside the string (e.g., 'A 7', 'B 6', 'C 9', 'D 8'), which can break naive parser logic.",
+                "logical_traps": "Distinguishing tautologies from contradictions in logic, or identifying onto/one-to-one functions over specific domains (like R to R)."
+            },
+            "overall_behavioral_patterns": {
+                "cognitive_level": "Formula application, algebraic manipulation, and logical proof recognition.",
+                "phrasing_style": "Concise, formula-driven, but prone to grammatical errors (e.g., 'Let p and q be preposition')."
+            },
+            "ethiopian_local_context_markers": {
+                "real_world_context": "Real-world word problems are highly localized to community life (e.g., asking about saving money and listing 'betting in football' as a distractor option)."
+            },
+            "json_data_schema_and_anomalies": {
+                "schema_details": "Contains 'title', 'duration', 'constants', 'numberOfQuestions', and 'questions'.",
+                "anomalies": "Severe parsing omissions for LaTeX math structures, leaving variables, equations, and set notations empty or incomplete."
+            }
+        },
+        "Geography": {
+            "file_analyzed": "geography1990.json",
+            "euee_question_origin_and_format": {
+                "question_types": [
+                    "Physical geography (volcanism, extrusive features like Caldera vs Sill, plate tectonics).",
+                    "Human and economic geography (global urbanization levels, population policies).",
+                    "Environmental resource management and sustainability."
+                ],
+                "structural_characteristics": "Text-heavy conceptual questions. Very few diagrammatic questions in the JSON format."
+            },
+            "trickiness_and_common_pitfalls": {
+                "conceptual_overlaps": "Questions asking to classify causes of conflict (e.g., Nile River) where distractors include overlapping concepts (Legal, Social, Administrative, Political).",
+                "world_vs_regional_stats": "Comparing percentages of urbanization across Europe, Africa, Japan, and other developing regions, which requires remembering minor database facts."
+            },
+            "overall_behavioral_patterns": {
+                "cognitive_level": "Requires memorization of global landforms, socio-economic statistics, and environmental principles.",
+                "phrasing_style": "Academic, policy-oriented, focusing heavily on sustainability and development."
+            },
+            "ethiopian_local_context_markers": {
+                "nile_politics": "Explicit questions about conflicts over natural resources focusing on the 'River Nile'.",
+                "local_conflict_resolution": "Questions regarding indigenous/traditional conflict resolution mechanisms in Ethiopia and how they lead to reconciliation.",
+                "regional_studies": "References to geographical zones of Ethiopia (e.g., Rift Valley, densely populated zones, and population growth projections)."
+            },
+            "json_data_schema_and_anomalies": {
+                "schema_details": "Contains 'title', 'duration', 'constants', 'numberOfQuestions', and 'questions'.",
+                "anomalies": "Clean text representation with minimal OCR errors due to the lack of complex equations."
+            }
+        },
+        "History": {
+            "file_analyzed": "history1990.json",
+            "euee_question_origin_and_format": {
+                "question_types": [
+                    "World history (capitalism, industrial revolution, American Civil War, Balkan wars).",
+                    "African history (imperialism, colonization, dynasties in North Africa like the Mamluks).",
+                    "Ethiopian history (pre-Aksumite states, Battle of Segale, modernization attempts of Tewodros)."
+                ],
+                "structural_characteristics": "Very detailed historical queries that evaluate cause-and-effect relationships and chronological ordering."
+            },
+            "trickiness_and_common_pitfalls": {
+                "historical_plausibility": "Distractors are historically real events, but incorrect for the specific query (e.g., attributing European success in Africa to 'cement roads' or 'numerical superiority' instead of 'malaria protection').",
+                "fine_chronology": "Confusing the outcomes of specific internal battles (e.g., Battle of Segale vs Battle of Adwa)."
+            },
+            "overall_behavioral_patterns": {
+                "cognitive_level": "Rote memory of names, dates, treaties, causes, and consequences of global and national events.",
+                "phrasing_style": "Formal, detailed narrative style."
+            },
+            "ethiopian_local_context_markers": {
+                "local_nobility_and_leaders": "Extensive examination of Ethiopian Emperors (Tewodros II, Menelik II) and their specific internal and external policies.",
+                "trade_and_societal_interaction": "How trade routes historical interacted populations of Ethiopia.",
+                "battlefields": "Explicit focus on local turning points like the Battle of Segale (1916) or pre-Aksumite civilizational origins."
+            },
+            "json_data_schema_and_anomalies": {
+                "schema_details": "Contains 'title', 'duration', 'constants', 'numberOfQuestions', and 'questions'.",
+                "anomalies": "Highest question count (100). The text is well-preserved, but has occasional character capitalization quirks."
+            }
+        },
+        "Chemistry": {
+            "file_analyzed": "chemistry1990.json",
+            "euee_question_origin_and_format": {
+                "question_types": [
+                    "Industrial chemistry procedures (aluminum extraction, Hall-Heroult steps).",
+                    "Organic chemistry preparations and IUPAC nomenclature (alkenes, monocarboxylic acids, monomers).",
+                    "Atomic structure and absolute masses of subatomic particles.",
+                    "Scientific measurements and significant figures."
+                ],
+                "structural_characteristics": "Heavy mix of chemical reactions, sequential process identification, and mass comparisons."
+            },
+            "trickiness_and_common_pitfalls": {
+                "sequence_sorting": "Questions presenting 5 process steps and asking for the correct sequence (e.g., Hall-Heroult steps).",
+                "casing_distractors": "Using capitalization differences as distractors for IUPAC names (e.g., 'heptanoic acid' vs 'Heptanoic acid').",
+                "subtle_inequalities": "Mass comparisons of electrons, protons, and neutrons requiring exact knowledge of relative weights."
+            },
+            "overall_behavioral_patterns": {
+                "cognitive_level": "Medium-to-high application of rules (IUPAC nomenclature) and high recall of industrial steps.",
+                "phrasing_style": "Scientific, technical, and precise, but occasionally missing standard symbol formatting."
+            },
+            "ethiopian_local_context_markers": {
+                "industrial_context": "Questions align with industries prominent in the Ethiopian high school curriculum (e.g., production of cement, soap, beer, and sugar)."
+            },
+            "json_data_schema_and_anomalies": {
+                "schema_details": "Contains standard EUEE quiz metadata fields.",
+                "anomalies": "Formulas are occasionally written in plain text rather than LaTeX (e.g., '298.15 K' or simple molecular representations)."
+            }
+        },
+        "Physics": {
+            "file_analyzed": "physics1990.json",
+            "euee_question_origin_and_format": {
+                "question_types": [
+                    "Electromagnetism and laws of induction (Lenz's Law, transformer equations).",
+                    "Electrical properties of materials (resistance, conductivity, semiconductors).",
+                    "Kinematics and rotational mechanics (angular speed, tires, deceleration).",
+                    "Measurements (precision vs accuracy)."
+                ],
+                "structural_characteristics": "Primarily computational and conceptual laws. Calculations require multi-step formula execution."
+            },
+            "trickiness_and_common_pitfalls": {
+                "unit_conversions": "Calculating revolutions from linear speed and deceleration (e.g. converting meters to revolutions based on radius).",
+                "similar_magnitudes": "Distractors with shifted decimal values (e.g., '444.4 rev' vs '44.44 rev') to catch division errors.",
+                "empty_formulas": "OCR errors leaving formula options blank (e.g., 'A =', 'B', 'C =', 'D')."
+            },
+            "overall_behavioral_patterns": {
+                "cognitive_level": "Requires synthesizing physical formulas, applying constant values, and logical deduction.",
+                "phrasing_style": "Highly dry, mathematical, and physics-textbook standard."
+            },
+            "ethiopian_local_context_markers": {
+                "constant_assumptions": "Standardized assumptions local to EUEE papers, such as taking g = 10 m/s^2 or specific standardized rounding values."
+            },
+            "json_data_schema_and_anomalies": {
+                "schema_details": "Includes standard quiz structures.",
+                "anomalies": "Option strings are prepended with letter codes ('A ', 'B ', 'C ', 'D ') in some questions, causing inconsistencies in option parsing."
+            }
+        }
+    }
+}

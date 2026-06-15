@@ -1,0 +1,149 @@
+{
+    "title": "Geospatial Information and Data Processing",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 23,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following may be regarded as a hurdle for environmental sustainability of the world?",
+        "options": ["Providing food and water for humans", "Rapid rate of population increase", "Intensive use of non-renewable resources", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All the mentioned factors are hurdles for environmental sustainability."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following best describes the characteristics of African urbanization?",
+        "options": ["Infrastructure development is in pace with rapid urban growth", "Inadequate and poorly planned expansion of cities", "Fast growth of employment opportunities", "Indigenous urbanization and social stability"],
+        "correctOptionIndex": 1,
+        "explanation": "African urbanization is often characterized by inadequate and poorly planned expansion of cities."
+      },
+      {
+        "id": "q3",
+        "text": "The pull factors of migration in Africa at the place of destination include all of the following except:",
+        "options": ["Conflicts and political instability", "Better job opportunities", "Better infrastructure", "Better quality of education and health services"],
+        "correctOptionIndex": 0,
+        "explanation": "Conflicts and political instability are push factors, not pull factors."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following was not among the major characteristics of migratory movements in Africa?",
+        "options": ["It involved both voluntary and forced migration", "It was influenced by external forces", "It was limited by a political boundary", "It contributed to the present demographic landscape of Africa"],
+        "correctOptionIndex": 2,
+        "explanation": "Migratory movements in Africa were not limited by political boundaries."
+      },
+      {
+        "id": "q5",
+        "text": "Coastal pollution in Africa becomes one of the major environmental challenges due to:",
+        "options": ["Africa’s fast development in wetland ecosystem", "Discharge of municipal and industrial wastes", "Improvement in waste management infrastructure", "Improvement in per-capita income of households"],
+        "correctOptionIndex": 1,
+        "explanation": "Coastal pollution is primarily due to the discharge of municipal and industrial wastes."
+      },
+      {
+        "id": "q6",
+        "text": "What are the major geographic issues and public concerns currently affecting Africa?",
+        "options": ["Overpopulation, desertification, and biodiversity loss", "Rapid and unplanned urbanization, migration, and coastal pollution", "Climate change, foreign intervention, and deforestation", "Political instability, rural poverty, and water scarcity"],
+        "correctOptionIndex": 1,
+        "explanation": "Rapid and unplanned urbanization, migration, and coastal pollution are major issues affecting Africa."
+      },
+      {
+        "id": "q7",
+        "text": "What are the potential consequences of rapid and unplanned urbanization?",
+        "options": ["Strengthened rural economies", "Increased agricultural productivity", "Social instability, infrastructure risks, and disease spread", "Improved government efficiency"],
+        "correctOptionIndex": 2,
+        "explanation": "Rapid and unplanned urbanization can lead to social instability, infrastructure risks, and disease spread."
+      },
+      {
+        "id": "q8",
+        "text": "Why is power increasingly concentrated in cities as urbanization continues?",
+        "options": ["Cities produce more agricultural goods", "Cities provide a stable environment for government offices", "Cities serve as economic and social hubs", "Cities offer more land for expansion"],
+        "correctOptionIndex": 2,
+        "explanation": "Cities serve as economic and social hubs, concentrating power."
+      },
+      {
+        "id": "q9",
+        "text": "What is the primary factor determining whether urbanization strengthens or weakens Africa’s resilience?",
+        "options": ["The flexibility and dynamism of city and national institutions", "The speed of urban population growth", "The level of industrialization in rural areas", "The presence of international financial aid"],
+        "correctOptionIndex": 0,
+        "explanation": "The flexibility and dynamism of city and national institutions are crucial for resilience."
+      },
+      {
+        "id": "q10",
+        "text": "What is the first step in managing interconnected urban risks?",
+        "options": ["Forming government committees", "Increasing taxation for city expansion", "Creating public awareness", "Investing in military defense"],
+        "correctOptionIndex": 2,
+        "explanation": "Creating public awareness is the first step in managing interconnected urban risks."
+      },
+      {
+        "id": "q11",
+        "text": "How can effective urban governance be achieved?",
+        "options": ["By increasing security measures in cities", "By fostering public-private partnerships", "By restricting migration to cities", "By focusing only on national-level policies"],
+        "correctOptionIndex": 1,
+        "explanation": "Fostering public-private partnerships can lead to effective urban governance."
+      },
+      {
+        "id": "q12",
+        "text": "What is migration defined as in the passage?",
+        "options": ["The temporary movement of people to rural areas", "The relocation of people to different workplaces", "The movement of people from their place of birth for temporary or permanent residence", "A shift in political power from rural to urban areas"],
+        "correctOptionIndex": 2,
+        "explanation": "Migration is defined as the movement of people from their place of birth for temporary or permanent residence."
+      },
+      {
+        "id": "q13",
+        "text": "What are the two forms of migration mentioned?",
+        "options": ["Seasonal and permanent migration", "Internal and international migration", "Economic and environmental migration", "Political and social migration"],
+        "correctOptionIndex": 1,
+        "explanation": "The two forms of migration mentioned are internal and international migration."
+      },
+      {
+        "id": "q14",
+        "text": "What factors influence migration according to the passage?",
+        "options": ["Urban planning and government regulations", "The availability of natural resources", "Push and pull factors through voluntary or forced decisions", "Population size and birth rates"],
+        "correctOptionIndex": 2,
+        "explanation": "Migration is influenced by push and pull factors through voluntary or forced decisions."
+      },
+      {
+        "id": "q15",
+        "text": "What has contributed to the growing problem of coastal pollution in Africa?",
+        "options": ["Agricultural expansion and marine life conservation", "Industrial development, urbanization, and rapid population growth", "Increasing deforestation and desertification", "The rise of tourism along African coasts"],
+        "correctOptionIndex": 1,
+        "explanation": "Industrial development, urbanization, and rapid population growth contribute to coastal pollution."
+      },
+      {
+        "id": "q16",
+        "text": "What is the suggested approach to managing urban risks effectively?",
+        "options": ["Isolating cities from national governance", "Taking a holistic approach with interconnected solutions", "Reducing investments in urban infrastructure", "Encouraging rural-urban migration"],
+        "correctOptionIndex": 1,
+        "explanation": "A holistic approach with interconnected solutions is suggested for managing urban risks effectively."
+      },
+      {
+        "id": "q17",
+        "text": "Why should businesses, governments, and academic institutions work together in urban governance?",
+        "options": ["To ensure economic and political power is centralized", "To limit the expansion of city boundaries", "To foster an environment where innovative public-private partnerships can develop", "To increase the population density of cities"],
+        "correctOptionIndex": 2,
+        "explanation": "Collaboration fosters an environment for innovative public-private partnerships."
+      },
+      {
+        "id": "q18",
+        "text": "What are the benefits of well-organized cities?",
+        "options": ["Increased reliance on rural development", "Lower economic activity and infrastructure needs", "Improved living standards and economic growth", "A reduced need for public services"],
+        "correctOptionIndex": 2,
+        "explanation": "Well-organized cities improve living standards and economic growth."
+      },
+      {
+        "id": "q19",
+        "text": "How do poorly managed cities impact national economies?",
+        "options": ["They lead to rapid industrial growth", "They contribute to social instability and infrastructure risks", "They increase migration to rural areas", "They reduce the demand for public services"],
+        "correctOptionIndex": 1,
+        "explanation": "Poorly managed cities contribute to social instability and infrastructure risks."
+      },
+      {
+        "id": "q20",
+        "text": "Why has Africa’s population growth and urbanization been described as 'uncontrolled'?",
+        "options": ["Because of a lack of effective population policies and planning programs", "Because of limited rural-urban migration", "Because of decreasing fertility rates", "Because of a lack of international financial aid"],
+        "correctOptionIndex": 0,
+        "explanation": "A lack of effective population policies and planning programs has led to uncontrolled population growth and urbanization."
+      }
+    ]
+  }
+  

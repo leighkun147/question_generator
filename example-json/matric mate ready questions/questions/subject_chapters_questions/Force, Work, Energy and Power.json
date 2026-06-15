@@ -1,0 +1,455 @@
+{
+    "title": "Force,Work,Energy and Power",
+    "duration": 45,
+    "constants": {
+      "gravity": 9.8
+    },
+    "numberOfQuestions": 37,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A particle moves with a velocity ̂ m/s under the influence of a constant force N. The instantaneous power applied to the particle is",
+        "options": [
+          "45 J/s",
+          "35 J/s",
+          "25 J/s",
+          "195 J/s"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Power is the dot product of force and velocity."
+      },
+      {
+        "id": "q2",
+        "text": "The potential energy of a system increases if work is done",
+        "options": [
+          "Upon the system by a non-conservative force",
+          "By the system against a conservative force",
+          "By the system against a non-conservative force",
+          "Upon the system by a conservative force"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Potential energy increases when the system does work against a conservative force."
+      },
+      {
+        "id": "q3",
+        "text": "A body of mass 3 kg is under a constant force which causes a displacement s in metres in it, given by the relation, where t is in seconds. Work done by the force in 2 seconds is",
+        "options": [
+          "38 J",
+          "83J",
+          "195J",
+          "519J"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "First determine the acceleration from the displacement relation, then calculate the work done using W = Fs."
+      },
+      {
+        "id": "q4",
+        "text": "A uniform force of ( ̂ ̂)N acts on a particle of mass 2 kg. The particle is displaced from position 4i+3j-k  . The work done by the force on the particle is",
+        "options": [
+          "6 J",
+          "13 J",
+          "15 J",
+          "9 J"
+        ],
+        "correctOptionIndex": null,
+        "explanation": "Work done is the dot product of the force and the displacement vector."
+      },
+      {
+        "id": "q5",
+        "text": "Water stored in a dam posseses:",
+        "options": [
+          "No energy",
+          "potential energy",
+          "kinetic energy",
+          "electrical energy"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Water stored at a height has potential energy."
+      },
+      {
+        "id": "q6",
+        "text": "When a body falls freely towards the earth then the total energy",
+        "options": [
+          "remains constant",
+          "increase",
+          "decrease",
+          "first increases and then decreases"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "According to the law of conservation of energy, total energy remains constant in a closed system."
+      },
+      {
+        "id": "q7",
+        "text": "Power of a woman is equal to:",
+        "options": [
+          "work /time",
+          "work /time x work",
+          "work x time",
+          "time/work"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Power is defined as the rate of doing work (work/time)."
+      },
+      {
+        "id": "q8",
+        "text": "A spring is compresse The P.E of the compressed spring",
+        "options": [
+          "increase",
+          "becomes zero",
+          "remains unchanged",
+          "decrease"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Typo in the original docx. The correct answer is (a) Increase. A compressed spring has increased potential energy."
+      },
+      {
+        "id": "q9",
+        "text": "The potential energy of a girl is maximum",
+        "options": [
+          "standing",
+          "sleeping on the ground",
+          "sitting on the ground",
+          "sitting on the ground"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Potential energy is maximum when the girl is at the highest position (standing)."
+      },
+      {
+        "id": "q10",
+        "text": "A child on a skateboard is moving at a speed of 2 m/s. After a force acts on the child, her speed is 3 m/s. What can you say about the work done by the external force on the child?",
+        "options": [
+          "Zero work was done",
+          "negative work was done",
+          "positive work was done",
+          "Infinite work was done"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Since the speed increased, the work done by the force is positive."
+      },
+      {
+        "id": "q11",
+        "text": "Mike applied 10 N of force over 3 m in 10 seconds. Joe applied the same force over the same distance in 1 minute. Who did more work?",
+        "options": [
+          "Mike",
+          "both did zero work",
+          "both did the same work",
+          "Joe"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Work done depends on force and distance, not on time. Both did the same amount of work."
+      },
+      {
+        "id": "q12",
+        "text": "Work done by tension in the string when a ball tied to a string is being whirled around in a circle is",
+        "options": [
+          "tension does no work at all",
+          "tension does negative work",
+          "tension does positive work",
+          "tension does zero work"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Tension is always perpendicular to the displacement, so no work is done."
+      },
+      {
+        "id": "q13",
+        "text": "The value of 1KWH is",
+        "options": [
+          "3.6 X 106 J",
+          "3.6 X 105J",
+          "3.6 X 107 J",
+          "3.6 X 109 J"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "1 kWh = 3.6 x 10^6 Joules."
+      },
+      {
+        "id": "q14",
+        "text": "When force acts in opposite direction the work done is",
+        "options": [
+          "negative",
+          "Positive",
+          "infinity",
+          "Zero"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Work done is negative when the force and displacement are in opposite directions."
+      },
+      {
+        "id": "q15",
+        "text": "When a spring is compressed work is done on it. Its elastic potential energy",
+        "options": [
+          "increases",
+          "Decreases",
+          "Disappears",
+          "Does not change"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Work done to compress a spring is stored as elastic potential energy, so it increases."
+      },
+      {
+        "id": "q16",
+        "text": "When a body rolls down an inclined plane, then it has",
+        "options": [
+          "It has no energy",
+          "Only Kinetic energy",
+          "It has potential energy",
+          "Both kinetic and potential energy"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The body has both potential energy (due to height) and kinetic energy (due to motion)."
+      },
+      {
+        "id": "q17",
+        "text": "On a rough surface a mass is ((a) pulled,((b) pushed by a force acting at an angle with the surface.",
+        "options": [
+          "Pulling is easier",
+          "Pushing is easier",
+          "Pushing and pulling both are easier",
+          "Pushing and pulling g are not easier"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Pulling reduces the normal force and thus friction, making it easier."
+      },
+      {
+        "id": "q18",
+        "text": "A stone rubbed on a rough surface and placed on the skin will show heating sensation, because",
+        "options": [
+          "Friction causes heat",
+          "Heat cannot flow from the skin to",
+          "Heat flows from the stone to skin",
+          "Heat cannot flow"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Friction between the stone and the surface converts mechanical energy into heat."
+      },
+      {
+        "id": "q19",
+        "text": "Work done by a body from Force-distance curve is",
+        "options": [
+          "Area under the curve",
+          "Slope of the curve",
+          "Line parallel to the distance axis",
+          "Line parallel to the Force axis"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The area under the force-distance curve represents the work done."
+      },
+      {
+        "id": "q20",
+        "text": "When a body falls freely towards the earth, then its total energy",
+        "options": [
+          "increases",
+          "decreases",
+          "remains constant",
+          "first increases and then decreases"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "According to the law of conservation of energy, total energy remains constant."
+      },
+      {
+        "id": "q21",
+        "text": "In the SI system, the unit of potential energy is",
+        "options": [
+          "newton",
+          "joule",
+          "watt",
+          "metre per second"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The SI unit of energy, including potential energy, is the joule."
+      },
+      {
+        "id": "q22",
+        "text": "Work done by centripetal force is",
+        "options": [
+          ">0",
+          "≥0",
+          "<0",
+          "0"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Centripetal force is always perpendicular to the direction of motion, so it does no work."
+      },
+      {
+        "id": "q23",
+        "text": "What is the commercial unit of energy?",
+        "options": [
+          "electron volt",
+          "W/s",
+          "kW h",
+          "joule"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The commercial unit of energy is kilowatt-hour (kWh)."
+      },
+      {
+        "id": "q24",
+        "text": "When a body like earth is moving in a circular path the work done in that case is zero because:",
+        "options": [
+          "Centripetal force acts in the direction of motion of the body",
+          "Centripetal force acts along the radius of circular path",
+          "Gravitational force acts along the radius of circular path",
+          "Centrifugal force acts perpendicular to the radius of circular path"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Centripetal force acts perpendicular to the motion, so no work is done."
+      },
+      {
+        "id": "q25",
+        "text": "9800 joule of energy was spent to raise a mass of 50kg, the mass was raised to a height of",
+        "options": [
+          "20m",
+          "980m",
+          "10m",
+          "none of these"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "h = E / (mg) = 9800 / (50 * 9.8) = 20 m."
+      },
+      {
+        "id": "q26",
+        "text": "SI unit of power is",
+        "options": [
+          "watt",
+          "joule",
+          "newton",
+          "metre"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The SI unit of power is watt (W)."
+      },
+      {
+        "id": "q27",
+        "text": "A girl is carrying a school bag of 3 kg mass on her back and moves 200 m on a levelled road. The work done against the gravitational force will be (g = 10 ms²)",
+        "options": [
+          "6 × 10³ J",
+          "6 J",
+          "0.6 J",
+          "zero"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Since the force of gravity is perpendicular to the displacement, the work done is zero."
+      },
+      {
+        "id": "q28",
+        "text": "Work done by a body is",
+        "options": [
+          "negative, positive or zero",
+          "always positive",
+          "always zero",
+          "always negative"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Work can be positive, negative, or zero depending on the direction of the force and displacement."
+      },
+      {
+        "id": "q29",
+        "text": "A rocket rises up in the air due to the force generated by the fuel. The work done by the:",
+        "options": [
+          "fuel is negative work and that of force of gravity is positive work",
+          "fuel is positive work and that of force of gravity is negative work",
+          "both fuel and force of gravity do positive work",
+          "both fuel and force of gravity do negative work"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Fuel does positive work as the force and displacement are in the same direction, while gravity opposes the motion."
+      },
+      {
+        "id": "q30",
+        "text": "A body is falling from a height h. After it has fallen a height h/2, it will possess",
+        "options": [
+          "only potential energy",
+          "only kinetic energy",
+          "half potential and half kinetic energy",
+          "more kinetic and less potential energy"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "At h/2, half of the potential energy has been converted into kinetic energy."
+      },
+      {
+        "id": "q31",
+        "text": "If speed of a car becomes 2 times, its kinetic energy becomes",
+        "options": [
+          "4 times",
+          "8 times",
+          "16 times",
+          "12 times"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "KE = 0.5 * m * v^2. If v doubles, KE becomes 4 times."
+      },
+      {
+        "id": "q32",
+        "text": "The form of energy possessed by a flying bird is:",
+        "options": [
+          "Kinetic energy",
+          "Potential energy",
+          "Both kinetic and potential energy",
+          "Can’t say"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A flying bird has both kinetic energy (due to motion) and potential energy (due to height)."
+      },
+      {
+        "id": "q33",
+        "text": "A ball is dropped from a height of 10 m.",
+        "options": [
+          "Its potential energy increases and kinetic energy decreases during the falls",
+          "Its potential energy is equal to the kinetic energy during the fall.",
+          "The potential energy decreases and the kinetic energy increases during the fall.",
+          "The potential energy is ‘O’ and kinetic energy is maximum while it is falling."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "As the ball falls, potential energy is converted into kinetic energy."
+      },
+      {
+        "id": "q34",
+        "text": "The work done is '0' if",
+        "options": [
+          "The body shows displacement in the opposite direction of the force applied.",
+          "The body shows displacement in the same direction as that of the force applied.",
+          "The body shows a displacement in perpendicular direction to the force applied.",
+          "The body masses obliquely to the direction of the force applied."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Typo in the original docx. The correct answer is (c) The body shows a displacement in perpendicular direction to the force applied. When force and displacement are perpendicular, work done is zero."
+      },
+      {
+        "id": "q35",
+        "text": "Work done by the gravitational force of earth on a satellite along a circular path is",
+        "options": [
+          "O",
+          "minimum",
+          "max",
+          "all of these"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The gravitational force is always perpendicular to the satellite's displacement in a circular orbit, so the work done is zero."
+      },
+      {
+        "id": "q36",
+        "text": "A body is falling from a height h. After it has fallen to a height of h/2, it will possess:",
+        "options": [
+          "Only kinetic energy",
+          "Half kinetic and half potential energy",
+          "Only potential energy",
+          "More kinetic and less potential energy"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct answer should be option b 'Half kinetic and half potential energy'. But the question mark option d as right answer!"
+      },
+      {
+        "id": "q37",
+        "text": "When speed of the moving object is doubled its",
+        "options": [
+          "Acceleration is doubled",
+          "Momentum becomes four times more",
+          "K E. is increased to four times",
+          "Potential energy is increased"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "KE = 0.5 * m * v^2. If v doubles, KE becomes 4 times."
+      }
+    ]
+  }
+  

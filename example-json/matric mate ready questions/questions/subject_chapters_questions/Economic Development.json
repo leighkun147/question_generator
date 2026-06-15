@@ -1,0 +1,164 @@
+{
+    "title": "Economic Development",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 13,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Economic development refers to:",
+        "options": [
+          "economic growth",
+          "economic growth plus changes in output distribution and economic structure",
+          "sustainable increases in gross national product",
+          "both A and C"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Economic development refers to economic growth plus changes in output distribution and economic structure."
+      },
+      {
+        "id": "q2",
+        "text": "The common measure of economic development is:",
+        "options": [
+          "the level of health and education of the population",
+          "the rate of population growth",
+          "per capita GDP",
+          "all of the above",
+          "none of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The common measure of economic development includes the level of health and education of the population, the rate of population growth, and per capita GDP."
+      },
+      {
+        "id": "q3",
+        "text": "Sustainability is the use of a resource that does not cause long-term depletion of resources or affect the diversity of the ecosystem.",
+        "options": [
+          "true",
+          "false"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Sustainability is the use of a resource that does not cause long-term depletion of resources or affect the diversity of the ecosystem."
+      },
+      {
+        "id": "q4",
+        "text": "The formula to calculate economic growth from 2001 to 2002 is given by:",
+        "options": [
+          "[(GDP2002 + GDP2001)/ GDP2001]100",
+          "[(GDP2002 – GDP2001) GDP2001]*100",
+          "[(GDP2002 – GDP2001)/ GDP2001]*100",
+          "[GDP2001 – GDP2002]*100"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The formula to calculate economic growth from 2001 to 2002 is [(GDP2002 – GDP2001)/ GDP2001]*100."
+      },
+      {
+        "id": "q5",
+        "text": "The three measures of welfare indicators (infant mortality, life expectancy, and adult literacy) can be composed as:",
+        "options": [
+          "purchasing power parity",
+          "physical quality of life index",
+          "Human Development Index",
+          "the Laspeyres index"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The three measures of welfare indicators (infant mortality, life expectancy, and adult literacy) can be composed as the physical quality of life index."
+      },
+      {
+        "id": "q6",
+        "text": "The Human Development Index (HDI) summarizes social performance in a single composite index, combining:",
+        "options": [
+          "disparity reduction rate, human resource development rate, and the composite index",
+          "longevity, education, and living standard",
+          "minimum schooling, adult literacy, and tertiary educational attainment",
+          "human resource training, development, and R&D"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Human Development Index (HDI) summarizes social performance in a single composite index, combining longevity, education, and living standard."
+      },
+      {
+        "id": "q7",
+        "text": "Longevity is a proxy for ___________ in the Human Development Index:",
+        "options": [
+          "health and nutrition",
+          "living standard",
+          "infant mortality",
+          "purchasing power parity"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Longevity is a proxy for health and nutrition in the Human Development Index."
+      },
+      {
+        "id": "q8",
+        "text": "Sen’s welfare theory relies on individuals’:",
+        "options": [
+          "accomplishments",
+          "capabilities",
+          "wealth",
+          "education"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Sen’s welfare theory relies on individuals’ capabilities."
+      },
+      {
+        "id": "q9",
+        "text": "Progress that meets the needs of the present without compromising the ability of future generations to meet their own needs is:",
+        "options": [
+          "the tragedy of commons",
+          "sustainable development",
+          "net primary productivity (NPP)",
+          "the impossibility theorem"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Sustainable development is progress that meets the needs of the present without compromising the ability of future generations to meet their own needs."
+      },
+      {
+        "id": "q10",
+        "text": "Developing nations have:",
+        "options": [
+          "lower infant mortality rate",
+          "greater degree of equality in the income distribution",
+          "lower rate of illiteracy",
+          "none of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Developing nations typically have higher infant mortality rates, greater income inequality, and higher rates of illiteracy."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following statements best explains the difference between economic growth and economic development?",
+        "options": [
+          "Economic growth refers to an increase in national income, while economic development focuses on improving the quality of life and reducing inequality.",
+          "Economic growth is the same as economic development.",
+          "Economic growth is about improving social services, while economic development is about increasing national income.",
+          "Economic growth only includes financial aspects, whereas economic development includes environmental aspects."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Economic growth refers to an increase in national income, while economic development focuses on improving the quality of life and reducing inequality."
+      },
+      {
+        "id": "q12",
+        "text": "What are the main components of the Human Development Index (HDI)?",
+        "options": [
+          "Life expectancy, education, and income.",
+          "National income, government policies, and inflation rate.",
+          "Access to technology, income, and poverty rate.",
+          "Life expectancy, unemployment rate, and economic growth."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The main components of the Human Development Index (HDI) are life expectancy, education, and income."
+      },
+      {
+        "id": "q13",
+        "text": "Explain the concept of Sustainable development and its relation with SDGs:",
+        "options": [
+          "Sustainable development is about meeting the needs of the present without compromising the ability of future generations to meet their own needs, and it is directly aligned with the SDGs.",
+          "Sustainable development focuses only on environmental issues, while SDGs cover economic issues.",
+          "Sustainable development aims at reducing the carbon footprint of industries, while SDGs focus on social services.",
+          "Sustainable development is about economic growth only, and SDGs focus on political stability."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Sustainable development is about meeting the needs of the present without compromising the ability of future generations to meet their own needs, and it is directly aligned with the SDGs."
+      }
+    ]
+  }
+  

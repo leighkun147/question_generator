@@ -1,0 +1,100 @@
+{
+    "title": "Chemical Reactions and Stoichiometry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 13,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following chemical equations is balanced?",
+        "options": ["H₂O₂ → H₂O + O₂", "NaNO₃ → NaNO₂ + O₂", "CaCO₃ → CaO + CO₂", "Al₂CO₃ → Al₂O₃ + CO₂"],
+        "correctOptionIndex": 2,
+        "explanation": "The equation CaCO₃ → CaO + CO₂ is balanced as it has the same number of atoms of each element on both sides."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following conditions is necessary for a chemical reaction?",
+        "options": ["It must be accompanied by a change in temperature and pressure.", "At least one of the reactants must be in a fixed quantity.", "It must follow the law of conservation of mass.", "All of the above."],
+        "correctOptionIndex": 2,
+        "explanation": "Chemical reactions must follow the law of conservation of mass, where the total mass of the reactants equals the total mass of the products."
+      },
+      {
+        "id": "q3",
+        "text": "What is the reaction in which a substance or substances undergo change to produce new substances with new properties called?",
+        "options": ["A biochemical reaction", "A nuclear reaction", "A physical reaction", "A chemical reaction"],
+        "correctOptionIndex": 3,
+        "explanation": "A chemical reaction involves the transformation of substances into new substances with different properties."
+      },
+      {
+        "id": "q4",
+        "text": "In which reaction is an atom or a group of atoms present in a molecule displaced by another atom?",
+        "options": ["Displacement reaction", "Double decomposition reaction", "Decomposition reaction", "Synthesis reaction"],
+        "correctOptionIndex": 0,
+        "explanation": "In a displacement reaction, an atom or group of atoms in a molecule is replaced by another atom."
+      },
+      {
+        "id": "q5",
+        "text": "In which reaction do two compounds exchange their ions to form two new compounds?",
+        "options": ["Displacement reaction", "Double displacement reaction", "Synthesis reaction", "Decomposition reaction"],
+        "correctOptionIndex": 1,
+        "explanation": "In a double displacement reaction, two compounds exchange ions to form two new compounds."
+      },
+      {
+        "id": "q6",
+        "text": "In which reaction does a solid get separated from the solution?",
+        "options": ["Neutralization reaction", "Precipitation reaction", "Redox reaction", "All of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "In a precipitation reaction, a solid (precipitate) separates from the solution."
+      },
+      {
+        "id": "q7",
+        "text": "Identify the substance which reduces a compound.",
+        "options": ["A hydrating agent", "A dehydrating agent", "An oxidizing agent", "A reducing agent"],
+        "correctOptionIndex": 3,
+        "explanation": "A reducing agent reduces a compound by donating electrons."
+      },
+      {
+        "id": "q8",
+        "text": "In which reaction does the addition and the removal of oxygen take place simultaneously?",
+        "options": ["Oxidation reaction", "Reduction reaction", "Redox reaction", "Precipitation reaction"],
+        "correctOptionIndex": 2,
+        "explanation": "In a redox reaction, both oxidation (loss of electrons) and reduction (gain of electrons) occur simultaneously."
+      },
+      {
+        "id": "q9",
+        "text": "Identify the type of reaction: H₂ + Cl₂ → 2HCl",
+        "options": ["Decomposition reaction", "Combination reaction", "Double displacement reaction", "Displacement reaction"],
+        "correctOptionIndex": 1,
+        "explanation": "This is a combination reaction where two substances combine to form a single product."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is a redox reaction?",
+        "options": ["CaCO₃ → CaO + CO₂", "CuO + H₂ → Cu + H₂O", "CaO + 2HCl → CaCl₂ + H₂O", "NaOH + HCl → NaCl + H₂O"],
+        "correctOptionIndex": 1,
+        "explanation": "The reaction CuO + H₂ → Cu + H₂O is a redox reaction where CuO is reduced and H₂ is oxidized."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following statements is correct about the given reaction? ZnO + CO → Zn + CO₂",
+        "options": ["ZnO is being oxidized", "CO is being reduced", "CO is being oxidized", "ZnO is being reduced"],
+        "correctOptionIndex": 3,
+        "explanation": "ZnO is being reduced as it gains electrons to form Zn."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the given reactions is an odd one?",
+        "options": ["Carbon + Oxygen → Carbon dioxide", "Hydrogen + Chlorine → Hydrogen chloride", "Glucose → Carbon dioxide + Water", "Sulphur + Oxygen → Sulphur dioxide"],
+        "correctOptionIndex": 2,
+        "explanation": "The decomposition of glucose into carbon dioxide and water is different from the other combination reactions."
+      },
+      {
+        "id": "q13",
+        "text": "How is the decomposition of silver chloride carried out?",
+        "options": ["By electricity", "By sunlight", "By heat", "By water"],
+        "correctOptionIndex": 1,
+        "explanation": "Silver chloride decomposes into silver and chlorine gas when exposed to sunlight."
+      }
+    ]
+  }
+  

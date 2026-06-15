@@ -1,0 +1,317 @@
+{
+    "title": "Statistics",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 44,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following is an absolute measure of dispersion?",
+        "options": ["A. Coefficient of range", "B. Coefficient of variation", "C. Interquartile range", "D. Mean"],
+        "correctOptionIndex": 2,
+        "explanation": "The interquartile range is an absolute measure of dispersion."
+      },
+      {
+        "id": "q2",
+        "text": "The following is the frequency distribution of a grouped data:\nClass interval: 3-7, 8-12, 13-17, 18-22\nFrequency: 2, 2, 10, 6\nThe interquartile range of the distribution is:",
+        "options": ["A. 3.5", "B. 4.5", "C. 1.5", "D. 5.5"],
+        "correctOptionIndex": 1,
+        "explanation": "The interquartile range of the distribution is B. 4.5."
+      },
+      {
+        "id": "q3",
+        "text": "Using the above frequency distribution, what is the range of the distribution?",
+        "options": ["A. 20", "B. 25", "C. 19", "D. 16"],
+        "correctOptionIndex": 1,
+        "explanation": "The range of the distribution is B. 25."
+      },
+      {
+        "id": "q4",
+        "text": "The following is the frequency distribution of a grouped data:\nClass interval: 3-7, 8-12, 13-17, 18-22\nFrequency: 4, 6, 8, 2\nWhat is the mean of this data?",
+        "options": ["A. 12", "B. 13", "C. 21", "D. 15"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean of the data is B. 13."
+      },
+      {
+        "id": "q5",
+        "text": "Based on the distribution above, what is the mean deviation about the mean of the data?",
+        "options": ["A. 8", "B. 4", "C. 10", "D. 6"],
+        "correctOptionIndex": 3,
+        "explanation": "The mean deviation about the mean of the data is D. 6."
+      },
+      {
+        "id": "q6",
+        "text": "The given data: 5, 8, 8, 11, 11, 11, 14, 16. What is the mean deviation about the median?",
+        "options": ["A. 2.75", "B. 2.63", "C. 2.5", "D. 3"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean deviation about the median is B. 2.63."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following are methods under measures of dispersion?",
+        "options": ["A. Standard deviation", "B. Mean deviation", "C. Range", "D. All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above are methods under measures of dispersion."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following are characteristics of a good measure of dispersion?",
+        "options": ["A. It should be easy to calculate", "B. It should be based on all the observations within a series", "C. It should not be affected by the fluctuations within the sampling", "D. All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above are characteristics of a good measure of dispersion."
+      },
+      {
+        "id": "q9",
+        "text": "If all the observations within a series are multiplied by five, then __________.",
+        "options": ["A. The new standard deviation would be decreased by five", "B. The new standard deviation would be increased by five", "C. The new standard deviation would be half of the previous standard deviation", "D. The new standard deviation would be multiplied by five"],
+        "correctOptionIndex": 3,
+        "explanation": "The new standard deviation would be multiplied by five."
+      },
+      {
+        "id": "q10",
+        "text": "The coefficient of variation is a percentage expression for __________.",
+        "options": ["A. Standard deviation", "B. Quartile deviation", "C. Mean deviation", "D. None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The coefficient of variation is a percentage expression for standard deviation."
+      },
+      {
+        "id": "q11",
+        "text": "While calculating the standard deviation, the deviations are only taken from __________.",
+        "options": ["A. The mode value of a series", "B. The median value of a series", "C. The quartile value of a series", "D. The mean value of a series"],
+        "correctOptionIndex": 3,
+        "explanation": "The deviations are only taken from the mean value of a series."
+      },
+      {
+        "id": "q12",
+        "text": "____________ and ____________ are types of measures of dispersion.",
+        "options": ["A. Nominal, Real", "B. Nominal, Relative", "C. Real, Relative", "D. Absolute, Relative"],
+        "correctOptionIndex": 3,
+        "explanation": "Absolute and Relative are types of measures of dispersion."
+      },
+      {
+        "id": "q13",
+        "text": "The numerical value of a standard deviation can never be _________.",
+        "options": ["A. Negative", "B. Zero", "C. Larger than the variance", "D. None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The numerical value of a standard deviation can never be negative."
+      },
+      {
+        "id": "q14",
+        "text": "The average of squared deviations from the arithmetic mean is known as ___________.",
+        "options": ["A. Quartile deviation", "B. Standard deviation", "C. Variance", "D. None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "The average of squared deviations from the arithmetic mean is known as variance."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following is not a characteristic of a good measure of dispersion?",
+        "options": ["A. It should be rigidly defined", "B. It should be based on extreme values", "C. It should be capable of further mathematical treatment and statistical analysis", "D. None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "It should not be based on extreme values."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following cannot be calculated for open-ended distributions?",
+        "options": ["A. Standard deviation", "B. Mean deviation", "C. Range", "D. None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Mean deviation cannot be calculated for open-ended distributions."
+      },
+      {
+        "id": "q17",
+        "text": "The standard deviation of a set of 90 observations is 105. If the value of each observation is decreased by 9, then the new standard deviation of these observations would be ________.",
+        "options": ["A. 96", "B. 100", "C. 105", "D. None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "The new standard deviation of these observations would be 105."
+      },
+      {
+        "id": "q18",
+        "text": "The average daily wage of 100 workers in a shipyard was Rs. 200, with a standard deviation of 40. Now, if each worker gets an increment of 20% in their wages, how will it affect the mean wage?",
+        "options": ["A. The mean wage will remain unchanged", "B. The mean wage will be increased by 20%", "C. The mean wage will be Rs. 240", "D. Both b and c"],
+        "correctOptionIndex": 3,
+        "explanation": "The mean wage will be increased by 20% and will be Rs. 240."
+      },
+      {
+        "id": "q19",
+        "text": "If you secure 97 percentile in an examination, it means that your position is below ______ of the total candidates who had appeared in the exam.",
+        "options": ["A. 97 percent", "B. 3 percent", "C. 90 percent", "D. None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Your position is below 3 percent of the total candidates who had appeared in the exam."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following measures of dispersion can attain a negative value?",
+        "options": ["A. Mean deviation", "B. Range", "C. Standard deviation", "D. None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Range can attain a negative value."
+      },
+      {
+        "id": "q21",
+        "text": "The range represents _________.",
+        "options": ["A. The lowest number", "B. The highest number", "C. The middle number", "D. The difference between the lowest and highest number"],
+        "correctOptionIndex": 3,
+        "explanation": "The range represents the difference between the lowest and highest number."
+      },
+      {
+        "id": "q22",
+        "text": "An example of the application of range in a real-world scenario would be __________.",
+        "options": ["A. Fluctuation in share prices", "B. Weather forecasts", "C. Quality control", "D. All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above are examples of the application of range in real-world scenarios."
+      },
+      {
+        "id": "q23",
+        "text": "The scatter within a distribution that is high on each side indicates _________.",
+        "options": ["A. High uniformity of data", "B. Outliers of data", "C. Low uniformity of data", "D. None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The scatter within a distribution that is high on each side indicates outliers of data."
+      },
+      {
+        "id": "q24",
+        "text": "The mean deviation of the data 3, 10, 10, 4, 7, 10, 5 from the mean is:",
+        "options": ["A. 2", "B. 2.57", "C. 3", "D. 3.75"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean deviation of the data from the mean is B. 2.57."
+      },
+      {
+        "id": "q25",
+        "text": "Mean deviation for n observations x₁, x₂, ..., xₙ from their mean x̄ is given by:",
+        "options": ["A. 1nxi-x", "B. 1nxi-x", "C. 1nxi-x2", "D. xi-x2"],
+        "correctOptionIndex": 1,
+        "explanation": "Mean deviation for n observations x₁, x₂, ..., xₙ from their mean x̄ is given by B. 1nxi-x."
+      },
+      {
+        "id": "q26",
+        "text": "The lives (in hours) of 5 tested bulbs are: 1357, 1090, 1666, 1494, 1623. The mean deviation (in hours) from their mean is:",
+        "options": ["A. 178", "B. 179", "C. 220", "D. 356"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean deviation (in hours) from their mean is B. 179."
+      },
+      {
+        "id": "q27",
+        "text": "The marks obtained by 9 students in a mathematics test are: 50, 69, 20, 33, 53, 39, 40, 65, 59. The mean deviation from the median is:",
+        "options": ["A. 9", "B. 10.5", "C. 12.67", "D. 14.76"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean deviation from the median is B. 10.5."
+      },
+      {
+        "id": "q28",
+        "text": "The standard deviation of the data 6, 5, 9, 13, 12, 8, 10 is:",
+        "options": ["A. 527", "B. 3", "C. 9", "D. 6"],
+        "correctOptionIndex": 1,
+        "explanation": "The standard deviation of the data is B. 3."
+      },
+      {
+        "id": "q29",
+        "text": "Let x₁, x₂, ..., xₙ be n observations and x̄ be their arithmetic mean. The formula for standard deviation is:",
+        "options": ["A. xi-x2", "B. 1nxi-x2", "C. 1nxi-x2", "D. 1nxi2n-x2"],
+        "correctOptionIndex": 2,
+        "explanation": "The formula for standard deviation is C. 1nxi-x2."
+      },
+      {
+        "id": "q30",
+        "text": "The mean of 100 observations is 50, and their standard deviation is 5. The sum of squares of all the observations is:",
+        "options": ["A. 50,000", "B. 250,000", "C. 252,500", "D. 255,000"],
+        "correctOptionIndex": 2,
+        "explanation": "The sum of squares of all the observations is C. 252,500."
+      },
+      {
+        "id": "q31",
+        "text": "Let a, b, c, d, e be observations with mean m and standard deviation s. The standard deviation of the observations a + k, b + k, c + k, d + k, e + k is:",
+        "options": ["A. s", "B. k * s", "C. s + k", "D. s - k"],
+        "correctOptionIndex": 0,
+        "explanation": "The standard deviation of the observations a + k, b + k, c + k, d + k, e + k is A. s."
+      },
+      {
+        "id": "q32",
+        "text": "Let x₁, x₂, x₃, x₄, x₅ be observations with mean m and standard deviation s. The standard deviation of the observations kx₁, kx₂, kx₃, kx₄, kx₅ is:",
+        "options": ["A. k + s", "B. s * k", "C. k * s", "D. s"],
+        "correctOptionIndex": 2,
+        "explanation": "The standard deviation of the observations kx₁, kx₂, kx₃, kx₄, kx₅ is C. k * s."
+      },
+      {
+        "id": "q33",
+        "text": "Let x₁, x₂, ..., xₙ be n observations. Let wᵢ = lxᵢ + k for i = 1, 2, ..., n, where l and k are constants. If the mean of xᵢ is 48 and their standard deviation is 12, the mean of wᵢ is 55 and standard deviation is 15, the values of l and k should be:",
+        "options": ["A. l = 1.25, k = –5", "B. l = –1.25, k = 5", "C. l = 2.5, k = –5", "D. l = 2.5, k = 5"],
+        "correctOptionIndex": 0,
+        "explanation": "The values of l and k should be A. l = 1.25, k = –5."
+      },
+      {
+        "id": "q34",
+        "text": "The standard deviation for the first 10 natural numbers is:",
+        "options": ["A. 5.5", "B. 3.87", "C. 2.97", "D. 2.87"],
+        "correctOptionIndex": 1,
+        "explanation": "The standard deviation for the first 10 natural numbers is B. 3.87."
+      },
+      {
+        "id": "q35",
+        "text": "Consider the numbers 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. If 1 is added to each number, the variance of the new numbers is:",
+        "options": ["A. 6.5", "B. 2.87", "C. 3.87", "D. 8.25"],
+        "correctOptionIndex": 1,
+        "explanation": "The variance of the new numbers is B. 2.87."
+      },
+      {
+        "id": "q36",
+        "text": "Consider the first 10 positive integers. If each number is multiplied by –1 and then 1 is added, the variance of the new numbers is:",
+        "options": ["A. 8.25", "B. 6.5", "C. 3.87", "D. 2.87"],
+        "correctOptionIndex": 0,
+        "explanation": "The variance of the new numbers is A. 8.25."
+      },
+      {
+        "id": "q37",
+        "text": "The following information relates to a sample of size 60:\n∑x2=18000, ∑x=960\nThe variance is:",
+        "options": ["A. 6.63", "B. 16", "C. 22", "D. 44"],
+        "correctOptionIndex": 2,
+        "explanation": "The variance is C. 22."
+      },
+      {
+        "id": "q38",
+        "text": "The coefficient of variation for two distributions is 50 and 60, and their arithmetic means are 30 and 25, respectively. The difference between their standard deviations is:",
+        "options": ["A. 0", "B. 1", "C. 1.5", "D. 2.5"],
+        "correctOptionIndex": 0,
+        "explanation": "The difference between their standard deviations is A. 0."
+      },
+      {
+        "id": "q39",
+        "text": "The standard deviation of some temperature data in °C is 5. If the data were converted into °F, the variance would be:",
+        "options": ["A. 81", "B. 57", "C. 36", "D. 25"],
+        "correctOptionIndex": 0,
+        "explanation": "The variance would be A. 81."
+      },
+      {
+        "id": "q40",
+        "text": "Which one of the following is an absolute measure of dispersion?",
+        "options": ["A. Coefficient of range", "B. Coefficient of variation", "C. Interquartile range", "D. Mean"],
+        "correctOptionIndex": 2,
+        "explanation": "The interquartile range is an absolute measure of dispersion."
+      },
+      {
+        "id": "q41",
+        "text": "The following is the frequency distribution of a grouped data:\nClass interval: 3-7, 8-12, 13-17, 18-22\nFrequency: 2, 2, 10, 6\nThe interquartile range of the distribution is:",
+        "options": ["A. 3.5", "B. 4.5", "C. 1.5", "D. 5.5"],
+        "correctOptionIndex": 1,
+        "explanation": "The interquartile range of the distribution is B. 4.5."
+      },
+      {
+        "id": "q42",
+        "text": "Using the above frequency distribution, what is the range of the distribution?",
+        "options": ["A. 20", "B. 25", "C. 19", "D. 16"],
+        "correctOptionIndex": 1,
+        "explanation": "The range of the distribution is B. 25."
+      },
+      {
+        "id": "q43",
+        "text": "Using the above frequency distribution, what is the mean deviation about the mean of the data?",
+        "options": ["A. 8", "B. 4", "C. 10", "D. 6"],
+        "correctOptionIndex": 3,
+        "explanation": "The mean deviation about the mean of the data is D. 6."
+      },
+      {
+        "id": "q44",
+        "text": "The given data: 5, 8, 8, 11, 11, 11, 14, 16. What is the mean deviation about the median?",
+        "options": ["A. 2.75", "B. 2.63", "C. 2.5", "D. 3"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean deviation about the median is B. 2.63."
+      }
+    ]
+  }
+  

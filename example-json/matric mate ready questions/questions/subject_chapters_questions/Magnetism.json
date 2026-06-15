@@ -1,0 +1,526 @@
+{
+    "title": "Magnetism",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 74,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A tesla is equivalent to a",
+        "options": ["newton per coulomb", "newton per ampere-meter", "ampere per newton", "newton per ampere-second"],
+        "correctOptionIndex": 1,
+        "explanation": "A tesla is defined as one newton per ampere-meter."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following correctly describes the magnetic field near a long straight wire?",
+        "options": ["The field consists of straight lines perpendicular to the wire.", "The field consists of straight lines parallel to the wire.", "The field consists of radial lines originating from the wire.", "The field consists of concentric circles centred on the wire."],
+        "correctOptionIndex": 3,
+        "explanation": "The magnetic field around a long straight wire consists of concentric circles centred on the wire."
+      },
+      {
+        "id": "q3",
+        "text": "Magnetic field due to a current through a straight conductor depends on",
+        "options": ["current", "distance from the wire", "Both (a) and (b)", "cross-sectional area of wire"],
+        "correctOptionIndex": 2,
+        "explanation": "The magnetic field depends on both the current and the distance from the wire."
+      },
+      {
+        "id": "q4",
+        "text": "The effective length of the magnet is",
+        "options": ["the complete length of the magnet", "the distance between the two poles of the magnet", "the half of the length of the magnet", "the square of the length of the magnet"],
+        "correctOptionIndex": 1,
+        "explanation": "The effective length of a magnet is defined as the distance between its two poles."
+      },
+      {
+        "id": "q5",
+        "text": "The magnetic field at a distance r from a long wire carrying current I is 0.4 Tesla. The value of magnetic field at a distance 2r is",
+        "options": ["0.2 T", "0.1 T", "0.15 T", "1 T"],
+        "correctOptionIndex": 0,
+        "explanation": "The magnetic field strength decreases with distance, so at 2r it will be 0.2 T."
+      },
+      {
+        "id": "q6",
+        "text": "A vertical wire carries a current upward. The magnetic field north of the wire will be directed",
+        "options": ["upward", "eastward", "westward", "northward"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the right-hand rule, the magnetic field north of the wire will be directed westward."
+      },
+      {
+        "id": "q7",
+        "text": "A positively-charged particle (alpha-particle) projected towards west is deflected towards north by a magnetic field. The direction of magnetic field is",
+        "options": ["towards south", "towards east", "downward", "upward"],
+        "correctOptionIndex": 3,
+        "explanation": "Using the right-hand rule, the magnetic field direction is upward."
+      },
+      {
+        "id": "q8",
+        "text": "By removing the inducing magnet, the induced magnetism is",
+        "options": ["Finished after some time", "Finished just after", "Not finished for a long time", "Not changed"],
+        "correctOptionIndex": 1,
+        "explanation": "Induced magnetism finishes just after the inducing magnet is removed."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following processes will not produce new magnetic poles?",
+        "options": ["cutting a bar magnet in half", "turning on a current in a solenoid", "running a current through a straight wire", "placing an iron rod in contact with a magnet"],
+        "correctOptionIndex": 2,
+        "explanation": "Running a current through a straight wire does not produce new magnetic poles."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is not true?",
+        "options": ["Induction precedes attraction", "We cannot isolate a single pole", "We can magnetise an iron ring", "A permanent magnet retains its magnetism even when heated on a flame."],
+        "correctOptionIndex": 3,
+        "explanation": "A permanent magnet may lose its magnetism when heated."
+      },
+      {
+        "id": "q11",
+        "text": "A ship is to reach a place 8° south of west. In what direction should the ship be steered if declination at the place is 18° west?",
+        "options": ["West of magnetic south at angle 64°", "East of magnetic north at angle 64°", "West of magnetic south at angle 50°", "East of magnetic north at angle 18°"],
+        "correctOptionIndex": 0,
+        "explanation": "The ship should be steered west of magnetic south at an angle of 64°."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following statement is not correct about two parallel conductors carrying equal currents in the same direction?",
+        "options": ["Each of the conductors will repel each other.", "Each of the conductors will repel each other.", "The two conductors will repel each other.", "There are concentric lines of force around each conductor", "Each of the conductors will move if not prevented from doing so"],
+        "correctOptionIndex": 1,
+        "explanation": "Two parallel conductors carrying equal currents in the same direction will attract each other."
+      },
+      {
+        "id": "q13",
+        "text": "A small magnet is placed perpendicular to a uniform magnetic field. The forces acting on the magnet will result in",
+        "options": ["Rotational motion", "Translatory motion", "No motion at all", "Translational and rotational motion both"],
+        "correctOptionIndex": 0,
+        "explanation": "The forces will cause the magnet to rotate in the magnetic field."
+      },
+      {
+        "id": "q14",
+        "text": "Which one of the following substances is a magnetic substance?",
+        "options": ["Mercury", "Iron", "Gold", "Silver"],
+        "correctOptionIndex": 1,
+        "explanation": "Iron is a well-known magnetic material."
+      },
+      {
+        "id": "q15",
+        "text": "Three plotting compasses are placed close to a solenoid carrying a current. How many of the compass needles will change direction if the current through the solenoid is increased? (Ignore the effect of the earth’s magnetic field).",
+        "options": ["Only 1 compass needle", "2 compass needles", "3 compass needles", "None of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All three compass needles will align with the magnetic field created by the solenoid."
+      },
+      {
+        "id": "q16",
+        "text": "The magnetic field at a point due to a current carrying conductor is directly proportional to the",
+        "options": ["current flowing through", "Distance from the conductor", "Voltage across the conductor", "Resistance of the conductor"],
+        "correctOptionIndex": 0,
+        "explanation": "The magnetic field strength is directly proportional to the current flowing through the conductor."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following determines the direction of the magnetic field due to a current carrying conductor?",
+        "options": ["Faraday’s laws of electromagnetic induction", "Fleming’s left-hand rule", "Lenz’s rule", "Maxwell’s corkscrew rule"],
+        "correctOptionIndex": 3,
+        "explanation": "The direction of the magnetic field can be determined using Maxwell’s corkscrew rule."
+      },
+      {
+        "id": "q18",
+        "text": "Choose the correct option(s). The magnetic field inside a long straight solenoid carrying current",
+        "options": ["is zero", "decreases as we move towards its end.", "increases as we move towards its end.", "is the same at all points."],
+        "correctOptionIndex": 3,
+        "explanation": "The magnetic field inside a long straight solenoid is uniform and the same at all points."
+      },
+      {
+        "id": "q19",
+        "text": "To avoid the risk of electrical shock, which phenomenon is used?",
+        "options": ["Overloading", "Short circuiting", "Earthing", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Earthing is used to prevent electrical shock by providing a safe path for excess current."
+      },
+      {
+        "id": "q20",
+        "text": "Force on a current carrying conductor in a magnetic field depends on",
+        "options": ["direction of the current", "direction of magnetic field", "Both (a) and (b)", "length of the wire"],
+        "correctOptionIndex": 2,
+        "explanation": "The force depends on both the direction of the current and the direction of the magnetic field."
+      },
+      {
+        "id": "q21",
+        "text": "When the bars of bismuth are placed between the magnetic poles they set their length",
+        "options": ["perpendicular to the lines of force", "along the lines of force", "neither perpendicular nor along the lines of force", "in any direction"],
+        "correctOptionIndex": 0,
+        "explanation": "Bismuth bars align perpendicular to the magnetic field lines."
+      },
+      {
+        "id": "q22",
+        "text": "The magnetic lines of force, inside a current carrying solenoid, are",
+        "options": ["along the axis and are parallel to each other", "perpendicular to the axis and equidistant from each other", "circular and they do not intersect each other", "circular at the ends but they are parallel to the axis inside the solenoid."],
+        "correctOptionIndex": 0,
+        "explanation": "Inside a current-carrying solenoid, the magnetic lines of force are parallel and uniform along the axis."
+      },
+      {
+        "id": "q23",
+        "text": "Magnetic lines do not intersect one another because",
+        "options": ["they are at a distance", "they are in the same direction", "they are parallel to another", "at the point of intersection there will be two directions of the magnetic force which is impossible"],
+        "correctOptionIndex": 3,
+        "explanation": "If magnetic lines were to intersect, it would imply that there are two different directions of the magnetic field at that point, which is not possible."
+      },
+      {
+        "id": "q24",
+        "text": "Who has stated the Right Hand Thumb Rule?",
+        "options": ["Oersted", "Fleming", "Einstein", "Maxwell"],
+        "correctOptionIndex": 0,
+        "explanation": "The Right Hand Thumb Rule was formulated by Hans Christian Oersted."
+      },
+      {
+        "id": "q25",
+        "text": "The strength of the magnetic field inside a long current-carrying straight solenoid is",
+        "options": ["more at the ends than at the centre", "minimum in the middle", "same at all points", "found to increase from one end to the other"],
+        "correctOptionIndex": 2,
+        "explanation": "The magnetic field inside a long solenoid is uniform and the same at all points."
+      },
+      {
+        "id": "q26",
+        "text": "The factors on which the magnetic field strength produced by current-carrying solenoids depends are",
+        "options": ["Magnitude of current", "Number of turns", "Nature of core material", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The magnetic field strength in a solenoid depends on the magnitude of the current, the number of turns, and the nature of the core material."
+      },
+      {
+        "id": "q27",
+        "text": "Commercial electric motors do not use",
+        "options": ["an electromagnet to rotate the armature", "effectively large number of turns of conducting wire in the current-carrying coil", "a permanent magnet to rotate the armature", "a soft iron core on which the coil is wound"],
+        "correctOptionIndex": 2,
+        "explanation": "Commercial electric motors typically use electromagnets rather than permanent magnets to rotate the armature."
+      },
+      {
+        "id": "q28",
+        "text": "In Fleming’s right-hand rule, the direction of induced current is given by:",
+        "options": ["thumb", "middle finger", "first finger", "none of these"],
+        "correctOptionIndex": 1,
+        "explanation": "In Fleming's right-hand rule, the middle finger indicates the direction of the induced current."
+      },
+      {
+        "id": "q29",
+        "text": "We can induce the current in a coil by",
+        "options": ["moving the coil in a magnetic field", "by changing the magnetic field around it", "by changing the orientation of the coil in the magnetic field", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Current can be induced in a coil by any of these methods."
+      },
+      {
+        "id": "q30",
+        "text": "A magnetic field directed in the north direction acts on an electron moving in the east direction. The magnetic force on the electron will act",
+        "options": ["vertically upwards", "towards east", "vertically downwards", "towards north"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the right-hand rule, the magnetic force on the electron will act vertically downwards."
+      },
+      {
+        "id": "q31",
+        "text": "Magnetic effect of current was discovered by",
+        "options": ["Oersted", "Faraday", "Bohr", "Ampere"],
+        "correctOptionIndex": 0,
+        "explanation": "Hans Christian Oersted discovered the magnetic effect of electric current."
+      },
+      {
+        "id": "q32",
+        "text": "No force acts on a current-carrying conductor when it is placed-",
+        "options": ["perpendicular to the magnetic field", "parallel to the magnetic field", "far away from the magnetic field", "inside a magnetic field"],
+        "correctOptionIndex": 1,
+        "explanation": "A current-carrying conductor experiences no force when it is parallel to the magnetic field."
+      },
+      {
+        "id": "q33",
+        "text": "Which of the following statement is not correct about the magnetic field?",
+        "options": ["Magnetic field lines form a continuous closed curve.", "Magnetic field lines do not intersect each other.", "Direction of tangent at any point on the magnetic field line curve gives the direction of magnetic field at that point.", "Outside the magnet, magnetic field lines go from South to North pole of the magnet."],
+        "correctOptionIndex": 3,
+        "explanation": "Outside the magnet, magnetic field lines go from North to South pole of the magnet."
+      },
+      {
+        "id": "q34",
+        "text": "In the magnetic field, the force acting on the current-carrying conductor will be maximum:",
+        "options": ["If conductor is parallel to the field", "If conductor is perpendicular to the field", "If conductor subtends an angle of 60° with the field", "If conductor subtends an angle of 45° with the field"],
+        "correctOptionIndex": 1,
+        "explanation": "The force is maximum when the conductor is perpendicular to the magnetic field."
+      },
+      {
+        "id": "q35",
+        "text": "The direction of induced current is given by",
+        "options": ["Fleming’s right-hand rule", "Fleming’s left-hand rule", "Right-hand thumb rule", "Left-hand thumb rule."],
+        "correctOptionIndex": 0,
+        "explanation": "The direction of induced current is determined by Fleming’s right-hand rule."
+      },
+      {
+        "id": "q36",
+        "text": "Electric supply in homes and factories is:",
+        "options": ["220V and 400V", "400V and 220V", "220V and 440V", "440V and 220V"],
+        "correctOptionIndex": 0,
+        "explanation": "The standard electric supply in homes is typically 220V."
+      },
+      {
+        "id": "q37",
+        "text": "AC generator works on the principle of",
+        "options": ["Ohm's law", "Joule’s law of heating", "Faraday’s law of electromagnetic induction.", "none of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "AC generators operate based on Faraday’s law of electromagnetic induction."
+      },
+      {
+        "id": "q38",
+        "text": "Induced current flows through a coil",
+        "options": ["for more than the period during which flux changes through it.", "for less than the period during which flux changes through it.", "only for the period during which flux changes through it.", "none of the above."],
+        "correctOptionIndex": 2,
+        "explanation": "Induced current flows only during the period when the magnetic flux through the coil changes."
+      },
+      {
+        "id": "q39",
+        "text": "If the force exerted on a current-carrying wire placed in a magnetic field is zero, then the angle between wire and the direction of magnetic field is",
+        "options": ["45°", "60°", "90°", "180°"],
+        "correctOptionIndex": 1,
+        "explanation": "The force is zero when the wire is parallel to the magnetic field, which is at an angle of 0° or 180°."
+      },
+      {
+        "id": "q40",
+        "text": "A rectangular coil of copper wires is rotated in a magnetic field. The direction of the induced current changes once in each",
+        "options": ["two revolutions", "one revolution", "half revolution", "one-fourth revolution"],
+        "correctOptionIndex": 2,
+        "explanation": "The direction of induced current changes once in each half revolution."
+      },
+      {
+        "id": "q41",
+        "text": "Which of the following properties of a proton can change while it moves freely in a magnetic field?",
+        "options": ["Mass", "Speed", "Momentum", "Kinetic energy."],
+        "correctOptionIndex": 2,
+        "explanation": "The momentum of a proton can change due to the magnetic force acting on it."
+      },
+      {
+        "id": "q42",
+        "text": "On which of the following does not exert any force when kept in a uniform magnetic field?",
+        "options": ["Moving magnet", "Moving charge", "Stationary magnet", "Stationary charge"],
+        "correctOptionIndex": 3,
+        "explanation": "A stationary charge does not experience any force in a uniform magnetic field."
+      },
+      {
+        "id": "q43",
+        "text": "The direction of the magnetic field around a straight conductor carrying current can be determined by",
+        "options": ["Fleming’s left-hand rule", "Lenz’s law", "Right-hand thumb rule", "Fleming’s right-hand rule."],
+        "correctOptionIndex": 2,
+        "explanation": "The direction of the magnetic field around a straight conductor can be determined using the right-hand thumb rule."
+      },
+      {
+        "id": "q44",
+        "text": "When is the force experienced by a current-carrying conductor placed in a magnetic field largest?",
+        "options": ["At 30°", "At 60°", "At 45°", "At 90°"],
+        "correctOptionIndex": 3,
+        "explanation": "The force is largest when the conductor is perpendicular to the magnetic field."
+      },
+      {
+        "id": "q45",
+        "text": "An electric motor is a device which transforms:",
+        "options": ["Mechanical energy to electrical energy", "Heat energy to electrical energy", "Electrical energy to heat energy", "Electrical energy to mechanical energy"],
+        "correctOptionIndex": 3,
+        "explanation": "An electric motor transforms electrical energy into mechanical energy."
+      },
+      {
+        "id": "q46",
+        "text": "An electric charge in uniform motion produces",
+        "options": ["an electric field only", "a magnetic field only", "both electric and magnetic fields", "no such field at all"],
+        "correctOptionIndex": 2,
+        "explanation": "An electric charge in uniform motion produces both electric and magnetic fields."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following instruments works by electromagnetic induction?",
+        "options": ["Dynamo", "Moving coil galvanometer", "Telephone receiver", "Simple motor"],
+        "correctOptionIndex": 0,
+        "explanation": "A dynamo works based on the principle of electromagnetic induction."
+      },
+      {
+        "id": "q48",
+        "text": "Choose the incorrect statement from the following regarding magnetic lines of field:",
+        "options": ["The direction of magnetic field at a point is taken to be the direction in which the north pole of a magnetic compass needle points.", "Magnetic field lines are closed curves.", "If magnetic field lines are parallel and equidistant, they represent zero field strength.", "Relative strength of magnetic field is shown by the degree of closeness of the field lines."],
+        "correctOptionIndex": 2,
+        "explanation": "If magnetic field lines are parallel and equidistant, they indicate a uniform magnetic field, not zero field strength."
+      },
+      {
+        "id": "q49",
+        "text": "A positively-charged particle (alpha-particle) projected towards west is deflected towards north by a magnetic field. The direction of magnetic field is",
+        "options": ["towards south", "towards east", "downward", "upward"],
+        "correctOptionIndex": 3,
+        "explanation": "The magnetic field direction is upward based on the right-hand rule."
+      },
+      {
+        "id": "q50",
+        "text": "The phenomena of electromagnetic induction is",
+        "options": ["the process of charging a body", "the process of generating magnetic field due to a current passing through a coil", "producing induced current in a coil due to relative motion between a magnet and the coil", "the process of rotating a coil of an electric motor."],
+        "correctOptionIndex": 2,
+        "explanation": "Electromagnetic induction refers to producing induced current in a coil due to relative motion between a magnet and the coil."
+      },
+      {
+        "id": "q51",
+        "text": "Direction of rotation of a coil in an electric motor is determined by",
+        "options": ["Fleming’s right-hand rule", "Fleming’s left-hand rule", "Faraday's law of electromagnetic induction", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The direction of rotation is determined by Fleming’s left-hand rule."
+      },
+      {
+        "id": "q52",
+        "text": "Which color wire is used for earthing?",
+        "options": ["Red", "Blue", "Green or yellow", "none of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Green or yellow wires are typically used for earthing."
+      },
+      {
+        "id": "q53",
+        "text": "Who has stated the Right Hand Thumb Rule?",
+        "options": ["Oersted", "Fleming", "Einstein", "Maxwell"],
+        "correctOptionIndex": 0,
+        "explanation": "The Right Hand Thumb Rule was formulated by Hans Christian Oersted."
+      },
+      {
+        "id": "q54",
+        "text": "What happens to the current in a short circuit?",
+        "options": ["reduces substantially", "does not change", "increases heavily", "varies continuously"],
+        "correctOptionIndex": 2,
+        "explanation": "In a short circuit, the current increases heavily due to the low resistance path."
+      },
+      {
+        "id": "q55",
+        "text": "In India, the potential difference between live wire and neutral wire is",
+        "options": ["240 V", "250 V", "280 V", "220 V"],
+        "correctOptionIndex": 3,
+        "explanation": "The standard potential difference in India is 220 V."
+      },
+      {
+        "id": "q56",
+        "text": "Which among these are the main characteristics of fuse element?",
+        "options": ["High conductivity", "low melting point", "do not burn due to oxidation", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "A fuse element should have high conductivity, low melting point, and should not burn due to oxidation."
+      },
+      {
+        "id": "q57",
+        "text": "On increasing the number of turns, the magnetic field of a solenoid:",
+        "options": ["Decreases", "Increases", "No effects", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "Increasing the number of turns in a solenoid increases the magnetic field strength."
+      },
+      {
+        "id": "q58",
+        "text": "The magnetic field is the strongest at",
+        "options": ["middle of the magnet", "north pole", "south pole", "both poles"],
+        "correctOptionIndex": 3,
+        "explanation": "The magnetic field is strongest at both the north and south poles of a magnet."
+      },
+      {
+        "id": "q59",
+        "text": "Alnico is an alloy of:",
+        "options": ["AL, Co, Fe", "Mg, Al, Zn, Co", "Co, Ni, Al", "Al, Ni, Sn"],
+        "correctOptionIndex": 0,
+        "explanation": "Alnico is an alloy made of aluminum (Al), nickel (Ni), and cobalt (Co), along with iron (Fe)."
+      },
+      {
+        "id": "q60",
+        "text": "The strength of the magnetic field around a current-carrying conductor is",
+        "options": ["inversely proportional to the current but directly proportional to the square of the distance from the wire", "directly proportional to the current and inversely proportional to the distance from the wire", "directly proportional to the distance and inversely proportional to the current", "directly proportional to the current but inversely proportional to the square of the distance from the wire"],
+        "correctOptionIndex": 1,
+        "explanation": "The strength of the magnetic field is directly proportional to the current and inversely proportional to the distance from the wire."
+      },
+      {
+        "id": "q61",
+        "text": "The mains power supply of a house is through a 2A fuse. How many 50W bulbs can be used in this house at the normal voltage?",
+        "options": ["7", "8", "5", "6"],
+        "correctOptionIndex": 1,
+        "explanation": "At 220V, a 2A fuse can support 440W, allowing for 8 bulbs of 50W each."
+      },
+      {
+        "id": "q62",
+        "text": "A magnetic field line is used to find the direction of:",
+        "options": ["South-north", "A compass needle", "A bar magnet", "Magnetic field"],
+        "correctOptionIndex": 3,
+        "explanation": "Magnetic field lines indicate the direction of the magnetic field."
+      },
+      {
+        "id": "q63",
+        "text": "The most suitable material for making the core of an electromagnet is:",
+        "options": ["Soft iron", "Brass", "Aluminium", "Steel"],
+        "correctOptionIndex": 0,
+        "explanation": "Soft iron is preferred for electromagnet cores due to its high magnetic permeability."
+      },
+      {
+        "id": "q64",
+        "text": "Which of the given correctly describes the magnetic field near a long straight wire?",
+        "options": ["The field consists of straight lines perpendicular to the wire", "The field consists of straight lines parallel to the wire", "The field consists of radial lines originating from the wire", "The field consists of concentric circles centred on the wire"],
+        "correctOptionIndex": 3,
+        "explanation": "The magnetic field around a long straight wire consists of concentric circles centred on the wire."
+      },
+      {
+        "id": "q65",
+        "text": "Current that does not change its direction after equal intervals of time is called:",
+        "options": ["direct current", "indirect current", "Alternating current", "Static electricity"],
+        "correctOptionIndex": 0,
+        "explanation": "Direct current (DC) flows in one direction and does not change its direction."
+      },
+      {
+        "id": "q66",
+        "text": "The front face of a circular wire carrying current behaves like a north pole. The direction of current in this face of the circular wire is:",
+        "options": ["Clockwise", "Downwards", "Anticlockwise", "Upwards"],
+        "correctOptionIndex": 2,
+        "explanation": "The current flows anticlockwise in the face of the circular wire, making it behave like a north pole."
+      },
+      {
+        "id": "q67",
+        "text": "A rectangular coil of copper wire is rotated in a magnetic field. The direction of induced current changes once in each:",
+        "options": ["Two revolutions", "One revolution", "Half revolution", "One-fourth revolution"],
+        "correctOptionIndex": 2,
+        "explanation": "The direction of induced current changes once in each half revolution of the coil."
+      },
+      {
+        "id": "q68",
+        "text": "The frequency of direct current (DC) is:",
+        "options": ["0 Hz", "50 Hz", "60 Hz", "100 Hz"],
+        "correctOptionIndex": 0,
+        "explanation": "Direct current has a frequency of 0 Hz as it does not alternate."
+      },
+      {
+        "id": "q69",
+        "text": "At the time of short circuit, the current in the circuit:",
+        "options": ["reduces substantially", "does not change", "increases heavily", "varies continuously"],
+        "correctOptionIndex": 2,
+        "explanation": "During a short circuit, the current increases heavily due to the low resistance path."
+      },
+      {
+        "id": "q70",
+        "text": "Circuit Breaker Device which can be used in place of fuse in domestic electric wiring is called:",
+        "options": ["CBD", "DCB", "MCD", "MCB"],
+        "correctOptionIndex": 3,
+        "explanation": "MCB (Miniature Circuit Breaker) is used as a safety device in place of a fuse."
+      },
+      {
+        "id": "q71",
+        "text": "An electric motor is a device which transforms:",
+        "options": ["Mechanical energy to electrical energy", "Heat energy to electrical energy", "Electrical energy to heat energy", "Electrical energy to mechanical energy"],
+        "correctOptionIndex": 3,
+        "explanation": "An electric motor converts electrical energy into mechanical energy."
+      },
+      {
+        "id": "q72",
+        "text": "A TV set consumes an electric power of 230 watts and runs on 230 volts mains supply. The correct fuse for this TV set is:",
+        "options": ["Five A", "Three A", "One A", "Two A"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct fuse rating is 2A for a TV set consuming 230 watts at 230 volts."
+      },
+      {
+        "id": "q73",
+        "text": "The magnetic field inside a long straight solenoid carrying current:",
+        "options": ["Is zero", "Decreases as we move towards its end", "Increases as we move towards its end", "Is the same at all points"],
+        "correctOptionIndex": 3,
+        "explanation": "The magnetic field inside a long solenoid is uniform and the same at all points."
+      },
+      {
+        "id": "q74",
+        "text": "How many magnetic poles are there in a current-carrying solenoid?",
+        "options": ["two", "four", "one", "six"],
+        "correctOptionIndex": 0,
+        "explanation": "A current-carrying solenoid has two magnetic poles, north and south."
+      }
+    ]
+  }

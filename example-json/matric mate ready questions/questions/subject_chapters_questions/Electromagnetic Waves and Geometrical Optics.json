@@ -1,0 +1,340 @@
+{
+    "title": "Electromagnetic Waves and Geometrical Optics",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 38,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which condition leads to the production of an electromagnetic wave?",
+        "options": [
+          "A charge moving with a constant velocity",
+          "A charge moving in a circular orbit",
+          "A charge falling in an electric field",
+          "Both B and C"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Both B and C."
+      },
+      {
+        "id": "q2",
+        "text": "Which group consists only of electromagnetic waves?",
+        "options": [
+          "Light waves, radio waves, γ-rays",
+          "Light waves, radio waves, sound waves",
+          "Light waves, sound waves, γ-rays",
+          "Radio waves, sound waves, γ-rays"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Light waves, radio waves, γ-rays."
+      },
+      {
+        "id": "q3",
+        "text": "The diagram represents the electromagnetic spectrum: γ-rays → X-rays → Ultraviolet → Visible light → Infra-red → Microwaves → Radio waves. Increasing ...................... Which word is missing from the label?",
+        "options": ["Amplitude", "Frequency", "Speed", "Wavelength"],
+        "correctOptionIndex": 3,
+        "explanation": "Wavelength."
+      },
+      {
+        "id": "q4",
+        "text": "How do infra-red waves differ from ultraviolet waves?",
+        "options": [
+          "Infra-red waves are longitudinal.",
+          "Infra-red waves have a lower speed in vacuo (in a vacuum).",
+          "Infra-red waves have lower frequencies.",
+          "Infra-red waves have smaller wavelengths."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Infra-red waves have lower frequencies."
+      },
+      {
+        "id": "q5",
+        "text": "Which sequence correctly lists electromagnetic waves in order of increasing frequency?",
+        "options": [
+          "Visible light, X-rays, γ-rays",
+          "Visible light, γ-rays, X-rays",
+          "X-rays, γ-rays, visible light",
+          "γ-rays, X-rays, visible light"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Visible light, X-rays, γ-rays."
+      },
+      {
+        "id": "q6",
+        "text": "Which statement about ultraviolet waves is correct?",
+        "options": [
+          "They are used in television remote controllers.",
+          "They can be detected by the human eye.",
+          "They travel as longitudinal waves.",
+          "They have the same speed in a vacuum as radio waves."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "They have the same speed in a vacuum as radio waves."
+      },
+      {
+        "id": "q7",
+        "text": "Which type of electromagnetic wave is used in airport security scanners?",
+        "options": ["Infra-red", "Microwaves", "Radio waves", "X-rays"],
+        "correctOptionIndex": 3,
+        "explanation": "X-rays."
+      },
+      {
+        "id": "q8",
+        "text": "An intruder alarm sensor detects that a human is warmer than his surroundings. Which type of electromagnetic wave does the sensor detect?",
+        "options": ["Infra-red", "Radio", "Ultraviolet", "Visible light"],
+        "correctOptionIndex": 0,
+        "explanation": "Infra-red."
+      },
+      {
+        "id": "q9",
+        "text": "The table lists common uses for three types of electromagnetic waves. Which row correctly identifies the waves?",
+        "options": [
+          "Infra-red waves, Microwaves, Radio waves",
+          "Microwaves, Radio waves, Infra-red waves",
+          "Radio waves, Infra-red waves, Microwaves",
+          "Microwaves, Infra-red waves, Radio waves"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Microwaves, Radio waves, Infra-red waves."
+      },
+      {
+        "id": "q10",
+        "text": "Infra-red waves, microwaves, radio waves, and sound waves are all used for communication. Which waves travel at the same high speed in a vacuum?",
+        "options": [
+          "Infra-red waves, microwaves, and radio waves",
+          "Infra-red waves, microwaves, and sound waves",
+          "Infra-red waves, radio waves, and sound waves",
+          "Microwaves, radio waves, and sound waves"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Infra-red waves, microwaves, and radio waves."
+      },
+      {
+        "id": "q11",
+        "text": "The change in the direction of a wave passing from one medium to another is termed as —————.",
+        "options": ["Interference", "Mirage", "Diffraction", "Refraction"],
+        "correctOptionIndex": 3,
+        "explanation": "Refraction."
+      },
+      {
+        "id": "q12",
+        "text": "What would be the angle of incidence for a light ray having zero reflection angle?",
+        "options": ["180 degrees", "90 degrees", "0 degree", "45 degrees"],
+        "correctOptionIndex": 2,
+        "explanation": "Since we know ∠i = ∠r for reflecting surfaces, therefore if the angle of reflection is zero, then the angle of incidence will also be zero."
+      },
+      {
+        "id": "q13",
+        "text": "Light can be focused on our retina through which of the following phenomena?",
+        "options": ["Interference", "Refraction", "Diffraction", "Mirage"],
+        "correctOptionIndex": 1,
+        "explanation": "Light rays are focused on the retina after getting refracted through the eye lens."
+      },
+      {
+        "id": "q14",
+        "text": "Speed of light in a vacuum is represented as —————.",
+        "options": ["a", "v", "c", "l"],
+        "correctOptionIndex": 2,
+        "explanation": "The symbol to represent the speed of light in a vacuum is c."
+      },
+      {
+        "id": "q15",
+        "text": "A full length of the image of a distant tall building can be seen using —————.",
+        "options": ["A convex mirror", "A plane mirror", "A concave mirror", "None of the options"],
+        "correctOptionIndex": 0,
+        "explanation": "A convex mirror always forms a virtual and smaller image irrespective of the position of the object. So, a full-length image of a distant tall building can definitely be seen by using a convex mirror."
+      },
+      {
+        "id": "q16",
+        "text": "The ratio of the sine of the angle of incidence to the sine of the angle of refraction is constant. It is given by ……………………",
+        "options": ["Faraday’s law", "Snell’s law", "Newton’s law", "Murphy’s law"],
+        "correctOptionIndex": 1,
+        "explanation": "According to Snell’s law Sin i/Sin r = constant."
+      },
+      {
+        "id": "q17",
+        "text": "Twinkling of stars is due to which optical phenomenon?",
+        "options": ["Reflection", "Interference", "Refraction", "Divergence"],
+        "correctOptionIndex": 2,
+        "explanation": "Twinkling of stars is due to refraction."
+      },
+      {
+        "id": "q18",
+        "text": "The laws of reflection are valid for —————.",
+        "options": ["A convex mirror", "A plane mirror", "A concave mirror", "All mirrors irrespective of their shape"],
+        "correctOptionIndex": 3,
+        "explanation": "The laws of reflection are valid for all mirrors irrespective of their shapes."
+      },
+      {
+        "id": "q19",
+        "text": "Light from the Sun falling on a convex lens will converge at —————.",
+        "options": ["Radius of curvature", "Optical centre", "Focus", "None of the options"],
+        "correctOptionIndex": 2,
+        "explanation": "Rays from the Sun converge at its focus after refraction through the convex lens."
+      },
+      {
+        "id": "q20",
+        "text": "Concave lens produces —————.",
+        "options": ["Only virtual image", "Only erect image", "Only diminished image", "Virtual, erect, and diminished image"],
+        "correctOptionIndex": 3,
+        "explanation": "Concave mirror has the ability to produce a virtual, erect, and diminished image."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following can make a parallel beam of light when light from a point source is incident on it?",
+        "options": [
+          "Concave mirror as well as convex lens",
+          "Convex mirror as well as concave lens",
+          "Two plane mirrors placed at 90° to each other",
+          "Concave mirror as well as concave lens"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Concave mirror as well as convex lens."
+      },
+      {
+        "id": "q22",
+        "text": "A 10 mm long awl pin is placed vertically in front of a concave mirror. A 5 mm long image of the awl pin is formed at 30 cm in front of the mirror. The focal length of this mirror is:",
+        "options": ["-30 cm", "-20 cm", "-40 cm", "-60 cm"],
+        "correctOptionIndex": 1,
+        "explanation": "The focal length of this mirror is -20 cm."
+      },
+      {
+        "id": "q23",
+        "text": "Under which of the following conditions can a concave mirror form an image larger than the actual object?",
+        "options": [
+          "When the object is kept at a distance equal to its radius of curvature.",
+          "When the object is kept at a distance less than its focal length.",
+          "When the object is placed between the focus and center of curvature.",
+          "When the object is kept at a distance greater than its radius of curvature."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "When the object is placed between the focus and center of curvature."
+      },
+      {
+        "id": "q24",
+        "text": "A light ray enters from medium A to medium B. The refractive index of medium B relative to medium A is:",
+        "options": ["√3 / 2", "√2 / √3", "1 / √2", "√2"],
+        "correctOptionIndex": 0,
+        "explanation": "The refractive index of medium B relative to medium A is √3 / 2."
+      },
+      {
+        "id": "q25",
+        "text": "A light ray enters from medium A to medium B. The refractive index of medium B relative to A will be:",
+        "options": ["Greater than unity", "Less than unity", "Equal to unity", "Zero"],
+        "correctOptionIndex": 0,
+        "explanation": "Greater than unity."
+      },
+      {
+        "id": "q26",
+        "text": "Beams of light are incident through the holes A and B and emerge out of box through the holes C and D respectively. What could be inside the box?",
+        "options": ["A rectangular glass slab", "A convex lens", "A concave lens", "A prism"],
+        "correctOptionIndex": 0,
+        "explanation": "A rectangular glass slab."
+      },
+      {
+        "id": "q27",
+        "text": "A beam of light is incident through the holes on side A and emerges out of the holes on the other face of the box. What could be inside the box?",
+        "options": ["Concave lens", "Rectangular glass slab", "Prism", "Convex lens"],
+        "correctOptionIndex": 3,
+        "explanation": "Convex lens."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following statements is true?",
+        "options": [
+          "A convex lens has 4 diopter power having a focal length 0.25 m",
+          "A convex lens has 4 diopter power having a focal length -0.25 m",
+          "A concave lens has 4 diopter power having a focal length 0.25 m",
+          "A concave lens has 4 diopter power having a focal length -0.25 m"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A convex lens has 4 diopter power having a focal length 0.25 m."
+      },
+      {
+        "id": "q29",
+        "text": "Magnification produced by a rear-view mirror fitted in vehicles:",
+        "options": ["Is less than one", "Is more than one", "Is equal to one", "Can be more than or less than one depending upon the position of the object in front of it."],
+        "correctOptionIndex": 0,
+        "explanation": "Is less than one."
+      },
+      {
+        "id": "q30",
+        "text": "Rays from the sun converge at a point 15 cm in front of a concave mirror. Where should an object be placed so that the size of its image is equal to the size of the object?",
+        "options": ["15 cm in front of the mirror", "30 cm in front of the mirror", "Between 15 cm and 30 cm in front of the mirror", "More than 30 cm in front of the mirror"],
+        "correctOptionIndex": 1,
+        "explanation": "30 cm in front of the mirror."
+      },
+      {
+        "id": "q31",
+        "text": "A full-length image of a distant tall building can definitely be seen using:",
+        "options": ["A concave mirror", "A convex mirror", "A plane mirror", "Both concave and plane mirrors"],
+        "correctOptionIndex": 1,
+        "explanation": "A convex mirror."
+      },
+      {
+        "id": "q32",
+        "text": "In torches, searchlights, and headlights of vehicles, the bulb is placed:",
+        "options": [
+          "Between the pole and the focus of the reflector",
+          "Very near to the focus of the reflector",
+          "Between the focus and center of curvature of the reflector",
+          "At the center of curvature of the reflector"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Very near to the focus of the reflector."
+      },
+      {
+        "id": "q33",
+        "text": "The laws of reflection hold good for:",
+        "options": ["Plane mirror only", "Concave mirror only", "Convex mirror only", "All mirrors irrespective of their shape"],
+        "correctOptionIndex": 3,
+        "explanation": "All mirrors irrespective of their shape."
+      },
+      {
+        "id": "q34",
+        "text": "You are given water, mustard oil, glycerin, and kerosene. In which of these media will a ray of light incident obliquely at the same angle bend the most?",
+        "options": ["Kerosene", "Water", "Mustard oil", "Glycerin"],
+        "correctOptionIndex": 3,
+        "explanation": "Glycerin."
+      },
+      {
+        "id": "q35",
+        "text": "Which of the following ray diagrams is correct for a ray of light incident on a concave mirror?",
+        "options": ["A", "B", "C", "D"],
+        "correctOptionIndex": 3,
+        "explanation": "D."
+      },
+      {
+        "id": "q36",
+        "text": "Which of the following ray diagrams is correct for the ray of light incident on a lens?",
+        "options": ["A", "B", "C", "D"],
+        "correctOptionIndex": 0,
+        "explanation": "A."
+      },
+      {
+        "id": "q37",
+        "text": "A child is standing in front of a magic mirror. She finds the image of her head bigger, the middle portion of her body the same size, and the legs smaller. What is the order of mirror combinations from the top?",
+        "options": [
+          "Plane, convex, and concave",
+          "Convex, concave, and plane",
+          "Concave, plane, and convex",
+          "Convex, plane, and concave"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Concave, plane, and convex."
+      },
+      {
+        "id": "q38",
+        "text": "In which of the following cases will the image of an object placed at infinity be highly diminished and point-sized?",
+        "options": [
+          "Concave mirror only",
+          "Convex mirror only",
+          "Convex lens only",
+          "Concave mirror, convex mirror, concave lens, and convex lens"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Concave mirror, convex mirror, concave lens, and convex lens."
+      }
+    ]
+  }
+  

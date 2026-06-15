@@ -1,0 +1,135 @@
+{
+    "title": "Determinants and their properties",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "If |2x,5,8,x| = |6,−2,7,3|, then the value of x is",
+        "options": ["3", "±3", "±6", "6"],
+        "correctOptionIndex": 2,
+        "explanation": "Given, |2x,5,8,x| = |6,−2,7,3|. So, (2x)(x) – (5)(8) = (6)(3) – (-2)(7). Simplifying, 2x² – 40 = 18 + 14. Therefore, 2x² = 72. Thus, x² = 36. Hence, x = ±6."
+      },
+      {
+        "id": "q2",
+        "text": "Value of k, for which A=[k,8,4,2k] is a singular matrix is",
+        "options": ["4", "-4", "±4", "0"],
+        "correctOptionIndex": 2,
+        "explanation": "Given that matrix A is singular, thus the determinant of A is 0. So, |A| = |k,8,4,2k| = 0. Simplifying, k(2k) – 8(4) = 0. Therefore, 2k² – 32 = 0. Thus, k² = 16. Hence, k = ±4."
+      },
+      {
+        "id": "q3",
+        "text": "If A is a square matrix of order 3 and |A| = 5, then the value of |2A′| is",
+        "options": ["-10", "10", "-40", "40"],
+        "correctOptionIndex": 3,
+        "explanation": "According to the property of transpose of a matrix, (kA′) = kA′. Also, from the property of determinant of a matrix, |A′| = |A| and |kA| = kn|A|, where n is the order of matrix A. Thus, |2A′| = 2³|A| = 8 × 5 = 40."
+      },
+      {
+        "id": "q4",
+        "text": "The area of a triangle with vertices (–3, 0), (3, 0) and (0, k) is 9 sq. units. The value of k will be",
+        "options": ["9", "3", "-9", "6"],
+        "correctOptionIndex": 1,
+        "explanation": "The formula of area of the triangle with vertices (x1, y1), (x2, y2), (x3, y3) is given by: Δ = 1/2|x1y11x2y21x3y31|. Thus, the area of a triangle with vertices (–3, 0), (3, 0) and (0, k) is Δ = 1/2|−3013010k1| = 9. Simplifying, |−3013010k1| = 18. Therefore, 3k + 3k = 18. Hence, k = 3."
+      },
+      {
+        "id": "q5",
+        "text": "Given that A is a square matrix of order 3 and |A| = -4, then |adj A| is equal to",
+        "options": ["-4", "4", "-16", "16"],
+        "correctOptionIndex": 3,
+        "explanation": "Given that A is a square matrix of order 3 and |A| = -4. We know that |adj A| = |A|n−1, where n is the order of matrix A. So, |adj A| = (−4)³-1 = (-4)² = 16."
+      },
+      {
+        "id": "q6",
+        "text": "If A=[2λ−3025113], then A−1 exists if",
+        "options": ["λ = 2", "λ ≠ 2", "λ ≠ – 2", "None of these"],
+        "correctOptionIndex": 3,
+        "explanation": "Given, A=[2λ−3025113]. The inverse of a matrix exists if its determinant is not equal to 0. Consider, |A| = 2(6 – 5) – λ(0 – 5) + (-3)(0 – 2) ≠ 0. Simplifying, 5λ + 8 ≠ 0. Therefore, λ ≠ -8/5."
+      },
+      {
+        "id": "q7",
+        "text": "If A=[31−12], then 14A−1 is given by:",
+        "options": ["14[2−113]", "[4−226]", "2[2−11−3]", "2[−3−11−2]"],
+        "correctOptionIndex": 1,
+        "explanation": "Given, A=[31−12]. So, |A| = 7. Now, adjA=[2−113]. Therefore, 14A−1 = 14[adj A/ |A|] = (14/7) adj A = 2 adj A = [4−226]."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is correct?",
+        "options": ["Determinant is a square matrix.", "Determinant is a number associated with a matrix.", "Determinant is a number associated with a square matrix.", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "We know that we can calculate determinant values only for square matrices. Therefore, the determinant is a number associated with a square matrix."
+      },
+      {
+        "id": "q9",
+        "text": "Given that A = [aij] is a square matrix of order 3×3 and |A| = -7, then the value of ∑i=13 ai2 Ai2, where Aij denotes the cofactor of element aij is",
+        "options": ["7", "-7", "0", "49"],
+        "correctOptionIndex": 1,
+        "explanation": "Given, |A| = -7. Order of matrix A is 3×3. Now, ∑i=13 ai2 Ai2 = a12 A12 + a22 A22 + a32 A32 = |A| = -7."
+      },
+      {
+        "id": "q10",
+        "text": "If A is an invertible matrix of order 2, then det (A−1) is equal to",
+        "options": ["det (A)", "1/det (A)", "1", "0"],
+        "correctOptionIndex": 1,
+        "explanation": "Given that the A is an invertible matrix of order 2. If the matrix is invertible, then its determinant is not equal to 0. We know that, AA-1 = I, where I is the identity matrix. Taking determinant on both sides, |AA-1| = |I|. Therefore, |A-1| = 1/|A|. Or det(A-1) = 1/det(A)."
+      },
+      {
+        "id": "q11",
+        "text": "For a skew symmetric even ordered matrix A of integers, which of the following will not hold true?",
+        "options": ["det(A) = 9", "det(A) = 81", "det(A) = 7", "det(A) = 4"],
+        "correctOptionIndex": 2,
+        "explanation": "Determinant of a skew symmetric even ordered matrix A is a perfect square. Therefore, det(A) = 7 will not hold true."
+      },
+      {
+        "id": "q12",
+        "text": "If points A, B, C given by: (x,y), (3,4), (7,2) are collinear, then:",
+        "options": ["xy=5,17,0", "xy=5,13,0", "xy=5,17,0", "None of these"],
+        "correctOptionIndex": 3,
+        "explanation": "If points A, B, C are collinear, then the correct answer is (d) None of these."
+      },
+      {
+        "id": "q13",
+        "text": "If A is a square matrix such that: 2A = A, then A−1 is equal to:",
+        "options": ["2A", "O", "A", "A−IA−I"],
+        "correctOptionIndex": 2,
+        "explanation": "If 2A = A, then A−1 = A."
+      },
+      {
+        "id": "q14",
+        "text": "The system of equations: x+y=11, 2x + 4y = 22 has:",
+        "options": ["Only one solution", "Finitely many solutions", "No solution", "Infinitely many solutions"],
+        "correctOptionIndex": 1,
+        "explanation": "The system of equations has finitely many solutions."
+      },
+      {
+        "id": "q15",
+        "text": "Determinant Value of P[A11=cos⁡15∘ A12=sin⁡15∘ A21=cos15∘ A22=sin15∘] is:",
+        "options": ["1", "1/2", "3/2", "0"],
+        "correctOptionIndex": 0,
+        "explanation": "The determinant value of P is 1."
+      },
+      {
+        "id": "q16",
+        "text": "Determinant Value of P[A11=a+ib A12=c+id A21=c+id A22=a+ib] is:",
+        "options": ["a^2 + b^2 + c^2 + d^2", "a^2 + b^2 - c^2 - d^2", "a^2 - b^2 + c^2 - d^2", "None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The determinant value of P is a^2 + b^2 - c^2 - d^2."
+      },
+      {
+        "id": "q17",
+        "text": "Value of a^2 + b^2 + c^2 - ab - bc - ac is:",
+        "options": ["0", "1", "-1", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The value of a^2 + b^2 + c^2 - ab - bc - ac is 0."
+      },
+      {
+        "id": "q18",
+        "text": "If the points A(3,2), B(k,2), C(8,8) are collinear, then the value of k is:",
+        "options": ["2", "3", "5", "4"],
+        "correctOptionIndex": 3,
+        "explanation": "If the points A(3,2), B(k,2), C(8,8) are collinear, then the value of k is 4."
+      }
+    ]
+  }
+  

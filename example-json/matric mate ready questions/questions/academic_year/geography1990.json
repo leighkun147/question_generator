@@ -1,0 +1,261 @@
+{
+    "title": "Geography EUEE (ሙከራ)",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 35,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is the main cause of conflict over natural resources such as the River Nile?",
+        "options": ["Legal", "Social", "Administrative", "Political"],
+        "correctOptionIndex": 3,
+        "explanation": "Political factors are the main cause of conflict over natural resources such as the River Nile."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following plays a decisive role in governing natural resource sustainability?",
+        "options": ["Encouraging indigenous resource management systems", "Prioritizing the participation of males in resource management", "Fostering top-down decision-making in resource management", "Giving exclusive rights to the government in managing resources"],
+        "correctOptionIndex": 0,
+        "explanation": "Encouraging indigenous resource management systems plays a decisive role in governing natural resource sustainability."
+      },
+      {
+        "id": "q3",
+        "text": "What is the main characteristic of indigenous conflict resolution practices in Ethiopia?",
+        "options": ["It passes lengthy processes to bring about reconciliation", "The issue is concluded in reconciliation and harmony", "Pastoralists use identical resolution mechanisms", "Most of them are mainly based on written laws"],
+        "correctOptionIndex": 1,
+        "explanation": "The main characteristic of indigenous conflict resolution practices in Ethiopia is that the issue is concluded in reconciliation and harmony."
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following geographic studies is addressed by the topical approach?",
+        "options": ["Studying the economic activities in climatic conditions of Ethiopia", "Investigating the spatial distribution of rainfall in the world", "Identifying the major socio-economic characteristics of African countries", "Studying the physical characteristics of the Rift Valley of Ethiopia"],
+        "correctOptionIndex": 2,
+        "explanation": "The topical approach addresses identifying the major socio-economic characteristics of African countries."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following statements about applied geography is correct?",
+        "options": ["It focuses mainly on statistical techniques in geographical research", "It always addresses geographic problems primarily using qualitative techniques", "It employs geographic knowledge to solve socio-economic problems", "It emphasizes developing mathematical equations and models"],
+        "correctOptionIndex": 2,
+        "explanation": "Applied geography employs geographic knowledge to solve socio-economic problems."
+      },
+      {
+        "id": "q6",
+        "text": "What is the common area of study between geography and sociology?",
+        "options": ["Distribution and growth of the population", "Expansion of urban areas and cities", "Past economic activities of society", "Distribution and interaction of cultures"],
+        "correctOptionIndex": 0,
+        "explanation": "The common area of study between geography and sociology is the distribution and growth of the population."
+      },
+      {
+        "id": "q7",
+        "text": "Which kind of town serves as the center for financial services?",
+        "options": ["Commercial town", "Market town", "Mining town", "Industrial town"],
+        "correctOptionIndex": 0,
+        "explanation": "Commercial towns serve as the center for financial services."
+      },
+      {
+        "id": "q8",
+        "text": "Which statement describes the size of Africa?",
+        "options": ["It is about 2/3 of South America", "It is larger than Europe and Antarctica put together", "It is the largest continent of the world", "It covers about one-fourth of water areas"],
+        "correctOptionIndex": 1,
+        "explanation": "Africa is larger than Europe and Antarctica put together."
+      },
+      {
+        "id": "q9",
+        "text": "What makes the regions of Africa similar from a socio-economic and geopolitical point of view?",
+        "options": ["There is strong political integration among the regions", "In each region, about 2/3 of the population lives in urban areas", "Each region has direct access to the sea", "They depend mainly on mechanized agriculture"],
+        "correctOptionIndex": 2,
+        "explanation": "Each region in Africa has direct access to the sea."
+      },
+      {
+        "id": "q10",
+        "text": "What is the major geological evidence that occurred during the Cenozoic era in Africa?",
+        "options": ["The split of the supercontinent Pangea", "The recording of series in denudation and peneplanation", "The formation of crystalline basement complex rocks", "The formation of the present landscape of Africa"],
+        "correctOptionIndex": 3,
+        "explanation": "The major geological evidence from the Cenozoic era in Africa is the formation of the present landscape of Africa."
+      },
+      {
+        "id": "q11",
+        "text": "Which typical relief feature is more dominantly found in Africa than in Europe?",
+        "options": ["Hills", "Mountains", "Plateaus", "Plains"],
+        "correctOptionIndex": 2,
+        "explanation": "Plateaus are more dominantly found in Africa than in Europe."
+      },
+      {
+        "id": "q12",
+        "text": "What is the effect of latitude on ecosystem diversity?",
+        "options": ["Ecosystem diversity decreases gradually when we travel from the equator to the tundra", "Ecosystem diversity remains similar wherever we go merely due to the effect of altitude", "Ecosystem diversity decreases from the poles towards the equator", "Ecosystem diversity increases as we go from the equator to the poles"],
+        "correctOptionIndex": 0,
+        "explanation": "Ecosystem diversity decreases gradually when we travel from the equator to the tundra."
+      },
+      {
+        "id": "q13",
+        "text": "Which statement refers to the trends of population growth in the world?",
+        "options": ["Population growth has been constantly increasing since 5000 BC because of economic diversification", "Rapid population growth was recorded for the first time when humans started to domesticate animals", "Population growth was quite little before 5000 BC mainly because of war and use of contraceptives", "The total number of human population was about 4 billion at the beginning of the 1900s"],
+        "correctOptionIndex": 1,
+        "explanation": "Rapid population growth was recorded for the first time when humans started to domesticate animals."
+      },
+      {
+        "id": "q14",
+        "text": "Which physical factor positively influenced the distribution of human population?",
+        "options": ["High relief with very high humidity", "High natural increase of human population", "Optimum temperature and rainfall", "Expansion of industrial development"],
+        "correctOptionIndex": 2,
+        "explanation": "Optimum temperature and rainfall positively influenced the distribution of human population."
+      },
+      {
+        "id": "q15",
+        "text": "Which one of the following describes the level of urbanization in the world?",
+        "options": ["Europe has the second highest percentage of urban population", "Japan has the highest percentage of urban population", "Developing regions have higher urban populations than the world's average", "Africa has higher urban populations than other developing regions"],
+        "correctOptionIndex": 1,
+        "explanation": "Japan has the highest percentage of urban population."
+      },
+      {
+        "id": "q16",
+        "text": "Among the following zones of Ethiopia, which one is densely populated?",
+        "options": ["Agnewak", "Asossa", "Gedeo", "East Hararge"],
+        "correctOptionIndex": 2,
+        "explanation": "Gedeo is densely populated among the zones of Ethiopia."
+      },
+      {
+        "id": "q17",
+        "text": "What will happen by 2030 if the current population growth rate of Ethiopia continues in the same trend?",
+        "options": ["The population will exert pressure on the available infrastructure", "The population will be evenly distributed across the country", "The population density will remain the same", "The size of the population will be quadrupled"],
+        "correctOptionIndex": 0,
+        "explanation": "The population will exert pressure on the available infrastructure by 2030 if the current growth rate continues."
+      },
+      {
+        "id": "q18",
+        "text": "Which economic system is criticized for allowing some groups to accumulate huge wealth and play a decisive role in the economy?",
+        "options": ["Traditional", "Mixed", "Free market", "Command"],
+        "correctOptionIndex": 2,
+        "explanation": "The free market economic system is criticized for allowing some groups to accumulate huge wealth and play a decisive role in the economy."
+      },
+      {
+        "id": "q19",
+        "text": "What is the main task of the World Trade Organization?",
+        "options": ["It directly puts sanctions on sovereign countries when they violate laws", "It practically protects professional workers' rights", "It provides a framework on how to produce exportable items", "It enforces regulations related to free trade agreements"],
+        "correctOptionIndex": 3,
+        "explanation": "The main task of the World Trade Organization is to enforce regulations related to free trade agreements."
+      },
+      {
+        "id": "q20",
+        "text": "Which sphere of the Earth contains important minerals?",
+        "options": ["Atmosphere", "Biosphere", "Lithosphere", "Hydrosphere"],
+        "correctOptionIndex": 2,
+        "explanation": "The lithosphere contains important minerals."
+      },
+      {
+        "id": "q21",
+        "text": "Which type of extrusive land feature is formed by volcanism?",
+        "options": ["Caldera", "Dike", "Sill", "Batholith"],
+        "correctOptionIndex": 0,
+        "explanation": "Caldera is a type of extrusive land feature formed by volcanism."
+      },
+      {
+        "id": "q22",
+        "text": "Which statement describes the process of faulting?",
+        "options": ["Faulting is a process mainly caused by human activities", "Normal faults develop under predominant tensional force", "Compressional cracks result in the formation of normal faulting", "Reverse faults are normally associated with strong tensional force"],
+        "correctOptionIndex": 1,
+        "explanation": "Normal faults develop under predominant tensional force."
+      },
+      {
+        "id": "q23",
+        "text": "What is a type of land feature cut off from the sea by sand banks?",
+        "options": ["Lagoon", "Spit", "Tombolo", "Beach"],
+        "correctOptionIndex": 0,
+        "explanation": "A lagoon is a type of land feature cut off from the sea by sand banks."
+      },
+      {
+        "id": "q24",
+        "text": "How is conventional rainfall formed?",
+        "options": ["When warm and dry air descends a mountain", "When cold and warm air masses meet at the front", "When dry air forces moist air to rise above a mountain", "When moist and less dense air is forced to rise upward"],
+        "correctOptionIndex": 3,
+        "explanation": "Conventional rainfall is formed when moist and less dense air is forced to rise upward."
+      },
+      {
+        "id": "q25",
+        "text": "What is the effect of the Coriolis force on wind direction?",
+        "options": ["It causes cyclones to move in a clockwise direction in the Southern Hemisphere", "It causes anticyclones to move in a clockwise direction in the Southern Hemisphere", "It causes winds to turn to the right in the Southern Hemisphere", "It causes winds to bend to the left in the Northern Hemisphere"],
+        "correctOptionIndex": 3,
+        "explanation": "The Coriolis force causes winds to bend to the left in the Northern Hemisphere."
+      },
+      {
+        "id": "q26",
+        "text": "Which one of the following ocean currents has a significant effect on the southwestern part of Africa?",
+        "options": ["The Mozambique current", "The Canary current", "The Benguela current", "The Mexican Gulf Stream"],
+        "correctOptionIndex": 2,
+        "explanation": "The Benguela current has a significant effect on the southwestern part of Africa."
+      },
+      {
+        "id": "q27",
+        "text": "Which statement explains about the pressure belts of the world?",
+        "options": ["Polar high is known as a belt of calm", "Subpolar is an area of high air pressure", "Doldrums is a high-pressure belt", "Horse latitudes is an area of high air pressure"],
+        "correctOptionIndex": 3,
+        "explanation": "Horse latitudes is an area of high air pressure."
+      },
+      {
+        "id": "q28",
+        "text": "When a new global pandemic occurs, less developed countries can respond by:",
+        "options": ["Penalizing the people who are caught by the disease", "Establishing modernized centers in a short period of time", "Allocating a large proportion of their healthcare budget to the crisis", "Letting their people resolve the crisis by themselves"],
+        "correctOptionIndex": 2,
+        "explanation": "Less developed countries can respond to a new global pandemic by allocating a large proportion of their healthcare budget to the crisis."
+      },
+      {
+        "id": "q29",
+        "text": "Which one of the following is a challenge to environmental sustainability?",
+        "options": ["Rapid urbanization", "Environmental movements", "Slow growth of population", "Use of renewable energy"],
+        "correctOptionIndex": 0,
+        "explanation": "Rapid urbanization is a challenge to environmental sustainability."
+      },
+      {
+        "id": "q30",
+        "text": "Which environmental movement focuses on preventing human-induced damage to the natural environment?",
+        "options": ["Popular environmentalism", "Light greens", "Preservation and conservation", "Free market environmentalism"],
+        "correctOptionIndex": 2,
+        "explanation": "Preservation and conservation focus on preventing human-induced damage to the natural environment."
+      },
+      {
+        "id": "q31",
+        "text": "Which is a good practice to minimize the effect of drought?",
+        "options": ["Fallowing", "Reducing overgrazing", "Intercropping", "Water harvesting"],
+        "correctOptionIndex": 3,
+        "explanation": "Water harvesting is a good practice to minimize the effect of drought."
+      },
+      {
+        "id": "q32",
+        "text": "What is the importance of conducting research on an environmental problem?",
+        "options": ["To investigate the cause of the problem", "To always vary ecological settings", "To create awareness about research", "To document the types of problems"],
+        "correctOptionIndex": 0,
+        "explanation": "The importance of conducting research on an environmental problem is to investigate the cause of the problem."
+      },
+      {
+        "id": "q33",
+        "text": "Which subsection of the quantitative research approach is used to test a given geographical theory?",
+        "options": ["Correlational analysis", "Case study", "Action research", "Ethnographic research"],
+        "correctOptionIndex": 0,
+        "explanation": "Correlational analysis is used to test a given geographical theory."
+      },
+      {
+        "id": "q34",
+        "text": "What is the method of extracting metallic minerals from soil and rock?",
+        "options": ["Surface mining", "Free binding", "Placer mining", "Quarrying"],
+        "correctOptionIndex": 2,
+        "explanation": "Placer mining is the method of extracting metallic minerals from soil and rock."
+      },
+      {
+        "id": "q35",
+        "text": "What is a major cause of Africa being unable to exploit its potential resources?",
+        "options": ["Political instability", "Inadequate revenue from resources", "Unfavorable climate", "Inappropriate allocation of resources"],
+        "correctOptionIndex": 0,
+        "explanation": "Political instability is a major cause of Africa being unable to exploit its potential resources."
+      },
+      {
+        "id": "q36",
+        "text": "Which continent is included in the Eurasian plate?",
+        "options": ["Part of South America", "Part of Asia", "Australia", "North Africa"],
+        "correctOptionIndex": 1,
+        "explanation": "Part of Asia is included in the Eurasian plate."
+      }
+    ]
+  }
+  

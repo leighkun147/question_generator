@@ -1,0 +1,282 @@
+{
+    "title": "Motion in One and Two Dimensions",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 49,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following quantities has units of velocity? (There could be more than one correct choice.)",
+        "options": ["40 km southwest", "-120 m/s", "9.8 m/s² downward", "186,000 mi", "9.8 m/s downward"],
+        "correctOptionIndex": [1, 4],
+        "explanation": "Velocity is a vector quantity that indicates both the speed and direction of an object's motion."
+      },
+      {
+        "id": "q2",
+        "text": "You drive 6.0 km at 50 km/h and then another 6.0 km at 90 km/h. Your average speed over the 12 km drive will be:",
+        "options": ["Greater than 70 km/h", "Equal to 70 km/h", "Less than 70 km/h", "Exactly 38 km/h", "It cannot be determined from the information given because we must also know directions traveled"],
+        "correctOptionIndex": 2,
+        "explanation": "The average speed is calculated by dividing the total distance by the total time."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following situations is impossible?",
+        "options": ["An object has velocity directed east and acceleration directed west", "An object has velocity directed east and acceleration directed east", "An object has zero velocity but non-zero acceleration", "An object has constant non-zero acceleration and changing velocity", "An object has constant non-zero velocity and changing acceleration"],
+        "correctOptionIndex": 4,
+        "explanation": "If the velocity of an object is zero, then that object cannot be accelerating."
+      },
+      {
+        "id": "q4",
+        "text": "An object moving in the +x direction experiences an acceleration of +2.0 m/s². This means the object:",
+        "options": ["Travels 2.0 m in every second", "Is traveling at 2.0 m/s", "Is decreasing its velocity by 2.0 m/s every second", "Is increasing its velocity by 2.0 m/s every second"],
+        "correctOptionIndex": 3,
+        "explanation": "Acceleration is the rate of change of velocity. A positive acceleration in the +x direction means the object is speeding up."
+      },
+      {
+        "id": "q5",
+        "text": "Under what condition is average velocity equal to the average of the object's initial and final velocity?",
+        "options": ["This can only occur if there is no acceleration", "The acceleration is constant", "This can occur only when the velocity is zero", "The acceleration must be constantly increasing", "The acceleration must be constantly decreasing"],
+        "correctOptionIndex": 1,
+        "explanation": "When acceleration is constant, the average velocity is the average of the initial and final velocities."
+      },
+      {
+        "id": "q6",
+        "text": "A racing car accelerates uniformly from rest along a straight track. This track has markers spaced at equal distances along it from the start. The car reaches a speed of 140 km/h as it passes marker 2. Where on the track was the car when it was traveling at half this speed, that is at 70 km/h?",
+        "options": ["Before marker 1", "At marker 1", "Between marker 1 and marker 2"],
+        "correctOptionIndex": 2,
+        "explanation": "The car reaches half its final speed halfway between the starting point and the point where it reaches its final speed."
+      },
+      {
+        "id": "q7",
+        "text": "When a ball is thrown straight up with no air resistance, the acceleration at its highest point:",
+        "options": ["Is upward", "Is downward", "Is zero", "Reverses from upward to downward", "Reverses from downward to upward"],
+        "correctOptionIndex": 1,
+        "explanation": "The acceleration due to gravity is always downward."
+      },
+      {
+        "id": "q8",
+        "text": "A 10-kg rock and a 20-kg rock are dropped from the same height and experience no significant air resistance. If it takes the 20-kg rock a time T to reach the ground, what time will it take the 10-kg rock to reach the ground?",
+        "options": ["4T", "2T", "T", "T/2", "T/4"],
+        "correctOptionIndex": 2,
+        "explanation": "Both rocks will hit the ground at the same time because they are dropped from the same height and experience the same acceleration due to gravity."
+      },
+      {
+        "id": "q9",
+        "text": "Two objects are dropped from a bridge, an interval of 1.0 s apart. Air resistance is negligible. During the time that both objects continue to fall, their separation:",
+        "options": ["Increases", "Decreases", "Stays constant", "Increases at first, but then stays constant", "Decreases at first, but then stays constant"],
+        "correctOptionIndex": 0,
+        "explanation": "Both objects accelerate at the same rate due to gravity, so the distance between them increases over time."
+      },
+      {
+        "id": "q10",
+        "text": "Ball A is dropped from the top of a building. One second later, ball B is dropped from the same building. Neglect air resistance. As time progresses, the difference in their speeds:",
+        "options": ["Increases", "Remains constant", "Decreases", "Cannot be determined from the information given"],
+        "correctOptionIndex": 0,
+        "explanation": "Ball B, being dropped later, has less time to accelerate, so the difference in their speeds increases over time."
+      },
+      {
+        "id": "q11",
+        "text": "An object is moving with constant non-zero acceleration in the +x direction. The position versus time graph of this object is:",
+        "options": ["A horizontal straight line", "A vertical straight line", "A straight line making an angle with the time axis", "A parabolic curve"],
+        "correctOptionIndex": 3,
+        "explanation": "The position versus time graph for an object moving with constant acceleration is a parabola."
+      },
+      {
+        "id": "q12",
+        "text": "An object is moving with constant non-zero acceleration in the +x direction. The velocity versus time graph of this object is:",
+        "options": ["A horizontal straight line", "A vertical straight line", "A straight line making an angle with the time axis", "A parabolic curve"],
+        "correctOptionIndex": 2,
+        "explanation": "The velocity versus time graph for an object moving with constant acceleration is a straight line with a slope."
+      },
+      {
+        "id": "q13",
+        "text": "If the velocity versus time graph of an object is a horizontal line, the object is:",
+        "options": ["Moving with zero acceleration", "Moving with constant non-zero acceleration", "At rest", "Moving with increasing speed"],
+        "correctOptionIndex": 0,
+        "explanation": "A horizontal line on a velocity versus time graph indicates constant velocity, which means zero acceleration."
+      },
+      {
+        "id": "q14",
+        "text": "A motorist travels 160 km at 80 km/h and 160 km at 100 km/h. What is the average velocity of the motorist for this trip?",
+        "options": ["84 km/h", "89 km/h", "90 km/h", "91 km/h"],
+        "correctOptionIndex": 1,
+        "explanation": "The average velocity is calculated by dividing the total distance by the total time."
+      },
+      {
+        "id": "q15",
+        "text": "An airplane travels at 300 mi/h south for 2.00 h and then at 250 mi/h north for 750 miles. What is the average speed for the trip?",
+        "options": ["260 mi/h", "270 mi/h", "275 mi/h", "280 mi/h"],
+        "correctOptionIndex": 2,
+        "explanation": "The average speed is calculated by dividing the total distance by the total time."
+      },
+      {
+        "id": "q16",
+        "text": "A runner runs around a track consisting of two parallel lines 96 m long connected at the ends by two semicircles with a radius of 49 m. She completes one lap in 100 seconds. What is her average velocity?",
+        "options": ["2.5 m/s", "5.0 m/s", "10 m/s", "0 m/s", "1.3 m/s"],
+        "correctOptionIndex": 3,
+        "explanation": "The runner completes a full lap, returning to the starting point, so the average velocity is zero."
+      },
+      {
+        "id": "q17",
+        "text": "An airplane increases its speed at the average rate of 15 m/s². How much time does it take to increase its speed from 100 m/s to 160 m/s?",
+        "options": ["17 s", "0.058 s", "4.0 s", "0.25 s"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the formula v = u + at, where v is the final velocity, u is the initial velocity, a is the acceleration, and t is the time."
+      },
+      {
+        "id": "q18",
+        "text": "A car is traveling north. After 12 s, its velocity is in the same direction. Find the magnitude and direction of the car's average acceleration.",
+        "options": ["0.30 m/s², south", "2.7 m/s², south", "0.30 m/s², north", "2.7 m/s², north"],
+        "correctOptionIndex": 2,
+        "explanation": "The car's velocity is increasing in the north direction, so the acceleration is also in the north direction."
+      },
+      {
+        "id": "q19",
+        "text": "A car initially traveling at 60 km/h accelerates at a constant rate of 2.0 m/s². How much time is required for the car to reach a speed of 90 km/h?",
+        "options": ["15 s", "30 s", "45 s", "4.2 s"],
+        "correctOptionIndex": 0,
+        "explanation": "Using the formula v = u + at, where v is the final velocity, u is the initial velocity, a is the acceleration, and t is the time."
+      },
+      {
+        "id": "q20",
+        "text": "A car travels at 15 m/s for 10 s. It then speeds up with a constant acceleration of 2.0 m/s² for 15 s. At the end of this time, what is its velocity?",
+        "options": ["15 m/s", "30 m/s", "45 m/s", "375 m/s"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the formula v = u + at, where v is the final velocity, u is the initial velocity, a is the acceleration, and t is the time."
+      },
+      {
+        "id": "q21",
+        "text": "A jet plane is launched from a catapult on an aircraft carrier. In 2.0 s it reaches a speed of 42 m/s at the end of the catapult. Assuming the acceleration is constant, how far did it travel during those 2.0 s?",
+        "options": ["16 m", "24 m", "42 m", "84 m"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula s = ut + 0.5at², where s is the distance, u is the initial velocity, a is the acceleration, and t is the time."
+      },
+      {
+        "id": "q22",
+        "text": "A car increases its forward velocity uniformly from 40 m/s to 80 m/s while traveling a distance of 200 m. What is its acceleration during this time?",
+        "options": ["8.0 m/s²", "9.6 m/s²", "12 m/s²", "24 m/s²"],
+        "correctOptionIndex": 0,
+        "explanation": "Using the formula a = (v² - u²) / 2s, where a is the acceleration, v is the final velocity, u is the initial velocity, and s is the distance."
+      },
+      {
+        "id": "q23",
+        "text": "An object is moving in a straight line with constant acceleration. Initially, it is traveling at 16 m/s. Three seconds later it is traveling at 10 m/s. How far does it move during this time?",
+        "options": ["30 m", "39 m", "48 m", "57 m"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula s = ut + 0.5at², where s is the distance, u is the initial velocity, a is the acceleration, and t is the time."
+      },
+      {
+        "id": "q24",
+        "text": "Starting from rest, a dragster travels a straight 1/4 mile racetrack in 6.70 s with constant acceleration. What is its velocity when it crosses the finish line?",
+        "options": ["269 mi/h", "188 mi/h", "296 mi/h", "135 mi/h"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula v = at, where v is the final velocity, a is the acceleration, and t is the time."
+      },
+      {
+        "id": "q25",
+        "text": "Assuming equal rates of uniform acceleration in both cases, how much further would you travel if braking from a higher speed to rest than from a lower speed to rest?",
+        "options": ["4 times farther", "3.2 times farther", "4.8 times farther", "5.2 times farther"],
+        "correctOptionIndex": 0,
+        "explanation": "The distance traveled while braking is proportional to the square of the initial velocity."
+      },
+      {
+        "id": "q26",
+        "text": "A train starts from rest and accelerates uniformly until it has traveled 2.1 km and acquired a forward velocity. The train then moves at a constant velocity for 400 s. The train then slows down uniformly until it is brought to a halt. The distance traveled by the train while slowing down is closest to:",
+        "options": ["4.4 km", "4.2 km", "4.0 km", "3.8 km", "3.6 km"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula s = ut + 0.5at² for the acceleration and deceleration phases, and s = vt for the constant velocity phase."
+      },
+      {
+        "id": "q27",
+        "text": "A car starts from rest and accelerates at a steady 6.00 m/s². How far does it travel in the first 3.00 s?",
+        "options": ["9.00 m", "18.0 m", "27.0 m", "36.0 m", "54.0 m"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the formula s = 0.5at², where s is the distance, a is the acceleration, and t is the time."
+      },
+      {
+        "id": "q28",
+        "text": "A car is traveling at 26.0 m/s when the driver suddenly applies the brakes, causing the car to slow down with constant acceleration. The car comes to a stop in a distance of 120 m. How fast was the car moving when it was 60.0 m past the point where the brakes were applied?",
+        "options": ["22.5 m/s", "18.4 m/s", "15.0 m/s", "12.1 m/s", "9.20 m/s"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula v² = u² + 2as, where v is the velocity at a given distance, u is the initial velocity, a is the acceleration, and s is the distance."
+      },
+      {
+        "id": "q29",
+        "text": "A stone is thrown with an initial upward velocity of 7.0 m/s and experiences negligible air resistance. If we take upward as the positive direction, what is the velocity of the stone after 0.50 s?",
+        "options": ["2.1 m/s", "4.9 m/s", "-2.1 m/s", "-4.9 m/s", "0.00 m/s"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the formula v = u + at, where v is the final velocity, u is the initial velocity, a is the acceleration due to gravity, and t is the time."
+      },
+      {
+        "id": "q30",
+        "text": "A ball is thrown upward with a speed of 12 m/s on the surface of planet X where the acceleration due to gravity is 1.5 m/s² and there is no atmosphere. What is the maximum height reached by the ball?",
+        "options": ["8.0 m", "18 m", "48 m", "144 m"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula h = (v²) / (2g), where h is the maximum height, v is the initial velocity, and g is the acceleration due to gravity."
+      },
+      {
+        "id": "q31",
+        "text": "Human reaction time is usually greater than 0.10 s. If your friend holds a ruler between your fingers and releases it without warning, how far can you expect the ruler to fall before you catch it, assuming negligible air resistance?",
+        "options": ["At least 3.0 cm", "At least 4.9 cm", "At least 6.8 cm", "At least 9.8 cm"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula s = 0.5gt², where s is the distance, g is the acceleration due to gravity, and t is the time."
+      },
+      {
+        "id": "q32",
+        "text": "A bullet shot straight up returns to its starting point in 10 s. What is the initial speed of the bullet, assuming negligible air resistance?",
+        "options": ["9.8 m/s", "25 m/s", "49 m/s", "98 m/s"],
+        "correctOptionIndex": 3,
+        "explanation": "Using the formula v = gt, where v is the initial velocity, g is the acceleration due to gravity, and t is the time."
+      },
+      {
+        "id": "q33",
+        "text": "A ball is thrown downward from the top of a building with an initial speed of 25 m/s. It strikes the ground after 2.0 s. How high is the building, assuming negligible air resistance?",
+        "options": ["20 m", "30 m", "50 m", "70 m"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the formula h = ut + 0.5gt², where h is the height, u is the initial velocity, g is the acceleration due to gravity, and t is the time."
+      },
+      {
+        "id": "q34",
+        "text": "A ball is projected upward at time t = 0 s, from a point on a flat roof 90 m above the ground. The ball rises and then falls with insignificant air resistance, missing the roof, and strikes the ground. The vertical velocity of the ball when it is above the ground is closest to:",
+        "options": ["-81 m/s", "-64 m/s", "-48 m/s", "-32 m/s", "-97 m/s"],
+        "correctOptionIndex": 3,
+        "explanation": "Using the formula v = -gt, where v is the velocity, g is the acceleration due to gravity, and t is the time."
+      },
+      {
+        "id": "q35",
+        "text": "A toy rocket is launched vertically from ground level at time t = 0 s. The rocket engine provides constant upward acceleration during the burn phase. At the instant of engine burnout, the rocket has risen to 49.0 m and acquired an upward velocity. The rocket continues to rise with insignificant air resistance in unpowered flight, reaches maximum height, and falls back to the ground. The maximum height reached by the rocket is closest to:",
+        "options": ["233 m", "221 m", "209 m", "244 m", "256 m"],
+        "correctOptionIndex": 0,
+        "explanation": "Using the formula h = ut + 0.5at² for the powered phase and h = vt - 0.5gt² for the unpowered phase."
+      },
+      {
+        "id": "q36",
+        "text": "A package is dropped from a helicopter that is moving upward at 5.0 m/s. If it takes 4.0 s before the package strikes the ground, how high above the ground was the package when it was released? Neglect air resistance.",
+        "options": ["100 m", "140 m", "190 m", "230 m", "300 m"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula h = ut + 0.5gt², where h is the height, u is the initial velocity, g is the acceleration due to gravity, and t is the time."
+      },
+      {
+        "id": "q37",
+        "text": "To determine the height of a bridge above the water, a person drops a stone and measures the time it takes for it to hit the water. If the height of the bridge is 41 m, how long will it take for the stone to hit the water? Neglect air resistance.",
+        "options": ["2.3 s", "2.6 s", "2.9 s", "3.2 s", "3.6 s"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula t = √(2h/g), where t is the time, h is the height, and g is the acceleration due to gravity."
+      },
+      {
+        "id": "q38",
+        "text": "Abby throws a ball straight up and times it. She sees that the ball goes by the top of a flagpole after 0.50 s and reaches the level of the top of the pole after a total elapsed time of 4.1 s. What was the speed of the ball at launch? Neglect air resistance.",
+        "options": ["11 m/s", "23 m/s", "34 m/s", "45 m/s", "48 m/s"],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula v = gt, where v is the initial velocity, g is the acceleration due to gravity, and t is the time."
+      },
+      {
+        "id": "q39",
+        "text": "What is the magnitude of the average velocity of the particle between t = 1.0 s and t = 4.0 s?",
+        "options": ["0.25 m/s", "0.50 m/s", "0.67 m/s", "1.0 m/s", "1.3 m/s"],
+        "correctOptionIndex": 2,
+        "explanation": "Using the formula v_avg = Δs / Δt, where v_avg is the average velocity, Δs is the change in position, and Δt is the change in time."
+      }
+    ]
+  }
+  

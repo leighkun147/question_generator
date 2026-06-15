@@ -1,0 +1,212 @@
+{
+    "title": "Biochemical Molecules",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 24,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Small molecules serve as the basic units in the synthesis of large food molecules. Which statement is correct?",
+        "options": [
+          "Amino acids are the basic units of carbohydrates.",
+          "Fatty acids are the basic units of glycogen.",
+          "Glycerol is a basic unit of oils.",
+          "Simple sugar is a basic unit of protein."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Fatty acids and glycerol are the basic units of all oils and fats."
+      },
+      {
+        "id": "q2",
+        "text": "When a substance is added to meat, amino acids are produced. What is this substance?",
+        "options": ["A hormone", "An enzyme", "An oil", "Water"],
+        "correctOptionIndex": 1,
+        "explanation": "Enzymes break down proteins in meat into amino acids."
+      },
+      {
+        "id": "q3",
+        "text": "In the formation of DNA, which is one correct base pairing?",
+        "options": ["G with A", "G with C", "G with G", "G with T"],
+        "correctOptionIndex": 1,
+        "explanation": "DNA has complementary base pairing: Guanine (G) pairs with Cytosine (C)."
+      },
+      {
+        "id": "q4",
+        "text": "The structures of antibodies, DNA molecules, and enzymes are specific to their functions. Which feature makes each molecule specific?",
+        "options": [
+          "Active site – Binding site – Base order",
+          "Base order – Active site – Binding site",
+          "Base order – Binding site – Active site",
+          "Binding site – Base order – Active site"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Antibodies: Binding site; DNA: Base order; Enzymes: Active site."
+      },
+      {
+        "id": "q5",
+        "text": "The DNA sequence on one strand is: A – C – T – T – A – G – A – T. What is the sequence of bases on the complementary strand?",
+        "options": [
+          "A – C – T – T – A – G – A – T",
+          "C – A – G – G – C – T – C – G",
+          "T – A – G – A – T – T – C – A",
+          "T – G – A – A – T – C – T – A"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "DNA base pairing rules: A pairs with T, C pairs with G."
+      },
+      {
+        "id": "q6",
+        "text": "The DNA sequence on one strand is: G – A – C – T. What is the sequence on the complementary strand (starting from the top)?",
+        "options": [
+          "A – G – T – C",
+          "C – T – G – A",
+          "G – A – C – T",
+          "T – C – A – G"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "DNA base pairing rules: G pairs with C, A pairs with T."
+      },
+      {
+        "id": "q7",
+        "text": "Four different foods were tested for their composition. Which food contains protein but not reducing sugar or starch?",
+        "options": [
+          "Blue – Black – Purple",
+          "Blue – Brown – Purple",
+          "Brick red – Black – Blue",
+          "Brick red – Brown – Blue"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Benedict’s test (reducing sugars) = brick red; Iodine test (starch) = black/blue-black; Biuret test (proteins) = purple."
+      },
+      {
+        "id": "q8",
+        "text": "What are the smaller basic units of starch and glycogen molecules?",
+        "options": [
+          "Amino acids – Amino acids",
+          "Fatty acids & Glycerol – Simple sugars",
+          "Simple sugars – Fatty acids & Glycerol",
+          "Simple sugars – Simple sugars"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Starch and glycogen are carbohydrates made of simple sugars (glucose)."
+      },
+      {
+        "id": "q9",
+        "text": "The diagram represents a protein molecule. What do the small circles represent?",
+        "options": ["Amino acids", "Fatty acids", "Glycerol", "Simple sugars"],
+        "correctOptionIndex": 0,
+        "explanation": "Proteins are made of amino acids linked together."
+      },
+      {
+        "id": "q10",
+        "text": "Which row correctly shows the elements and basic units used in constructing large food molecules?",
+        "options": [
+          "Fats – Carbon, Hydrogen, Oxygen, Nitrogen – Glucose",
+          "Fats – Carbon, Hydrogen, Oxygen, Nitrogen – Glycerol",
+          "Starch – Carbon, Hydrogen, Oxygen – Glucose",
+          "Starch – Carbon, Hydrogen, Oxygen – Glycerol"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Starch is a carbohydrate made up of glucose units."
+      },
+      {
+        "id": "q11",
+        "text": "Which nutrient produces a purple color when mixed with Biuret solution?",
+        "options": ["Fat", "Protein", "Reducing sugar", "Starch"],
+        "correctOptionIndex": 1,
+        "explanation": "Biuret reagent tests for protein, turning purple if positive."
+      },
+      {
+        "id": "q12",
+        "text": "Which simple molecules are the basic units of proteins?",
+        "options": ["Amino acids", "Fatty acids", "Sugars", "Vitamins"],
+        "correctOptionIndex": 0,
+        "explanation": "Amino acids are the building blocks of proteins."
+      },
+      {
+        "id": "q13",
+        "text": "Which food-testing reagent shows a positive result by turning from blue to purple?",
+        "options": ["Benedict’s solution", "Biuret reagent", "Ethanol", "Iodine solution"],
+        "correctOptionIndex": 1,
+        "explanation": "Biuret reagent tests for protein, turning purple if positive."
+      },
+      {
+        "id": "q14",
+        "text": "The data below show the concentrations of sugar and starch in an onion. If the onion is tested with Benedict’s solution and iodine solution, which set of results is correct?",
+        "options": [
+          "Blue – Blue-black",
+          "Blue – Brown",
+          "Brick red – Blue-black",
+          "Brick red – Brown"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Benedict’s solution detects reducing sugars (brick red); iodine detects starch (brown if absent)."
+      },
+      {
+        "id": "q15",
+        "text": "Four foods were tested for fat, protein, and reducing sugar. Which food contains both protein and fat?",
+        "options": [
+          "Protein (Biuret test - purple) – Reducing sugar (Benedict’s test - brick red) – Fat (Ethanol test - milky white)",
+          "✓ – ✗ – ✓",
+          "✓ – ✗ – ✗",
+          "✗ – ✓ – ✓",
+          "✗ – ✓ – ✗"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Food A contains protein (Biuret test: purple) and fat (Ethanol test: milky white)."
+      },
+      {
+        "id": "q16",
+        "text": "A human cell contains a length of DNA that carries the code for making which substance?",
+        "options": ["Fat", "Glycogen", "Lipase", "Starch"],
+        "correctOptionIndex": 2,
+        "explanation": "DNA contains genes that code for proteins, including lipase."
+      },
+      {
+        "id": "q17",
+        "text": "An amino acid is deaminated. This involves the removal of:",
+        "options": [
+          "The carbon-containing part",
+          "The nitrogen-containing part",
+          "The oxygen-containing part",
+          "The sulfur-containing part"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Deamination removes the nitrogen-containing amine group from an amino acid."
+      },
+      {
+        "id": "q18",
+        "text": "Glycerol is the backbone molecule for:",
+        "options": ["ATP", "DNA", "Triglycerides", "Disaccharides"],
+        "correctOptionIndex": 2,
+        "explanation": "Glycerol is the backbone of triglycerides."
+      },
+      {
+        "id": "q19",
+        "text": "When a protein undergoes a hydrolysis reaction, the end-products are:",
+        "options": ["Amino acid", "Nucleotides", "Fatty acid", "Monosaccharide"],
+        "correctOptionIndex": 0,
+        "explanation": "Hydrolysis of proteins yields amino acids."
+      },
+      {
+        "id": "q20",
+        "text": "To produce Lactose:",
+        "options": [
+          "Glucose and galactose must undergo a dehydration reaction.",
+          "Glucose and fructose must undergo a hydrolysis reaction.",
+          "Two amino acids must form a peptide bond.",
+          "Pairing of nitrogenous bases must occur between nucleotides."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Lactose is formed by the dehydration reaction of glucose and galactose."
+      },
+      {
+        "id": "q21",
+        "text": "The biological function of a protein is determined by its:",
+        "options": ["Primary structure", "Quaternary structure", "Secondary structure", "Tertiary structure"],
+        "correctOptionIndex": 3,
+        "explanation": "The tertiary structure of a protein determines its biological function."
+      }
+    ]
+  }
+  

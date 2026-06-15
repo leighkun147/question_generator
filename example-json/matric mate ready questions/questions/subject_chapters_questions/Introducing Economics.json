@@ -1,0 +1,120 @@
+{
+    "title": "Introducing Economics",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 16,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Microeconomics concerns itself with all of the following topics except:",
+        "options": ["Economic activities of individual firms, households, and other organizations.", "Forces of supply and demand in a particular market.", "Consumer behavior and firms’ output decisions.", "The behavior and operation of the economy as a whole."],
+        "correctOptionIndex": 3,
+        "explanation": "Microeconomics does not concern itself with the behavior and operation of the economy as a whole."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is a normative statement?",
+        "options": ["Falling prices are good for consumers.", "Falling prices encourage consumer spending.", "The falling price of housing affects real income.", "Rising prices encourage production."],
+        "correctOptionIndex": 0,
+        "explanation": "A normative statement expresses a value judgment, such as 'Falling prices are good for consumers.'"
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following would best be described as a positive statement about economics?",
+        "options": ["Free markets are inherently unfair institutions.", "Countries normally experience higher unemployment during recessions.", "Business profit should be redistributed through taxes to benefit more of society.", "Increasing taxes is positively wrong."],
+        "correctOptionIndex": 1,
+        "explanation": "A positive statement is based on factual analysis, such as 'Countries normally experience higher unemployment during recessions.'"
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is a normative statement?",
+        "options": ["Not all resources experience price rises.", "Poverty is something society should reduce.", "An increase in house prices is likely to cause a reduction in demand.", "Some of the earth’s scarce resources are non-renewable."],
+        "correctOptionIndex": 1,
+        "explanation": "The statement 'Poverty is something society should reduce.' expresses a value judgment, making it normative."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is the basic decision-making unit of an economy?",
+        "options": ["Households", "Government", "Business firms", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Households, government, and business firms are all basic decision-making units in an economy."
+      },
+      {
+        "id": "q6",
+        "text": "Households spend an enormous portion of their income in purchasing goods and services from the:",
+        "options": ["Producers", "Government", "Other consumers", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Households purchase goods and services primarily from producers."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following statements would best describe firms?",
+        "options": ["They are the principal buyers of factors of production.", "They are the leading producers of commodities.", "They consist of both private and government enterprises.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the statements accurately describe firms."
+      },
+      {
+        "id": "q8",
+        "text": "General government gets its income mainly from taxes levied on:",
+        "options": ["Households and business firms in the form of direct and indirect taxes.", "Goods and services it provides to the producers.", "Factor in the services it provides to households.", "None of the above."],
+        "correctOptionIndex": 0,
+        "explanation": "The government primarily collects income through taxes on households and business firms."
+      },
+      {
+        "id": "q9",
+        "text": "Define economics from the perspective of wealth, welfare, and scarcity. Which definition better suits economics? Why?",
+        "options": ["Economics is the study of wealth accumulation.", "Economics focuses on human welfare and improving living standards.", "Economics studies the allocation of scarce resources to meet unlimited wants.", "Economics is the science of financial management."],
+        "correctOptionIndex": 2,
+        "explanation": "Economics is best defined as the study of the allocation of scarce resources to meet unlimited wants."
+      },
+      {
+        "id": "q10",
+        "text": "\"Study and knowledge of economics are extremely useful and important.\" Explain.",
+        "options": ["Economics helps in making better financial decisions.", "Economics provides insights into global markets and trade.", "Economics aids in understanding policies and their impact.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above statements highlight the importance of studying economics."
+      },
+      {
+        "id": "q11",
+        "text": "Why do we study economics? Have you gained anything from this unit? Discuss them.",
+        "options": ["To understand resource allocation and decision-making.", "To analyze financial trends and government policies.", "To develop problem-solving and analytical skills.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "Studying economics helps in understanding resource allocation, analyzing trends, and developing skills."
+      },
+      {
+        "id": "q12",
+        "text": "Explain the distinction between microeconomics and macroeconomics.",
+        "options": ["Microeconomics studies individual and business decisions, while macroeconomics focuses on the economy as a whole.", "Macroeconomics studies small-scale economic activities, while microeconomics examines national and international economies.", "Microeconomics deals with government policies, while macroeconomics deals with individual choices.", "There is no distinction between microeconomics and macroeconomics."],
+        "correctOptionIndex": 0,
+        "explanation": "Microeconomics focuses on individual and business decisions, while macroeconomics looks at the economy as a whole."
+      },
+      {
+        "id": "q13",
+        "text": "What do you understand by 'positive economics' and 'normative economics'?",
+        "options": ["Positive economics is based on facts, while normative economics is based on opinions and values.", "Normative economics studies economic theories, while positive economics analyzes real-world applications.", "Positive economics provides policy recommendations, while normative economics only describes economic activities.", "There is no difference between positive and normative economics."],
+        "correctOptionIndex": 0,
+        "explanation": "Positive economics is grounded in factual analysis, while normative economics is based on subjective opinions and values."
+      },
+      {
+        "id": "q14",
+        "text": "Explain why economics deals with the allocation and efficient utilization of scarce resources only.",
+        "options": ["Because resources are unlimited, and their efficient use is necessary.", "Because resources are scarce, and economics helps in their optimal allocation.", "Because economics focuses only on financial aspects.", "Because economics studies only government interventions."],
+        "correctOptionIndex": 1,
+        "explanation": "Economics focuses on the allocation and efficient use of scarce resources to meet unlimited wants."
+      },
+      {
+        "id": "q15",
+        "text": "In recent years, especially around big cities, there is the problem of air pollution and the likelihood of poisoning is high. Given this scenario, do you think that air is a free resource? Justify your answer.",
+        "options": ["Yes, air is always a free resource as it is available in nature.", "No, due to pollution, clean air is becoming scarce and requires resources to maintain its quality.", "Air is a free resource, but its quality does not affect economics.", "Air pollution has no economic consequences."],
+        "correctOptionIndex": 1,
+        "explanation": "Clean air is becoming scarce due to pollution, which requires resources to maintain its quality."
+      },
+      {
+        "id": "q16",
+        "text": "The main features of the various decision-making units of an economy.",
+        "options": ["Households consume goods and services and provide factors of production.", "Firms produce goods and services and seek profit maximization.", "Government regulates economic activities and provides public goods.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the statements accurately describe the main features of decision-making units in an economy."
+      }
+    ]
+  }

@@ -1,0 +1,269 @@
+{
+    "title": "Challenges of Economic Development",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Having insufficient income to provide a minimum standard of living is:",
+        "options": ["Absolute poverty", "Relative poverty", "Both", "None"],
+        "correctOptionIndex": 0,
+        "explanation": "Absolute poverty refers to the condition where individuals cannot meet basic needs for survival."
+      },
+      {
+        "id": "q2",
+        "text": "According to the UN, countries are considered relatively poor if their per capita income is less than:",
+        "options": ["Four dollars", "Three dollars", "One dollar", "Two dollars"],
+        "correctOptionIndex": 1,
+        "explanation": "Countries with a per capita income of less than three dollars are considered relatively poor by the UN."
+      },
+      {
+        "id": "q3",
+        "text": "Globalization involves:",
+        "options": [
+          "A stretching of social, political, and economic activities across political frontiers.",
+          "A growing magnitude of interconnectedness in almost every sphere of social existence.",
+          "An accelerating pace of global interactions and processes associated with a deepening enmeshment of the local and the global.",
+          "All of the answer options given are correct."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All listed options accurately describe aspects of globalization."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following are not negative effects of globalization?",
+        "options": [
+          "Less employment in developed countries",
+          "Increased air, land, and water pollution in developing countries",
+          "MNCs gain power in a country and influence decisions",
+          "Profits made by MNCs are given to the country where the factory is located"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Profits made by MNCs typically do not remain in the host country where the factory is located."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following is not a cause of trade imbalance in a given country?",
+        "options": [
+          "When the country borrows from other countries to pay for imports",
+          "When a country imports finished goods while exporting raw materials",
+          "When a country’s industrial activity exceeds its extractive activity",
+          "When the country is in a current account deficit"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "When a country’s industrial activity exceeds its extractive activity, it does not necessarily cause a trade imbalance."
+      },
+      {
+        "id": "q6",
+        "text": "All are advantages of the Gini Coefficient measure of countries or regional inequalities except:",
+        "options": [
+          "Incorporates all data",
+          "Requires comprehensive individual-level data",
+          "Allows direct comparison between units with different size populations",
+          "Attractive intuitive interpretation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Gini Coefficient requires comprehensive data, which can be a limitation."
+      },
+      {
+        "id": "q7",
+        "text": "According to the Corruption Perception Index, which country has the highest score?",
+        "options": ["Singapore", "China", "USA", "Sudan"],
+        "correctOptionIndex": 0,
+        "explanation": "Singapore consistently ranks as one of the least corrupt countries according to the Corruption Perception Index."
+      },
+      {
+        "id": "q8",
+        "text": "What is bribery?",
+        "options": [
+          "Giving money to someone in exchange for a favor",
+          "Any fraudulent activity",
+          "A form of insider trading",
+          "A legal but unethical activity"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Bribery involves giving money or gifts to influence someone's actions."
+      },
+      {
+        "id": "q9",
+        "text": "What is a key characteristic of barrios that contributes to persistent poverty?",
+        "options": [
+          "Their resistance to economic change and improvement",
+          "Their reliance on industrialization for economic growth",
+          "Their strong political influence in global trade",
+          "Their ability to integrate into the global economy"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Barrios often resist economic changes, which can perpetuate poverty."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is NOT one of the four primary elements of poverty mentioned in the passage?",
+        "options": [
+          "Economic poverty",
+          "Political corruption",
+          "Cognitive poverty",
+          "Normative poverty"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Political corruption is not listed as one of the primary elements of poverty."
+      },
+      {
+        "id": "q11",
+        "text": "What is one of the key contradictions of globalization as mentioned in the passage?",
+        "options": [
+          "It promotes economic equality while decreasing cultural identity",
+          "It fosters global unity while increasing regional disparities",
+          "It strengthens local economies while reducing global trade",
+          "It eliminates corruption while encouraging economic instability"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Globalization can foster unity but also exacerbate regional disparities."
+      },
+      {
+        "id": "q12",
+        "text": "How does trade theoretically help reduce global disparities?",
+        " options": [
+          "By enabling more balanced import-export relationships",
+          "By ensuring fair wages for all workers",
+          "By increasing economic competition among developing nations",
+          "By reducing government intervention in trade policies"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Trade can help reduce disparities by creating more balanced relationships between imports and exports."
+      },
+      {
+        "id": "q13",
+        "text": "What is one major reason why trade has failed to reduce inequalities between the Global North and South?",
+        "options": [
+          "Developing nations refuse to participate in global trade agreements",
+          "The current trade system increases economic imbalances",
+          "Export restrictions favor poorer nations",
+          "Currency devaluation in developed countries harms the Global South"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The existing trade system often perpetuates economic imbalances between the Global North and South."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following best defines corruption according to the passage?",
+        "options": [
+          "A political strategy used to maintain control over economies",
+          "A wide range of irregular behaviors stemming from weak governance",
+          "A temporary economic issue that occurs in developing countries",
+          "A legal process that governments use to regulate trade"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Corruption encompasses various irregular behaviors that arise from inadequate governance."
+      },
+      {
+        "id": "q15",
+        "text": "Why is it difficult to establish a universal definition of corruption?",
+        "options": [
+          "Corruption varies in form, scale, and intent",
+          "Corruption is primarily an economic issue rather than a political one",
+          "Most countries have eliminated corruption through governance reforms",
+          "Corruption only occurs in developed nations"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The diverse nature of corruption makes it challenging to define universally."
+      },
+      {
+        "id": "q16",
+        "text": "How do global inequalities impact the management of health crises in poor countries?",
+        "options": [
+          "They reduce the availability of medical professionals",
+          "They limit countries’ capacity to respond effectively to health emergencies",
+          "They increase public awareness about disease outbreaks",
+          "They create new technologies to combat pandemics"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Global inequalities can hinder the ability of poorer countries to effectively manage health crises."
+      },
+      {
+        "id": "q17",
+        "text": "What is a key reason why developing nations struggle more with health crises than developed countries?",
+        "options": [
+          "They lack access to proper medical research and resources",
+          "They refuse to accept international health aid",
+          "They experience fewer disease outbreaks but more economic problems",
+          "They prioritize other issues over public health"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Developing nations often lack the necessary resources and research to address health crises effectively."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following best describes the relationship between governance and corruption?",
+        "options": [
+          "Strong governance structures help reduce corruption",
+          "Corruption is independent of governance and occurs randomly",
+          "Corruption strengthens government institutions by increasing revenue",
+          "Governance has no impact on corruption levels in a country"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Effective governance can play a significant role in reducing levels of corruption."
+      },
+      {
+        "id": "q19",
+        "text": "How does globalization affect national identity according to the passage?",
+        "options": [
+          "It weakens national identity while promoting global citizenship",
+          "It strengthens economic independence while reducing global unity",
+          "It eliminates cultural differences between nations",
+          "It restricts economic opportunities for developed countries"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Globalization can dilute national identities as it promotes a sense of global citizenship."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following diseases is NOT mentioned in the passage as a major health crisis?",
+        "options": [
+          "Malaria",
+          "Tuberculosis",
+          "HIV/AIDS",
+          "Ebola"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Tuberculosis is not listed among the major health crises in the passage."
+      },
+      {
+        "id": "q21",
+        "text": "How do current account deficits contribute to global inequalities?",
+        "options": [
+          "They increase a country's dependence on imports",
+          "They encourage governments to adopt stricter economic policies",
+          "They create opportunities for foreign investments",
+          " They allow developing nations to compete with developed nations"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Current account deficits can lead to increased dependence on imports, exacerbating global inequalities."
+      },
+      {
+        "id": "q22",
+        "text": "What is one of the main causes of corruption as mentioned in the passage?",
+        "options": [
+          "A lack of technological development",
+          "Weak governance structures",
+          "Economic overregulation",
+          "Overpopulation in urban areas"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Weak governance structures are a significant factor contributing to corruption."
+      },
+      {
+        "id": "q23",
+        "text": "Why do poor nations suffer more from global health crises than wealthy nations?",
+        "options": [
+          "They have weaker health infrastructures and resources",
+          "They refuse to participate in global health initiatives",
+          "They have lower population densities, making disease control harder",
+          "They prioritize economic policies over health investments"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Weaker health infrastructures and limited resources make it difficult for poor nations to manage health crises effectively."
+      }
+    ]
+  }

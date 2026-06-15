@@ -1,0 +1,415 @@
+{
+    "title": "Characteristics and Classification of Organisms",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 58,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following pairs of animals and their breathing organs are correctly matched?",
+        "options": ["Planaria, skin", "Fish, skin", "Earthworm, gills", "Insects, spiracles"],
+        "correctOptionIndex": 3,
+        "explanation": "Insects breathe through spiracles."
+      },
+      {
+        "id": "q2",
+        "text": "Ferns are advanced compared to mosses and liverworts. This is because ferns:",
+        "options": ["Can reproduce sexually", "Can grow in temperate regions", "Have more economic importance", "Are seedless vascular plants"],
+        "correctOptionIndex": 3,
+        "explanation": "Ferns are seedless vascular plants."
+      },
+      {
+        "id": "q3",
+        "text": "Suppose you are observing a protist moving with pseudopodia under the microscope. Under which of the following phyla would you classify this protist?",
+        "options": ["Sarcomastigophora", "Ciliophora", "Apicomplexa", "Dinoflagellata"],
+        "correctOptionIndex": 0,
+        "explanation": "Protists that move with pseudopodia are classified under Sarcomastigophora."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following protozoa is classified in phylum Ciliophora?",
+        "options": ["Paramecium", "Euglena", "Amoeba", "Plasmodium"],
+        "correctOptionIndex": 0,
+        "explanation": "Paramecium is classified in phylum Ciliophora."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following animals has a specialized breathing system?",
+        "options": ["Planaria", "Earthworm", "Grasshopper", "Hydra"],
+        "correctOptionIndex": 2,
+        "explanation": "Grasshoppers have a specialized breathing system with spiracles."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following groups of plants lacks vascular tissue?",
+        "options": ["Pteridophytes", "Gymnosperms", "Angiosperms", "Bryophytes"],
+        "correctOptionIndex": 3,
+        "explanation": "Bryophytes lack vascular tissue."
+      },
+      {
+        "id": "q7",
+        "text": "Suppose you are asked to classify a vertebrate whose skin is covered by hair. The animal should be grouped in class:",
+        "options": ["Aves", "Mammalia", "Reptilia", "Amphibia"],
+        "correctOptionIndex": 1,
+        "explanation": "Mammals have skin covered by hair."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is a segmented worm?",
+        "options": ["Ascaris", "Tapeworm", "Leech", "Hookworm"],
+        "correctOptionIndex": 2,
+        "explanation": "Leeches are segmented worms."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following can represent the general characteristics of animals?",
+        "options": ["Unicellular, heterotrophic, eukaryotic", "Multicellular, heterotrophic, eukaryotic", "Unicellular, autotrophic, prokaryotic", "Multicellular, autotrophic, prokaryotic"],
+        "correctOptionIndex": 1,
+        "explanation": "Animals are generally multicellular, heterotrophic, and eukaryotic."
+      },
+      {
+        "id": "q10",
+        "text": "In which of the following classes do you classify an arthropod with three pairs of legs?",
+        "options": ["Arachnida", "Crustacea", "Chilopoda", "Insecta"],
+        "correctOptionIndex": 3,
+        "explanation": "Insects have three pairs of legs."
+      },
+      {
+        "id": "q11",
+        "text": "Earthworms are examples of animals classified in phylum:",
+        "options": ["Annelida", "Arthropoda", "Echinodermata", "Onychophora"],
+        "correctOptionIndex": 0,
+        "explanation": "Earthworms are classified in phylum Annelida."
+      },
+      {
+        "id": "q12",
+        "text": "The phylum of kingdom Animalia that contains all vertebrate animals is:",
+        "options": ["Porifera", "Chordata", "Mollusca", "Arthropoda"],
+        "correctOptionIndex": 1,
+        "explanation": "Chordata contains all vertebrate animals."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following organisms is a member of Kingdom Protista?",
+        "options": ["Tinea pedis", "Plasmodium falciparum", "Haemophilus ducreyi", "Mycobacterium tuberculosis"],
+        "correctOptionIndex": 1,
+        "explanation": "Plasmodium falciparum is a member of Kingdom Protista."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following features correctly describe blue-green algae?",
+        "options": ["Autotrophic, eukaryotic, sexual reproduction", "Heterotrophic, prokaryotic, binary fission", "Autotrophic, prokaryotic, binary fission", "Heterotrophic, eukaryotic, sexual reproduction"],
+        "correctOptionIndex": 2,
+        "explanation": "Blue-green algae are autotrophic, prokaryotic, and reproduce by binary fission."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following protists moves by pseudopodia?",
+        "options": ["Plasmodium", "Paramecium", "Trypanosome", "Amoeba"],
+        "correctOptionIndex": 3,
+        "explanation": "Amoeba moves by pseudopodia."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following features refers to gymnosperms?",
+        "options": ["Flower", "Naked seed", "Prothallus", "Fruit"],
+        "correctOptionIndex": 1,
+        "explanation": "Gymnosperms have naked seeds."
+      },
+      {
+        "id": "q17",
+        "text": "How do we distinguish phylum Chordata from the other animal phyla? Animals in phylum Chordata have:",
+        "options": ["Segmented bodies and jointed limbs", "Ring of tentacles with stinging cells", "Flattened body with mouth but no anus", "Notochord and hollow nerve cord"],
+        "correctOptionIndex": 3,
+        "explanation": "Chordates have a notochord and a hollow nerve cord."
+      },
+      {
+        "id": "q18",
+        "text": "Starfish is an example of phylum:",
+        "options": ["Annelida", "Arthropoda", "Mollusca", "Echinodermata"],
+        "correctOptionIndex": 3,
+        "explanation": "Starfish are classified in phylum Echinodermata."
+      },
+      {
+        "id": "q19",
+        "text": "Organisms with prokaryotic type of cell are grouped in the kingdom:",
+        "options": ["Animalia", "Fungi", "Monera", "Protista"],
+        "correctOptionIndex": 2,
+        "explanation": "Prokaryotic organisms are grouped in the kingdom Monera."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following phyla of the sub-kingdom algae possess both plant and animal features?",
+        "options": ["Dinoflagellata", "Euglenophyta", "Phaeophyta", "Chlorophyta"],
+        "correctOptionIndex": 1,
+        "explanation": "Euglenophyta possess both plant and animal features."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following organisms is an example of Kingdom Monera?",
+        "options": ["Fern", "Bacterium", "Fungus", "Algae"],
+        "correctOptionIndex": 1,
+        "explanation": "Bacteria are examples of Kingdom Monera."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following animals is homoeothermic?",
+        "options": ["Frog", "Snake", "Rat", "Lizard"],
+        "correctOptionIndex": 2,
+        "explanation": "Rats are homoeothermic (warm-blooded)."
+      },
+      {
+        "id": "q23",
+        "text": "Which of the following is the largest group of animals?",
+        "options": ["Coelenterata", "Nematoda", "Mollusca", "Arthropoda"],
+        "correctOptionIndex": 3,
+        "explanation": "Arthropoda is the largest group of animals."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following groups of organisms have true roots, stems, and leaves?",
+        "options": ["Mosses", "Algae", "Ferns", "Liverworts"],
+        "correctOptionIndex": 2,
+        "explanation": "Ferns have true roots, stems, and leaves."
+      },
+      {
+        "id": "q25",
+        "text": "Which of the following animals is characterized by the presence of jointed legs and exoskeleton?",
+        "options": ["Fish", "Snake", "Snail", "Fly"],
+        "correctOptionIndex": 3,
+        "explanation": "Flies have jointed legs and an exoskeleton."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following pairs of characteristics describes kingdom Monera?",
+        "options": ["Multicellular and eukaryotic", "Multicellular and prokaryotic", "Single-celled and eukaryotic", "Single-celled and prokaryotic"],
+        "correctOptionIndex": 3,
+        "explanation": "Kingdom Monera consists of single-celled, prokaryotic organisms."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following organisms is a fungus?",
+        "options": ["Mycobacterium tuberculosis", "Plasmodium falciparum", "Candida albicans", "Entamoeba histolytica"],
+        "correctOptionIndex": 2,
+        "explanation": "Candida albicans is a fungus."
+      },
+      {
+        "id": "q28",
+        "text": "Living things are classified in order to:",
+        "options": ["Bring organisms into chaotic environment", "Understand how life is originated", "Make things sound complicated", "Group various dissimilar organisms into one"],
+        "correctOptionIndex": 3,
+        "explanation": "Classification helps to group various dissimilar organisms."
+      },
+      {
+        "id": "q29",
+        "text": "Which one of the following statements is correct about characteristics of monocots? They:",
+        "options": ["Have stem with a ring of vascular tissue", "Have embryo with single seed leaf", "Are generally insect-pollinated", "Have leaves with network of veins"],
+        "correctOptionIndex": 1,
+        "explanation": "Monocots have an embryo with a single seed leaf."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following statements is correct about poikilotherms? They:",
+        "options": ["Reduce their metabolic rate by shivering", "Release large amount of sweat during hot temperature", "Lose heat through panting during hot temperature", "Regulate their body temperature by behavioral means"],
+        "correctOptionIndex": 3,
+        "explanation": "Poikilotherms regulate their body temperature through behavioral means."
+      },
+      {
+        "id": "q31",
+        "text": "The ability to interbreed in nature and produce fertile offspring is the characteristic of members of a single:",
+        "options": ["Phylum", "Family", "Order", "Species"],
+        "correctOptionIndex": 3,
+        "explanation": "Members of the same species can interbreed and produce fertile offspring."
+      },
+      {
+        "id": "q32",
+        "text": "The snail is classified in the group:",
+        "options": ["Amphibians", "Echinoderms", "Arthropods", "Molluscs"],
+        "correctOptionIndex": 3,
+        "explanation": "Snails are classified in the group Molluscs."
+      },
+      {
+        "id": "q33",
+        "text": "Nearly all single-celled eukaryotes that are either heterotrophic or photosynthetic belong to the kingdom:",
+        "options": ["Fungi", "Animalia", "Plantae", "Protista"],
+        "correctOptionIndex": 3,
+        "explanation": "Protista includes single-celled eukaryotes that are heterotrophic or photosynthetic."
+      },
+      {
+        "id": "q34",
+        "text": "The common characteristic of fishes, amphibians, reptiles, birds, and mammals is:",
+        "options": ["Variable body temperature", "Egg laying", "Constant body temperature", "Presence of backbone"],
+        "correctOptionIndex": 3,
+        "explanation": "These animals all have a backbone."
+      },
+      {
+        "id": "q35",
+        "text": "According to the system of Linnaean nomenclature, species name is written in:",
+        "options": ["Small letter", "Local language", "Abbreviation", "Capital letter"],
+        "correctOptionIndex": 0,
+        "explanation": "Species names are written in small letters."
+      },
+      {
+        "id": "q36",
+        "text": "Which one of the following features best describes members of kingdom Monera? They:",
+        "options": ["Are all single-celled", "Have nucleus", "Are multicellular", "Are eukaryotic"],
+        "correctOptionIndex": 0,
+        "explanation": "Members of kingdom Monera are all single-celled."
+      },
+      {
+        "id": "q37",
+        "text": "Kangaroo carries its young in its pouch. This is because:",
+        "options": ["The young has not completed its development", "It has many predators", "The mother should train the young how to jump", "Its breasts are located in its pouch"],
+        "correctOptionIndex": 0,
+        "explanation": "The young kangaroo continues its development in the pouch."
+      },
+      {
+        "id": "q38",
+        "text": "During the natural classification of organisms, what is the category that includes a number of genera?",
+        "options": ["Class", "Family", "Order", "Species"],
+        "correctOptionIndex": 1,
+        "explanation": "A family includes a number of genera."
+      },
+      {
+        "id": "q39",
+        "text": "Chloroplasts are found in the cells of:",
+        "options": ["Sponges", "Paramecium", "Algae", "Hydra"],
+        "correctOptionIndex": 2,
+        "explanation": "Chloroplasts are found in algae cells."
+      },
+      {
+        "id": "q40",
+        "text": "The simplest of all invertebrates are:",
+        "options": ["Sponges", "Cnidaria", "Round worms", "Segmented worms"],
+        "correctOptionIndex": 0,
+        "explanation": "Sponges are the simplest invertebrates."
+      },
+      {
+        "id": "q41",
+        "text": "Among the following phyla of kingdom Animalia, which one contains evolutionarily dead organisms?",
+        "options": ["Coelenterata", "Nematoda", "Annelida", "Porifera"],
+        "correctOptionIndex": 3,
+        "explanation": "Porifera contains evolutionarily dead organisms."
+      },
+      {
+        "id": "q42",
+        "text": "Tiny hair-like structures that help annelids for locomotion are:",
+        "options": ["Chaetae", "Flagella", "Cilia", "Pseudopodia"],
+        "correctOptionIndex": 0,
+        "explanation": "Chaetae help annelids in locomotion."
+      },
+      {
+        "id": "q43",
+        "text": "All microscopic single-celled organisms that do not have a nucleus are grouped under kingdom:",
+        "options": ["Protista", "Animalia", "Monera", "Plantae"],
+        "correctOptionIndex": 2,
+        "explanation": "Kingdom Monera includes single-celled organisms without a nucleus."
+      },
+      {
+        "id": "q44",
+        "text": "In which of the following divisions are evergreen seed plants that have cones grouped?",
+        "options": ["Pteridophyta", "Angiospermae", "Gymnospermae", "Bryophyta"],
+        "correctOptionIndex": 2,
+        "explanation": "Gymnosperms are evergreen seed plants with cones."
+      },
+      {
+        "id": "q45",
+        "text": "Which of the following organisms belongs to kingdom Monera?",
+        "options": ["Mycobacterium tuberculosis", "Entamoeba histolytica", "Plasmodium falciparum", "Candida albicans"],
+        "correctOptionIndex": 0,
+        "explanation": "Mycobacterium tuberculosis belongs to kingdom Monera."
+      },
+      {
+        "id": "q46",
+        "text": "Which of the following divisions of kingdom Plantae is correctly matched with its example?",
+        "options": ["Angiospermae - mosses and liverworts", "Pteridophyta - ferns", "Gymnospermae - true flowering plants", "Bryophyta - conifers"],
+        "correctOptionIndex": 1,
+        "explanation": "Pteridophyta includes ferns."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following organisms is an example of Kingdom Monera?",
+        "options": ["Fern", "Bacterium", "Fungus", "Algae"],
+        "correctOptionIndex": 1,
+        "explanation": "Bacteria are examples of Kingdom Monera."
+      },
+      {
+        "id": "q48",
+        "text": "Which of the following animals is homoeothermic?",
+        "options": ["Frog", "Snake", "Rat", "Lizard"],
+        "correctOptionIndex": 2,
+        "explanation": "Rats are homoeothermic (warm-blooded)."
+      },
+      {
+        "id": "q49",
+        "text": "Which of the following is the largest group of animals?",
+        "options": ["Coelenterata", "Nematoda", "Mollusca", "Arthropoda"],
+        "correctOptionIndex": 3,
+        "explanation": "Arthropoda is the largest group of animals."
+      },
+      {
+        "id": "q50",
+        "text": "Which of the following groups of organisms have true roots, stems, and leaves?",
+        "options": ["Mosses", "Algae", "Ferns", "Liverworts"],
+        "correctOptionIndex": 2,
+        "explanation": "Ferns have true roots, stems, and leaves."
+      },
+      {
+        "id": "q51",
+        "text": "Which of the following animals is characterized by the presence of jointed legs and exoskeleton?",
+        "options": ["Fish", "Snake", "Snail", "Fly"],
+        "correctOptionIndex": 3,
+        "explanation": "Flies have jointed legs and an exoskeleton."
+      },
+      {
+        "id": "q52",
+        "text": "Which of the following pairs of characteristics describes kingdom Monera?",
+        "options": ["Multicellular and eukaryotic", "Multicellular and prokaryotic", "Single-celled and eukaryotic", "Single-celled and prokaryotic"],
+        "correctOptionIndex": 3,
+        "explanation": "Kingdom Monera consists of single-celled, prokaryotic organisms."
+      },
+      {
+        "id": "q53",
+        "text": "Which of the following organisms is a fungus?",
+        "options": ["Mycobacterium tuberculosis", "Plasmodium falciparum", "Candida albicans", "Entamoeba histolytica"],
+        "correctOptionIndex": 2,
+        "explanation": "Candida albicans is a fungus."
+      },
+      {
+        "id": "q54",
+        "text": "Living things are classified in order to:",
+        "options": ["Bring organisms into chaotic environment", "Understand how life is originated", "Make things sound complicated", "Group various dissimilar organisms into one"],
+        "correctOptionIndex": 3,
+        "explanation": "Classification helps to group various dissimilar organisms."
+      },
+      {
+        "id": "q55",
+        "text": "Which one of the following statements is correct about characteristics of monocots? They:",
+        "options": ["Have stem with a ring of vascular tissue", "Have embryo with single seed leaf", "Are generally insect-pollinated", "Have leaves with network of veins"],
+        "correctOptionIndex": 1,
+        "explanation": "Monocots have an embryo with a single seed leaf."
+      },
+      {
+        "id": "q56",
+        "text": "Which of the following statements is correct about poikilotherms? They:",
+        "options": ["Reduce their metabolic rate by shivering", "Release large amount of sweat during hot temperature", "Lose heat through panting during hot temperature", "Regulate their body temperature by behavioral means"],
+        "correctOptionIndex": 3,
+        "explanation": "Poikilotherms regulate their body temperature through behavioral means."
+      },
+      {
+        "id": "q57",
+        "text": "The ability to interbreed in nature and produce fertile offspring is the characteristic of members of a single:",
+        "options": ["Phylum", "Family", "Order", "Species"],
+        "correctOptionIndex": 3,
+        "explanation": "Members of the same species can interbreed and produce fertile offspring."
+      },
+      {
+        "id": "q58",
+        "text": "The snail is classified in the group:",
+        "options": ["Amphibians", "Echinoderms", "Arthropods", "Molluscs"],
+        "correctOptionIndex": 3,
+        "explanation": "Snails are classified in the group Molluscs."
+      }
+    ]
+  }
+  

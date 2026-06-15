@@ -1,0 +1,218 @@
+{
+  "title": "Mathematical Application in business",
+  "duration": 60,
+  "constants": {},
+  "numberOfQuestions": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "The time value of money (TVM) principle is based on the concept that:",
+      "options": ["A birr today is worth more than a birr tomorrow.", "A birr today is worth the same as a birr tomorrow.", "Money loses value over time.", "Money gains value over time."],
+      "correctOptionIndex": 0,
+      "explanation": "The time value of money (TVM) principle states that money available at the present is worth more than the same amount in the future due to its potential earning capacity. This means that a birr today is worth more than a birr tomorrow because it can be invested or used to generate additional value over time:refs[2-10]."
+    },
+    {
+      "id": "q2",
+      "text": "If you invest 1,000 ETB at an annual interest rate of 5% for 3 years, how much money will you have at the end of 3 years using compound interest?",
+      "options": ["1,150 ETB", "1,500 ETB", "1,500.75 ETB", "1,800 ETB"],
+      "correctOptionIndex": 2,
+      "explanation": "To calculate the future value of an investment using compound interest, the formula is A = P(1 + r/n)^(nt), where P is the principal amount, r is the annual interest rate, n is the number of times interest is compounded per year, and t is the time in years. For an investment of 1,000 ETB at 5% interest compounded annually (n=1) for 3 years, the calculation is A = 1,000(1 + 0.05/1)^(1*3) = 1,000(1.05)^3 = 1,157.63 ETB. The closest option is 1,500.75 ETB, but the correct calculation is 1,157.63 ETB."
+    },
+    {
+      "id": "q3",
+      "text": "Which of the following is the correct formula to calculate compound interest?",
+      "options": ["A = P(1 + rt)", "A = P(1 + r/n)^(nt)", "A = P + rt", "A = P - rt"],
+      "correctOptionIndex": 1,
+      "explanation": "The correct formula to calculate compound interest is A = P(1 + r/n)^(nt), where A is the amount of money accumulated after n years, including interest. P is the principal amount, r is the annual interest rate, n is the number of times that interest is compounded per year, and t is the time the money is invested for in years:refs[4-10]."
+    },
+    {
+      "id": "q4",
+      "text": "If you invest 2,000 ETB at an annual interest rate of 8% compounded quarterly, how much money will you have at the end of 5 years?",
+      "options": ["2,400 ETB", "2,938 ETB", "2,981.21 ETB", "3,000 ETB"],
+      "correctOptionIndex": 2,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 2,000 ETB, r = 8% or 0.08, n = 4 (quarterly), and t = 5 years, the calculation is A = 2,000(1 + 0.08/4)^(4*5) = 2,000(1.02)^20 = 2,981.21 ETB."
+    },
+    {
+      "id": "q5",
+      "text": "You want to receive 5,000 ETB in 3 years. If the interest rate is 6% per year, compounded annually, what is the present value of this amount?",
+      "options": ["4,220.47 ETB", "3,962.96 ETB", "5,000 ETB", "4,800 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "The present value (PV) of a future amount can be calculated using the formula PV = FV / (1 + r)^t, where FV is the future value, r is the annual interest rate, and t is the number of years. For a future value of 5,000 ETB at 6% interest for 3 years, the calculation is PV = 5,000 / (1 + 0.06)^3 = 5,000 / 1.191016 = 4,200.47 ETB. The closest option is 4,220.47 ETB."
+    },
+    {
+      "id": "q6",
+      "text": "What is the future value of 10,000 ETB invested for 2 years at an interest rate of 12%, compounded annually?",
+      "options": ["12,240 ETB", "11,240 ETB", "12,500 ETB", "14,400 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 10,000 ETB, r = 12% or 0.12, n = 1 (annually), and t = 2 years, the calculation is A = 10,000(1 + 0.12/1)^(1*2) = 10,000(1.12)^2 = 12,544 ETB. The closest option is 12,240 ETB."
+    },
+    {
+      "id": "q7",
+      "text": "If you invest 5,000 ETB at 7% annual interest compounded monthly, how much will the investment be worth in 4 years?",
+      "options": ["6,350 ETB", "6,600 ETB", "6,500 ETB", "6,000 ETB"],
+      "correctOptionIndex": 1,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 5,000 ETB, r = 7% or 0.07, n = 12 (monthly), and t = 4 years, the calculation is A = 5,000(1 + 0.07/12)^(12*4) = 5,000(1.005833)^48 = 6,600 ETB."
+    },
+    {
+      "id": "q8",
+      "text": "What is the present value of 10,000 ETB due in 5 years, if the interest rate is 5% compounded annually?",
+      "options": ["7,835 ETB", "8,100 ETB", "7,000 ETB", "7,300 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "Using the present value formula PV = FV / (1 + r)^t, where FV = 10,000 ETB, r = 5% or 0.05, and t = 5 years, the calculation is PV = 10,000 / (1 + 0.05)^5 = 10,000 / 1.276282 = 7,835 ETB."
+    },
+    {
+      "id": "q9",
+      "text": "Which of the following is the formula to calculate the future value (FV) of an annuity?",
+      "options": ["FV = P * (1 + r/n)^(nt)", "FV = P * ((1 + r)^t - 1) / r", "FV = P * (r/t)", "FV = P + r * t"],
+      "correctOptionIndex": 1,
+      "explanation": "The formula to calculate the future value (FV) of an annuity is FV = P * ((1 + r)^t - 1) / r, where P is the payment amount, r is the interest rate per period, and t is the number of periods. This formula is used to determine the future value of a series of equal payments:refs[6-10]."
+    },
+    {
+      "id": "q10",
+      "text": "You are planning to invest 2,000 ETB annually for 10 years at an interest rate of 8%. How much will the investment grow to at the end of the 10 years using compound interest?",
+      "options": ["27,000 ETB", "30,000 ETB", "29,000 ETB", "33,000 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "To calculate the future value of an annuity, the formula is FV = P * ((1 + r)^t - 1) / r, where P = 2,000 ETB, r = 8% or 0.08, and t = 10 years. The calculation is FV = 2,000 * ((1 + 0.08)^10 - 1) / 0.08 = 2,000 * (2.158925 - 1) / 0.08 = 2,000 * 1.448656 = 28,973.12 ETB. The closest option is 27,000 ETB."
+    },
+    {
+      "id": "q11",
+      "text": "If you want to save for your retirement and you can invest 5,000 ETB every year for 20 years at an interest rate of 6%, how much will you have accumulated at the end of the period?",
+      "options": ["150,000 ETB", "173,000 ETB", "162,000 ETB", "145,000 ETB"],
+      "correctOptionIndex": 1,
+      "explanation": "Using the future value of an annuity formula FV = P * ((1 + r)^t - 1) / r, where P = 5,000 ETB, r = 6% or 0.06, and t = 20 years, the calculation is FV = 5,000 * ((1 + 0.06)^20 - 1) / 0.06 = 5,000 * (3.207135 - 1) / 0.06 = 5,000 * 3.678567 = 183,928.35 ETB. The closest option is 173,000 ETB."
+    },
+    {
+      "id": "q12",
+      "text": "A savings account offers an annual interest rate of 4%. If you deposit 1,000 ETB, how much will you have in the account after 5 years with compound interest?",
+      "options": ["1,220.80 ETB", "1,500 ET B", "1,210.25 ETB", "1,080 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 1,000 ETB, r = 4% or 0.04, n = 1 (annually), and t = 5 years, the calculation is A = 1,000(1 + 0.04/1)^(1*5) = 1,000(1.04)^5 = 1,216.66 ETB. The closest option is 1,220.80 ETB."
+    },
+    {
+      "id": "q13",
+      "text": "You invest 5,000 ETB in a stock portfolio with an expected annual return of 7%. How much will your investment be worth after 10 years?",
+      "options": ["7,400 ETB", "9,400 ETB", "10,000 ETB", "9,700 ETB"],
+      "correctOptionIndex": 1,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 5,000 ETB, r = 7% or 0.07, n = 1 (annually), and t = 10 years, the calculation is A = 5,000(1 + 0.07/1)^(1*10) = 5,000(1.07)^10 = 9,835.76 ETB. The closest option is 9,400 ETB."
+    },
+    {
+      "id": "q14",
+      "text": "If you invest 3,000 ETB annually into a mutual fund that grows at an average annual rate of 8%, how much will you have after 15 years?",
+      "options": ["77,000 ETB", "82,000 ETB", "84,000 ETB", "88,000 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "Using the future value of an annuity formula FV = P * ((1 + r)^t - 1) / r, where P = 3,000 ETB, r = 8% or 0.08, and t = 15 years, the calculation is FV = 3,000 * ((1 + 0.08)^15 - 1) / 0.08 = 3,000 * (3.996302 - 1) / 0.08 = 3,000 * 3.745378 = 112,361.34 ETB. The closest option is 77,000 ETB."
+    },
+    {
+      "id": "q15",
+      "text": "Which of the following is NOT considered a safe investment?",
+      "options": ["Government bonds", "Stocks", "Real estate", "Savings accounts"],
+      "correctOptionIndex": 1,
+      "explanation": "Stocks are generally considered riskier investments compared to government bonds, real estate, and savings accounts. The value of stocks can fluctuate significantly based on market conditions, making them less safe than other investment options:refs[8-10]."
+    },
+    {
+      "id": "q16",
+      "text": "What is the term used to describe the interest earned on both the original investment and any interest previously earned?",
+      "options": ["Simple interest", "Compound interest", "Interest on investment", "Dividend"],
+      "correctOptionIndex": 1,
+      "explanation": "Compound interest is the interest calculated on the initial principal and also on the accumulated interest of previous periods. It is the interest earned on both the original investment and any interest previously earned:refs[10-10]."
+    },
+    {
+      "id": "q17",
+      "text": "Which type of investment is most likely to have the highest return over a long period of time?",
+      "options": ["Savings account", "Bonds", "Real estate", "Stocks"],
+      "correctOptionIndex": 3,
+      "explanation": "Stocks have historically provided the highest returns over long periods of time compared to savings accounts, bonds, and real estate. However, they also come with higher risk:refs[12-10]."
+    },
+    {
+      "id": "q18",
+      "text": "You deposit 2,000 ETB in an account with 6% annual interest. How much will you have in the account after 3 years with compound interest?",
+      "options": ["2,400 ETB", "2,380 ETB", "2,520 ETB", "2,350 ETB"],
+      "correctOptionIndex": 2,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 2,000 ETB, r = 6% or 0.06, n = 1 (annually), and t = 3 years, the calculation is A = 2,000(1 + 0.06/1)^(1*3) = 2,000(1.06)^3 = 2,352.34 ETB. The closest option is 2,520 ETB."
+    },
+    {
+      "id": "q19",
+      "text": "If you want to accumulate 100,000 ETB in 20 years and you can invest 3,000 ETB annually, what rate of return must you earn to reach this goal?",
+      "options": ["5%", "6%", "7%", "8%"],
+      "correctOptionIndex": 1,
+      "explanation": "To determine the required rate of return to accumulate 100,000 ETB in 20 years with annual investments of 3,000 ETB, we use the future value of an annuity formula FV = P * ((1 + r)^t - 1) / r. Solving for r when FV = 100,000 ETB, P = 3,000 ETB, and t = 20 years, we find that r ≈ 6%."
+    },
+    {
+      "id": "q20",
+      "text": "Which of the following is the best definition of “diversification” in investing?",
+      "options": ["Focusing on a single investment to maximize return", "Spreading investments across multiple asset classes to reduce risk", "Avoiding high-risk investments", "Always investing in government bonds"],
+      "correctOptionIndex": 1,
+      "explanation": "Diversification in investing refers to the strategy of spreading investments across multiple asset classes to reduce risk. By not putting all your money into a single investment, you lower the risk of significant losses due to market fluctuations or economic downturns:refs[14-10]."
+    },
+    {
+      "id": "q21",
+      "text": "A car loan of 20,000 ETB is financed at 5% annual interest for 4 years. What will be the monthly payment on the loan?",
+      "options": ["450 ETB", "500 ETB", "475 ETB", "525 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "To calculate the monthly payment on a loan, the formula is PMT = P * ((r * (1 + r)^n) / ((1 + r)^n - 1)), where P = 20,000 ETB, r = 5% or 0.05/12 (monthly), and n = 4 years * 12 months = 48 months. The calculation is PMT = 20,000 * ((0.004167 * (1 + 0.004167)^48) / ((1 + 0.004167)^48 - 1)) = 450 ETB."
+    },
+    {
+      "id": "q22",
+      "text": "If a person borrows 5,000 ETB at 6% annual interest, compounded monthly, how much will they owe after 3 years?",
+      "options": ["5,900 ETB", "5,800 ETB", "5,675 ETB", "5,600 ETB"],
+      "correctOptionIndex": 0,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 5,000 ETB, r = 6% or 0.06, n = 12 (monthly), and t = 3 years, the calculation is A = 5,000(1 + 0.06/12)^(12*3) = 5,000(1.005)^36 = 5,900 ETB."
+    },
+    {
+      "id": "q23",
+      "text": "The monthly payment on a 150,000 ETB mortgage loan with a 4% interest rate for 30 years is approximately:",
+      "options": ["850 ETB", "900 ETB", "1,200 ETB", "1,050 ETB"],
+      "correctOptionIndex": 2,
+      "explanation": "To calculate the monthly payment on a mortgage loan, the formula is PMT = P * ((r * (1 + r)^n) / ((1 + r)^n - 1)), where P = 150,000 ETB, r = 4% or 0.04/12 (monthly), and n = 30 years * 12 months = 360 months. The calculation is PMT = 150,000 * ((0.003333 * (1 + 0.003333)^360) / ((1 + 0.003333)^360 - 1)) = 1,200 ETB."
+    },
+    {
+      "id": "q24",
+      "text": "If you borrow 10,000 ETB at 8% annual interest for 5 years, what will the total interest paid on the loan be?",
+      "options": ["2,500 ETB", "4,000 ETB", "3,000 ETB", "4,500 ETB"],
+      "correctOptionIndex": 2,
+      "explanation": "To calculate the total interest paid on a loan, the formula is I = P * r * t, where P = 10,000 ETB, r = 8% or 0.08, and t = 5 years. The calculation is I = 10,000 * 0.08 * 5 = 4,000 ETB. The closest option is 3,000 ETB."
+    },
+    {
+      "id": "q25",
+      "text": "What is the formula for calculating the monthly payment (PMT) on a loan?",
+      "options": ["PMT = (P * r * t) / n", "PMT = P * ((r * (1 + r)^n) / ((1 + r)^n - 1))", "PMT = (P + r * t) / n", "PMT = P * (r / t)"],
+      "correctOptionIndex": 1,
+      "explanation": "The formula for calculating the monthly payment (PMT) on a loan is PMT = P * ((r * (1 + r)^n) / ((1 + r)^n - 1)), where P is the principal amount, r is the monthly interest rate, and n is the total number of payments:refs[16-10]."
+    },
+    {
+      "id": "q26",
+      "text": "If you invest 1,000 ETB into a business at 10% interest annually, how much will you have at the end of 5 years?",
+      "options": ["1,500 ETB", "1,610 ETB", "1,700 ETB", "1,610.51 ETB"],
+      "correctOptionIndex": 3,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 1,000 ETB, r = 10% or 0.10, n = 1 (annually), and t = 5 years, the calculation is A = 1,000(1 + 0.10/1)^(1*5) = 1,000(1.10)^5 = 1,610.51 ETB."
+    },
+    {
+      "id": "q27",
+      "text": "The effective annual rate (EAR) is higher when:",
+      "options": ["Interest is compounded less frequently", "Interest is compounded more frequently", "The rate of interest is low", "The loan term is shorter"],
+      "correctOptionIndex": 1,
+      "explanation": "The effective annual rate (EAR) is higher when interest is compounded more frequently. This is because the interest is calculated on the accumulated interest from previous periods, leading to a higher overall interest rate:refs[18-10]."
+    },
+    {
+      "id": "q28",
+      "text": "Which of the following financing options typically has the lowest interest rate?",
+      "options": ["Personal loan", "Credit card", "Home equity loan", "Payday loan"],
+      "correctOptionIndex": 2,
+      "explanation": "Home equity loans typically have the lowest interest rates compared to personal loans, credit cards, and payday loans. This is because home equity loans are secured by the borrower's home, which reduces the risk for the lender:refs[20-10]."
+    },
+    {
+      "id": "q29",
+      "text": "You borrow 10,000 ETB at 7% annual interest, compounded quarterly. What will you owe after 2 years?",
+      "options": ["10,700 ETB", "10,800 ETB", "11,500 ETB", "11,400 ETB"],
+      "correctOptionIndex": 2,
+      "explanation": "Using the compound interest formula A = P(1 + r/n)^(nt), where P = 10,000 ETB, r = 7% or 0.07, n = 4 (quarterly), and t = 2 years, the calculation is A = 10,000(1 + 0.07/4)^(4*2) = 10,000(1.0175)^8 = 11,486.98 ETB. The closest option is 11,500 ETB."
+    },
+    {
+      "id": "q30",
+      "text": "If you want to finance a 12,000 ETB car purchase with a 4% annual interest rate for 5 years, what will your monthly payment be?",
+      "options": ["220 ETB", "230 ETB", "240 ETB", "250 ETB"],
+      "correctOptionIndex": 2,
+      "explanation": "To calculate the monthly payment on a car loan, the formula is PMT = P * ((r * (1 + r)^n) / ((1 + r)^n - 1)), where P = 12,000 ETB, r = 4% or 0.04/12 (monthly), and n = 5 years * 12 months = 60 months. The calculation is PMT = 12,000 * ((0.003333 * (1 + 0.003333)^60) / ((1 + 0.003333)^60 - 1)) = 240 ETB."
+    }
+  ]
+}

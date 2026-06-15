@@ -1,0 +1,247 @@
+{
+    "title": "States, Principalities in Ethiopia",
+    "duration": 60,
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Who was Umar Walasma?",
+        "options": [
+          "The Kingdom of Bizamo",
+          "The Sultanate of Adal",
+          "Adoption among the Oromo",
+          "The Sultanate of Ifat"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Umar Walasma was associated with the Sultanate of Adal."
+      },
+      {
+        "id": "q2",
+        "text": "Who was Garad?",
+        "options": [
+          "The Kingdom of Bizamo",
+          "The Sultanate of Adal",
+          "Adoption among the Oromo",
+          "The Sultanate of Ifat"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Garad was associated with the Sultanate of Ifat."
+      },
+      {
+        "id": "q3",
+        "text": "Which group did the Shinasha people belong to?",
+        "options": [
+          "The Kingdom of Bizamo",
+          "The Sultanate of Adal",
+          "Adoption among the Oromo",
+          "The Sultanates of Bali and Hadya"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Shinasha people belonged to the Sultanates of Bali and Hadya."
+      },
+      {
+        "id": "q4",
+        "text": "Who was Imam Ahmad ibn-Ibrahim al-Ghazi?",
+        "options": [
+          "The Kingdom of Bizamo",
+          "The Sultanate of Adal",
+          "Adoption among the Oromo",
+          "The Sultanate of Ifat"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Imam Ahmad ibn-Ibrahim al-Ghazi was a prominent figure in the Sultanate of Adal."
+      },
+      {
+        "id": "q5",
+        "text": "Who was Moggassa?",
+        "options": [
+          "The Kingdom of Bizamo",
+          "The Sultanate of Adal",
+          "Adoption among the Oromo",
+          "The Sultanates of Bali and Hadya"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Moggassa is associated with the adoption among the Oromo."
+      },
+      {
+        "id": "q6",
+        "text": "How was the Christian highland state consolidated under the Solomonic dynasty?",
+        "options": [
+          "By military conquest",
+          "Through alliances with local leaders",
+          "By promoting trade and wealth",
+          "By enforcing a centralized government system"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Christian highland state was consolidated primarily through military conquest."
+      },
+      {
+        "id": "q7",
+        "text": "Mention the names of the most important states of the medieval period Ethiopian region.",
+        "options": [
+          "Aksum, Zagwe, Shewa, and Adal",
+          "Aksum, Gondar, Shewa, and Oyo",
+          "Aksum, Sultanate of Ifat, Adal, and Solomonic Dynasty",
+          "Aksum, Tigray, Mali, and Ghana"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The most important states included Aksum, Sultanate of Ifat, Adal, and the Solomonic Dynasty."
+      },
+      {
+        "id": "q8",
+        "text": "What role did the Gadaa system play in the Oromo population movement?",
+        "options": [
+          "It promoted migration for trade purposes",
+          "It was a political system that guided the Oromo's movement and expansion",
+          "It was a religious system that guided the Oromo to new lands",
+          "It was a social organization that restricted the movement of the Oromo"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Gadaa system was a political system that guided the Oromo's movement and expansion."
+      },
+      {
+        "id": "q9",
+        "text": "What were the factors behind the success of the Oromo population movement?",
+        "options": [
+          "Strong leadership and a unified religious identity",
+          "The expansion of trade routes and agricultural production",
+          "The Gadaa system, military organization, and adaptability",
+          "Influence from neighboring empires and states"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The success of the Oromo population movement was due to the Gadaa system, military organization, and adaptability."
+      },
+   {
+        "id": "q10",
+        "text": "What were the effects of the Oromo population movement?",
+        "options": [
+          "Establishment of new trade routes and markets",
+          "Expansion of Oromo political power and influence across the region",
+          "A decline in the power of Christian kingdoms",
+          "The spread of Christianity and Islam in Oromo regions"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Oromo population movement led to the expansion of Oromo political power and influence across the region."
+      },
+      {
+        "id": "q11",
+        "text": "What is the Gadaa system and Gadaa grade?",
+        "options": [
+          "A religious system for the Oromo people",
+          "A traditional social-political system with various age groups",
+          "A form of military organization among the Oromo",
+          "A system of government adopted from Islamic teachings"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Gadaa system is a traditional social-political system that organizes society into various age groups."
+      },
+      {
+        "id": "q12",
+        "text": "Who were some of the Gadaa officials?",
+        "options": [
+          "The Imam, Sultan, and Mekkah",
+          "The Qallu, Abba Gadaa, and Dabbassa",
+          "The Chief, King, and Warrior",
+          "The Governor, Judge, and Military Leader"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Some of the Gadaa officials include the Qallu, Abba Gadaa, and Dabbassa."
+      },
+      {
+        "id": "q13",
+        "text": "How did the Gadaa system operate?",
+        "options": [
+          "It divided the population by wealth and land ownership",
+          "It controlled migration and settlement patterns",
+          "It organized society into groups that rotated leadership roles",
+          "It enforced laws related to marriage and inheritance"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The Gadaa system organized society into groups that rotated leadership roles."
+      },
+      {
+        "id": "q14",
+        "text": "What was the advantage of the Moggassa institution for the Oromo?",
+        "options": [
+          "It allowed greater control over economic resources",
+          "It promoted unity and cooperation between clans",
+          "It allowed for the peaceful settlement of disputes",
+          "It provided military training and leadership opportunities"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Moggassa institution promoted unity and cooperation between clans among the Oromo."
+      },
+      {
+        "id": "q15",
+        "text": "Who was Imam Ahmad ibn-Ibrahim al-Ghazi?",
+        "options": [
+          "A famous Oromo leader",
+          "The founder of the Adal Sultanate",
+          "The leader of the Ethiopian Orthodox Church",
+          "A Muslim military leader who fought against the Christian Ethiopian Empire"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Imam Ahmad ibn-Ibrahim al-Ghazi was a Muslim military leader who fought against the Christian Ethiopian Empire."
+      },
+      {
+        "id": "q16",
+        "text": "Who won the Battle of Shimbra Kure in 1529, and why?",
+        "options": [
+          "The Christian Ethiopian forces, due to superior weaponry",
+          "The Adal forces, due to strategic alliances",
+          "The Christian forces, due to the help of Portuguese forces",
+          "The Adal forces, because of their well-organized army"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The Christian forces won the Battle of Shimbra Kure in 1529 due to the help of Portuguese forces."
+      },
+      {
+        "id": "q17",
+        "text": "Which was the only state in the south to successfully resist Imam Ahmad's forces?",
+        "options": [
+          "The Kingdom of Kafa",
+          "The Kingdom of Wolayta",
+          "The Kingdom of Shewa",
+          "The Kingdom of Jimma"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The Kingdom of Shewa was the only state in the south to successfully resist Imam Ahmad's forces."
+      },
+      {
+        "id": "q18",
+        "text": "Where was Imam Ahmad's last center?",
+        "options": [
+          "In the city of Adal",
+          "In the town of Harar",
+          "In the town of Zeila",
+          "In the city of Marqa"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Imam Ahmad's last center was in the town of Harar."
+      },
+      {
+        "id": "q19",
+        "text": "Why were the Ottoman Turks and Portugal involved in the internal conflict between states in the Ethiopian region?",
+        "options": [
+          "They wanted to control the Red Sea trade routes",
+          "They were interested in spreading Christianity in the region",
+          "They sought to establish diplomatic relations with Ethiopia",
+          "They aimed to prevent the spread of Islamic influence in Africa"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Ottoman Turks and Portugal were involved in the conflict primarily to control the Red Sea trade routes."
+      },
+      {
+        "id": "q20",
+        "text": "What were some consequences of the wars between the Christian state and Adal?",
+        "options": [
+          "The weakening of both states and rise of new regional powers",
+          "The spread of Christianity to other regions in Africa",
+          "The establishment of a peaceful trade relationship between Ethiopia and Adal",
+          "The fall of the Ethiopian Empire and its replacement by the Adal Sultanate"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The wars led to the weakening of both the Christian state and Adal, allowing new regional powers to rise."
+      }
+    ]
+  }

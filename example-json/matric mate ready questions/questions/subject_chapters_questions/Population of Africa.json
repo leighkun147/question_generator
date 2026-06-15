@@ -1,0 +1,206 @@
+{
+    "title": "Population of Africa",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Africa has a relatively high death rate due to one of the following factors:",
+        "options": ["High standard of living", "High access to health facilities", "Better sanitary practices", "High incidence of diseases"],
+        "correctOptionIndex": 3,
+        "explanation": "The high incidence of diseases contributes significantly to Africa's relatively high death rate."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following countries had the lowest crude population density in 2019?",
+        "options": ["Algeria", "Kenya", "Ghana", "Republic of South Africa"],
+        "correctOptionIndex": 0,
+        "explanation": "Algeria had the lowest crude population density among the listed countries in 2019."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements is true about the age structure of the population of Africa?",
+        "options": [
+          "Africa has a large old-age population",
+          "Africa’s median age is high, implying that the population is young",
+          "High fertility and growth rate of population in Africa are attributed to a young age population structure",
+          "All of the above"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Africa's high fertility and growth rates are indeed attributed to its young population structure."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following components of population change results in either positive or negative growth?",
+        "options": ["Birth", "Death", "Immigration", "Net migration"],
+        "correctOptionIndex": 3,
+        "explanation": "Net migration can result in either positive or negative population growth depending on the balance of immigration and emigration."
+      },
+      {
+        "id": "q5",
+        "text": "Which regions contribute the highest proportion to the world's population growth?",
+        "options": [
+          "North America and Europe",
+          "Africa, Asia, and Latin America/Caribbean",
+          "Australia and Oceania",
+          "Antarctica and the Arctic"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Africa, Asia, and Latin America/Caribbean contribute significantly to global population growth."
+      },
+      {
+        "id": "q6",
+        "text": "What is a vital demographic feature that helps us understand population changes in a society?",
+        "options": ["Migration Patterns", "Growth Rate of Population", "Urbanization Trends", "Technological Advancements"],
+        "correctOptionIndex": 1,
+        "explanation": "The growth rate of population is a key demographic feature that indicates changes in a society."
+      },
+      {
+        "id": "q7",
+        "text": "Which continent has the fastest-growing population?",
+        "options": ["Asia", "Europe", "Africa", "South America"],
+        "correctOptionIndex": 2,
+        "explanation": "Africa has the fastest-growing population among all continents."
+      },
+      {
+        "id": "q8",
+        "text": "What does the uneven distribution of population in Africa primarily result from?",
+        "options": [
+          "Climate Change and Natural Disasters",
+          "Human and Physical Factors",
+          "Government Policies",
+          "Trade and Economic Growth"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The uneven distribution of population is largely due to a combination of human and physical factors."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is NOT a major component that influences population change?",
+        "options": ["Fertility", "Migration", "Mortality", "Industrialization"],
+        "correctOptionIndex": 3,
+        "explanation": "Industrialization is not a direct component influencing population change; the main components are fertility, migration, and mortality."
+      },
+      {
+        "id": "q10",
+        "text": "What is the consequence of Africa's rapid population growth and slow socio-economic development?",
+        "options": [
+          "Advanced Technological Development",
+          "Higher Quality of Life",
+          "Lowest Social Amenities in the World",
+          "Increased Investment in Infrastructure"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Rapid population growth combined with slow socio-economic development has led to the lowest social amenities in Africa."
+      },
+      {
+        "id": "q11",
+        "text": "What is one of the major effects of uncontrolled urbanization in Africa?",
+        "options": [
+          "Increased Agricultural Productivity",
+          "Depopulation of Rural Areas",
+          "Higher Literacy Rates",
+          "Reduction in Migration"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Uncontrolled urbanization often leads to the depopulation of rural areas as people migrate to cities."
+      },
+      {
+        "id": "q12",
+        "text": "How has rapid urbanization affected food crop production in Africa?",
+        "options": [
+          "Increased Food Security",
+          "Strengthened Rural Agricultural Sectors",
+          "Crippled Agricultural Production",
+          "Decreased Dependence on Farming"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Rapid urbanization has often crippled agricultural production due to the loss of arable land."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following statements best describes Africa's urban growth?",
+        "options": [
+          "It is the slowest in the world",
+          "It is the most controlled in the world",
+          "It is the highest in the world",
+          "It is declining rapidly"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Africa's urban growth is the highest in the world, driven by rapid population increases and migration to urban areas."
+      },
+      {
+        "id": "q14",
+        "text": "What is one major consequence of rapid urban growth in Africa?",
+        "options": [
+          "Increased Rural Development",
+          "Growing Poverty in Both Urban and Rural Areas",
+          "Stronger Agricultural Sector",
+          "Expansion of Social Amenities"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Rapid urban growth has led to growing poverty in both urban and rural areas due to inadequate infrastructure and services."
+      },
+      {
+        "id": "q15",
+        "text": "Why is Africa’s population distribution considered uneven?",
+        "options": [
+          "Due to lack of government planning",
+          "Because of random migration trends",
+          "As a result of human and physical factors",
+          "Due to high literacy rates"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The uneven distribution of Africa's population is primarily due to a combination of human and physical factors."
+      },
+      {
+        "id": "q16",
+        "text": "What is the relationship between rapid urbanization and agricultural production in Africa?",
+        "options": [
+          "Urbanization boosts agricultural investment",
+          "Urbanization reduces dependence on industrial jobs",
+          "Urbanization depletes rural labor force, reducing food production",
+          "Urbanization has no impact on agricultural productivity"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Rapid urbanization often depletes the rural labor force, which negatively impacts food production."
+      },
+      {
+        "id": "q17",
+        "text": "What role does migration play in Africa’s population dynamics?",
+        "options": [
+          "It stabilizes population growth",
+          "It is irrelevant to demographic changes",
+          "It is one of the three major components of population change",
+          "It only affects rural communities"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Migration is a key component of population dynamics, influencing growth and demographic changes."
+      },
+      {
+        "id": "q18",
+        "text": "How does poor health, inadequate education, and deficient nutrition affect Africa's population?",
+        "options": [
+          "Improves workforce efficiency",
+          "Strengthens economic growth",
+          "Contributes to lower life expectancy and poor quality of life",
+          "Has no significant effect on population dynamics"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "These factors contribute to lower life expectancy and a poor quality of life, affecting overall population health."
+      },
+      {
+        "id": "q19",
+        "text": "What long-term consequence does Africa’s rapid urbanization pose?",
+        "options": [
+          "Increased population control measures",
+          "Sustainable socio-economic development",
+          "Intensified social and economic inequalities",
+          "Reduced demand for housing facilities"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Rapid urbanization can lead to intensified social and economic inequalities as resources become scarce."
+      }
+    ]
+  }

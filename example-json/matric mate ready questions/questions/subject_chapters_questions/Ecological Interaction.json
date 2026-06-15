@@ -1,0 +1,279 @@
+{
+    "title": "Ecological Interaction",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 35,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "In a food chain, the organisms that capture and convert sunlight into energy are known as:",
+        "options": ["Primary consumers", "Secondary consumers", "Producers", "Decomposers"],
+        "correctOptionIndex": 2,
+        "explanation": "Producers capture sunlight and convert it into energy through photosynthesis."
+      },
+      {
+        "id": "q2",
+        "text": "Which organism is at the highest trophic level in this food chain? Grass → Grasshopper → Frog → Snake → Hawk",
+        "options": ["Grass", "Grasshopper", "Snake", "Hawk"],
+        "correctOptionIndex": 3,
+        "explanation": "The hawk is the top predator in this food chain."
+      },
+      {
+        "id": "q3",
+        "text": "Energy transfer in a food chain is inefficient because:",
+        "options": [
+          "Organisms absorb all the energy they consume",
+          "Energy is lost as heat in metabolic processes",
+          "The energy cycles continuously",
+          "Energy increases at each trophic level"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Energy is lost as heat during metabolic processes."
+      },
+      {
+        "id": "q4",
+        "text": "If all primary consumers in an ecosystem disappeared, what would happen?",
+        "options": [
+          "Producers would increase, and secondary consumers would decrease",
+          "Producers would decrease, and secondary consumers would increase",
+          "The ecosystem would remain stable",
+          "Decomposers would become primary consumers"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Producers would increase due to less consumption, and secondary consumers would decrease due to lack of food."
+      },
+      {
+        "id": "q5",
+        "text": "Which trophic level includes organisms that only eat herbivores?",
+        "options": ["Primary consumers", "Secondary consumers", "Tertiary consumers", "Producers"],
+        "correctOptionIndex": 1,
+        "explanation": "Secondary consumers eat primary consumers (herbivores)."
+      },
+      {
+        "id": "q6",
+        "text": "Which process releases carbon dioxide into the atmosphere?",
+        "options": ["Photosynthesis", "Respiration", "Nitrogen fixation", "Evaporation"],
+        "correctOptionIndex": 1,
+        "explanation": "Respiration releases carbon dioxide into the atmosphere."
+      },
+      {
+        "id": "q7",
+        "text": "Which organism removes carbon dioxide from the atmosphere?",
+        "options": ["Fungi", "Bacteria", "Plants", "Humans"],
+        "correctOptionIndex": 2,
+        "explanation": "Plants remove carbon dioxide through photosynthesis."
+      },
+      {
+        "id": "q8",
+        "text": "The burning of fossil fuels affects the carbon cycle by:",
+        "options": [
+          "Increasing carbon stored in the ocean",
+          "Releasing more carbon dioxide into the atmosphere",
+          "Producing oxygen",
+          "Reducing global temperatures"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Burning fossil fuels releases carbon dioxide into the atmosphere."
+      },
+      {
+        "id": "q9",
+        "text": "What happens to carbon when a plant or animal dies?",
+        "options": [
+          "It disappears completely",
+          "It is released into the soil by decomposers",
+          "It is locked inside fossil fuels instantly",
+          "It moves directly into plants"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Decomposers release carbon into the soil."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is a carbon sink?",
+        "options": ["A volcanic eruption", "Burning wood", "The ocean", "Deforestation"],
+        "correctOptionIndex": 2,
+        "explanation": "The ocean absorbs and stores carbon dioxide."
+      },
+      {
+        "id": "q11",
+        "text": "Nitrogen fixation is the process of:",
+        "options": [
+          "Converting nitrogen gas into ammonia",
+          "Releasing nitrogen from plants",
+          "Breaking down proteins into nitrogen gas",
+          "Absorbing nitrogen from the air"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Nitrogen fixation converts nitrogen gas into ammonia."
+      },
+      {
+        "id": "q12",
+        "text": "Which type of bacteria is responsible for nitrogen fixation?",
+        "options": ["Denitrifying bacteria", "Nitrifying bacteria", "Decomposers", "Rhizobium bacteria"],
+        "correctOptionIndex": 3,
+        "explanation": "Rhizobium bacteria fix nitrogen in the soil."
+      },
+      {
+        "id": "q13",
+        "text": "Plants absorb nitrogen in the form of:",
+        "options": ["Nitrogen gas (N₂)", "Ammonia (NH₃)", "Nitrates (NO₃⁻)", "Carbon dioxide (CO₂)"],
+        "correctOptionIndex": 2,
+        "explanation": "Plants absorb nitrates from the soil."
+      },
+      {
+        "id": "q14",
+        "text": "What happens during denitrification?",
+        "options": [
+          "Nitrates are converted back into nitrogen gas",
+          "Nitrogen is absorbed by plants",
+          "Nitrogen gas is converted into ammonia",
+          "Animals release nitrogen in their waste"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Denitrification converts nitrates back into nitrogen gas."
+      },
+      {
+        "id": "q15",
+        "text": "What is the main source of nitrogen in the nitrogen cycle?",
+        "options": ["Soil minerals", "Lightning", "The atmosphere", "Fossil fuels"],
+        "correctOptionIndex": 2,
+        "explanation": "The atmosphere is the main source of nitrogen."
+      },
+      {
+        "id": "q16",
+        "text": "What is the main reservoir of phosphorus on Earth?",
+        "options": ["The atmosphere", "Ocean water", "Rocks and sediments", "Living organisms"],
+        "correctOptionIndex": 2,
+        "explanation": "Rocks and sediments are the main reservoir of phosphorus."
+      },
+      {
+        "id": "q17",
+        "text": "How does phosphorus enter the food chain?",
+        "options": [
+          "Through the air",
+          "By being absorbed by plants from soil",
+          "Through photosynthesis",
+          "By nitrogen-fixing bacteria"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Plants absorb phosphorus from the soil."
+      },
+      {
+        "id": "q18",
+        "text": "Which process returns phosphorus to the soil?",
+        "options": ["Photosynthesis", "Decomposition of dead organisms", "Carbon fixation", "Evaporation"],
+        "correctOptionIndex": 1,
+        "explanation": "Decomposition returns phosphorus to the soil."
+      },
+      {
+        "id": "q19",
+        "text": "How does human activity affect the phosphorus cycle?",
+        "options": [
+          "By releasing phosphorus into the atmosphere",
+          "By adding excess phosphorus to ecosystems through fertilizers",
+          "By removing phosphorus from the ocean",
+          "By converting phosphorus into fossil fuels"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Fertilizers add excess phosphorus to ecosystems."
+      },
+      {
+        "id": "q20",
+        "text": "Excess phosphorus in water bodies leads to:",
+        "options": [
+          "Increased oxygen levels",
+          "Algal blooms and eutrophication",
+          "Decreased photosynthesis",
+          "Formation of fossil fuels"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Excess phosphorus causes algal blooms and eutrophication."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following cycles does not have a gaseous phase?",
+        "options": ["Carbon cycle", "Nitrogen cycle", "Phosphorus cycle", "Water cycle"],
+        "correctOptionIndex": 2,
+        "explanation": "The phosphorus cycle does not have a gaseous phase."
+      },
+      {
+        "id": "q22",
+        "text": "Why is too much nitrogen in the soil harmful?",
+        "options": [
+          "It causes rapid plant growth but weak roots",
+          "It makes plants stop photosynthesizing",
+          "It slows down decomposition",
+          "It increases oxygen in the soil"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Excess nitrogen causes rapid plant growth but weakens roots."
+      },
+      {
+        "id": "q23",
+        "text": "If decomposers were removed from an ecosystem, what would happen to the nitrogen and phosphorus cycles?",
+        "options": [
+          "Nothing would change",
+          "Nutrients would accumulate in dead organisms",
+          "More nitrogen would be fixed in the soil",
+          "Plants would absorb more phosphorus"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Nutrients would accumulate in dead organisms without decomposers."
+      },
+      {
+        "id": "q24",
+        "text": "Which process moves carbon from living organisms back into the atmosphere?",
+        "options": ["Transpiration", "Respiration", "Photosynthesis", "Nitrogen fixation"],
+        "correctOptionIndex": 1,
+        "explanation": "Respiration moves carbon from organisms to the atmosphere."
+      },
+      {
+        "id": "q25",
+        "text": "Which human activity reduces carbon levels in the atmosphere?",
+        "options": ["Deforestation", "Burning fossil fuels", "Planting more trees", "Using more cars"],
+        "correctOptionIndex": 2,
+        "explanation": "Planting trees reduces carbon levels in the atmosphere."
+      },
+      {
+        "id": "q26",
+        "text": "The biggest threat to maintaining nitrogen balance in ecosystems is:",
+        "options": ["Acid rain", "Agricultural fertilizer runoff", "Volcanic eruptions", "Overfishing"],
+        "correctOptionIndex": 1,
+        "explanation": "Fertilizer runoff disrupts the nitrogen balance in ecosystems."
+      },
+      {
+        "id": "q27",
+        "text": "What is the role of fungi in the phosphorus cycle?",
+        "options": [
+          "Fixing atmospheric phosphorus",
+          "Decomposing organic matter and releasing phosphorus",
+          "Converting phosphorus into nitrogen",
+          "Absorbing carbon dioxide"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Fungi decompose organic matter and release phosphorus."
+      },
+      {
+        "id": "q28",
+        "text": "Which process helps return carbon to deep ocean waters?",
+        "options": ["Fossil fuel burning", "Oceanic carbon sequestration", "Volcanic eruptions", "Photosynthesis"],
+        "correctOptionIndex": 1,
+        "explanation": "Oceanic carbon sequestration returns carbon to deep waters."
+      },
+      {
+        "id": "q29",
+        "text": "What is the final step in the nitrogen cycle?",
+        "options": ["Nitrification", "Denitrification", "Ammonification", "Fixation"],
+        "correctOptionIndex": 1,
+        "explanation": "Denitrification is the final step in the nitrogen cycle."
+      },
+      {
+        "id": "q30",
+        "text": "The most stable form of nitrogen in the environment is:",
+        "options": ["Ammonia", "Nitrates", "Nitrogen gas (N₂)", "Nitrites"],
+        "correctOptionIndex": 2,
+        "explanation": "Nitrogen gas is the most stable form of nitrogen."
+      }
+    ]
+  }
+  

@@ -1,0 +1,113 @@
+{
+    "title": "Social, Economic Development in Ethiopia 1941",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The high point of Kassa Hailu’s confrontation with the Egyptians came in 1848 at the Battle of:",
+        "options": ["Aroghee", "Dabarqi", "Wad Kaltabu", "GuteDili"],
+        "correctOptionIndex": 1,
+        "explanation": "The high point of Kassa Hailu’s confrontation with the Egyptians was at the Battle of Dabarqi."
+      },
+      {
+        "id": "q2",
+        "text": "In 1868, the British troops came to Ethiopia mainly:",
+        "options": ["To liberate their nationals", "To restrain Tewodros from his wild dream of liberating Jerusalem", "To guarantee the safety of the British sailors to India across the Suez Canal", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The British troops came to Ethiopia for all of the above reasons."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the personalities is considered the architect of the Egyptian expansion into Ethiopia in the 1870s?",
+        "options": ["Muhammad Ra’uf Pasha", "Werner Munzinger", "Colonel Arendrup", "General Loring"],
+        "correctOptionIndex": 0,
+        "explanation": "Muhammad Ra’uf Pasha is considered the architect of the Egyptian expansion into Ethiopia."
+      },
+      {
+        "id": "q4",
+        "text": "By the Treaty of Adwa (after the place where it was signed) or the Hewett Treaty:",
+        "options": ["The British agreed to restore Bogos to Ethiopia", "The British agreed to give Ethiopia free use of the port of Massawa", "Yohannes agreed to facilitate the evacuation of the Egyptian troops trapped in eastern Sudan", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The Treaty of Adwa included all of the above agreements."
+      },
+      {
+        "id": "q5",
+        "text": "Who was the first emperor of modern Ethiopia who attempted to unify the country?",
+        "options": ["Menilek II", "Yohannes IV", "Tewodros II", "Haile Selassie"],
+        "correctOptionIndex": 2,
+        "explanation": "Tewodros II was the first emperor of modern Ethiopia who attempted to unify the country."
+      },
+      {
+        "id": "q6",
+        "text": "Which two Muslim traders played a pivotal role in the long-distance trade routes of nineteenth-century Ethiopia?",
+        "options": ["Afkala and Jabarti", "Menilek and Tewodros", "Amole and Thalers", "Yohannes and Kassa"],
+        "correctOptionIndex": 0,
+        "explanation": "Afkala and Jabarti played a pivotal role in the long-distance trade routes."
+      },
+      {
+        "id": "q7",
+        "text": "What was the medium of exchange used in the long-distance trade routes of nineteenth-century Ethiopia?",
+        "options": ["Gold coins", "Maria Theresa Thalers and salt bars", "Silver pieces and livestock", "Wheat and ivory"],
+        "correctOptionIndex": 1,
+        "explanation": "Maria Theresa Thalers and salt bars were used as the medium of exchange."
+      },
+      {
+        "id": "q8",
+        "text": "What was the main reason for the territorial expansion of Ethiopia in the nineteenth century?",
+        "options": ["The desire for more trade routes", "The unification of regions and principalities", "Expansion of religious influence", "Influence of foreign powers"],
+        "correctOptionIndex": 1,
+        "explanation": "The main reason for territorial expansion was the unification of regions and principalities."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following was NOT a contender for the throne of Ethiopia after the downfall of Tewodros II?",
+        "options": ["Wagshum Gobeze", "Menilek II", "Kassa Mircha (Yohannes IV)", "Haile Selassie"],
+        "correctOptionIndex": 3,
+        "explanation": "Haile Selassie was not a contender for the throne after Tewodros II's downfall."
+      },
+      {
+        "id": "q10",
+        "text": "What was Yohannes IV known for in his rule?",
+        "options": ["His territorial expansion through conquest", "His attempts to introduce a decentralized system of administration", "His battles against the British", "His peaceful foreign relations"],
+        "correctOptionIndex": 0,
+        "explanation": "Yohannes IV was known for his territorial expansion through conquest."
+      },
+      {
+        "id": "q11",
+        "text": "Which major battle marked the successful repulsion of the Egyptian forces in Ethiopia in the 1870s?",
+        "options": ["The Battle of Adwa", "The Battle of Gura", "The Battle of Gundat", "The Battle of Magdala"],
+        "correctOptionIndex": 1,
+        "explanation": "The Battle of Gura marked the successful repulsion of the Egyptian forces."
+      },
+      {
+        "id": "q12",
+        "text": "Which battle led to the death of Tewodros II during the British military expedition led by Sir Robert Napier?",
+        "options": ["The Battle of Adwa", "The Battle of Gura", "The Battle of Gundat", "The Battle of Magdala"],
+        "correctOptionIndex": 3,
+        "explanation": "The Battle of Magdala led to the death of Tewodros II during the British military expedition."
+      },
+      {
+        "id": "q13",
+        "text": "In which year did the Italians attempt to colonize Ethiopia, resulting in the glorious Battle of Adwa?",
+        "options": ["1880", "1896", "1935", "1941"],
+        "correctOptionIndex": 1,
+        "explanation": "The Italians attempted to colonize Ethiopia in 1896, leading to the Battle of Adwa."
+      },
+      {
+        "id": "q14",
+        "text": "Who was Emperor Haile Selassie’s predecessor during the period of diarchy or dual rule?",
+        "options": ["Menilek II", "Tewodros II", "Haile Selassie himself", "Ras Bitwaddad"],
+        "correctOptionIndex": 0,
+        "explanation": "Menilek II was Haile Selassie’s predecessor during the period of diarchy."
+      },
+      {
+        "id": "q15",
+        "text": "Which event marked the end of the period known as diarchy or dual rule in Ethiopia?",
+        "options": ["The Battle of Adwa", "The coronation of Teferi Mekonnen as Emperor Haile Selassie", "The defeat of the Mahdist Sudan", "The exile of Haile Selassie"],
+        "correctOptionIndex": 1,
+        "explanation": "The coronation of Teferi Mekonnen as Emperor Haile Selassie marked the end of the period of diarchy."
+      }
+    ]
+  }

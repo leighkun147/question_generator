@@ -1,0 +1,309 @@
+{
+    "title": "Geographical Enquiry and Map Making",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 35,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Research is:",
+        "options": [
+          "Searching again and again",
+          "Finding solution to any problem",
+          "Working in a scientific way to search for truth of any problem",
+          "None of the above"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Research is working in a scientific way to search for truth of any problem."
+      },
+      {
+        "id": "q2",
+        "text": "A research paper is a brief report of research work based on:",
+        "options": [
+          "Primary Data only",
+          "Secondary Data only",
+          "Both Primary and Secondary Data",
+          "None"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A research paper is based on both Primary and Secondary Data."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is not a major component of a research paper?",
+        "options": [
+          "Problem statement",
+          "Publisher",
+          "Research question",
+          "Discussions"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Publisher is not a major component of a research paper."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is a measured quantitative variable?",
+        "options": [
+          "Weight in kg",
+          "Height in cm",
+          "Domestic violence",
+          "Income in Birr"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Weight in kg is a measured quantitative variable."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following statements is not true about the capabilities of GIS?",
+        "options": [
+          "Data capture and preparation",
+          "A system of data vending",
+          "Data manipulation and analysis",
+          "Data presentation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A system of data vending is not a capability of GIS."
+      },
+      {
+        "id": "q6",
+        "text": "By ‘spatial data’ we mean data that has:",
+        "options": [
+          "Complex values",
+          "Positional values",
+          "Graphic values",
+          "Decimal values"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Spatial data has positional values."
+      },
+      {
+        "id": "q7",
+        "text": "All are referring to features dimensionality except:",
+        "options": [
+          "Polygon",
+          "Volume",
+          "Line",
+          "Interval"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Interval is not referring to features dimensionality."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is not an element of map data generalization?",
+        "options": [
+          "Description",
+          "Classification",
+          "Exaggeration",
+          "Symbolization"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Description is not an element of map data generalization."
+      },
+      {
+        "id": "q9",
+        "text": "A process of selecting information by asking logical questions from a given data table is known as:",
+        "options": [
+          "Attribute Query",
+          "Spatial Query",
+          "Fuzzy analysis",
+          "Statistical analysis"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Attribute Query is a process of selecting information by asking logical questions from a given data table."
+      },
+      {
+        "id": "q10",
+        "text": "GIS Methodology that can solve the problem of effective school bus routing, monitoring, and management support scheme is:",
+        "options": [
+          "Proximity analysis",
+          "Network analysis",
+          "Overlay analysis",
+          "Structured query"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Network analysis can solve the problem of effective school bus routing, monitoring, and management support scheme."
+      },
+      {
+        "id": "q11",
+        "text": "What is the primary distinction between the mixed approach and the traditional quantitative and qualitative approaches in geographical research?",
+        "options": [
+          "The mixed approach uses only qualitative data",
+          "The mixed approach incorporates both quantitative and qualitative approaches",
+          "The mixed approach avoids the use of any data analysis techniques",
+          "The mixed approach is solely concerned with spatial distributions"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The mixed approach incorporates both quantitative and qualitative approaches."
+      },
+      {
+        "id": "q12",
+        "text": "How does geographical research differ from research in other scientific disciplines?",
+        "options": [
+          "Geographical research focuses on spatial distributions and organizations over time",
+          "Geographical research focuses on the microscopic level of phenomena",
+          "Geographical research only studies human activities",
+          "Geographical research is not concerned with distribution or organization"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Geographical research focuses on spatial distributions and organizations over time."
+      },
+      {
+        "id": "q13",
+        "text": "What is the significance of understanding spatial distributions in geographical research?",
+        "options": [
+          "It helps identify non-spatial problems",
+          "It provides insights into the organization and behavior of physical and human phenomena",
+          "It eliminates the need for geospatial technologies",
+          "It focuses exclusively on temporal data"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Understanding spatial distributions provides insights into the organization and behavior of physical and human phenomena."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following is NOT typically a part of geographical research procedures?",
+        "options": [
+          "Identifying the research problem",
+          "Defining the objective and significance of the research",
+          "Formulating a working hypothesis",
+          "Performing laboratory experiments"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Performing laboratory experiments is not typically a part of geographical research procedures."
+      },
+      {
+        "id": "q15",
+        "text": "How do GIS data sources contribute to geographical research?",
+        "options": [
+          "They provide physical data on plant species only",
+          "They provide geoportals and spatial databases for geospatial analysis and mapping",
+          "They limit the scope of spatial analysis",
+          "They only represent data in text form"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "GIS data sources provide geoportals and spatial databases for geospatial analysis and mapping."
+      },
+      {
+        "id": "q16",
+        "text": "Why is it difficult to perform geographical quality research without geospatial technologies today?",
+        "options": [
+          "Because geospatial technologies are outdated",
+          "Because modern geographical problems are too simple to require such tools",
+          "Because geospatial technologies are crucial for analyzing spatial data and phenomena",
+          "Because geographical research no longer focuses on spatial data"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Geospatial technologies are crucial for analyzing spatial data and phenomena."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following basic attributes is NOT part of a geographical problem for geospatial analysis?",
+        "options": [
+          "Location",
+          "Distribution",
+          "Temporal changes",
+          "Price fluctuations of goods"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Price fluctuations of goods is not part of a geographical problem for geospatial analysis."
+      },
+      {
+        "id": "q18",
+        "text": "What is the main purpose of simplifying, classifying, and symbolizing data in GIS for geographical research?",
+        "options": [
+          "To reduce the size of the dataset",
+          "To make map interpretation and visualization easier",
+          "To eliminate irrelevant data",
+          "To focus solely on spatial data"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The main purpose is to make map interpretation and visualization easier."
+      },
+      {
+        "id": "q19",
+        "text": "What must be considered when posing a geographical problem with basic attributes for geospatial analysis?",
+        "options": [
+          "The social and cultural implications of the problem",
+          "The geographical location and physical attributes of the phenomena",
+          "The political implications only",
+          "The cost of performing the analysis"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The geographical location and physical attributes of the phenomena must be considered."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following is an example of a complex model of geographic information processing?",
+        "options": [
+          "Simple geographic distribution analysis",
+          "Advanced spatial modeling to analyze interaction between physical environment and human action",
+          "Basic observation of weather patterns",
+          "Basic statistical modeling of urban development"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Advanced spatial modeling to analyze interaction between physical environment and human action is an example of a complex model."
+      },
+      {
+        "id": "q21",
+        "text": "How does geographical research contribute to understanding the interaction between the physical environment and human action?",
+        "options": [
+          "It focuses only on environmental data",
+          "It ignores the role of human actions in shaping geographical phenomena",
+          "It investigates the systematic interaction between physical and human factors",
+          "It only studies human behavior without considering the environment"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Geographical research investigates the systematic interaction between physical and human factors."
+      },
+      {
+        "id": "q22",
+        "text": "What role does the ecological footprint play in geographical research?",
+        "options": [
+          "It represents only the carbon emissions of a region",
+          "It helps assess the sustainability of land use and environmental impacts",
+          "It is irrelevant to geographical research",
+          "It focuses on the economic impacts of land use"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The ecological footprint helps assess the sustainability of land use and environmental impacts."
+      },
+      {
+        "id": "q23",
+        "text": "Which of the following best describes the relationship between GIS techniques and geographical research?",
+        "options": [
+          "GIS techniques are only used for urban planning",
+          "GIS techniques enhance the accuracy of geographical research by analyzing complex spatial models",
+          "GIS techniques are irrelevant in geographical research",
+          "GIS techniques only focus on demographic data analysis"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "GIS techniques enhance the accuracy of geographical research by analyzing complex spatial models."
+      },
+      {
+        "id": "q24",
+        "text": "What is the significance of regionalization in geographical research?",
+        "options": [
+          "It is only concerned with urban areas",
+          "It helps understand the spatial distribution and organization of phenomena across different regions",
+          "It excludes human activities from spatial analysis",
+          "It is irrelevant to understanding ecological impacts"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Regionalization helps understand the spatial distribution and organization of phenomena across different regions."
+      },
+      {
+        "id": "q25",
+        "text": "What is the main focus of sustainability in geographical research?",
+        "options": [
+          "It examines only economic sustainability",
+          "It investigates the environmental and land use impacts and their long-term viability",
+          "It only focuses on the sustainability of physical resources",
+          "It ignores environmental factors and focuses on human activities alone"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Sustainability in geographical research investigates the environmental and land use impacts and their long-term viability."
+      }
+    ]
+  }
+  

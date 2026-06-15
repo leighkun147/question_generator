@@ -1,0 +1,170 @@
+{
+    "title": "Society and Politics in the Age of World Wars",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "All of the following were leaders of totalitarian governments in the 1930s and 1940s except:",
+        "options": ["Joseph Stalin", "Francisco Franco", "Benito Mussolini", "Neville Chamberlin"],
+        "correctOptionIndex": 3,
+        "explanation": "Neville Chamberlin was not a leader of a totalitarian government."
+      },
+      {
+        "id": "q2",
+        "text": "In what country was the Fascist party and government initially formed?",
+        "options": ["Italy", "Japan", "Spain", "Germany"],
+        "correctOptionIndex": 0,
+        "explanation": "The Fascist party and government were initially formed in Italy."
+      },
+      {
+        "id": "q3",
+        "text": "The United States entered World War II as a direct result of what?",
+        "options": ["The attack on Pearl Harbor", "The invasion and division of France", "The invasion and division of Poland", "Attacks on U.S. ships in the Atlantic"],
+        "correctOptionIndex": 0,
+        "explanation": "The United States entered World War II as a direct result of the attack on Pearl Harbor."
+      },
+      {
+        "id": "q4",
+        "text": "Which event marked the beginning of World War I?",
+        "options": ["The assassination of Archduke Franz Ferdinand", "The signing of the Treaty of Versailles", "The invasion of Poland by Germany", "The sinking of the Lusitania"],
+        "correctOptionIndex": 0,
+        "explanation": "The assassination of Archduke Franz Ferdinand marked the beginning of World War I."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following was NOT a major cause of World War I?",
+        "options": ["Nationalism", "Rivalry for empires and markets", "Arms race", "The rise of communism"],
+        "correctOptionIndex": 3,
+        "explanation": "The rise of communism was not a major cause of World War I."
+      },
+      {
+        "id": "q6",
+        "text": "Which two military blocs were the main belligerents in World War I?",
+        "options": ["Axis Powers and Allied Powers", "Triple Entente and Triple Alliance", "Central Powers and United States", "NATO and Warsaw Pact"],
+        "correctOptionIndex": 1,
+        "explanation": "The Triple Entente and Triple Alliance were the main belligerents in World War I."
+      },
+      {
+        "id": "q7",
+        "text": "Which countries were the leading members of the Allied Powers?",
+        "options": ["Germany, Austria-Hungary, Ottoman Empire", "France, Russia, Britain", "Italy, Bulgaria, Japan", "Spain, Portugal, Belgium"],
+        "correctOptionIndex": 1,
+        "explanation": "France, Russia, and Britain were the leading members of the Allied Powers."
+      },
+      {
+        "id": "q8",
+        "text": "Which country joined the Allies in 1917?",
+        "options": ["Italy", "Japan", "The United States", "China"],
+        "correctOptionIndex": 2,
+        "explanation": "The United States joined the Allies in 1917."
+      },
+      {
+        "id": "q9",
+        "text": "Which countries were the chief members of the Central Powers?",
+        "options": ["France, Russia, Britain", "Germany, Austria-Hungary, Ottoman Empire, Bulgaria", "Italy, Japan, United States", "Spain, Portugal, Belgium"],
+        "correctOptionIndex": 1,
+        "explanation": "Germany, Austria-Hungary, Ottoman Empire, and Bulgaria were the chief members of the Central Powers."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following was one of the consequences of World War I?",
+        "options": ["The rise of communism in Germany", "The destruction of empires and establishment of new nation-states", "The creation of NATO", "The end of European colonialism"],
+        "correctOptionIndex": 1,
+        "explanation": "One of the consequences of World War I was the destruction of empires and the establishment of new nation-states."
+      },
+      {
+        "id": "q11",
+        "text": "What was the primary goal of the League of Nations?",
+        "options": ["To promote military expansion in Europe", "To maintain peace and collective security", "To support the rise of communism", "To help Germany rebuild its economy"],
+        "correctOptionIndex": 1,
+        "explanation": "The primary goal of the League of Nations was to maintain peace and collective security."
+      },
+      {
+        "id": "q12",
+        "text": "Why did the League of Nations fail to prevent future wars?",
+        "options": ["It lacked the support of the United States", "It had no military power", "It did not address economic issues", "It was controlled by communist countries"],
+        "correctOptionIndex": 1,
+        "explanation": "The League of Nations failed to prevent future wars because it had no military power."
+      },
+      {
+        "id": "q13",
+        "text": "Which political leader opposed the Treaty of Versailles and rose to power in Germany?",
+        "options": ["Benito Mussolini", "Joseph Stalin", "Adolf Hitler", "Woodrow Wilson"],
+        "correctOptionIndex": 2,
+        "explanation": "Adolf Hitler opposed the Treaty of Versailles and rose to power in Germany."
+      },
+      {
+        "id": "q14",
+        "text": "What were some of the penalties imposed on Germany by the Treaty of Versailles?",
+        "options": ["High taxes and economic sanctions", "Reduction in the size of its army and navy", "Compensation for the war damages of Britain", "Limited access to world markets"],
+        "correctOptionIndex": 1,
+        "explanation": "The Treaty of Versailles imposed a reduction in the size of Germany's army and navy."
+      },
+      {
+        "id": "q15",
+        "text": "Which fascist leader rose to power in Italy after World War I?",
+        "options": ["Benito Mussolini", "Adolf Hitler", "Francisco Franco", "Joseph Stalin"],
+        "correctOptionIndex": 0,
+        "explanation": "Benito Mussolini rose to power in Italy after World War I."
+      },
+      {
+        "id": "q16",
+        "text": "How did fascist leaders use the aftermath of World War I to rise to power?",
+        "options": ["By promoting democratic ideals", "By using political and economic instability as a pretext for gaining control", "By supporting the League of Nations", "By advocating for peaceful negotiation"],
+        "correctOptionIndex": 1,
+        "explanation": "Fascist leaders used political and economic instability as a pretext for gaining control."
+      },
+      {
+        "id": "q17",
+        "text": "Which international event marked the beginning of World War II?",
+        "options": ["The invasion of Poland by Germany", "The attack on Pearl Harbor", "The signing of the Munich Agreement", "The assassination of Archduke Franz Ferdinand"],
+        "correctOptionIndex": 0,
+        "explanation": "The invasion of Poland by Germany marked the beginning of World War II."
+      },
+      {
+        "id": "q18",
+        "text": "What was a significant global consequence of World War I?",
+        "options": ["The establishment of a global government", "The shift in the global power balance from Western Europe to the United States and the Soviet Union", "The end of colonial empires in Africa", "The disbanding of European monarchies"],
+        "correctOptionIndex": 1,
+        "explanation": "A significant global consequence of World War I was the shift in the global power balance from Western Europe to the United States and the Soviet Union."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following regions was NOT directly impacted by World War I?",
+        "options": ["Europe", "The Middle East", "Africa", "South America"],
+        "correctOptionIndex": 3,
+        "explanation": "South America was not directly impacted by World War I."
+      },
+      {
+        "id": "q20",
+        "text": "Which event contributed to the rise of Hitler in Germany?",
+        "options": ["The signing of the Treaty of Versailles", "The successful revolution in Russia", "The military victories in France", "The collapse of the Ottoman Empire"],
+        "correctOptionIndex": 0,
+        "explanation": "The signing of the Treaty of Versailles contributed to the rise of Hitler in Germany."
+      },
+      {
+        "id": "q21",
+        "text": "What role did the United States play in World War I?",
+        "options": ["It remained neutral until 1917, then joined the Allies", "It was part of the Central Powers", "It did not participate in the war", "It fought primarily in Africa and Asia"],
+        "correctOptionIndex": 0,
+        "explanation": "The United States remained neutral until 1917, then joined the Allies."
+      },
+      {
+        "id": "q22",
+        "text": "What was one of the economic consequences of World War I for Europe?",
+        "options": ["Economic growth in the major European powers", "The rise of the European Union", "Widespread economic instability and the need for reparations", "A shift toward communism in most countries"],
+        "correctOptionIndex": 2,
+        "explanation": "One of the economic consequences of World War I for Europe was widespread economic instability and the need for reparations."
+      },
+      {
+        "id": "q23",
+        "text": "Which of the following was a key feature of the post-World War I political landscape?",
+        "options": ["The establishment of fascist regimes in several countries", "The continued dominance of monarchies in Europe", "The expansion of colonial empires", "The widespread success of democratic revolutions"],
+        "correctOptionIndex": 0,
+        "explanation": "A key feature of the post-World War I political landscape was the establishment of fascist regimes in several countries."
+      }
+    ]
+  }
+  

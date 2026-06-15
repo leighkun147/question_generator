@@ -1,0 +1,352 @@
+{
+    "title": "Heat Conduction and Calorimetry",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 49,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is an example of steady-state heat transfer?",
+        "options": ["Electric bulb cools down by the surrounding atmosphere", "Chilling effect of cold wind on a warm body", "Boilers and turbines", "Cooling of I.C engine"],
+        "correctOptionIndex": 0,
+        "explanation": "The system is a perfect black body."
+      },
+      {
+        "id": "q2",
+        "text": "Which way is heat transfer believed to take place in a long, hollow cylinder that is kept at consistent but varied temperatures on its inner and outer surfaces?",
+        "options": ["Unpredictable", "Radial only", "No heat transfer takes place", "Axial only"],
+        "correctOptionIndex": 1,
+        "explanation": "On the periphery of the cylinder, the ambient temperature is uniform, and the temperature is uniform. As a result, it only occurs in the radial direction."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is correct regarding one-dimensional heat transfer?",
+        "options": ["Steady – f (x, y, t), Unsteady – f (x)", "Steady – f (y, z), Unsteady – f (y)", "Steady – f (x, t), Unsteady – f (x)", "Steady – f (x), Unsteady – f (x, t)"],
+        "correctOptionIndex": 3,
+        "explanation": "In a one-dimensional heat flow, steady state is determined solely by the x coordinate, whereas unstable state is determined solely by the x coordinate and time."
+      },
+      {
+        "id": "q4",
+        "text": "A person prefers to sit by a fire during the cold winter months. Which of the following heat transfer types gives him with the most heat?",
+        "options": ["Convection and radiation together", "Radiation will provide quick warmth", "If it is near the fire, convection sounds good", "Conduction from the fire"],
+        "correctOptionIndex": 1,
+        "explanation": "Even when separated by a medium that is colder than both of them, heat transmission by radiation can occur between two bodies."
+      },
+      {
+        "id": "q5",
+        "text": "On which of the following, convective heat transfer coefficient doesn’t depend on?",
+        "options": ["Orientation of solid surface", "Time", "Surface area", "Space"],
+        "correctOptionIndex": 2,
+        "explanation": "As we know, Q = h x A x (temperature difference), the total heat transfer is affected by the surface area, but the coefficient itself is not. Coefficient is independent of the surface area. The coefficient is denoted by h and is dependent on space, time, geometry, orientation of solid surface."
+      },
+      {
+        "id": "q6",
+        "text": "In liquids and gases, heat transmission is primarily caused by",
+        "options": ["Convection", "Radiation", "Conduction", "Conduction as well as convection"],
+        "correctOptionIndex": 0,
+        "explanation": "Convection is the transfer of thermal energy between a solid and a fluid flowing through it."
+      },
+      {
+        "id": "q7",
+        "text": "For conduction heat transfer, the heat energy propagation will be minimal for",
+        "options": ["Copper", "Air", "Water", "Lead"],
+        "correctOptionIndex": 1,
+        "explanation": "Air has a lower thermal conductivity compared to the other materials listed."
+      },
+      {
+        "id": "q8",
+        "text": "A 25 mm diameter egg roll (k = 1 W/m degree) is roasted with the help of microwave heating. For good quality roasting, it is desired that temperature at the center of roll is maintained at 100 degree Celsius when the surrounding temperature is 25 degree Celsius. What should be the heating capacity in W/m3 of the microwave if the heat transfer coefficient on the surface of egg roll is 20 W/m2 degree?",
+        "options": ["613.31 kW/m3", "93.31 kW/m3", "6713.31 kW/m3", "213.31 kW/m3"],
+        "correctOptionIndex": 3,
+        "explanation": "t max = t a + q g R/2h + q g R2/4k."
+      },
+      {
+        "id": "q9",
+        "text": "The rate of heat transfer for a plane wall of homogeneous material with constant thermal conductivity is given by which of the following equation?",
+        "options": ["Q = 2k/δ x", "Q = 2kAδx", "Q = kA (t1-t2)/δ", "Q = 2kAx/δ"],
+        "correctOptionIndex": 2,
+        "explanation": "The value of the temperature gradient can be substituted into the general equation to compute heat flow. The heat flow is independent of x in some way."
+      },
+      {
+        "id": "q10",
+        "text": "The appropriate rate equation for convective heat transfer between a surface and adjacent fluid is prescribed by which law?",
+        "options": ["Newton’s law of cooling", "Kirchhoff’s law", "Newton’s first law", "Wein’s displacement law"],
+        "correctOptionIndex": 0,
+        "explanation": "When a solid surface is cooled by a fluid, the rate equation used to describe the mechanism of convection is called Newton’s law of cooling."
+      },
+      {
+        "id": "q11",
+        "text": "A wire of radius 3 mm and 1.25 m length is to be maintained at 60 degree Celsius by insulating it by a material of thermal conductivity 0.175 W/m K. The temperature of the surrounding is 20 degree Celsius with heat transfer coefficient 8.5 W/m2 K. Find percentage increase in heat loss due to insulation?",
+        "options": ["124.23%", "100.00%", "12.55%", "134.46%"],
+        "correctOptionIndex": 3,
+        "explanation": "Q = 8.5 (2π0.0031.25)(60 – 20) = 8.01 W. % increase = (18.78 – 8.01/8.01)(100) = 134.46%."
+      },
+      {
+        "id": "q12",
+        "text": "Why are fins provided on a heat transfer surface?",
+        "options": ["Pressure drop of the fluid should be minimized", "Increase turbulence in flow for enhancing heat transfer", "Surface area is maximum to promote the rate of heat transfer", "Increase temperature gradient so as to enhance heat transfer"],
+        "correctOptionIndex": 2,
+        "explanation": "Fins are added to the surface of a heat exchanger to improve heat transmission by increasing the surface area exposed to the environment."
+      },
+      {
+        "id": "q13",
+        "text": "A heating unit is made in the form of a vertical tube of 50 mm outside diameter and 1.2 m height. The tube is fitted with 20 steel fins of rectangular section with height 40 mm and thickness 2.5 mm. The temperature at the base of fin is 75 degree Celsius, the surrounding air temperature is 20 degree Celsius and the heat transfer coefficient between the fin as well as the tube surface and the surrounding air is 9.5 W/m2 K. If thermal conductivity of the fin material is 55 W/m K, find the amount of heat transferred from the tube without fin",
+        "options": ["118.44 W", "98.44 W", "8.44 W", "908.44 W"],
+        "correctOptionIndex": 1,
+        "explanation": "Q = h A d t = h (π d0 H) (t0 – t∞)."
+      },
+      {
+        "id": "q14",
+        "text": "What is the rate of heat transfer from the fin in case of fin insulated at the tip?",
+        "options": ["(h P k)1/2 (t0 – ta) tanh ml", "(h P A)1/2 (t0 – ta) tanh ml", "(h P k A)1/2 (t0 – ta) tanh ml", "(h k A)1/2 (t0 – ta) tanh ml"],
+        "correctOptionIndex": 2,
+        "explanation": "It should contain all the terms i.e. h, A, P, k."
+      },
+      {
+        "id": "q15",
+        "text": "Consider the following statements pertaining to heat transfer through fins",
+        "options": ["(i) They must be arranged at right angles to the direction of flow of working fluid", "(ii) The temperature along the fin is variable and accordingly heat transfer rate varies along the fin elements", "(iii) Fins are equally effective irrespective whether they are on the hot side or cold side of the fluid", "(iv) Fins are made of materials that have thermal conductivity higher than that of wall"],
+        "correctOptionIndex": 0,
+        "explanation": "The statements made in serial number 3 and 4 are incorrect. Fins are seen on the side of the body when the convective coefficient is low."
+      },
+      {
+        "id": "q16",
+        "text": "In which of the following cases provision of fins on a given heat transfer surface will be more effective?",
+        "options": ["Fewer but thin fins", "Large number of thin fins", "Large number of thick fins", "Fewer but thick fins"],
+        "correctOptionIndex": 1,
+        "explanation": "Increase in ratio of perimeter P to the cross-sectional area A C brings about improvement in the effectiveness of fins."
+      },
+      {
+        "id": "q17",
+        "text": "What are the relevant boundary conditions in case of heat transfer from a bar connected to two heat sources at different temperatures?",
+        "options": ["α = α1 at x = 1 and α = α2 at x = 2L", "α = α1 at x = 0 and α = α2 at x = infinity", "α = α1 at x = 0 and α = α2 at x = L", "α = α1 at x = infinity and α = α2 at x = 1"],
+        "correctOptionIndex": 2,
+        "explanation": "It should be at x = 0 and x = L."
+      },
+      {
+        "id": "q18",
+        "text": "Radiation heat transfer is characterized by",
+        "options": ["Movement of discrete packets of energy as electromagnetic waves", "Due to bulk fluid motion, there is a transport of energy", "There is the circulation of fluid by buoyancy effects", "Thermal energy transfer as vibrational energy in the lattice structure of the material"],
+        "correctOptionIndex": 0,
+        "explanation": "EM waves are characterized by radiant heat transfer."
+      },
+      {
+        "id": "q19",
+        "text": "A thin metal plate of 4 cm diameter is suspended in atmospheric air whose temperature is 290 K. This plate attains a temperature of 295 K when one of its faces receives radiant energy from a heat source at the rate of 2 W. If heat transfer coefficient on both surfaces of the plate is stated to be 87.5 W/m2 K, workout the reflectivity of the plate.",
+        "options": ["0.15", "0.55", "0.25", "0.45"],
+        "correctOptionIndex": 3,
+        "explanation": "Heat loss by convection from both sides of the plates = 2 h A d t = 1.1 W. Energy lost by reflection = 2.0 – 1.1 = 0.9 W."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following is the unit of coefficient of radiant heat transfer?",
+        "options": ["W/m2", "W/m K", "W/m2 K", "W/K"],
+        "correctOptionIndex": 2,
+        "explanation": "Its value can be calculated from the heat flux equation for any configuration."
+      },
+      {
+        "id": "q21",
+        "text": "The radiant heat transfer from a plate of 2.5 cm2 area at 1250 K to a very cold enclosure is 5.0 W. Determine the emissivity of the plate at this temperature",
+        "options": ["0.544", "0.144", "0.044", "0.244"],
+        "correctOptionIndex": 1,
+        "explanation": "Emissivity = E/σ A T4 = 0.144."
+      },
+      {
+        "id": "q22",
+        "text": "The calculation of heat transmission by convection is based on the determination of a Nusselt number or convective film coefficient. To that goal, which of the following strategies have been proposed",
+        "options": ["(i) Non-dimensional analysis and experimental correlations", "(ii) Hydrodynamic concept of velocity boundary layer", "(iii) Reynolds similarity between the mechanism of fluid friction in the boundary layer and the transfer of heat by convection"],
+        "correctOptionIndex": 2,
+        "explanation": "It should be a dimensional analysis and experimental correlations."
+      },
+      {
+        "id": "q23",
+        "text": "The non-dimensional parameter known as Stanton number is used in which of the following heat transfer?",
+        "options": ["Natural convection heat transfer", "Unsteady state heat transfer", "Condensation heat transfer", "Forced convection heat transfer"],
+        "correctOptionIndex": 3,
+        "explanation": "It’s the ratio of the heat transfer coefficient to the heat flow per unit temperature rise caused by fluid velocity. It can only be used for forced convection heat transfer."
+      },
+      {
+        "id": "q24",
+        "text": "The convective heat transfer coefficient in the laminar flow over a flat plate",
+        "options": ["Decreases with increase in free stream velocity", "Increases if a denser fluid is used", "Increases with distance", "Increases if a higher viscosity fluid is used"],
+        "correctOptionIndex": 1,
+        "explanation": "It mostly increases if a denser fluid is used."
+      },
+      {
+        "id": "q25",
+        "text": "Maximum heat transfer rate in a modern boiler is about",
+        "options": ["4 * 105 W/m2", "5 * 105 W/m2", "3 * 105 W/m2", "2 * 105 W/m2"],
+        "correctOptionIndex": 3,
+        "explanation": "Greater importance has recently been given to the boiling heat transfer."
+      },
+      {
+        "id": "q26",
+        "text": "In spite of the large heat transfer coefficient in boiling liquids, fins are used advantageously when the entire surface is exposed to",
+        "options": ["Nucleate boiling", "Film boiling", "Transition boiling", "All modes of boiling"],
+        "correctOptionIndex": 3,
+        "explanation": "Here all modes of boiling i.e. film, transition and nucleate are of great importance."
+      },
+      {
+        "id": "q27",
+        "text": "The condensate film runs down a vertical flat surface where saturated steam is allowed to condense. Condensation’s local coefficient of heat transfer",
+        "options": ["Increases with increasing thickness of film", "Increases with increasing temperature differential between the surface and vapour", "Decreases with increasing distance from the top of the surface", "Remains constant at all heights of the surface"],
+        "correctOptionIndex": 2,
+        "explanation": "It decreases with increasing thickness of condensate film."
+      },
+      {
+        "id": "q28",
+        "text": "A steam condenser is transferring 250 kW of thermal energy at a condensing temperature of 65 degree Celsius. The cooling water enters the condenser at 20 degree Celsius with a flow rate of 7500 kg/hr. If overall heat transfer coefficient for the condenser surface is 1250 W/m2 K, what surface area is required to handle this load?",
+        "options": ["7.08 m2", "5.08 m2", "4.08 m2", "1.08 m2"],
+        "correctOptionIndex": 0,
+        "explanation": "Q = U A αm. So, A = 7.08 m2."
+      },
+      {
+        "id": "q29",
+        "text": "What is the value of overall heat transfer coefficient for ammonia condensers?",
+        "options": ["200-750 W/m2 K", "250-2500 W/m2 K", "1500-1750 W/m2 K", "800-1400 W/m2 K"],
+        "correctOptionIndex": 3,
+        "explanation": "It is an electrical device that stores a vast amount of energy."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following is having the highest value of overall heat transfer coefficient?",
+        "options": ["Steam", "Steam condensers", "Feed water heaters", "Alcohol condensers"],
+        "correctOptionIndex": 2,
+        "explanation": "Feed water heaters have an overall heat transfer coefficient of 8500 W/m2K, whereas steam, alcohol condensers, and ammonia condensers have heat transfer coefficients of 5000 W/m2 K, 630 W/m2 K and 1400 W/m2 K."
+      },
+      {
+        "id": "q31",
+        "text": "For laminar film condensation on a vertical plate, the local heat transfer coefficient at the lower edge of the plate is given by",
+        "options": ["[k3p2ghfg/4δl(tsat–ts)]0.125", "[k3p2ghfg/4δl(tsat–ts)]0.1", "[k3p2ghfg/4δl(tsat–ts)]0.25", "[k3p2ghfg/4δl(tsat–ts)]0.5"],
+        "correctOptionIndex": 2,
+        "explanation": "The rate of condensation heat transfer is higher at the upper end of the plate than at the lower end."
+      },
+      {
+        "id": "q32",
+        "text": "The outer surface of a vertical tube is 1.25 m long and outer diameter is 50 mm is exposed to saturated steam at atmospheric pressure. If the tube surface is maintained at 80 degree Celsius by the flow of cooling water through it, determine the rate of heat transfer to the coolant",
+        "options": ["32397 W", "19879 W", "48476 W", "25234 W"],
+        "correctOptionIndex": 1,
+        "explanation": "hv = 0.943 [k3p2ghfg/δl(tsat–ts)]0.25 = 5046.8 W/m2k and heat flow rate = 19879 W."
+      },
+      {
+        "id": "q33",
+        "text": "What is the value of the overall heat transfer coefficient for air to heavy tars and liquid?",
+        "options": ["As low as 25 W/m2 K", "As low as 15 W/m2 K", "As low as 45 W/m2 K", "As low as 55 W/m2 K"],
+        "correctOptionIndex": 2,
+        "explanation": "It is an incompressible fluid which has constant volume independent of pressure."
+      },
+      {
+        "id": "q34",
+        "text": "Exhaust gases (cP = 1.12 kJ/kg K) flowing through a tubular heat exchanger at the rate of 1200 kg/hr are cooled from 400 degree Celsius to 120 degree Celsius. This cooling is affected by water (cP = 4.18 kJ/kg K) that enters the system at 10 degree Celsius at the rate of 1500 kg/hr. If the overall heat transfer coefficient is 500 kJ/m2 hr degree, what heat exchanger area is required to handle the load for counter flow arrangement?",
+        "options": ["1.758 m2", "6.758 m2", "8.758 m2", "3.758 m2"],
+        "correctOptionIndex": 3,
+        "explanation": "mhcph(t1–t2)=mcpc(t2–t1)."
+      },
+      {
+        "id": "q35",
+        "text": "What is the value of the overall heat transfer coefficient for air condensers?",
+        "options": ["250-900 W/m2 K", "200-1950 W/m2 K", "350-780 W/m2 K", "200-350 W/m2 K"],
+        "correctOptionIndex": 2,
+        "explanation": "It consists of an air coil which is used to remove heat from fluids."
+      },
+      {
+        "id": "q36",
+        "text": "Heat transfer coefficients for natural convection across the surface of a vertical pipe and a vertical flat plate at the same height. What could be the cause(s) of this?",
+        "options": ["(i) Same height", "(ii) Both vertical", "(iii) Same fluid", "(iv) Same fluid flow pattern"],
+        "correctOptionIndex": 3,
+        "explanation": "The fluids must be the same so their flow pattern."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following is having the lowest value of overall heat transfer coefficient?",
+        "options": ["Feed water heaters", "Air condensers", "Air to low viscosity liquids", "Steam condensers"],
+        "correctOptionIndex": 2,
+        "explanation": "Overall heat transfer coefficient for air condensers is 780 W/m2 K while that of steam condensers, air to low viscosity liquids and feed water heaters are 5000 W/m2 K, 600 W/m2 K and 8500 W/m2 K."
+      },
+      {
+        "id": "q38",
+        "text": "A cross-flow type air heater has an area of 50 cm2. The overall heat transfer coefficient is 100 W/m2 K and the heat capacity of both hot and cold streams is 1000 W/m K. The value of NTU is",
+        "options": ["0.2", "6", "1000", "5"],
+        "correctOptionIndex": 3,
+        "explanation": "NTU = A U/C MIN = 5."
+      },
+      {
+        "id": "q39",
+        "text": "An oil cooler in a high-performance engine has an outside surface area 0.12 m2 and a surface temperature of 65 degree Celsius. At any intermediate time air moves over the surface of the cooler at a temperature of 30 degree Celsius and gives rise to a surface coefficient equal to 45.4 W/m2 K. Find out the heat transfer rate?",
+        "options": ["564.98 W", "324.67 W", "190.68 W", "768.43 W"],
+        "correctOptionIndex": 2,
+        "explanation": "Q = (T2 – T1) A h = 0.12 (65-30) 45.4 = 190.68 W."
+      },
+      {
+        "id": "q40",
+        "text": "Which of the following statement is incorrect according to heat transfer?",
+        "options": ["Heat flow doesn’t depend on temperature", "A material medium is not necessary for heat transmission", "The process of heat transfer is an irreversible process", "For heat exchange, a temperature gradient must exist"],
+        "correctOptionIndex": 0,
+        "explanation": "Heat flows from higher to lower temperature."
+      },
+      {
+        "id": "q41",
+        "text": "Consider a convective heat flow to water at 75 degree Celsius from a cylindrical nuclear reactor fuel rod of 50 mm diameter. The rate of heat generation is 50000000 W/m3 and convective heat transfer coefficient is 1 kW/m2 K. The outer surface temperature of the fuel element would be",
+        "options": ["400 degree Celsius", "625 degree Celsius", "700 degree Celsius", "550 degree Celsius"],
+        "correctOptionIndex": 2,
+        "explanation": "tw = ta + qg R/2h."
+      },
+      {
+        "id": "q42",
+        "text": "For a cylindrical rod with uniformly distributed heat sources, the thermal gradient at half the radius location will be",
+        "options": ["One half", "One fourth", "Four times", "Twice"],
+        "correctOptionIndex": 0,
+        "explanation": "t = tw + qg (R2 – r2)/4k. (dt/dr)r=R/2 = 1/2(dt/dr)r=R."
+      },
+      {
+        "id": "q43",
+        "text": "Water (specific heat = 4 kJ/kg K) enters a cross flow exchanger (both fluids unmixed) at 15 degree Celsius and flows at the rate of 7.5 kg/s. It cools air (cP = 1 kJ/kg K) flowing at the rate of 10 kg/s from an inlet temperature of 120 degree Celsius. For an overall heat transfer coefficient of 780 kJ/m2 hr degree and the surface area is 240 m2, determine the NTU",
+        "options": ["1.2", "8.2", "6.2", "5.2"],
+        "correctOptionIndex": 3,
+        "explanation": "NTU = U A/C MIN = 5.2."
+      },
+      {
+        "id": "q44",
+        "text": "A heat exchanger to preheat oil for a furnace was designed without considering the possibility of scale formation, and the overall heat transfer coefficient based on the fuel oil side was 3200 kJ/m2 hr degree. What would be the corrected coefficient of heat transfer if a fouling factor of 0.00025 m2 hr degree/kJ for the fuel oil is taken into account?",
+        "options": ["1222.78 kJ/m2 hr degree", "1555.78 kJ/m2 hr degree", "1777.78 kJ/m2 hr degree", "1233.78 kJ/m2 hr degree"],
+        "correctOptionIndex": 2,
+        "explanation": "U = 1/(R + 1/hS)."
+      },
+      {
+        "id": "q45",
+        "text": "Which of the following is the value of fouling factor for engine exhaust?",
+        "options": ["0.001 m2 K/W", "0.002 m2 K/W", "0.003 m2 K/W", "0.004 m2 K/W"],
+        "correctOptionIndex": 1,
+        "explanation": "Its unit is m2 hr K/kcal and it represents the reciprocal of the scale coefficient i.e. heat transfer."
+      },
+      {
+        "id": "q46",
+        "text": "The value of fouling factor for industrial liquids is",
+        "options": ["0.0002 m2 K/W", "0.0001 m2 K/W", "0.0003 m2 K/W", "0.0004 m2 K/W"],
+        "correctOptionIndex": 0,
+        "explanation": "Its unit is m2 hr K/kcal and it represents the reciprocal of the scale coefficient i.e. heat transfer."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following is the value of overall heat transfer coefficient for steam condensers?",
+        "options": ["2000-9500 W/m2 K", "1500-5000 W/m2 K", "200-9000 W/m2 K", "3000-5500 W/m2 K"],
+        "correctOptionIndex": 1,
+        "explanation": "It’s a rotating mechanism that works in the same way as a motor to control power flow in electric power transmission."
+      },
+      {
+        "id": "q48",
+        "text": "The value of overall heat transfer coefficient for air to low viscosity liquid",
+        "options": ["As high as 700 W/m2 K", "As high as 900 W/m2 K", "As high as 600 W/m2 K", "As high as 800 W/m2 K"],
+        "correctOptionIndex": 2,
+        "explanation": "It is made up of tiny vibrating particles of matter which are held together by intermolecular bonding."
+      },
+      {
+        "id": "q49",
+        "text": "Mark the system where heat transfer is given by forced convection",
+        "options": ["Heat flow from hot pavement to the surrounding atmosphere", "Heat exchange on the outside of cold and warm pipes", "Chilling effect of cold wind on a warm body", "Fluid passing through the tubes of a condenser and other heat exchange equipment"],
+        "correctOptionIndex": 3,
+        "explanation": "Forced convection occurs when the fluid motion involved in the process is produced by some external means."
+      }
+    ]
+  }
+  

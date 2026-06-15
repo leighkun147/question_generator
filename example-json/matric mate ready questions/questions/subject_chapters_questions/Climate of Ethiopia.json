@@ -1,0 +1,113 @@
+{
+    "title": "Climate of Ethiopia",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Temperature variations in Ethiopia are mainly the result of",
+        "options": ["altitude", "latitude", "ocean current", "mountain barriers"],
+        "correctOptionIndex": 0,
+        "explanation": "Altitude significantly affects temperature variations due to changes in elevation."
+      },
+      {
+        "id": "q2",
+        "text": "As summer rainfall is to the Northwest Highlands and Western Lowlands, _______________ is to the Southeastern Highlands and Southeastern Lowlands.",
+        "options": ["Winter Rainfall", "Merged Spring, Summer, and Autumn Rainfall", "Year-round Rainfall", "Autumn and Spring Rainfall"],
+        "correctOptionIndex": 0,
+        "explanation": "Winter rainfall is characteristic of the Southeastern Highlands and Southeastern Lowlands."
+      },
+      {
+        "id": "q3",
+        "text": "With regard to the traditional temperature zones of Ethiopia, which of the following matches the Tropical Climate?",
+        "options": ["Bereha", "Qolla", "Wurch/Kur", "Woina Dega"],
+        "correctOptionIndex": 1,
+        "explanation": "Qolla is the temperature zone that corresponds to the Tropical Climate."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following regions of Ethiopia receives year-round rainfall and is least likely to be affected by droughts?",
+        "options": ["Eastern lowlands", "Western lowlands", "Southwestern highlands", "Northeastern highlands"],
+        "correctOptionIndex": 2,
+        "explanation": "The Southwestern highlands receive consistent rainfall and are less prone to drought."
+      },
+      {
+        "id": "q5",
+        "text": "The short term state of the atmosphere, including temperature, humidity, precipitation, wind, and visibility.",
+        "options": ["Humidity", "Climate", "Precipitation", "Weather"],
+        "correctOptionIndex": 3,
+        "explanation": "Weather refers to the short-term atmospheric conditions."
+      },
+      {
+        "id": "q6",
+        "text": "The year-round rainfall region corresponds to __________.",
+        "options": ["Western Highlands", "Rift Valley", "Afar Depression", "Ogaden Region"],
+        "correctOptionIndex": 0,
+        "explanation": "The Western Highlands are known for their year-round rainfall."
+      },
+      {
+        "id": "q7",
+        "text": "The two areas in Ethiopia with high rainfall variability are _____________ and __________________.",
+        "options": ["Western Highlands and Rift Valley", "Afar Region and Somali Region", "Central Plateau and Blue Nile Basin", "Tigray and Amhara"],
+        "correctOptionIndex": 1,
+        "explanation": "The Afar Region and Somali Region experience significant variability in rainfall."
+      },
+      {
+        "id": "q8",
+        "text": "The two areas in Ethiopia with very low rainfall variability are ________ and _____________________.",
+        "options": ["Afar and Somali regions", "Western Highlands and Southwestern Ethiopia", "Rift Valley and Northern Ethiopia", "Eastern Lowlands and Lake Tana region"],
+        "correctOptionIndex": 1,
+        "explanation": "The Western Highlands and Southwestern Ethiopia have consistent rainfall patterns."
+      },
+      {
+        "id": "q9",
+        "text": "___________ is known as the strongest of all the controls of climate in Ethiopia.",
+        "options": ["Latitude", "Altitude", "Wind Patterns", "Ocean Currents"],
+        "correctOptionIndex": 1,
+        "explanation": "Altitude is the most significant factor influencing climate in Ethiopia."
+      },
+      {
+        "id": "q10",
+        "text": "___________ is the instrument used to measure air pressure.",
+        "options": ["Thermometer", "Barometer", "Anemometer", "Rain Gauge"],
+        "correctOptionIndex": 1,
+        "explanation": "A barometer is used to measure atmospheric pressure."
+      },
+      {
+        "id": "q11",
+        "text": "What are the elements of weather and climate?",
+        "options": ["Temperature, pressure, wind, humidity, and precipitation", "Vegetation, soil type, and water resources", "Mountain ranges, rivers, and deserts", "Latitude, longitude, and altitude"],
+        "correctOptionIndex": 0,
+        "explanation": "The elements of weather and climate include temperature, pressure, wind, humidity, and precipitation."
+      },
+      {
+        "id": "q12",
+        "text": "What are the factors controlling the distribution of climate in Ethiopia?",
+        "options": ["Proximity to the ocean, altitude, latitude, and wind patterns", "Population density, government policies, and urbanization", "Wildlife, natural parks, and agricultural practices", "Rivers, lakes, and human settlements"],
+        "correctOptionIndex": 0,
+        "explanation": "Factors such as proximity to the ocean, altitude, latitude, and wind patterns influence climate distribution."
+      },
+      {
+        "id": "q13",
+        "text": "Which rainfall season, in Ethiopia, constitutes the highest contribution to the livelihood of farmers living on the highlands?",
+        "options": ["Kiremt (June - September)", "Belg (March - May)", "Bega (October - February)", "Hagaa (July - September)"],
+        "correctOptionIndex": 0,
+        "explanation": "The K iremt season provides the most significant rainfall for highland farmers, crucial for their livelihoods."
+      },
+      {
+        "id": "q14",
+        "text": "State the dominant wind systems over Ethiopia during the ‘Bega’ and ‘Kiremt’ seasons.",
+        "options": ["Northeast Trade Winds and Southwest Monsoon Winds", "Westerlies and Easterlies", "Harmattan and Monsoon Winds", "Cyclones and Anticyclones"],
+        "correctOptionIndex": 0,
+        "explanation": "The Northeast Trade Winds and Southwest Monsoon Winds dominate during the Bega and Kiremt seasons."
+      },
+      {
+        "id": "q15",
+        "text": "The main instruments for measuring elements of weather and climate:",
+        "options": ["Barometer, thermometer, rain gauge, and anemometer", "Compass, altimeter, telescope, and radar", "Satellite, GPS, sonar, and infrared cameras", "Hygrometer, refractometer, spectrometer, and photometer"],
+        "correctOptionIndex": 0,
+        "explanation": "Instruments like barometers, thermometers, rain gauges, and anemometers are essential for measuring weather elements."
+      }
+    ]
+  }

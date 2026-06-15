@@ -1,0 +1,869 @@
+{
+    "title": "Chemistry EUEE (ሙከራ)",
+    "duration": 60,
+    "constants": {
+      "Avogadro's number": "6.022 × 10²³ mol⁻¹",
+      "Speed of light (c)": "2.998 × 10⁸ m/s",
+      "Planck's constant (h)": "6.626 × 10⁻³⁴ J·s",
+      "Boltzmann constant (k)": "1.381 × 10⁻²³ J/K",
+      "Faraday's constant (F)": "96,500 C/mol",
+      "Boiling point elevation constant (Kb)": "0.5 °C/m",
+      "Water boiling point (1 atm)": "100 °C",
+      "Water freezing point (1 atm)": "0 °C",
+      "Mass of electron": "9.11 × 10⁻³¹ kg",
+      "Rydberg constant (RH)": "2.18 × 10⁻¹⁸ J",
+      "Atomic Data (Z = 1 to 25)": {
+        "H": [1, 1.008], "He": [2, 4.0026], "Li": [3, 6.94], "Be": [4, 9.0122], 
+        "B": [5, 10.81], "C": [6, 12.011], "N": [7, 14.007], "O": [8, 15.999], 
+        "F": [9, 18.998], "Ne": [10, 20.180], "Na": [11, 22.990], "Mg": [12, 24.305], 
+        "Al": [13, 26.982], "Si": [14, 28.085], "P": [15, 30.974], "S": [16, 32.06], 
+        "Cl": [17, 35.45], "Ar": [18, 39.948], "K": [19, 39.098], "Ca": [20, 40.078], 
+        "Sc": [21, 44.956], "Ti": [22, 47.867], "V": [23, 50.942], "Cr": [24, 51.996], 
+        "Mn": [25, 54.938]
+      }
+    },
+    "numberOfQuestions": 71,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Consider the following five steps during the extraction of aluminum from its ore by the Hall-Heroult process: Step 1: treating the mixture of an aqueous solution of sodium silicate and lime with acid Step 2: heating aluminum oxide strongly in a furnace Step 3: Heating the ore with sodium hydroxide solution Step 4: conversion of aluminum oxide to soluble sodium aluminate Step 5: electrolysis of molten mixture of cryolite and aluminum oxide Which of the following is the correct sequence of production?",
+        "options": [
+          "Step 3, Step 4, Step 1, Step 2, Step 5",
+          "Step 5, Step 1, Step 2, Step 4, Step 3",
+          "Step 4, Step 2, Step 1, Step 3, Step 5",
+          "Step 2, Step 1, Step 3, Step 4, Step 5"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is the correct method of preparation of alkenes in the laboratory?",
+        "options": [
+          "alkylation of sodium acetylide with the primary alkyl halide",
+          "heating of sodium salt of an organic acid with soda lime",
+          "reaction of halogenated alkane with sodium",
+          "dehydration of alcohols with concentrated sulfuric acid"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is the product of fractional distillation of crude oil?",
+        "options": [
+          "producer gas",
+          "Naphthalene",
+          "water gas",
+          "Kerosene"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q4",
+        "text": "What is the molecular formula and IUPAC name of a saturated monocarboxylic acid having six carbon atoms?",
+        "options": [
+          "heptanoic acid",
+          "Heptanoic acid",
+          "hexanoic acid",
+          "hexanoic acid"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q5",
+        "text": "During the summer, the average value for a temperature measured in a certain chemistry Laboratory is 298.15 K. how many decimal places are there in the measured value?",
+        "options": [
+          "5",
+          "3",
+          "2",
+          "1"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q7",
+        "text": "A student collected four beakers in his laboratory and added some small amounts of the following: naphthalene to the first, graphite to the second, iodine to the third and alcohol to the fourth. If they add equal volume of water beakers, which of the following will be their observation?",
+        "options": [
+          "there will be dissolution in the first three beakers",
+          "water will dissolve iodine rather than graphite",
+          "water will dissolve the whole given chemicals in the four beakers",
+          "there will be a dissolution of alcohol in the fourth beaker"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following explanations about reversible and irreversible reaction is correct?",
+        "options": [
+          "a reaction that has only a forward reaction or a reverse reaction is known as reversible chemical reaction",
+          "the reaction of proceeds from a reactant to product and from product to reactant is known as a reversible reaction",
+          "chemical reactions that proceed only towards the formation of a product are known as irreversible reactions",
+          "chemical reactions that proceed only towards the formation of a product are known as reversible reactions"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q9",
+        "text": "Consider the following three steps: Step 1: electrolysis of water and fractional distillation of air Step 2: passing hot mixture of gases through condenser Step 3: introducing hydrogen and nitrogen gases in a chamber containing iron particles at a temperature of 300 - 500 degrees Celsius And the pressure of 15 - 25 Mpa which one of the following is the correct sequence involved during the industrial production of ammonia using the harbor process",
+        "options": [
+          "Step 1, Step 2, Step 3",
+          "Step 2, Step 3, Step 1",
+          "Step 2, Step 1, step 3",
+          "step 1, step 2, step 3"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is a physical property of nitric acid, HNO3?",
+        "options": [
+          "on exposure to light, it turns brown.",
+          "nitric acid is a corrosive chemical",
+          "nitric acid has a pungent smell",
+          "it forms large number of salts"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q11",
+        "text": "Which one of the following is the correct explanation about herbicides?",
+        "options": [
+          "selective herbicides control specific weed species, leaving the desired crop unharmed",
+          "Organochlorine compounds are the most common herbicides substances",
+          "herbicides are substance that are using to control unwanted insects",
+          "herbicides are substances that are used to enhance the growth of important plants"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q12",
+        "text": "A student collected the following information from the community on the preparation of the local alcoholic drink “araki”. Step one: distillation of liquid mixture International ways Step 2: adding a proportional amount of water to liquefy the thick dough Don't like mixture and leaving for 1 to 2 days for further fermentation Step 3: “bikel” preparation from barely, the starter(“tinses”) preparation by mixing the Bikel with Geisho powder and fermentation of the starter for few days Step 4: baking of bread from different ingredients and the breaking down the bread and mixing with the fermented starter and leaving for fermentation for a couple of days Which of the following is the correct procedure for the preparation of “araki”",
+        "options": [
+          "Step 2, Step 4, step 3, Step 1",
+          "Step 2, Step 3, step 4, Step 1",
+          "step 3, step 4, Step 2, Step 1",
+          "Step 4, step 3, Step 2, Step 1"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following synthetic polymers is used to make squeeze bottles, plastic wrapping and electrical insulation?",
+        "options": [
+          "polypropylene",
+          "polyvinyl chloride",
+          "polymethyl methacrylate",
+          "polyethylene"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following descriptions of properties of covalent compound is correct?",
+        "options": [
+          "covalent compounds have low melting and boiling points",
+          "most covalent compounds are solids at room temperature",
+          "most of them compounds are soluble in water",
+          "covalent compounds are not volatile"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q15",
+        "text": "The attractive force between molecules is known as",
+        "options": [
+          "nuclear force",
+          "lattice force",
+          "intermolecular force",
+          "intermolecular forces"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q16",
+        "text": "The hybridization of the central atom Xenon(Xe), in Xenon in tetrafluoride, Which of the following is the shape of?",
+        "options": [
+          "Octahedral",
+          "Tetrahedral",
+          "Square planar",
+          "Seesaw shape"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following is the correct electron configuration of peroxide ion, O2^2-?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q18",
+        "text": "Consider the following reaction between nitrogen(N2) and oxygen(O2): N2(g) + O2(g) → 2NO(g), if the rate of disappearance of N2 is 2.5 × 10^-3 M/s, what is the rate of reaction for the formation of NO?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following is a Lewis acid?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q20",
+        "text": "The pH of 0.1 M solution of an aqueous solution of a certain acid is 3. What is the value of acid dissociation constant (Ka) of this acid?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q21",
+        "text": "The shift in the position of equilibrium caused by the addition of an ion already involved in the reaction is known as",
+        "options": [
+          "common ion effect",
+          "Hydrolysis effect",
+          "buffer ion effect",
+          "titration effect"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following is correct about equivalence of acids in the bases?",
+        "options": [
+          "the volume of an acid or base required to reach equivalence point during acid-base titration reaction",
+          "the number of moles of an acid or base required to form aqueous acidic or basic solution",
+          "It is the amount of a substance that is required to react with one mole of hydroxide ions in redox reactions",
+          "it is the amount of substance that is required to react with one mole of hydrogen ions in acid-base reactions"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q23",
+        "text": "The 250 ml solution is formed from 24.5 g of sulfuric acid (H2SO4). What is the normality of the solution (H2SO4 = 98 g/mol)?",
+        "options": [
+          "4 N",
+          "2 N",
+          "0.25 N",
+          "0.125 N"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following reactions is used for the preparation of bases?",
+        "options": [
+          "reaction of metal hydroxides with dilute acids",
+          "Reaction of active metal oxides with water",
+          "heating of salt with a non-volatile acid",
+          "heating of carbonates with diamond acids"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q25",
+        "text": "Which of the following is used in the treatment of wastewater?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q26",
+        "text": "A student prepared two beakers, each containing 100 mL of water. The student dissolved 10 mL of concentrated hydrochloric acid (HCl) in the first beaker and 10 mL of concentrated acetic acid (CH3COOH) in the second beaker. Which of the following would occur in the solution?",
+        "options": [
+          "In the first beaker, a large fraction of HCl dissociates into ions and in the second beaker, 3 mL of CH3COOH dissociates into ions",
+          "In the first beaker, a small fraction of HCl dissociates into ions and in the second beaker, a large fraction of CH3COOH dissociates into ions",
+          "There is no dissociation or ionization of the HCl and CH3COOH in both the first and second beakers",
+          "The amount of HCl dissociated in the first beaker and the amount of CH3COOH dissociated in the second beaker"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q27",
+        "text": "Consider the following five steps during the extraction of aluminum from its ore by the Hall-Heroult process: Step 1: treating the mixture of an aqueous solution of sodium silicate and lime with acid Step 2: heating aluminum oxide strongly in a furnace Step 3: Heating the ore with sodium hydroxide solution Step 4: conversion of aluminum oxide to soluble sodium aluminate Step 5: electrolysis of molten mixture of cryolite and aluminum oxide Which of the following is the correct sequence of production?",
+        "options": [
+          "Step 3, Step 4, Step 1, Step 2, Step 5",
+          "Step 5, Step 1, Step 2, Step 4, Step 3",
+          "Step 4, Step 2, Step 1, Step 3, Step 5",
+          "Step 2, Step 1, Step 3, Step 4, Step 5"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following food preservation method leaves a product without loss of aroma or flavor?",
+        "options": [
+          "vacuum packing",
+          "freezing",
+          "freeze drying",
+          "melting"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q29",
+        "text": "The electronic configuration of an element in the periodic table is ... In which block does the element belong?",
+        "options": [
+          "F block",
+          "P block",
+          "d block",
+          "s block"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following is correct about the formation of covalent bond? A covalent bond is formed",
+        "options": [
+          "between positively and the negatively charged ions",
+          "between mobile and stationary electrons",
+          "by sharing of valence electrons",
+          "by the transfer of valence electrons"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q31",
+        "text": "The molecule of carbon tetrachloride (CCl4) has four polar (C-Cl) bonds. However, it is a nonpolar molecule. Which of the following explains the reason for the observed property of CCl4?",
+        "options": [
+          "The molecule is nonpolar because of the presence of four polar C-Cl bonds in the monarchy",
+          "The molecule is not polar because of the difference in electronegativity between carbon and chlorine",
+          "Even though the bond is polar, the net dipole moment of the molecule is different from zero",
+          "Even though the bond in is polar the net dipole moment of the molecule is zero"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following is responsible for the unusually high boiling points of HF, H2O, and NH3?",
+        "options": [
+          "London dispersion forces",
+          "covalent bonding",
+          "hydrogen bonding",
+          "ionic bonding"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q33",
+        "text": "From the assumption of kinetic molecular theory of gases, which of the following is correct?",
+        "options": [
+          "A pressure of a gas is the effect of negligible volume of the gas compared to the total volume of the gas",
+          "The average kinetic energy of gas particles is inversely proportional to the absolute temperature of the gas",
+          "There are some forces of attraction or repulsion between gas particles",
+          "Under ordinary conditions, the total volume of gas molecules is much similar than the total volume of a gas"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q34",
+        "text": "Which of the following is correct about the phase change?",
+        "options": [
+          "Water starts to evaporate at the boiling point and condenses at the melting point",
+          "When a solid ice is heated it is changed to liquid water without melting",
+          "At the boiling point temperature water exists in three different physical states",
+          "At the melting point of ice, the temperature remains constant"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q35",
+        "text": "Given the symbols of three subatomic particles: electrons, protons, and neutrons, which of the following is the correct comparison of absolute masses of protons, electrons, and neutrons?",
+        "options": [
+          "Mass of electron > mass of proton = mass of neutron",
+          "Mass of electron = mass of proton > mass of neutron",
+          "Mass of electron < mass of proton < mass of neutron",
+          "Mass of electron > mass of proton > mass of neutron"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q36",
+        "text": "In the modern periodic table, what is the name of the group that contains the most electronegative elements?",
+        "options": [
+          "alkali",
+          "chalcogens",
+          "halogens",
+          "noble gas"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q37",
+        "text": "A given element has an atomic number of 55 and a mass number of 133. Which of the following describes correctly the property of this element?",
+        "options": [
+          "The non-metallic character of the element is high",
+          "The metallic character of the element is high",
+          "The element has high electron affinity",
+          "The element has high electronic activity"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q38",
+        "text": "Consider the mechanism for the decomposition of N2O: First step: 2N2O(g) → 2N2(g) + O2(g) fast Second step: N2(g) + O2(g) → 2NO(g) slow Third step: ... Overall: 2N2O(g) → 4NO(g) + O2(g) Which step is the rate-determining step?",
+        "options": [
+          "Third step",
+          "The overall step",
+          "First step",
+          "Second step"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q39",
+        "text": "Consider the following reaction: N2(g) + O2(g) → 2NO(g) The equilibrium concentrations of gases nitrogen, oxygen, and nitrogen monoxide in a closed container are as follows: [N2] = 1 × 10^-3 M, [O2] = 2 × 10^-3 M, [NO] = 4 × 10^-3 M. What is the value of the equilibrium constant for the reaction?",
+        "options": [
+          "8",
+          "2",
+          "16",
+          "4"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q40",
+        "text": "At a certain temperature, the following reaction has an equilibrium constant Kc = 12.4: N2(g) + 3H2(g) → 2NH3(g) If [N2] = 2.0 M, [H2] = 2.0 M, and [NH3] = 10.0 M, to which direction will the reaction proceed to reach equilibrium?",
+        "options": [
+          "The reaction will proceed to the reverse direction",
+          "The reaction is at chemical equilibrium",
+          "The equilibrium is independent of the concentration",
+          "The reaction will proceed to the forward direction"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q41",
+        "text": "Upon standing long, “tej” turns sour. Which of the following is the correct explanation for the observed effect?",
+        "options": [
+          "The reduction of alcohol to an acid",
+          "The oxidation of alcohol to an acid",
+          "Addition reaction of alcohol with an acid",
+          "Decomposition reaction of alcohol"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q42",
+        "text": "A student is interested in determining the content of a leaf from his/her environment and performed the following. Step 1: He/she dried the leaves up in sunlight Step 2: Evaluate the work and draw conclusions Step 3: Collected leaves from the tree around his/her village Step 4: He/she boiled the leaves and collected the leaves extracted Step 5: Analyze the contents of the leaves extracted using an instrument Which one of the following is the correct procedure if a student developed an experimental skill?",
+        "options": [
+          "Steps: 3, 5, 4, 1, 2",
+          "Steps: 3, 1, 4, 5, 2",
+          "Steps: 3, 4, 1, 5, 2",
+          "Steps: 3, 1, 5, 4, 2"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q43",
+        "text": "Which of the following characteristics of electromagnetic radiation is correct?",
+        "options": [
+          "The speed of an electromagnetic radiation decreases with increase in its wavelength",
+          "The speed of an electromagnetic radiation increases with increase in its frequency",
+          "The speed of an electromagnetic wave is independent of the nature of the medium it travels through",
+          "The wavelength of an electromagnetic radiation is directly proportional to its frequency"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q44",
+        "text": "“The hydrogen atom moves in a fixed circular orbit associated with allowable energy states”, this is called",
+        "options": [
+          "Planck's theory",
+          "Pauli's theory",
+          "Bohr’s theory",
+          "Aufbau’s theory"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q45",
+        "text": "Which of the following is the core electron configuration of the metal ion in ferric sulfate, Fe2(SO4)3? (Atomic number of Fe = 26)",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q46",
+        "text": "A chemical bond that results from the attractive force between shared electrons and non-metal nucleus is called",
+        "options": [
+          "Covalent bond",
+          "Hydrogen bond",
+          "Ionic bond",
+          "Metallic bond"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following is peroxide?",
+        "options": [
+          "ZnO",
+          "FeO",
+          "O2^2-",
+          "D"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q48",
+        "text": "Among the following, which one is a ternary acid?",
+        "options": [
+          "HBr",
+          "B",
+          "HCl",
+          "D"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q49",
+        "text": "The students collected a few leaves from a fisher backyard, brought it to their class and prepared a lemon juice in a beaker. They got blue and red litmus papers from their teacher and placed a few drops of the lemon juice both on the red and blue litmus papers. What will be their observation on the litmus papers?",
+        "options": [
+          "The blue litmus paper as well as the red litmus paper will maintain their color",
+          "The blue litmus paper and the red litmus paper will turn their colors",
+          "The red litmus paper will turn to blue and the blue litmus paper will maintain its color",
+          "The blue litmus paper will turn red and the red litmus paper will maintain its color"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q50",
+        "text": "What is the pOH of pure water at 3°C where Kw equals 2.5 × 10^-12 and its pH is 6.8 (log 2.5 = 0.4)?",
+        "options": [
+          "8",
+          "10",
+          "2",
+          "6"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q51",
+        "text": "Given the following oxidation-reduction reaction: 2NO2(g) + H2O(l) → 2HNO3(aq) + NO(g), which of the following is correct from the given equation?",
+        "options": [
+          "The oxidation number of N is increased",
+          "The oxidation number of S is decreased",
+          "S is a reducing substance",
+          "HNO3 is an oxidizing agent"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q52",
+        "text": "Which of the following is incorrect about molten electrolytes and aqueous electrolytes?",
+        "options": [
+          "The possible half reactions in molten electrolytes are more compared to aqueous electrolysis",
+          "Both molten and aqueous electrolytes involve preferential discharge of ions at each electrode",
+          "An electrolyte that conducts electricity when dissolved in a certain liquid is molten electrolyte",
+          "During the electrolysis of molten electrolyte, the reduction of cations occurs at the cathode"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q53",
+        "text": "Which of the following chemical industries is incorrectly matched with its products?",
+        "options": [
+          "Textile industry - glasses",
+          "Food industry - biscuits",
+          "Beverage industry - alcohols",
+          "Paper industry - cartoons"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q54",
+        "text": "A student added 25 mL AgNO3 solution to a beaker and weighed the mass of the beaker and its contents as m1. He/she added 50 mL of saturated solution of NaCl into the second beaker and weighed the mass of the beaker as m2. Finally, he/she mixes the two solutions and weighs the mass of the resulting solution as m3. If he/she found m3 = m1 + m2, which of the following laws are investigated by this trial?",
+        "options": [
+          "Law of definite composition",
+          "Law of conservation of energy",
+          "Law of multiple proportions",
+          "Law of conservation of mass"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q55",
+        "text": "A chemical reaction that releases heat energy to the surroundings is known as?",
+        "options": [
+          "Exothermic reaction",
+          "Decomposition reaction",
+          "Endothermic reaction",
+          "Combination reaction"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q56",
+        "text": "A type of reaction in which two compounds react together to form two or more products by exchanging reactants ions is known as",
+        "options": [
+          "Decomposition reaction",
+          "Double displacement reaction",
+          "Combination reaction",
+          "Single displacement reaction"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q57",
+        "text": "“At a given temperature and pressure, equal volumes of different gases contain equal number of molecules”, this is known as",
+        "options": [
+          "Charles's law",
+          "Boyle's law",
+          "Gay-Lussac's law",
+          "Avogadro's law"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q58",
+        "text": "Which of the following includes prerequisites required for a chemical reaction to occur?",
+        "options": [
+          "Temperature, Activation energy, proper orientation",
+          "Temperature, Pressure, proper orientation",
+          "Activation energy, proper orientation and collision between reactants",
+          "Activation energy, Pressure and collision between reactants"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q59",
+        "text": "Given the following reaction: CaCO3(s) → CaO(s) + CO2(g) If 40 g of CaCO3 reacts with 15 g of HCl, which substance is the limiting and which is the excess reactant?",
+        "options": [
+          "HCl is limiting and CaCO3 is excess reagent",
+          "HCl is limiting and CaCO3 is excess reagent",
+          "CaCO3 is limiting and HCl is excess reagent",
+          "CaCO3 is limiting and HCl is excess reactant"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q60",
+        "text": "A sample of a certain gas has a volume of 100 L and 27°C 750 torr. The gas is expanded to a volume of 250 L and 200 torr. What is the final temperature of the gas?",
+        "options": [
+          "-8",
+          "-7",
+          "-1",
+          "-27"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q61",
+        "text": "Which of the following is the correct explanation of the given term?",
+        "options": [
+          "Boiling point is the temperature at which the vapor pressure of the liquid equals atmospheric pressure",
+          "Condensation is the process by which a liquid changes to a gas at the boiling point of the liquid",
+          "Normal boiling point is the temperature at which the liquid starts to be converted to the gas state",
+          "Heat of vaporization is the energy required to convert 1 gram of solid to a gas at its boiling point"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q62",
+        "text": "Which of the following is the general formula of alkenes?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q63",
+        "text": "What are the two types of polymerizations?",
+        "options": [
+          "Condensation and substitution polymerization",
+          "Addition and decomposition polymerization",
+          "Condensation and displacement polymerization",
+          "Addition and condensation polymerization"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q64",
+        "text": "Which of the following is a monomer of natural rubber?",
+        "options": [
+          "Ethylene terephthalate",
+          "Hexamethylene diamine",
+          "Styrene",
+          "Isoprene"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q65",
+        "text": "The component of the environment consisting of the uppermost skin, and accessible to human beings is known as?",
+        "options": [
+          "Biosphere",
+          "Hydrosphere",
+          "Lithosphere",
+          "Atmosphere"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q66",
+        "text": "Consider the following steps that occur during the nitrogen cycle: Step 1: Reduction of nitrates by microbial action Step 2: Fixation of nitrogen by bacteria and algae Step 3: Nitrification by nitrosomonas and nitrobacteria Step 4: Denitrification of nitrates with acid and formaldehyde Which of the following is the correct sequence in the nitrogen cycle?",
+        "options": [
+          "Step 2, Step 3, Step 4, Step 1",
+          "Step 1, Step 2, Step 3, Step 4",
+          "Step 2, Step 3, Step 1, Step 4",
+          "Step 1, Step 3, Step 4, Step 2"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q67",
+        "text": "Some hazardous substances damage and create unwanted changes in air, water, soil or any other natural resource. The resulting change created is known as?",
+        "options": [
+          "Afforestation",
+          "Greenhouse effect",
+          "Pollution",
+          "Global warming"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q68",
+        "text": "Given the following heterogeneous reaction: CaCO3(s) → CaO(s) + CO2(g) What is the equilibrium expression for the above reaction?",
+        "options": [
+          "Kc = [CaO][CO2]",
+          "Kc = [CaCO3]/[CaO][CO2]",
+          "Kc = [CaO][CO2]/[CaCO3]",
+          "Kc = [CaO][CO2]"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q69",
+        "text": "Which of the following statements is correct regarding the properties of monocarboxylic acids?",
+        "options": [
+          "Carboxylic acids react with active metals to form salt and hydrogen gas",
+          "The hydrolysis of carboxylic acids in water produces an ester and water",
+          "Carboxylic acids react with strong bases to form salts and water",
+          "Heating of carboxylic acid with alcohol produces salt and water"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q70",
+        "text": "What is the scientific notation for 0.0000055?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q71",
+        "text": "A water molecule has two bond pairs and two lone pairs of electrons. Which of the following is correct about these pairs of electrons?",
+        "options": [
+          "The repulsion between two bonding pairs is greater than the repulsion between two lone pairs",
+          "The repulsion between two lone pairs is greater than the repulsion between two bonding pairs",
+          "Bonding pair-lone pair repulsion is greater than lone pair-lone pair repulsion",
+          "Lone pair-lone pair repulsion is exactly identical with bonding pair-bonding pair repulsion"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      }
+    ]
+  }
+  

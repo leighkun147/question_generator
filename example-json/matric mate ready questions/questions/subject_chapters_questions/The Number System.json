@@ -1,0 +1,576 @@
+{
+    "title": "The Number System",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 81,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is the factorization of f(x) = 7 + 10 + 3?",
+        "options": ["(a) √10−√3", "(b) (√10−√3)²", "(c) 7(√10−√3)", "(d) none of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The factorization is (a) √10−√3."
+      },
+      {
+        "id": "q2",
+        "text": "The value of 4√3−4/√3+1 − 2−√3/ 2+√3 is",
+        "options": ["(a) 1", "(b) 15", "(c) 0", "(d) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 1."
+      },
+      {
+        "id": "q3",
+        "text": "If xy = yx, then xyxy is",
+        "options": ["(a) xxy-1", "(b) xyx-1", "(c) xx/y", "(d) xy/x"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct expression is (a) xxy-1."
+      },
+      {
+        "id": "q4",
+        "text": "If x/y = 6/5, then x² + y² / x² − y² is",
+        "options": ["(a) 36/25", "(b) 25/36", "(c) 61/11", "(d) 11/61"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 36/25."
+      },
+      {
+        "id": "q5",
+        "text": "64-2314-3 equals to",
+        "options": ["(a) 4", "(b) 1", "(c) 16", "(d) 12"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 4."
+      },
+      {
+        "id": "q6",
+        "text": "Which one of the following values are equal?",
+        "options": ["(a) I and II", "(b) I and III", "(c) II and III", "(d) I and IV"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct answer is (a) I and II."
+      },
+      {
+        "id": "q7",
+        "text": "The sum of the powers of the prime factors in 108 × 192 is",
+        "options": ["(a) 12", "(b) 7", "(c) 5", "(d) 8"],
+        "correctOptionIndex": 0,
+        "explanation": "The sum is (a) 12."
+      },
+      {
+        "id": "q8",
+        "text": "The value of 332736 - 318 is",
+        "options": ["(a) 630", "(b) 545", "(c) 500", "(d) none"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 630."
+      },
+      {
+        "id": "q9",
+        "text": "If √2 = 1.414, then the value of 5 + √2 / 5 − √2 is",
+        "options": ["(a) 1.787", "(b) 1.828", "(c) 1.525", "(d) 1.326"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 1.787."
+      },
+      {
+        "id": "q10",
+        "text": "5/6 in decimal form is",
+        "options": ["(a) 0.83", "(b) 0.833", "(c) 0.63", "(d) 0.633"],
+        "correctOptionIndex": 1,
+        "explanation": "The decimal form is (b) 0.833."
+      },
+      {
+        "id": "q11",
+        "text": "Decimal representation of the rational number 8/27 is",
+        "options": ["(a) 0.296", "(b) 0.296", "(c) 0.296", "(d) 0.296"],
+        "correctOptionIndex": 1,
+        "explanation": "The decimal representation is (b) 0.296."
+      },
+      {
+        "id": "q12",
+        "text": "The rationalizing factor of a² + ab + b² is",
+        "options": ["(a) a – b", "(b) a + b", "(c) a² – b²", "(d) a² + b²"],
+        "correctOptionIndex": 0,
+        "explanation": "The factor is (a) a – b."
+      },
+      {
+        "id": "q13",
+        "text": "The value of (3° – 4°) × 5² is",
+        "options": ["(a) 0", "(b) none", "(c) 25", "(d) – 25"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 0."
+      },
+      {
+        "id": "q14",
+        "text": "The solution of 3³X-5 = 19X is",
+        "options": ["(a) 1", "(b) 5", "(c) 7/3", "(d) 5/2"],
+        "correctOptionIndex": 0,
+        "explanation": "The solution is (a) 1."
+      },
+      {
+        "id": "q15",
+        "text": "The value of 1681³⁴ is",
+        "options": ["(a) 8/27", "(b) 9/2", "(c) 2/9", "(d) 27/8"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 8/27."
+      },
+      {
+        "id": "q16",
+        "text": "The value of √2 - 1 ÷ √2 + 1 is",
+        "options": ["(a) 1/4", "(b) 4", "(c) 2", "(d) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 1/4."
+      },
+      {
+        "id": "q17",
+        "text": "Simplify 3² - 2⁵ ÷ (125)⁻²³",
+        "options": ["(a) 25/4", "(b) 5/2", "(c) 2/5", "(d) 4/25"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 25/4."
+      },
+      {
+        "id": "q18",
+        "text": "The value of x + x (XX) when x = 2 is",
+        "options": ["(a) 10", "(b) 18", "(c) 16", "(d) 36"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 10."
+      },
+      {
+        "id": "q19",
+        "text": "When simplified, (X-1 + Y-1)⁻¹ is equal to",
+        "options": ["(a) xy/x+y", "(b) x+y", "(c) xy", "(d) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The simplified form is (a) xy/x+y."
+      },
+      {
+        "id": "q20",
+        "text": "The standard form of 15240000 is",
+        "options": ["(a) 1.524 × 10⁷", "(b) 15.24 × 10⁷", "(c) 1.524 × 10⁶", "(d) 1.524 × 10⁸"],
+        "correctOptionIndex": 0,
+        "explanation": "The standard form is (a) 1.524 × 10⁷."
+      },
+      {
+        "id": "q21",
+        "text": "The value of 5¹²⁻²⁹ is",
+        "options": ["(a) 1/4", "(b) 2", "(c) 1/2", "(d) 4"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 1/4."
+      },
+      {
+        "id": "q22",
+        "text": "Which one of the following is a rational number?",
+        "options": ["(a) √3", "(b) √2", "(c) 0", "(d) √5"],
+        "correctOptionIndex": 2,
+        "explanation": "The rational number is (c) 0."
+      },
+      {
+        "id": "q23",
+        "text": "0.6666 in p/q form is",
+        "options": ["(a) 6/99", "(b) 2/3", "(c) 3/5", "(d) 1/66"],
+        "correctOptionIndex": 1,
+        "explanation": "The fraction form is (b) 2/3."
+      },
+      {
+        "id": "q24",
+        "text": "4 1/8 in decimal form is",
+        "options": ["(a) 4.125", "(b) 4.15", "(c) 4.15", "(d) 0.415"],
+        "correctOptionIndex": 0,
+        "explanation": "The decimal form is (a) 4.125."
+      },
+      {
+        "id": "q25",
+        "text": "The value of (3+√3)(3-√3) is",
+        "options": ["(a) 0", "(b) 6", "(c) 9", "(d) 3"],
+        "correctOptionIndex": 2,
+        "explanation": "The value is (c) 9."
+      },
+      {
+        "id": "q26",
+        "text": "The value of (√5+√2)² is",
+        "options": ["(a) 7+2√5", "(b) 1+5√2", "(c) 7 + 2√10", "(d) 7- 2√10"],
+        "correctOptionIndex": 2,
+        "explanation": "The value is (c) 7 + 2√10."
+      },
+      {
+        "id": "q27",
+        "text": "The value of (√5+√2)(√5-√2) is",
+        "options": ["(a) 10", "(b) 7", "(c) 3", "(d) √3"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 3."
+      },
+      {
+        "id": "q28",
+        "text": "The value of (3+√3)(2+√2) is",
+        "options": ["(a) 6 +3√2+2√3+√6", "(b) 3 +3√2+3√3+6", "(c) 6-3√2-2√3-√6", "(d) 6-3√2+2√3-√6"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 6 +3√2+2√3+√6."
+      },
+      {
+        "id": "q29",
+        "text": "The value of (√11+√7)(√11-√7) is",
+        "options": ["(a) 4", "(b) – 4", "(c) 18", "(d) – 18"],
+        "correctOptionIndex": 2,
+        "explanation": "The value is (c) 4."
+      },
+      {
+        "id": "q30",
+        "text": "The value of (5+√5)(5-√5) is",
+        "options": ["(a) 0", "(b) 25", "(c) 20", "(d) – 20"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 20."
+      },
+      {
+        "id": "q31",
+        "text": "On rationalizing the denominator of 1/√7, we get",
+        "options": ["(a) 7", "(b) √7/7", "(c) -√7/7", "(d) 7"],
+        "correctOptionIndex": 1,
+        "explanation": "The rationalized form is (b) √7/7."
+      },
+      {
+        "id": "q32",
+        "text": "An irrational number is",
+        "options": ["(a) a non-terminating and non-repeating decimal", "(b) a non-terminating and repeating decimal", "(c) a terminating and non-repeating decimal", "(d) a terminating and repeating decimal"],
+        "correctOptionIndex": 0,
+        "explanation": "An irrational number is (a) a non-terminating and non-repeating decimal."
+      },
+      {
+        "id": "q33",
+        "text": "Which of the following statements is true?",
+        "options": ["(a) None of these", "(b) Irrational numbers cannot be represented by points on the number line", "(c) Every point on the number line represents a rational number", "(d) Both"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct answer is (a) None of these."
+      },
+      {
+        "id": "q34",
+        "text": "If ‘m’ is an irrational number then ‘2m’ is",
+        "options": ["(a) an irrational number", "(b) a natural number", "(c) a whole number", "(d) a rational number"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) an irrational number."
+      },
+      {
+        "id": "q35",
+        "text": "The value of √3 is",
+        "options": ["(a) 1.732", "(b) 1.414", "(c) 2.256", "(d) none"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 1.732."
+      },
+      {
+        "id": "q36",
+        "text": "The sum of a rational and an irrational number is",
+        "options": ["(a) an irrational number", "(b) an integer", "(c) a rational number", "(d) a whole number"],
+        "correctOptionIndex": 0,
+        "explanation": "The sum is (a) an irrational number."
+      },
+      {
+        "id": "q37",
+        "text": "The product of two irrationals is",
+        "options": ["(a) either A or B", "(b) a rational number", "(c) an irrational number", "(d) neither A nor B"],
+        "correctOptionIndex": 0,
+        "explanation": "The product is (a) either A or B."
+      },
+      {
+        "id": "q38",
+        "text": "The sum of the additive inverse and multiplicative inverse of 2 is",
+        "options": ["(a) -3/2", "(b) -1/2", "(c) 3/2", "(d) 1/2"],
+        "correctOptionIndex": 0,
+        "explanation": "The sum is (a) -3/2."
+      },
+      {
+        "id": "q39",
+        "text": "If √6 = 2.449, then the value of 3√2/2√3 is close to",
+        "options": ["(a) 1.225", "(b) 0.613", "(c) 0.816", "(d) 2.449"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 1.225."
+      },
+      {
+        "id": "q40",
+        "text": "The value of 5.55...... is",
+        "options": ["(a) 5", "(b) 1", "(c) 0", "(d) can’t be determined"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 5."
+      },
+      {
+        "id": "q41",
+        "text": "The set of all irrational numbers is closed for",
+        "options": ["(a) none of these", "(b) multiplication", "(c) addition", "(d) division"],
+        "correctOptionIndex": 0,
+        "explanation": "The set is (a) none of these."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following statements is false?",
+        "options": ["(a) Every rational number is a fraction", "(b) All the above", "(c) Every integer is a rational number", "(d) Every fraction is a rational number"],
+        "correctOptionIndex": 0,
+        "explanation": "The false statement is (a) Every rational number is a fraction."
+      },
+      {
+        "id": "q43",
+        "text": "On rationalizing the denominator of 1/√7 - √6, we get",
+        "options": ["(a) √7 + √6/√7 - √6", "(b) √7 - √6/√7 + √6", "(c) √7 + √6", "(d) √7 - √6"],
+        "correctOptionIndex": 1,
+        "explanation": "The rationalized form is (b) √7 - √6/√7 + √6."
+      },
+      {
+        "id": "q44",
+        "text": "On rationalizing the denominator of 1/√5+√2, we get",
+        "options": ["(a) √5-√2", "(b) √2 - √5", "(c) √5-√2/3", "(d) √2-√5"],
+        "correctOptionIndex": 0,
+        "explanation": "The rationalized form is (a) √5-√2."
+      },
+      {
+        "id": "q45",
+        "text": "On rationalizing the denominator of 1/√7 - 2, we get",
+        "options": ["(a) √7 - 2", "(b) √7 + 2", "(c) √7 + 2/3", "(d) √7 - 2/3"],
+        "correctOptionIndex": 1,
+        "explanation": "The rationalized form is (b) √7 + 2."
+      },
+      {
+        "id": "q46",
+        "text": "On rationalizing the denominator of 1/√2, we get",
+        "options": ["(a) 2", "(b) √2", "(c) 2/√2", "(d) √2/2"],
+        "correctOptionIndex": 2,
+        "explanation": "The rationalized form is (c) 2/√2."
+      },
+      {
+        "id": "q47",
+        "text": "On rationalizing the denominator of 1/2+√3, we get",
+        "options": ["(a) 2 - √3", "(b) √3 - 2", "(c) 2+√3", "(d) -√3-2"],
+        "correctOptionIndex": 0,
+        "explanation": "The rationalized form is (a) 2 - √3."
+      },
+      {
+        "id": "q48",
+        "text": "On rationalizing the denominator of 1/√3 -√2, we get",
+        "options": ["(a) 1/√3+√2", "(b) √3+√2", "(c) √2-√3", "(d) -√3-√2"],
+        "correctOptionIndex": 1,
+        "explanation": "The rationalized form is (b) √3+√2."
+      },
+      {
+        "id": "q49",
+        "text": "The value of 6412s is",
+        "options": ["(a) 8", "(b) 4", "(c) 16", "(d) 32"],
+        "correctOptionIndex": 1,
+        "explanation": "The value is (b) 4."
+      },
+      {
+        "id": "q50",
+        "text": "The value of 3215s is",
+        "options": ["(a) 16", "(b) 160", "(c) 2", "(d) 18"],
+        "correctOptionIndex": 2,
+        "explanation": "The value is (c) 2."
+      },
+      {
+        "id": "q51",
+        "text": "The value of 12513 is",
+        "options": ["(a) 5", "(b) 25", "(c) 45", "(d) 35"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 5."
+      },
+      {
+        "id": "q52",
+        "text": "The value of 923 is",
+        "options": ["(a) 18", "(b) 27", "(c) – 18", "(d) 1/27"],
+        "correctOptionIndex": 1,
+        "explanation": "The value is (b) 27."
+      },
+      {
+        "id": "q53",
+        "text": "Multiplicative inverse of ‘0’ is",
+        "options": ["(a) does not exist", "(b) 1/0", "(c) 0", "(d) none of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The multiplicative inverse does not exist (a)."
+      },
+      {
+        "id": "q54",
+        "text": "Express 0.75 as a rational number",
+        "options": ["(a) 3/4", "(b) 75/99", "(c) 75/90", "(d) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The rational number is (a) 3/4."
+      },
+      {
+        "id": "q55",
+        "text": "The value of x for which the two rational numbers 3/7 and x/42 are equivalent is",
+        "options": ["(a) 18", "(b) 12", "(c) 15", "(d) 10"],
+        "correctOptionIndex": 0,
+        "explanation": "The value of x is (a) 18."
+      },
+      {
+        "id": "q56",
+        "text": "The set of positive real numbers does not satisfy the property of",
+        "options": ["(a) None of these", "(b) Additive inverse", "(c) Multiplicative inverse", "(d) Multiplicative identity"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct answer is (a) None of these."
+      },
+      {
+        "id": "q57",
+        "text": "Which property is used in the identity given below: x + y = y + x",
+        "options": ["(a) Commutative property of addition", "(b) Reflexive property", "(c) Distributive property", "(d) Associative property of addition"],
+        "correctOptionIndex": 0,
+        "explanation": "The property is (a) Commutative property of addition."
+      },
+      {
+        "id": "q58",
+        "text": "Which of the following illustrates the inverse property of addition?",
+        "options": ["(a) 3 – 3 = 0", "(b) 3 + 0 = 0", "(c) 3 + 3 = 6", "(d) 3 – 0 = 3"],
+        "correctOptionIndex": 0,
+        "explanation": "The inverse property is (a) 3 – 3 = 0."
+      },
+      {
+        "id": "q59",
+        "text": "Which of the following statements is false?",
+        "options": ["(a) The set of irrational numbers is closed for multiplication", "(b) The set of real numbers is closed for multiplication", "(c) The set of real numbers is closed for addition", "(d) None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The false statement is (a) The set of irrational numbers is closed for multiplication."
+      },
+      {
+        "id": "q60",
+        "text": "The unit digit in the product (281 × 15 × 16 × 18) is",
+        "options": ["(a) 0", "(b) 8", "(c) 6", "(d) 5"],
+        "correctOptionIndex": 0,
+        "explanation": "The unit digit is (a) 0."
+      },
+      {
+        "id": "q61",
+        "text": "The unit digit in the product (127)¹⁷⁰ is",
+        "options": ["(a) 9", "(b) 3", "(c) 3", "(d) 7"],
+        "correctOptionIndex": 0,
+        "explanation": "The unit digit is (a) 9."
+      },
+      {
+        "id": "q62",
+        "text": "If 0.040.4x = 0.40.04y, then the value of xy is",
+        "options": ["(a) 0.16", "(b) None of these", "(c) 0.0016", "(d) 0.016"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 0.16."
+      },
+      {
+        "id": "q63",
+        "text": "Find the value of a and b if 37ab315 = 8",
+        "options": ["(a) 11, 2", "(b) 2, 1", "(c) 2, 11", "(d) 1, 1"],
+        "correctOptionIndex": 0,
+        "explanation": "The values are (a) 11, 2."
+      },
+      {
+        "id": "q64",
+        "text": "The value of 25²³ is",
+        "options": ["(a) 5", "(b) 25", "(c) 125", "(d) 625"],
+        "correctOptionIndex": 1,
+        "explanation": "The value is (b) 25."
+      },
+      {
+        "id": "q65",
+        "text": "Decimal expansion of a rational number is terminating if in its denominator there is",
+        "options": ["(a) 2 or 5", "(b) 3 or 5", "(c) 9 or 11", "(d) 3 or 7"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct answer is (a) 2 or 5."
+      },
+      {
+        "id": "q66",
+        "text": "The exponent form of 3√7 is",
+        "options": ["(a) 7³", "(b) 37", "(c) 7¹/³", "(d) 3¹/⁷"],
+        "correctOptionIndex": 2,
+        "explanation": "The exponent form is (c) 7¹/³."
+      },
+      {
+        "id": "q67",
+        "text": "Which of the following is true?",
+        "options": ["(a) Every whole number is a natural number", "(b) Every integer is a rational number", "(c) Every rational number is an integer", "(d) Every integer is a whole number"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct answer is (b) Every integer is a rational number."
+      },
+      {
+        "id": "q68",
+        "text": "To rationalize the denominator of 1/√a+b, we multiply this by",
+        "options": ["(a) 1/√a+b", "(b) 1/√a-b", "(c) √a+b/√a+b", "(d) √a-b/√a-b"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct answer is (b) 1/√a-b."
+      },
+      {
+        "id": "q69",
+        "text": "For positive real numbers a and b, which is not true?",
+        "options": ["(a) √ab = √a √b", "(b) (a+√b)(a-√b) = a² - b²", "(c) √a/b = √a/√b", "(d) (√a+√b)(√a-√b) = a+b"],
+        "correctOptionIndex": 3,
+        "explanation": "The false statement is (d) (√a+√b)(√a-√b) = a+b."
+      },
+      {
+        "id": "q70",
+        "text": "The number of rational numbers between √3 and √5 is",
+        "options": ["(a) One", "(b) 3", "(c) none", "(d) infinitely many"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct answer is (d) infinitely many."
+      },
+      {
+        "id": "q71",
+        "text": "If we add two irrational numbers, the resulting number",
+        "options": ["(a) is always an irrational number", "(b) is always a rational number", "(c) may be a rational or an irrational number", "(d) always an integer"],
+        "correctOptionIndex": 2,
+        "explanation": "The sum may be (c) a rational or an irrational number."
+      },
+      {
+        "id": "q72",
+        "text": "The rationalizing factor of 7-2√3 is",
+        "options": ["(a) 7-2√3", "(b) 7+2√3", "(c) 5+2√3", "(d) 4+2√3"],
+        "correctOptionIndex": 1,
+        "explanation": "The rationalizing factor is (b) 7+2√3."
+      },
+      {
+        "id": "q73",
+        "text": "3√12/6√27 equals",
+        "options": ["(a) 1/2", "(b) √2", "(c) √3", "(d) 1/3"],
+        "correctOptionIndex": 2,
+        "explanation": "The value is (c) √3."
+      },
+      {
+        "id": "q74",
+        "text": "(3+√3)(3-√2) equals",
+        "options": ["(a) 9 -5 √2 - √6", "(b) 9 -√6", "(c) 3+√2", "(d) 9-3√2+3√3-√6"],
+        "correctOptionIndex": 3,
+        "explanation": "The value is (d) 9-3√2+3√3-√6."
+      },
+      {
+        "id": "q75",
+        "text": "The arrangement of √2, √5, √3 in ascending order is",
+        "options": ["(a) √2,√3,√5", "(b) √2,√5,√3", "(c) √5,√3,√2", "(d) √3,√2,√5"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct order is (a) √2,√3,√5."
+      },
+      {
+        "id": "q76",
+        "text": "If √10 = 3.162, then the value of 1/√10 is",
+        "options": ["(a) 0.3162", "(b) 3.162", "(c) 31.62", "(d) 316.2"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 0.3162."
+      },
+      {
+        "id": "q77",
+        "text": "If 346x1695 = 43x+2, then the value of x is",
+        "options": ["(a) 2", "(b) 4", "(c) -2", "(d) 6"],
+        "correctOptionIndex": 1,
+        "explanation": "The value is (b) 4."
+      },
+      {
+        "id": "q78",
+        "text": "If m and n are two natural numbers and mn = 32, then nmn is",
+        "options": ["(a) 52", "(b) 53", "(c) 510", "(d) 512"],
+        "correctOptionIndex": 3,
+        "explanation": "The value is (d) 512."
+      },
+      {
+        "id": "q79",
+        "text": "(3+√3)(3-√2) equals",
+        "options": ["(a) 9-5 √2-√6", "(b) 9-√6", "(c) 3+√2", "(d) 9-3√2+3√3-√6"],
+        "correctOptionIndex": 0,
+        "explanation": "The value is (a) 9-5 √2-√6."
+      },
+      {
+        "id": "q80",
+        "text": "The arrangement of √2, √5, √3 in ascending order is",
+        "options": ["(a) √2,√3,√5", "(b) √2,√5,√3", "(c) √5,√3,√2", "(d) √3,√2,√5"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct order is (a) √2,√3,√5."
+      },
+      {
+        "id": "q81",
+        "text": "If m and n are two natural numbers and mn = 32, then nmn is",
+        "options": ["(a) 52", "(b) 53", "(c) 510", "(d) 512"],
+        "correctOptionIndex": 3,
+        "explanation": "The value is (d) 512."
+      }
+    ]
+  }
+  

@@ -1,0 +1,359 @@
+{
+    "title": "Statistics ",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 50,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "In a frequency distribution, the classes are 10-20, 20-30, 30-40, 40-50. If the frequencies for these classes are 5, 8, 7, and 10, respectively, what is the mean?",
+        "options": ["29.5", "32", "34.5", "30"],
+        "correctOptionIndex": 0,
+        "explanation": "The mean is calculated as the weighted average of the class midpoints. (15*5 + 25*8 + 35*7 + 45*10) / (5+8+7+10) = 29.5."
+      },
+      {
+        "id": "q2",
+        "text": "For the following frequency distribution, calculate the median: Class intervals: 10-20, 20-30, 30-40, 40-50; Frequencies: 5, 8, 7, 10.",
+        "options": ["28", "32", "33", "35"],
+        "correctOptionIndex": 0,
+        "explanation": "The median class is 20-30. The median is calculated as the lower limit of the median class plus the width of the class times the ratio of the difference between the cumulative frequency up to the median class and half the total frequency, to the frequency of the median class. Median = 20 + (10*(13-12.5))/8 = 28."
+      },
+      {
+        "id": "q3",
+        "text": "For a grouped frequency distribution with class intervals 10-20, 20-30, 30-40, and 40-50, the frequency values are 5, 8, 7, and 10, respectively. Find the first quartile (Q1).",
+        "options": ["18", "22", "25", "28"],
+        "correctOptionIndex": 1,
+        "explanation": "The first quartile (Q1) is calculated as the lower limit of the first quartile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the first quartile class and a quarter of the total frequency, to the frequency of the first quartile class. Q1 = 20 + (10*(13-6.25))/8 = 22."
+      },
+      {
+        "id": "q4",
+        "text": "For the grouped data, the class intervals are 10-20, 20-30, and 30-40, with frequencies 4, 6, and 5. What is the 80th percentile (P80)?",
+        "options": ["31", "35", "37", "40"],
+        "correctOptionIndex": 2,
+        "explanation": "The 80th percentile (P80) is calculated as the lower limit of the 80th percentile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the 80th percentile class and 80% of the total frequency, to the frequency of the 80th percentile class. P80 = 30 + (10*(15-12))/5 = 37."
+      },
+      {
+        "id": "q5",
+        "text": "In a data set with class intervals 0-10, 10-20, 20-30, and 30-40, and corresponding frequencies 6, 10, 8, and 5, calculate the mean.",
+        "options": ["15", "18.4", "19.2", "20"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean is calculated as the weighted average of the class midpoints. (5*6 + 15*10 + 25*8 + 35*5) / (6+10+8+5) = 18.4."
+      },
+      {
+        "id": "q6",
+        "text": "For the grouped data with class intervals 0-10, 10-20, 20-30, and 30-40, and frequencies 5, 7, 9, and 10, what is the median class?",
+        "options": ["10-20", "20-30", "30-40", "0-10"],
+        "correctOptionIndex": 1,
+        "explanation": "The median class is the class that contains the median. The median class is 20-30."
+      },
+      {
+        "id": "q7",
+        "text": "Given the following grouped data with class intervals 20-30, 30-40, 40-50, and frequencies 3, 5, 4, what is the mode?",
+        "options": ["25", "35", "40", "30"],
+        "correctOptionIndex": 1,
+        "explanation": "The mode is the class with the highest frequency. The mode class is 30-40, and the mode is 35."
+      },
+      {
+        "id": "q8",
+        "text": "For a grouped frequency distribution with the class intervals 10-20, 20-30, 30-40, and 40-50, and frequencies 5, 6, 8, and 7, find the third quartile (Q3).",
+        "options": ["37.5", "35", "32", "30"],
+        "correctOptionIndex": 0,
+        "explanation": "The third quartile (Q3) is calculated as the lower limit of the third quartile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the third quartile class and three-quarters of the total frequency, to the frequency of the third quartile class. Q3 = 40 + (10*(26-19.5))/8 = 37.5."
+      },
+      {
+        "id": "q9",
+        "text": "In a frequency distribution with class intervals 5-15, 15-25, 25-35, and 35-45, and frequencies 4, 7, 9, and 5, find the decile D5.",
+        "options": ["24", "28", "30", "35"],
+        "correctOptionIndex": 1,
+        "explanation": "The fifth decile (D5) is calculated as the lower limit of the fifth decile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the fifth decile class and half the total frequency, to the frequency of the fifth decile class. D5 = 25 + (10*(16-8.5))/9 = 28."
+      },
+      {
+        "id": "q10",
+        "text": "Given the following class intervals 0-10, 10-20, 20-30, and frequencies 5, 8, and 6, what is the mean of this grouped data?",
+        "options": ["16.5", "17.5", "18", "19.5"],
+        "correctOptionIndex": 0,
+        "explanation": "The mean is calculated as the weighted average of the class midpoints. (5*5 + 15*8 + 25*6) / (5+8+6) = 16.5."
+      },
+      {
+        "id": "q11",
+        "text": "The class intervals for a grouped data set are 10-20, 20-30, 30-40, and 40-50, with frequencies 5, 7, 8, and 6. What is the median class?",
+        "options": ["20-30", "10-20", "30-40", "40-50"],
+        "correctOptionIndex": 0,
+        "explanation": "The median class is the class that contains the median. The median class is 20-30."
+      },
+      {
+        "id": "q12",
+        "text": "If the frequencies of class intervals 10-20, 20-30, and 30-40 are 3, 5, and 7, respectively, find the 50th percentile (P50).",
+        "options": ["25", "30", "35", "40"],
+        "correctOptionIndex": 1,
+        "explanation": "The 50th percentile (P50) is calculated as the lower limit of the 50th percentile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the 50th percentile class and half the total frequency, to the frequency of the 50th percentile class. P50 = 20 + (10*(8-5))/5 = 30."
+      },
+      {
+        "id": "q13",
+        "text": "In a frequency distribution with class intervals 0-10, 10-20, 20-30, and 30-40, and frequencies 2, 5, 8, and 4, find the class interval that contains the median.",
+        "options": ["10-20", "20-30", "30-40", "0-10"],
+        "correctOptionIndex": 1,
+        "explanation": "The median class is the class that contains the median. The median class is 20-30."
+      },
+      {
+        "id": "q14",
+        "text": "Given the following grouped data: Class intervals: 0-10, 10-20, 20-30, 30-40; Frequencies: 3, 7, 6, 4. Find the mode using the formula.",
+        "options": ["18", "22", "25", "28"],
+        "correctOptionIndex": 0,
+        "explanation": "The mode is the class with the highest frequency. The mode class is 10-20, and the mode is 18."
+      },
+      {
+        "id": "q15",
+        "text": "In a grouped frequency distribution with class intervals 5-10, 10-15, and 15-20, and frequencies 5, 9, and 4, find the mean.",
+        "options": ["12.6", "13", "12", "14"],
+        "correctOptionIndex": 0,
+        "explanation": "The mean is calculated as the weighted average of the class midpoints. (7.5*5 + 12.5*9 + 17.5*4) / (5+9+4) = 12.6."
+      },
+      {
+        "id": "q16",
+        "text": "Find the first decile (D1) for the following grouped data: Class intervals: 0-10, 10-20, 20-30; Frequencies: 5, 8, 10.",
+        "options": ["7", "12", "15", "10"],
+        "correctOptionIndex": 0,
+        "explanation": "The first decile (D1) is calculated as the lower limit of the first decile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the first decile class and a tenth of the total frequency, to the frequency of the first decile class. D1 = 0 + (10*(3-0.3))/5 = 7."
+      },
+      {
+        "id": "q17",
+        "text": "If the mean of a grouped data set with class intervals 10-20, 20-30, 30-40, and 40-50 is 30, and the frequencies for these classes are 4, 6, 8, and 5, find the mid-point of the class 20-30.",
+        "options": ["25", "27.5", "26", "24"],
+        "correctOptionIndex": 0,
+        "explanation": "The mid-point of the class 20-30 is (20+30)/2 = 25."
+      },
+      {
+        "id": "q18",
+        "text": "What is the median for the following grouped data: Class intervals: 20-30, 30-40, 40-50; Frequencies: 8, 10, 5?",
+        "options": ["30", "35", "40", "25"],
+        "correctOptionIndex": 1,
+        "explanation": "The median class is the class that contains the median. The median class is 30-40, and the median is 35."
+      },
+      {
+        "id": "q19",
+        "text": "For a frequency distribution with class intervals 0-10, 10-20, 20-30, and frequencies 4, 7, and 9, what is the 60th percentile?",
+        "options": ["25", "26", "28", "30"],
+        "correctOptionIndex": 2,
+        "explanation": "The 60th percentile (P60) is calculated as the lower limit of the 60th percentile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the 60th percentile class and 60% of the total frequency, to the frequency of the 60th percentile class. P60 = 20 + (10*(14-9.6))/7 = 28."
+      },
+      {
+        "id": "q20",
+        "text": "In a frequency distribution, if the total number of observations is 60 and the sum of the midpoints of the class intervals is 1500, what is the mean?",
+        "options": ["25", "30", "35", "40"],
+        "correctOptionIndex": 1,
+        "explanation": "The mean is calculated as the sum of the midpoints of the class intervals divided by the total number of observations. Mean = 1500/60 = 25."
+      },
+      {
+        "id": "q21",
+        "text": "If a frequency distribution has class intervals 20-30, 30-40, 40-50, and frequencies 6, 8, and 10, what is the value of the first quartile (Q1)?",
+        "options": ["25", "30", "32", "35"],
+        "correctOptionIndex": 2,
+        "explanation": "The first quartile (Q1) is calculated as the lower limit of the first quartile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the first quartile class and a quarter of the total frequency, to the frequency of the first quartile class. Q1 = 30 + (10*(8-6))/6 = 32."
+      },
+      {
+        "id": "q22",
+        "text": "In a grouped data set with frequencies 4, 6, 5, and 7 for class intervals 10-20, 20-30, 30-40, and 40-50, what is the decile D3?",
+        "options": ["15", "25", "28", "33"],
+        "correctOptionIndex": 2,
+        "explanation": "The third decile (D3) is calculated as the lower limit of the third decile class plus the width of the class times the ratio of the difference between the cumulative frequency up to the third decile class and 30% of the total frequency, to the frequency of the third decile class. D3 = 20 + (10*(9-6))/6 = 28."
+      },
+      {
+        "id": "q23",
+        "text": "A factory produces defective items with probabilities of 0.03, 0.04, and 0.05 for machines A, B, and C, respectively. The production rates for these machines are 50%, 30%, and 20%. What is the overall probability that a randomly selected item is defective?",
+        "options": ["0.04", "0.038", "0.05", "0.045"],
+        "correctOptionIndex": 1,
+        "explanation": "The overall probability is calculated as the sum of the products of the probabilities of defective items and the production rates for each machine. Overall probability = (0.03*0.5) + (0.04*0.3) + (0.05*0.2) = 0.038."
+      },
+      {
+        "id": "q24",
+        "text": "In a survey of 1000 employees, 250 employees have a job satisfaction rating of 'Excellent,' 500 employees have a rating of 'Good,' and 250 employees have a rating of 'Poor.' If these ratings are grouped into intervals, what is the probability of selecting an employee with a 'Good' rating?",
+        "options": ["0.4", "0.5", "0.25", "0.75"],
+        "correctOptionIndex": 1,
+        "explanation": "The probability of selecting an employee with a 'Good' rating is the number of employees with a 'Good' rating divided by the total number of employees. Probability = 500/1000 = 0.5."
+      },
+      {
+        "id": "q25",
+        "text": "A shop sells three types of fruits. Apples have a 5% defect rate, bananas have a 3% defect rate, and oranges have a 2% defect rate. The shop sells 40% apples, 35% bananas, and 25% oranges. What is the overall defect rate for the shop?",
+        "options": ["3.5%", "3.2%", "3%", "4%"],
+        "correctOptionIndex": 0,
+        "explanation": "The overall defect rate is calculated as the sum of the products of the defect rates and the percentages of each type of fruit. Overall defect rate = (0.05*0.4) + (0.03*0.35) + (0.02*0.25) = 3.5%."
+      },
+      {
+        "id": "q26",
+        "text": "Find the mean deviation about the median of the scores of a batsman given below. Innings: 20, 56, 0, 84, 11, 120.",
+        "options": ["10", "10.5", "11", "9"],
+        "correctOptionIndex": 1,
+        "explanation": "Mean deviation = (1/n) Σ |x_i – A|, where A is the median. Median = (20 + 56)/2 = 38. Mean deviation = (1/6) * (63) = 10.5."
+      },
+      {
+        "id": "q27",
+        "text": "What is the mean deviation from the mean for the following data? 117, 156, 206, 198, 223.",
+        "options": ["0", "3", "1", "0.5"],
+        "correctOptionIndex": 0,
+        "explanation": "Mean = (117 + 156 + 206 + 198 + 223)/5 = 180. Mean deviation = (1/5) Σ |x_i – mean| = 0."
+      },
+      {
+        "id": "q28",
+        "text": "The mean deviation of an ungrouped data is 150. If each observation is increased by 3.5%, then what is the new mean deviation?",
+        "options": ["153.5", "3.5", "155.25", "150"],
+        "correctOptionIndex": 2,
+        "explanation": "If x1, x2, …, xn are the observations, then the new observations are (1.035) x1, (1.035) x2, …, (1.035) xn. Therefore, the new mean is (1.035) x̄. Now, Mean deviation = (1/n) Σ |x_i – mean|. New mean deviation = (1.035) × 150 = 155.25."
+      },
+      {
+        "id": "q29",
+        "text": "Find the mean deviation about mean from the following data: xi: 3, 5, 20, 25, 27; fi: 5, 12, 20, 8, 15.",
+        "options": ["7.7", "15", "8.7", "6.2"],
+        "correctOptionIndex": 0,
+        "explanation": "Mean = (Σ fixi) / (Σ fi) = 1080 / 60 = 18. Mean deviation = (1/n) Σ fi |xi – mean| = 462 / 60 = 7.7."
+      },
+      {
+        "id": "q30",
+        "text": "What is the geometric mean of 5, 52, …, 5n?",
+        "options": ["5n/2", "5(n+1)/2", "5n(n+1)/2", "5n"],
+        "correctOptionIndex": 1,
+        "explanation": "Geometric Mean = (5 × 52 × … × 5n)^(1/n) = [5(1+2+…+n)]^(1/n) = [5n(n+1)/2]^(1/n) = 5(n+1)/2."
+      },
+      {
+        "id": "q31",
+        "text": "In a class there are 20 juniors, 15 seniors and 5 graduate students. If the junior averaged 65 in the midterm exam, the senior averaged 70 and the graduate students averaged 91, then what is the mean of the centre class approximately?",
+        "options": ["71", "74", "70", "72"],
+        "correctOptionIndex": 2,
+        "explanation": "Combined mean = (Σ xini) / (Σ ni) = (20 × 65 + 15 × 70 + 5 × 91) / (20 + 15 + 5) = 70."
+      },
+      {
+        "id": "q32",
+        "text": "Given IQ scores are approximately normally distributed with a mean of 100 and standard deviation of 15, the proportion of people with IQs above 130 is:",
+        "options": ["95%", "68%", "5%", "2.5%"],
+        "correctOptionIndex": 3,
+        "explanation": "Using the standard normal distribution, the proportion of people with IQs above 130 (which is 2 standard deviations above the mean) is approximately 2.5%."
+      },
+      {
+        "id": "q33",
+        "text": "Randomly assigning treatment to experimental units allows:",
+        "options": ["population inference", "causal inference", "both types of inference", "neither type of inference"],
+        "correctOptionIndex": 2,
+        "explanation": "Randomly assigning treatment to experimental units allows both population inference and causal inference."
+      },
+      {
+        "id": "q34",
+        "text": "Which of the following is a branch of statistics?",
+        "options": ["Descriptive statistics", "Inferential statistics", "Industry statistics", "Both A and B"],
+        "correctOptionIndex": 3,
+        "explanation": "Both descriptive statistics and inferential statistics are branches of statistics."
+      },
+      {
+        "id": "q35",
+        "text": "The control charts and procedures of descriptive statistics which are used to enhance a procedure can be classified into which of these categories?",
+        "options": ["Behavioural tools", "Serial tools", "Industry statistics", "Statistical tools"],
+        "correctOptionIndex": 3,
+        "explanation": "Control charts and procedures of descriptive statistics are classified as statistical tools."
+      },
+      {
+        "id": "q36",
+        "text": "Which of the following can also be represented as sample statistics?",
+        "options": ["Lowercase Greek letters", "Roman letters", "Associated Roman alphabets", "Uppercase Greek letters"],
+        "correctOptionIndex": 1,
+        "explanation": "Sample statistics can be represented using Roman letters."
+      },
+      {
+        "id": "q37",
+        "text": "To which of the following options do individual respondents, focus groups, and panels of respondents belong?",
+        "options": ["Primary data sources", "Secondary data sources", "Itemised data sources", "Pointed data sources"],
+        "correctOptionIndex": 0,
+        "explanation": "Individual respondents, focus groups, and panels of respondents are primary data sources."
+      },
+      {
+        "id": "q38",
+        "text": "Variables whose calculation is done according to the weight, height, and length are known as:",
+        "options": ["Flowchart variables", "Discrete variables", "Continuous variables", "Measuring variables"],
+        "correctOptionIndex": 2,
+        "explanation": "Variables whose calculation is done according to the weight, height, and length are known as continuous variables."
+      },
+      {
+        "id": "q39",
+        "text": "Which method is used to examine inflation rate anticipation, unemployment rate, and capacity utilization to produce products?",
+        "options": ["Data exporting technique", "Data importing technique", "Forecasting technique", "Data supplying technique"],
+        "correctOptionIndex": 2,
+        "explanation": "Forecasting technique is used to examine inflation rate anticipation, unemployment rate, and capacity utilization to produce products."
+      },
+      {
+        "id": "q40",
+        "text": "Specialised processes such as graphical and numerical methods are utilised in which of the following?",
+        "options": ["Education statistics", "Descriptive statistics", "Business statistics", "Social statistics"],
+        "correctOptionIndex": 1,
+        "explanation": "Specialised processes such as graphical and numerical methods are utilised in descriptive statistics."
+      },
+      {
+        "id": "q41",
+        "text": "What is the scale applied in statistics, which imparts a difference of magnitude and proportions, is considered as?",
+        "options": ["Exponential scale", "Goodness scale", "Ratio scale", "Satisfactory scale"],
+        "correctOptionIndex": 2,
+        "explanation": "The scale applied in statistics, which imparts a difference of magnitude and proportions, is considered as the ratio scale."
+      },
+      {
+        "id": "q42",
+        "text": "Review of performance appraisal, labour turnover rates, planning of incentives, and training programs are the examples of which of the following?",
+        "options": ["Statistics in production", "Statistics in marketing", "Statistics in finance", "Statistics in personnel management"],
+        "correctOptionIndex": 3,
+        "explanation": "Review of performance appraisal, labour turnover rates, planning of incentives, and training programs are examples of statistics in personnel management."
+      },
+      {
+        "id": "q43",
+        "text": "If you are the 4th tallest person in a group and you are the 80th percentile, then how many people are there in a group?",
+        "options": ["5", "9", "19", "24"],
+        "correctOptionIndex": 1,
+        "explanation": "If you are the 80th percentile, then 80% of the group is shorter than you. If you are the 4th tallest, then there are 3 people taller than you. Therefore, there are 9 people in the group."
+      },
+      {
+        "id": "q44",
+        "text": "Nathan got a score of 55 which is equivalent to 70 percentile in a Mathematics test. Which of the following is NOT true?",
+        "options": ["His score is below the 5 decile.", "He scored above 70% of his classmates.", "Thirty percent of the class got scores of 55 and above.", "If the passing mark is the first quartile, he passed the test."],
+        "correctOptionIndex": 0,
+        "explanation": "If Nathan's score is at the 70th percentile, it means he scored above 70% of his classmates, and 30% of the class got scores of 55 and above. If the passing mark is the first quartile, he passed the test. Therefore, the statement 'His score is below the 5 decile' is NOT true."
+      },
+      {
+        "id": "q45",
+        "text": "The first quartile of the ages of 250 Grade 10 students is 16 years old. Which of the following statements is true?",
+        "options": ["Most of the students are below 16 years old.", "Twenty-five percent of the students are 16 years old.", "One hundred fifty students are younger than 16 years old.", "Seventy-five percent of the students are 16 years old and above."],
+        "correctOptionIndex": 3,
+        "explanation": "The first quartile (Q1) is the value below which 25% of the data falls. Therefore, 75% of the students are 16 years old and above."
+      },
+      {
+        "id": "q46",
+        "text": "In a 60-item test, the passing mark is the 3 quartile. What does it imply?",
+        "options": ["The students should answer at least 30 items correctly to pass the test.", "The students should answer at most 30 items correctly to pass the test.", "The students should answer at least 45 items correctly to pass the test.", "The students should answer at most 45 items correctly to pass the test."],
+        "correctOptionIndex": 2,
+        "explanation": "The third quartile (Q3) is the value below which 75% of the data falls. Therefore, the students should answer at least 45 items correctly to pass the test."
+      },
+      {
+        "id": "q47",
+        "text": "Rhayne got a score of 45 which is equivalent to 60 percentile in a Mathematics test. Which of the following is NOT true?",
+        "options": ["His score is below the 5 decile.", "Thirty percent of the class got scores of 45 and above.", "He scored above 60% of his classmates.", "If the passing mark is the first quartile, he passed the test."],
+        "correctOptionIndex": 0,
+        "explanation": "If Rhayne's score is at the 60th percentile, it means he scored above 60% of his classmates, and 40% of the class got scores of 45 and above. If the passing mark is the first quartile, he passed the test. Therefore, the statement 'His score is below the 5 decile' is NOT true."
+      },
+      {
+        "id": "q48",
+        "text": "In a group of 55 examinees taking the 50-item test, Angeline obtained a score of 38. This implies that her score is ____________________.",
+        "options": ["the 55 percentile", "on the upper quartile", "below the third quartile", "below the 50 percentile."],
+        "correctOptionIndex": 2,
+        "explanation": "If Angeline's score is below the third quartile, it means she scored better than 50% but less than 75% of the examinees."
+      },
+      {
+        "id": "q49",
+        "text": "Twenty students of Grade 10-Camia took their Math examination, the following are their scores: 62, 68, 73, 75, 75, 79, 82, 83, 84, 85, 86, 88, 88, 89, 90, 92, 93, 94, 95, 97. How many percent of the students have a score less than or equal to 82?",
+        "options": ["15% of the students have a score less than or equal to 82.", "35% of the students have a score less than or equal to 82.", "55% of the students have a score less than or equal to 82.", "75% of the students have a score less than or equal to 82."],
+        "correctOptionIndex": 1,
+        "explanation": "There are 20 students in total. Seven students have a score less than or equal to 82. Therefore, 7/20 = 35% of the students have a score less than or equal to 82."
+      },
+      {
+        "id": "q50",
+        "text": "What is the score of the student that is in the 2 quartile?",
+        "options": ["84", "85", "86", "88"],
+        "correctOptionIndex": 1,
+        "explanation": "The second quartile (Q2) is the median. The median score is 85."
+      }
+    ]
+  }
+  

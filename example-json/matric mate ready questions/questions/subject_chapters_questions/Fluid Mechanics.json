@@ -1,0 +1,303 @@
+{
+    "title": "Fluid Mechanics",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 42,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What happens to the pressure in a fluid when the depth increases?",
+        "options": ["Decreases", "Remains the same", "Increases", "Fluctuates"],
+        "correctOptionIndex": 2,
+        "explanation": "Pressure in a fluid increases with depth due to the weight of the fluid above."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is NOT a characteristic of gases?",
+        "options": ["Easy to compress", "Fill the container completely", "Maintain a fixed volume", "Move freely"],
+        "correctOptionIndex": 2,
+        "explanation": "Gases do not maintain a fixed volume; they expand to fill their container."
+      },
+      {
+        "id": "q3",
+        "text": "When comparing solids, liquids, and gases, which has the least resistance to deformation?",
+        "options": ["Solid", "Liquid", "Gas", "All have equal resistance"],
+        "correctOptionIndex": 2,
+        "explanation": "Gases have the least resistance to deformation because their molecules are loosely packed and move freely."
+      },
+      {
+        "id": "q4",
+        "text": "In fluid mechanics, what is the term for the measure of a fluid's resistance to flow?",
+        "options": ["Pressure", "Density", "Viscosity", "Temperature"],
+        "correctOptionIndex": 2,
+        "explanation": "Viscosity is the measure of a fluid's resistance to flow."
+      },
+      {
+        "id": "q5",
+        "text": "Which type of fluid has a fixed shape and volume?",
+        "options": ["Solid", "Liquid", "Gas", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Solids have a fixed shape and volume."
+      },
+      {
+        "id": "q6",
+        "text": "What principle states that pressure applied to an enclosed fluid is transmitted undiminished?",
+        "options": ["Bernoulli's principle", "Pascal’s principle", "Archimedes’ principle", "Newton’s principle"],
+        "correctOptionIndex": 1,
+        "explanation": "Pascal's principle states that pressure applied to an enclosed fluid is transmitted undiminished."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is a characteristic of a liquid?",
+        "options": ["Fixed shape", "Fixed volume", "Easy to compress", "Flows and takes the shape of its container"],
+        "correctOptionIndex": 3,
+        "explanation": "Liquids flow and take the shape of their container."
+      },
+      {
+        "id": "q8",
+        "text": "What principle explains the upward force experienced by an object submerged in a fluid?",
+        "options": ["Bernoulli's principle", "Pascal's principle", "Archimedes' principle", "Newton's first law"],
+        "correctOptionIndex": 2,
+        "explanation": "Archimedes' principle explains the buoyant force experienced by an object submerged in a fluid."
+      },
+      {
+        "id": "q9",
+        "text": "Which fluid property is defined as the ratio of the density of a substance to the density of a reference substance?",
+        "options": ["Pressure", "Specific gravity", "Density", "Viscosity"],
+        "correctOptionIndex": 1,
+        "explanation": "Specific gravity is the ratio of the density of a substance to the density of a reference substance."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is the basic principle of fluid mechanics?",
+        "options": ["Momentum principle", "Energy equation", "Continuity equation", "All of the mentioned"],
+        "correctOptionIndex": 3,
+        "explanation": "The continuity equation, momentum principle, and energy equation are the basic principles of fluid mechanics."
+      },
+      {
+        "id": "q11",
+        "text": "What is fluid mechanics used for?",
+        "options": ["To comprehend the behaviour of solid fluids under pressure", "To comprehend the behaviour of fluids under a variety of forces & atmospheric conditions", "To comprehend the behaviour of fluids under various temperatures only", "None of the mentioned"],
+        "correctOptionIndex": 1,
+        "explanation": "Fluid mechanics is used to understand the behavior of fluids under various forces and atmospheric conditions."
+      },
+      {
+        "id": "q12",
+        "text": "If a person studies about a fluid which is at rest, what will you call his domain of study?",
+        "options": ["Fluid Dynamics", "Fluid Mechanics", "Fluid Statics", "Fluid Kinematics"],
+        "correctOptionIndex": 2,
+        "explanation": "Fluid statics is the study of fluids at rest."
+      },
+      {
+        "id": "q13",
+        "text": "Which among the following is the standard symbol for Atwood number?",
+        "options": ["Ar", "A", "a", "AR"],
+        "correctOptionIndex": 1,
+        "explanation": "The standard symbol for Atwood number is A."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following method is used exclusively in fluid mechanics?",
+        "options": ["Eulerian method", "Lagrangian method", "Neither Lagrangian nor Eulerian method", "Both Lagrangian and Eulerian methods"],
+        "correctOptionIndex": 0,
+        "explanation": "The Eulerian method is extensively used in fluid mechanics."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following method is most commonly used in fluid mechanics for analysis?",
+        "options": ["Eulerian Method", "Control volume analysis", "Lagrangian method", "None of the mentioned"],
+        "correctOptionIndex": 0,
+        "explanation": "The Eulerian method is most commonly used in fluid mechanics for analysis."
+      },
+      {
+        "id": "q16",
+        "text": "When is a fluid called turbulent?",
+        "options": ["High viscosity of fluid", "Reynolds number is greater than 2000", "Reynolds number is less than 2000", "The density of the fluid is low"],
+        "correctOptionIndex": 1,
+        "explanation": "A fluid is called turbulent when the Reynolds number is greater than 2000."
+      },
+      {
+        "id": "q17",
+        "text": "Which among the following is the standard symbol for Blake number?",
+        "options": ["ba", "b", "Bi", "Bl"],
+        "correctOptionIndex": 3,
+        "explanation": "The standard symbol for Blake number is Bl."
+      },
+      {
+        "id": "q18",
+        "text": "Stagnation point is the point in fluid mechanics where the velocity of the fluid at that point is _____",
+        "options": ["unity", "constant", "infinite", "zero"],
+        "correctOptionIndex": 3,
+        "explanation": "At a stagnation point, the velocity of the fluid is zero."
+      },
+      {
+        "id": "q19",
+        "text": "Which among the following is the standard symbol for Archimedes number?",
+        "options": ["Ar", "A", "a", "AR"],
+        "correctOptionIndex": 0,
+        "explanation": "The standard symbol for Archimedes number is Ar."
+      },
+      {
+        "id": "q20",
+        "text": "Which among the following is referred to as the temperature at a stagnation point in the flow of fluids in fluid mechanics and thermodynamics.",
+        "options": ["Absolute temperature", "Maximum temperature", "Stagnation temperature", "Hydraulic temperature"],
+        "correctOptionIndex": 2,
+        "explanation": "Stagnation temperature is the temperature at the stagnation point of the flow of fluids."
+      },
+      {
+        "id": "q21",
+        "text": "What is model testing?",
+        "options": ["Overall testing", "Function testing", "Partial testing", "Performance testing"],
+        "correctOptionIndex": 3,
+        "explanation": "Model testing is a performance testing used to study complex fluid dynamics."
+      },
+      {
+        "id": "q22",
+        "text": "When is the fluid called laminar?",
+        "options": ["Low viscosity", "The density of the fluid is high", "Reynolds number is greater than 2000", "Reynolds number is less than 2000"],
+        "correctOptionIndex": 3,
+        "explanation": "A fluid is called laminar when the Reynolds number is less than 2000."
+      },
+      {
+        "id": "q23",
+        "text": "Which among the following provides the third principle in fluid mechanics?",
+        "options": ["Conservation of Heat", "Conservation of volume", "Conservation of linear momentum", "Conservation of mass"],
+        "correctOptionIndex": 2,
+        "explanation": "The conservation of linear momentum is the third principle in fluid mechanics."
+      },
+      {
+        "id": "q24",
+        "text": "When a fluid is subjected to resistance, it undergoes a volumetric change due to __________",
+        "options": ["Cohesion", "Strain", "Compressibility", "Adhesion"],
+        "correctOptionIndex": 2,
+        "explanation": "Compressibility is a measure of relative change in volume of a fluid."
+      },
+      {
+        "id": "q25",
+        "text": "The compressible flow is assumed to be _____________",
+        "options": ["Adiabatic only", "Isentropic only", "Isentropic and adiabatic", "Polytropic"],
+        "correctOptionIndex": 1,
+        "explanation": "Compressible flow is assumed to be isentropic."
+      },
+      {
+        "id": "q26",
+        "text": "Principle of fluid mechanics works on the utilization of________",
+        "options": ["Velocity", "Accelerating mass", "Volume", "Work"],
+        "correctOptionIndex": 3,
+        "explanation": "The principle of fluid mechanics works on the utilization of useful work."
+      },
+      {
+        "id": "q27",
+        "text": "Open channel flow takes place _______",
+        "options": ["In a pump", "Within a cylindrical depth", "On a free surface", "In the pipe"],
+        "correctOptionIndex": 2,
+        "explanation": "Open channel flow takes place on a free surface."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following is a type of fluid based on viscosity?",
+        "options": ["Real Fluid", "Ideal Fluid", "Newtonian Fluid", "All of the mentioned"],
+        "correctOptionIndex": 3,
+        "explanation": "Real fluid, ideal fluid, and Newtonian fluid are types of fluids based on viscosity."
+      },
+      {
+        "id": "q29",
+        "text": "The viscous force the relative motion between the adjacent layers of a fluid in motion. Which of the following fits best in the sentence?",
+        "options": ["never affects", "may affect under certain conditions", "facilitates", "opposes"],
+        "correctOptionIndex": 3,
+        "explanation": "Viscous force opposes the relative motion between adjacent layers of a fluid."
+      },
+      {
+        "id": "q30",
+        "text": "Pressure intensity or force due to pressure gradient for fluid at rest is considered as which of the following kind of force?",
+        "options": ["Body force", "Force due to motion", "Surface force", "None of the mentioned"],
+        "correctOptionIndex": 2,
+        "explanation": "Pressure force is a surface force."
+      },
+      {
+        "id": "q31",
+        "text": "Pressure variation for compressible fluid is maximum for which of the following kind of process?",
+        "options": ["Adiabatic", "Quasi Static", "Isothermal", "None of the mentioned"],
+        "correctOptionIndex": 2,
+        "explanation": "Pressure variation for compressible fluid is maximum for isothermal process."
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following principle is used for calculating the centre of pressure?",
+        "options": ["Principle of balancing of momentum", "Principle of momentum", "Principle of conservation of energy", "None of the mentioned"],
+        "correctOptionIndex": 0,
+        "explanation": "The principle of balancing of momentum is used for calculating the centre of pressure."
+      },
+      {
+        "id": "q33",
+        "text": "Which of the following cannot be the value of absolute pressure of a fluid at any point?",
+        "options": ["0", "1.45 bar", "-1 bar", "24 bar"],
+        "correctOptionIndex": 2,
+        "explanation": "Absolute pressure cannot be negative."
+      },
+      {
+        "id": "q34",
+        "text": "When the body is completely or partially immersed in a fluid, how much its weight be distributed for it to be in stable equilibrium.",
+        "options": ["Is independent of weight distribution", "Around the lower part", "Around the upper part", "None of the mentioned"],
+        "correctOptionIndex": 1,
+        "explanation": "For stable equilibrium, the weight distribution should be around the lower part."
+      },
+      {
+        "id": "q35",
+        "text": "Which of the following equation must be perfunctorily satisfied while dealing with fluid flow problems?",
+        "options": ["Newton’s third law", "Law of conservation of momentum", "Continuity equation", "Newton’s second law"],
+        "correctOptionIndex": 2,
+        "explanation": "The continuity equation must be satisfied while dealing with fluid flow problems."
+      },
+      {
+        "id": "q36",
+        "text": "Which among the following is an assumption of Hagen-Poiseuille equation?",
+        "options": ["Fluid is uniform", "Fluid is laminar", "Fluid is turbulent", "Fluid is compressible"],
+        "correctOptionIndex": 1,
+        "explanation": "The Hagen-Poiseuille equation assumes that the fluid flow is laminar."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following is a formula for the friction factor of circular pipes?",
+        "options": ["Re/64", "16/Re", "64/Re", "Re/16"],
+        "correctOptionIndex": 2,
+        "explanation": "The formula for the friction factor of circular pipes is 64/Re."
+      },
+      {
+        "id": "q38",
+        "text": "Which among the following is not global parameters of fluid?",
+        "options": ["Mass flow rate", "Density", "Viscosity", "External diameter"],
+        "correctOptionIndex": 3,
+        "explanation": "External diameter is not a global parameter of fluid."
+      },
+      {
+        "id": "q39",
+        "text": "Which of the following is the mathematical technique used to predict physical parameters?",
+        "options": ["Dimensional analysis", "Temperature analysis", "Pressure analysis", "Combustion analysis"],
+        "correctOptionIndex": 0,
+        "explanation": "Dimensional analysis is used to predict physical parameters."
+      },
+      {
+        "id": "q40",
+        "text": "Which among the following have the same forces acting on them?",
+        "options": ["Dynamic similarity", "Geometric similarity", "Conditional similarity", "Kinematic similarity"],
+        "correctOptionIndex": 0,
+        "explanation": "Dynamic similarity has the same forces acting on them."
+      },
+      {
+        "id": "q41",
+        "text": "An open tank contains 1 m deep water with 50 cm depth of oil of specific gravity 0.8 above it. The intensity of pressure at the bottom of tank will be",
+        "options": ["4 kN/m²", "10 kN/m²", "12 kN/m²", "14 kN/m²"],
+        "correctOptionIndex": 3,
+        "explanation": "The pressure at the bottom of the tank is calculated by considering the depth and specific gravity of both water and oil."
+      },
+      {
+        "id": "q42",
+        "text": "The position of center of pressure on a plane surface immersed vertically in a static mass of fluid is",
+        "options": ["at the centroid of the submerged area", "always above the centroid of the area", "always below the centroid of the area", "none of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "The center of pressure is always below the centroid of the submerged area."
+      }
+    ]
+  }
+  

@@ -1,0 +1,897 @@
+{
+    "title": "English Proficiency Quiz",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 100,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "___________ I heard the news, I gave her a call.",
+        "options": [
+          "A. If",
+          "B. As soon as",
+          "C. Like",
+          "D. In case"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'As soon as I heard the news, I gave her a call.'"
+      },
+      {
+        "id": "q2",
+        "text": "They _________ New York at 2 o'clock tonight.",
+        "options": [
+          "A. will leave",
+          "B. are going to leave",
+          "C. are leaving",
+          "D. leave"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'They are leaving New York at 2 o'clock tonight.'"
+      },
+      {
+        "id": "q3",
+        "text": "The more __________ you speak, the more I will be able to understand you.",
+        "options": [
+          "A. slower",
+          "B. slowly",
+          "C. slow",
+          "D. in a slowly manner"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'The more slowly you speak, the more I will be able to understand you.'"
+      },
+      {
+        "id": "q4",
+        "text": "The principal hindered the police __________ the school premises without an order.",
+        "options": [
+          "A. from entering",
+          "B. entering",
+          "C. to enter",
+          "D. to have entered"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'The principal hindered the police from entering the school premises without an order.'"
+      },
+      {
+        "id": "q5",
+        "text": "What I love doing in my free time ___________",
+        "options": [
+          "A. I read books",
+          "B. is reading",
+          "C. is to read",
+          "D. is I read books"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'What I love doing in my free time is reading.'"
+      },
+      {
+        "id": "q6",
+        "text": "By the time we got home, the robbers _____________.",
+        "options": [
+          "A. left",
+          "B. had already left",
+          "C. leave",
+          "D. will have left"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'By the time we got home, the robbers had already left.'"
+      },
+      {
+        "id": "q7",
+        "text": "I __________ you a wristwatch for your birthday, but then I heard your mom already got you one. So, I bought you a scarf instead.",
+        "options": [
+          "A. bought",
+          "B. was buying",
+          "C. had bought",
+          "D. was going to buy"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'I was going to buy you a wristwatch for your birthday, but then I heard your mom already got you one. So, I bought you a scarf instead.'"
+      },
+      {
+        "id": "q8",
+        "text": "I have seen _______ audience in the room. I wonder who he was talking to.",
+        "options": [
+          "A. any",
+          "B. no",
+          "C. some",
+          "D. none"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'I have seen no audience in the room. I wonder who he was talking to.'"
+      },
+      {
+        "id": "q9",
+        "text": "Let me withdraw some money from the bank ___________ we come across something interesting in the bazaar.",
+        "options": [
+          "A. when",
+          "B. if",
+          "C. in case",
+          "D. unless"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'Let me withdraw some money from the bank in case we come across something interesting in the bazaar.'"
+      },
+      {
+        "id": "q10",
+        "text": "The teacher told me ___________ to my friends during the exam.",
+        "options": [
+          "A. not to talk",
+          "B. stop talking",
+          "C. to not talk",
+          "D. to don’t talk"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'The teacher told me not to talk to my friends during the exam.'"
+      },
+      {
+        "id": "q11",
+        "text": "She used to be shy when she was younger, __________?",
+        "options": [
+          "A. used she",
+          "B. does she",
+          "C. wasn't she",
+          "D. didn’t she"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'She used to be shy when she was younger, wasn't she?'"
+      },
+      {
+        "id": "q12",
+        "text": "I ___________ difficult to look after babies.",
+        "options": [
+          "A. find it",
+          "B. find to be",
+          "C. find it to being",
+          "D. find it being"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'I find it difficult to look after babies.'"
+      },
+      {
+        "id": "q13",
+        "text": "__________ her tireless effort to succeed in life, she still leads her life miserably.",
+        "options": [
+          "A. Although",
+          "B. Despite",
+          "C. However",
+          "D. In spite of the fact"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Despite her tireless effort to succeed in life, she still leads her life miserably.'"
+      },
+      {
+        "id": "q14",
+        "text": "If you wanted the truth, __________",
+        "options": [
+          "A. go ask herself.",
+          "B. you would search for a reliable source.",
+          "C. you shouldn’t have gone behind her back.",
+          "D. You will find it easily."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'If you wanted the truth, you would search for a reliable source.'"
+      },
+      {
+        "id": "q15",
+        "text": "______ do you think is responsible for this mess?",
+        "options": [
+          "A. Why",
+          "B. Whom",
+          "C. Who",
+          "D. Which"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'Who do you think is responsible for this mess?'"
+      },
+      {
+        "id": "q16",
+        "text": "A: I am wearing sweet-smelling perfume. B: ________________________",
+        "options": [
+          "A. So do I",
+          "B. I do either",
+          "C. So was I",
+          "D. So am I"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'So am I.'"
+      },
+      {
+        "id": "q17",
+        "text": "I was rehearsing the music when I __________ the explosion.",
+        "options": [
+          "A. heard",
+          "B. was hearing",
+          "C. had heard",
+          "D. hear"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'I was rehearsing the music when I heard the explosion.'"
+      },
+      {
+        "id": "q18",
+        "text": "She ____________ by her own uncle when she was 9.",
+        "options": [
+          "A. raped",
+          "B. has been raped",
+          "C. was been raped",
+          "D. was raped"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'She was raped by her own uncle when she was 9.'"
+      },
+      {
+        "id": "q19",
+        "text": "You __________ furious. I haven’t seen you speaking like this before.",
+        "options": [
+          "A. might be",
+          "B. can be",
+          "C. should have been",
+          "D. must be"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'You must be furious. I haven’t seen you speaking like this before.'"
+      },
+      {
+        "id": "q20",
+        "text": "You shouldn’t let your kids _________ in this pool. The water hasn’t been changed for the past six months.",
+        "options": [
+          "A. swim",
+          "B. to swim",
+          "C. to swimming",
+          "D. to swam"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'You shouldn’t let your kids swim in this pool. The water hasn’t been changed for the past six months.'"
+      },
+      {
+        "id": "q21",
+        "text": "I remember _________ to this same place before.",
+        "options": [
+          "A. to come",
+          "B. I will come",
+          "C. to have come",
+          "D. coming"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'I remember coming to this same place before.'"
+      },
+      {
+        "id": "q22",
+        "text": "Who are you envious _______ among your friends?",
+        "options": [
+          "A. at",
+          "B. of",
+          "C. in",
+          "D. with"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Who are you envious of among your friends?'"
+      },
+      {
+        "id": "q23",
+        "text": "A: Why have you bought all these threads? B: I intend ___________ sweaters.",
+        "options": [
+          "A. I will make",
+          "B. to make",
+          "C. to have made",
+          "D. to making"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'I intend to make sweaters.'"
+      },
+      {
+        "id": "q24",
+        "text": "I feel cold. It’s high time I ______ some tea.",
+        "options": [
+          "A. drank",
+          "B. drink",
+          "C. would drink",
+          "D. have drunk"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'I feel cold. It’s high time I drank some tea.'"
+      },
+      {
+        "id": "q25",
+        "text": "One-third of the population here __________ increased its income in the past three years.",
+        "options": [
+          "A. has",
+          "B. have",
+          "C. has been",
+          "D. have been"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'One-third of the population here has increased its income in the past three years.'"
+      },
+      {
+        "id": "q26",
+        "text": "Excuse me, I ____________ if you can help me.",
+        "options": [
+          "A. expect",
+          "B. hope",
+          "C. believe",
+          "D. wonder"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'Excuse me, I wonder if you can help me.'"
+      },
+      {
+        "id": "q27",
+        "text": "The moral of this story is: you mustn't _________ children for the mistakes of their parents.",
+        "options": [
+          "A. reprieve",
+          "B. reproach",
+          "C. repeal",
+          "D. reject"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'The moral of this story is: you mustn't reproach children for the mistakes of their parents.'"
+      },
+      {
+        "id": "q28",
+        "text": "The corporation expects only ___________ increases in sales next year despite a yearlong effort to revive its retailing business.",
+        "options": [
+          "A. predictable",
+          "B. dynamic",
+          "C. expanding",
+          "D. slight"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'The corporation expects only slight increases in sales next year despite a yearlong effort to revive its retailing business.'"
+      },
+      {
+        "id": "q29",
+        "text": "There are many __________ of jobs in the manufacturing and agriculture sector right now.",
+        "options": [
+          "A. sorts",
+          "B. kinds",
+          "C. brands",
+          "D. forms"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'There are many kinds of jobs in the manufacturing and agriculture sector right now.'"
+      },
+      {
+        "id": "q30",
+        "text": "Helen and her father had several conversations about her decision, but it usually ______ up with a lot of arguments.",
+        "options": [
+          "A. concluded",
+          "B. ended",
+          "C. terminated",
+          "D. lasted"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Helen and her father had several conversations about her decision, but it usually ended up with a lot of arguments.'"
+      },
+      {
+        "id": "q31",
+        "text": "The movie was very shocking because it is ___________ a true story that took place in our neighboring state.",
+        "options": [
+          "A. based through",
+          "B. based on",
+          "C. found through",
+          "D. coming from"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'The movie was very shocking because it is based on a true story that took place in our neighboring state.'"
+      },
+      {
+        "id": "q32",
+        "text": "There's a huge ___________ in the local paper about the special offers available in the store this weekend.",
+        "options": [
+          "A. announcement",
+          "B. display",
+          "C. notice",
+          "D. advertisement"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'There's a huge advertisement in the local paper about the special offers available in the store this weekend.'"
+      },
+      {
+        "id": "q33",
+        "text": "We waited one hour for the main dish to ___________ and then it was the wrong order.",
+        "options": [
+          "A. arrive",
+          "B. reaching",
+          "C. deliver",
+          "D. send"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'We waited one hour for the main dish to arrive and then it was the wrong order.'"
+      },
+      {
+        "id": "q34",
+        "text": "As always, his latest play has been a huge success and all the tickets are _____ until August.",
+        "options": [
+          "A. taken out",
+          "B. sold out",
+          "C. put out",
+          "D. bought out"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'As always, his latest play has been a huge success and all the tickets are sold out until August.'"
+      },
+      {
+        "id": "q35",
+        "text": "Can you take this money to the bank and make a ____________ for me?",
+        "options": [
+          "A. loan",
+          "B. deposit",
+          "C. transaction",
+          "D. withdrawal"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Can you take this money to the bank and make a deposit for me?'"
+      },
+      {
+        "id": "q36",
+        "text": "My family is very excited because my brother ____________ tomorrow!",
+        "options": [
+          "A. will get an award",
+          "B. is going to get an award",
+          "C. will be get an award",
+          "D. is getting an award"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'My family is very excited because my brother is going to get an award tomorrow!'"
+      },
+      {
+        "id": "q37",
+        "text": "Neither the students nor the teacher ___________ to smoke in the classroom.",
+        "options": [
+          "A. is allowed",
+          "B. allow",
+          "C. have been allowed",
+          "D. allows"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'Neither the students nor the teacher is allowed to smoke in the classroom.'"
+      },
+      {
+        "id": "q38",
+        "text": "No one but nurses and doctors ________ the fact that the child will die of cancer.",
+        "options": [
+          "A. knew",
+          "B. have known",
+          "C. knows",
+          "D. know"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'No one but nurses and doctors knows the fact that the child will die of cancer.'"
+      },
+      {
+        "id": "q39",
+        "text": "Early to bed and early to rise _________ a man, healthy, wealthy, and wise.",
+        "options": [
+          "A. make",
+          "B. have made",
+          "C. is made",
+          "D. makes"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'Early to bed and early to rise makes a man, healthy, wealthy, and wise.'"
+      },
+      {
+        "id": "q40",
+        "text": "I think he is ill, send him __________ a doctor.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. with",
+          "D. in"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'I think he is ill, send him for a doctor.'"
+      },
+      {
+        "id": "q41",
+        "text": "Business letters _________ yesterday. They __________ to the post office immediately.",
+        "options": [
+          "A. answered / take",
+          "B. were answered / were taken",
+          "C. were answered / took",
+          "D. answered / took"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Business letters were answered yesterday. They were taken to the post office immediately.'"
+      },
+      {
+        "id": "q42",
+        "text": "A: 'Are you going to the exhibition center next week?' B: 'No, but I wish I ____________.'",
+        "options": [
+          "A. had",
+          "B. did",
+          "C. am",
+          "D. were"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'No, but I wish I did.'"
+      },
+      {
+        "id": "q43",
+        "text": "It was raining heavily yesterday, so they ____________ out.",
+        "options": [
+          "A. did not go",
+          "B. did not went",
+          "C. would not go",
+          "D. would not gone"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'It was raining heavily yesterday, so they did not go out.'"
+      },
+      {
+        "id": "q44",
+        "text": "The number of friends and family members at the party ________ amazing.",
+        "options": [
+          "A. was",
+          "B. were",
+          "C. had",
+          "D. have had"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'The number of friends and family members at the party was amazing.'"
+      },
+      {
+        "id": "q45",
+        "text": "First he _______ as a salesman, then as a night clerk, and after that he quit his job and became a writer.",
+        "options": [
+          "A. worked",
+          "B. had worked",
+          "C. has worked",
+          "D. was worked"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'First he worked as a salesman, then as a night clerk, and after that he quit his job and became a writer.'"
+      },
+      {
+        "id": "q46",
+        "text": "__________ do you like to do on the weekends?",
+        "options": [
+          "A. How",
+          "B. What",
+          "C. Who",
+          "D. Where"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'What do you like to do on the weekends?'"
+      },
+      {
+        "id": "q47",
+        "text": "They have all been friends ________ their first match as a team.",
+        "options": [
+          "A. since",
+          "B. for",
+          "C. from",
+          "D. during"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'They have all been friends since their first match as a team.'"
+      },
+      {
+        "id": "q48",
+        "text": "__________ his friends speaks any English.",
+        "options": [
+          "A. Both of",
+          "B. Neither of",
+          "C. Some of",
+          "D. Many of"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Neither of his friends speaks any English.'"
+      },
+      {
+        "id": "q49",
+        "text": "There is _________ I need to do tomorrow afternoon.",
+        "options": [
+          "A. any",
+          "B. anything",
+          "C. yet",
+          "D. something"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'There is something I need to do tomorrow afternoon.'"
+      },
+      {
+        "id": "q50",
+        "text": "If you have eaten a banana in the last 2-3 days and __________ a fever followed by a skin infection, you should seek urgent medical attention!",
+        "options": [
+          "A. come across",
+          "B. come down with",
+          "C. come up with",
+          "D. come out with"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'If you have eaten a banana in the last 2-3 days and come down with a fever followed by a skin infection, you should seek urgent medical attention!'"
+      },
+      {
+        "id": "q51",
+        "text": "“It’s time I helped my mother.” This is equivalent to:",
+        "options": [
+          "A. I have helped my mother",
+          "B. I helped my mother",
+          "C. I still don’t help my mother",
+          "D. I am not helped my mother"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'It’s time I helped my mother.'"
+      },
+      {
+        "id": "q52",
+        "text": "I wish they __________ the entrance examination. They studied Big Bang Theory.",
+        "options": [
+          "A. wouldn’t pass",
+          "B. hadn’t passed",
+          "C. passed",
+          "D. had passed"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'I wish they hadn’t passed the entrance examination. They studied Big Bang Theory.'"
+      },
+      {
+        "id": "q53",
+        "text": "We usually write new words in my vocabulary book ________ we can find them easily.",
+        "options": [
+          "A. so that",
+          "B. in order that",
+          "C. in order to",
+          "D. so as to"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'We usually write new words in my vocabulary book so that we can find them easily.'"
+      },
+      {
+        "id": "q54",
+        "text": "You haven’t done homework since September, so you are too _____________.",
+        "options": [
+          "A. careless",
+          "B. careful",
+          "C. useless",
+          "D. hopeful"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'You haven’t done homework since September, so you are too careless.'"
+      },
+      {
+        "id": "q55",
+        "text": "The milk which was in the bottle was sour. This is the same as:",
+        "options": [
+          "A. Some bottle of the milk was sour.",
+          "B. None of the bottle of milk was sour.",
+          "C. All of the bottle of milk was sour.",
+          "D. One bottle of milk was sour."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'One bottle of milk was sour.'"
+      },
+      {
+        "id": "q56",
+        "text": "Waitress: Have you ordered? ______________",
+        "options": [
+          "A. Have you?",
+          "B. Haven’t you?",
+          "C. Didn’t you?",
+          "D. Would you?"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Haven’t you?'"
+      },
+      {
+        "id": "q57",
+        "text": "Sport is ______________ in many schools, but it is compulsory here.",
+        "options": [
+          "A. operational",
+          "B. optional",
+          "C. professional",
+          "D. practical"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Sport is optional in many schools, but it is compulsory here.'"
+      },
+      {
+        "id": "q58",
+        "text": "When the time he graduates, he ____________ marry his classmate.",
+        "options": [
+          "A. will be",
+          "B. is going to",
+          "C. will have been",
+          "D. has been"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'When the time he graduates, he is going to marry his classmate.'"
+      },
+      {
+        "id": "q59",
+        "text": "________ slowly he drives, he has an accident.",
+        "options": [
+          "A. Despite",
+          "B. However",
+          "C. Because",
+          "D. Though"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'However slowly he drives, he has an accident.'"
+      },
+      {
+        "id": "q60",
+        "text": "By next year this time, they _______ a university. They have studied harder.",
+        "options": [
+          "A. will join",
+          "B. join",
+          "C. will have joined",
+          "D. will be joined"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'By next year this time, they will have joined a university. They have studied harder.'"
+      },
+      {
+        "id": "q61",
+        "text": "Sorry to say, she had stopped _______ alcohol because she had a headache.",
+        "options": [
+          "A. drinking",
+          "B. to drink",
+          "C. drunk",
+          "D. to drinking"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'Sorry to say, she had stopped drinking alcohol because she had a headache.'"
+      },
+      {
+        "id": "q62",
+        "text": "The young boys are late to school today. They _________ a school bus.",
+        "options": [
+          "A. must have left out",
+          "B. may not leave out",
+          "C. can’t leave out",
+          "D. might not have left out"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'The young boys are late to school today. They might not have left out a school bus.'"
+      },
+      {
+        "id": "q63",
+        "text": "His accent is difficult to understand, but a few students _______ understand what he wants.",
+        "options": [
+          "A. is able to",
+          "B. could",
+          "C. are able to",
+          "D. can"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'His accent is difficult to understand, but a few students are able to understand what he wants.'"
+      },
+      {
+        "id": "q64",
+        "text": "If any wrong thing comes with this plan, ________ responsible.",
+        "options": [
+          "A. would you have held",
+          "B. wouldn’t you hold",
+          "C. would you hold",
+          "D. will you hold"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'If any wrong thing comes with this plan, will you hold responsible.'"
+      },
+      {
+        "id": "q65",
+        "text": "______ was the road that they were almost late for school.",
+        "options": [
+          "A. As crowded",
+          "B. Too crowded",
+          "C. Very crowded",
+          "D. So crowded"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'So crowded was the road that they were almost late for school.'"
+      },
+      {
+        "id": "q66",
+        "text": "Each of us ______ hold up those affected by drought. It is not humanistic to leave them to migrate.",
+        "options": [
+          "A. can",
+          "B. will",
+          "C. may",
+          "D. must"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'Each of us must hold up those affected by drought. It is not humanistic to leave them to migrate.'"
+      },
+      {
+        "id": "q67",
+        "text": "My wallet ___________ out of my pocket before I sat down. No one helped to find it.",
+        "options": [
+          "A. has fallen",
+          "B. had fallen",
+          "C. has been falling",
+          "D. had been falling"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'My wallet had fallen out of my pocket before I sat down. No one helped to find it.'"
+      },
+      {
+        "id": "q68",
+        "text": "Direct speech: She said, “Oh no! I missed the exam.” Indirect Speech: __________________________________.",
+        "options": [
+          "A. She exclaimed with sorrow that I had missed the exam.",
+          "B. She exclaimed with sorrow that she missed the exam.",
+          "C. She exclaimed with sorrow that I missed the exam.",
+          "D. She exclaimed with sorrow that she had missed the exam."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'She exclaimed with sorrow that she had missed the exam.'"
+      },
+      {
+        "id": "q69",
+        "text": "I can’t open my house. I ____________ my key.",
+        "options": [
+          "A. lost",
+          "B. had lost",
+          "C. have lost",
+          "D. loss"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'I can’t open my house. I have lost my key.'"
+      },
+      {
+        "id": "q70",
+        "text": "We can’t release him____ he completes the assignment.",
+        "options": [
+          "A. if",
+          "B. when",
+          "C. unless",
+          "D. in case"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'We can’t release him unless he completes the assignment.'"
+      },
+      {
+        "id": "q71",
+        "text": "He lost his job six months ago and he hasn’t found another one ____________.",
+        "options": [
+          "A. yet",
+          "B. now",
+          "C. still",
+          "D. just"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'He lost his job six months ago and he hasn’t found another one yet.'"
+      },
+      {
+        "id": "q72",
+        "text": "In my life, I ___________ money counted in four digits.",
+        "options": [
+          "A. have never had",
+          "B. hadn’t",
+          "C. am never having",
+          "D. haven’t"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'In my life, I have never had money counted in four digits.'"
+      },
+      {
+        "id": "q73",
+        "text": "Look! She is bleeding, I think she ________ her fingers.",
+        "options": [
+          "A. cut",
+          "B. was cut",
+          "C. had cut",
+          "D. has cut"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'Look! She is bleeding, I think she has cut her fingers.'"
+      },
+      {
+        "id": "q74",
+        "text": "They were fun and their eyes were full of tears due to laughing so much. The film they saw yesterday was so _______.",
+        "options": [
+          "A. comedic",
+          "B. tragic",
+          "C. serious",
+          "D. boring"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'They were fun and their eyes were full of tears due to laughing so much. The film they saw yesterday was so comedic.'"
+      }
+    ]
+  }
+  

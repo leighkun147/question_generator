@@ -1,0 +1,165 @@
+{
+    "title": "Physics Quiz",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q8",
+        "text": "Which one of the following scales allows addition, subtraction, multiplication, and division?",
+        "options": [
+          "A. Nominal scale",
+          "B. Ratio scale",
+          "C. Ordinal scale",
+          "D. Interval scale"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The ratio scale allows addition, subtraction, multiplication, and division."
+      },
+      {
+        "id": "q9",
+        "text": "Which one of the following is NOT a fundamental physical quantity?",
+        "options": [
+          "A. Temperature",
+          "B. Density",
+          "C. Time",
+          "D. Mass"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Density is not a fundamental physical quantity."
+      },
+      {
+        "id": "q10",
+        "text": "The SI standard of time is based on:",
+        "options": [
+          "A. The daily rotation of the Earth",
+          "B. The yearly revolution of the Earth about the sun",
+          "C. 9 192 631 770 times the period of vibration of radiation from the cesium-133 atom.",
+          "D. A precision pendulum clock"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The SI standard of time is based on 9 192 631 770 times the period of vibration of radiation from the cesium-133 atom."
+      },
+      {
+        "id": "q11",
+        "text": "Which one of the following is a derived SI unit?",
+        "options": [
+          "A. Second",
+          "B. Joule",
+          "C. Kilogram",
+          "D. Kelvin"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Joule is a derived SI unit."
+      },
+      {
+        "id": "q12",
+        "text": "A nanosecond is:",
+        "options": [
+          "A. 10⁹ s",
+          "B. 10⁻⁹ s",
+          "C. 10⁻⁶ s",
+          "D. 10⁻¹² s"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A nanosecond is 10⁻⁹ seconds."
+      },
+      {
+        "id": "q13",
+        "text": "Which one of the following methods provides a more reliable measurement of time in daily life activities?",
+        "options": [
+          "A. Looking at the rotation of stars in the sky",
+          "B. Using a digital watch",
+          "C. Looking at the position of shadows of trees",
+          "D. Looking at the position of the sun in the sky"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Using a digital watch provides a more reliable measurement of time in daily life activities."
+      },
+      {
+        "id": "q14",
+        "text": "Which one of the following pairs of physical quantities has the same unit?",
+        "options": [
+          "A. Displacement and distance",
+          "B. Mass and force",
+          "C. Speed and acceleration",
+          "D. Volume and area"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Displacement and distance have the same unit."
+      },
+      {
+        "id": "q15",
+        "text": "How many minutes is 3 hours + 10 minutes + 120 seconds?",
+        "options": [
+          "A. 182 min",
+          "B. 202 min",
+          "C. 212 min",
+          "D. 192 min"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "3 hours + 10 minutes + 120 seconds equals 192 minutes."
+      },
+      {
+        "id": "q16",
+        "text": "If the masses of bodies A, B, and C are 2 tons, 100 kg, and 1 kg respectively, then the total mass of the bodies is:",
+        "options": [
+          "A. 221 kg",
+          "B. 2101 kg",
+          "C. 2011 kg",
+          "D. 2001 kg"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The total mass of the bodies is 2101 kg."
+      },
+      {
+        "id": "q17",
+        "text": "Why are fundamental physical quantities different from derived physical quantities?",
+        "options": [
+          "A. Fundamental physical quantities are derived from derived physical quantities.",
+          "B. Derived physical quantities are derived from fundamental physical quantities.",
+          "C. Derived and fundamental physical quantities have no relation.",
+          "D. All are answers"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Derived physical quantities are derived from fundamental physical quantities."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following would describe a length that is 2.0×10⁻³ of a meter?",
+        "options": [
+          "A. 2.0 km",
+          "B. 2.0 cm",
+          "C. 2.0 mm",
+          "D. 2.0 µm"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A length that is 2.0×10⁻³ of a meter is 2.0 mm."
+      },
+      {
+        "id": "q19",
+        "text": "Which quantity is a vector?",
+        "options": [
+          "A. Energy",
+          "B. Force",
+          "C. Speed",
+          "D. Time"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Force is a vector quantity."
+      },
+      {
+        "id": "q20",
+        "text": "Which one of the following lists is a set of scalar quantities?",
+        "options": [
+          "A. Length, force, time",
+          "B. Length, mass, time",
+          "C. Length, force, acceleration",
+          "D. Length, force, mass"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Length, mass, and time are scalar quantities."
+      }
+    ]
+  }
+  

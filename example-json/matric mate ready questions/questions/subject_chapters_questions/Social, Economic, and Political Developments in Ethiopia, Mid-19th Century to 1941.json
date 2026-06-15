@@ -1,0 +1,127 @@
+{
+    "title": "Social, Economic and Political in Ethiopia",
+    "duration": 60,
+    "numberOfQuestions": 10,
+    "questions": [
+        {
+            "id": "q1",
+            "text": "In May 1936, Emperor Haile Selassie left Ethiopia for _______________.",
+            "options": [
+                "France",
+                "Great Britain",
+                "Switzerland",
+                "Italy"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Emperor Haile Selassie went into exile in Switzerland in May 1936."
+        },
+        {
+            "id": "q2",
+            "text": "__________ was the commander of British forces that came from Kenya in 1941.",
+            "options": [
+                "General Charles de Gaulle",
+                "General Dwight Eisenhower",
+                "General William Platt",
+                "General Bernard Montgomery"
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "General William Platt commanded the British forces from Kenya in 1941."
+        },
+        {
+            "id": "q3",
+            "text": "The first Viceroy of the Italian East African Empire was _______________.",
+            "options": [
+                "Pietro Badoglio",
+                "Rodolfo Graziani",
+                "Benito Mussolini",
+                "Italo Balbo"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Rodolfo Graziani served as the first Viceroy of the Italian East African Empire."
+        },
+        {
+            "id": "q4",
+            "text": "__________ was an Ethiopian who fought against Italian troops in Italy during World War II.",
+            "options": [
+                "Belay Zeleke",
+                "Abebe Aregai",
+                "Zerai Deres",
+                "Ras Desta Damtew"
+            ],
+            "correctOptionIndex": 3,
+            "explanation": "Ras Desta Damtew fought against Italian troops in Italy during World War II."
+        },
+        {
+            "id": "q5",
+            "text": "In 1937, __________ and __________ tried to assassinate Graziani in Addis Ababa.",
+            "options": [
+                "Zerai Deres & Belay Zeleke",
+                "Abraham Deboch & Moges Asgedom",
+                "Ras Imru & Lij Iyasu",
+                "Tafari Makonnen & Ras Kassa"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Abraham Deboch and Moges Asgedom attempted to assassinate Graziani in Addis Ababa in 1937."
+        },
+        {
+            "id": "q6",
+            "text": "What was the primary cause of the power struggle among Ethiopian ruling elites from 1906 until the Italian invasion?",
+            "options": [
+                "Conflict over succession to the throne",
+                "Disputes with European colonial powers",
+                "Religious differences",
+                "Trade disagreements with neighboring countries"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "The main cause of power struggles among Ethiopian ruling elites during this period was conflict over succession to the throne."
+        },
+        {
+            "id": "q7",
+            "text": "What was one of the strengths of Lij Iyasu?",
+            "options": [
+                "His ability to unite Ethiopian provinces",
+                "His diplomatic skills in dealing with foreign powers",
+                "His strong support from the Ethiopian Orthodox Church",
+                "His modern administrative reforms"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "One of Lij Iyasu's main strengths was his diplomatic skills in dealing with foreign powers."
+        },
+        {
+            "id": "q8",
+            "text": "What was one of the weaknesses of Lij Iyasu?",
+            "options": [
+                "His refusal to modernize Ethiopia",
+                "His lack of support from the nobility and church",
+                "His unwillingness to resist European colonization",
+                "His dependence on British military aid"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "A significant weakness of Lij Iyasu was his lack of support from the nobility and church."
+        },
+        {
+            "id": "q9",
+            "text": "What was one of the key political events before Italy's second aggression?",
+            "options": [
+                "Ethiopia signed an alliance with Germany",
+                "Emperor Haile Selassie's efforts to modernize the military",
+                "Ethiopia became a member of the United Nations",
+                "The fall of the Ethiopian monarchy"
+            ],
+            "correctOptionIndex": 1,
+            "explanation": "Emperor Haile Selassie's efforts to modernize the military was a key political event before Italy's second aggression."
+        },
+        {
+            "id": "q10",
+            "text": "What was a major challenge for Ethiopia prior to Italy's second aggression?",
+            "options": [
+                "Internal political conflicts and weak military preparedness",
+                "Strong military alliances with Britain and France",
+                "A period of complete peace and stability",
+                "Ethiopia's control over Italian territories"
+            ],
+            "correctOptionIndex": 0,
+            "explanation": "A major challenge for Ethiopia prior to Italy's second aggression was internal political conflicts and weak military preparedness."
+        }
+    ]
+}

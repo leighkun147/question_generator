@@ -1,0 +1,85 @@
+{
+    "title": "Introduction of Macroeconomics",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 11,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The labour force consists of all those:",
+        "options": ["Who is fit for work?", "Who are willing to work", "Who are available for work", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The labour force includes all individuals who are fit, willing, and available to work."
+      },
+      {
+        "id": "q2",
+        "text": "The general goals of macroeconomic policy are:",
+        "options": ["High rate of economic growth", "The rule of the law", "Price instability", "All"],
+        "correctOptionIndex": 0,
+        "explanation": "The primary goal of macroeconomic policy is to achieve a high rate of economic growth."
+      },
+      {
+        "id": "q3",
+        "text": "If the national economy is closed (autarky), i.e., a country has no interaction with the rest of the world, then:",
+        "options": ["GNP > GDP", "GNP < GDP", "GNP = GDP", "All"],
+        "correctOptionIndex": 2,
+        "explanation": "In a closed economy, GNP equals GDP because there are no income flows from or to other countries."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following examples of structural unemployment is/are correct?",
+        "options": ["A civil engineering graduate is looking for a job at a clinic.", "A student immediately after graduation", "An agricultural graduate looking for a job at 'Piassa'", "A and C."],
+        "correctOptionIndex": 3,
+        "explanation": "Both A and C are examples of structural unemployment due to mismatched skills."
+      },
+      {
+        "id": "q5",
+        "text": "This is a situation where 'too much money' chases 'too few goods.'",
+        "options": ["Supply side inflation", "Cost-push inflation", "Demand-pull inflation", "All"],
+        "correctOptionIndex": 2,
+        "explanation": "Demand-pull inflation occurs when demand exceeds supply, leading to rising prices."
+      },
+      {
+        "id": "q6",
+        "text": "Define macroeconomics.",
+        "options": ["The study of the overall economy, including growth, inflation, and unemployment.", "The study of individual markets and consumer behavior.", "The analysis of business strategies and marketing.", "The study of small-scale industries only."],
+        "correctOptionIndex": 0,
+        "explanation": "Macroeconomics is the study of the overall economy, focusing on aggregate indicators."
+      },
+      {
+        "id": "q7",
+        "text": "Explain the general goals of macroeconomic policy.",
+        "options": ["Economic growth, full employment, price stability, and balance of payments stability.", "Only increasing national wealth.", "Reducing the number of businesses.", "None of the above."],
+        "correctOptionIndex": 0,
+        "explanation": "The general goals of macroeconomic policy include promoting growth, full employment, price stability, and balance of payments stability."
+      },
+      {
+        "id": "q8",
+        "text": "Discuss the difference between GDP and GNP.",
+        "options": ["GDP measures the value of goods and services produced within a country, while GNP includes income earned by residents abroad.", "GDP is always greater than GNP.", "GNP includes only domestic production.", "There is no difference between GDP and GNP."],
+        "correctOptionIndex": 0,
+        "explanation": "GDP focuses on domestic production, while GNP accounts for income earned by residents from abroad."
+      },
+      {
+        "id": "q9",
+        "text": "Do you think, in a closed economy, GDP and GNP are equal? Justify.",
+        "options": ["Yes, because there is no income flow from or to other countries.", "No, because GDP includes foreign investments.", "No, because GNP excludes production.", "Yes, because all economies are closed."],
+        "correctOptionIndex": 0,
+        "explanation": "In a closed economy, GDP and GNP are equal due to the absence of international income flows."
+      },
+      {
+        "id": "q10",
+        "text": "Explain the concepts of frictional, structural, and cyclical unemployment with the help of examples.",
+        "options": ["Frictional unemployment occurs when workers transition between jobs, structural unemployment results from mismatched skills, and cyclical unemployment arises from economic downturns.", "Frictional unemployment is permanent.", "Structural unemployment happens only in developing countries.", "Cyclical unemployment occurs only due to government policies."],
+        "correctOptionIndex": 0,
+        "explanation": "Frictional unemployment is temporary, structural unemployment arises from skill mismatches, and cyclical unemployment is linked to economic cycles."
+      },
+      {
+        "id": "q11",
+        "text": "Explain the concept of inflation. In particular, differentiate between demand-pull inflation and cost-push inflation.",
+        "options": ["Inflation is the general rise in prices; demand-pull inflation results from high demand, while cost-push inflation is caused by rising production costs.", "Inflation only happens when the currency loses value.", "Demand-pull inflation and cost-push inflation are the same.", "Inflation only affects luxury goods."],
+        "correctOptionIndex": 0,
+        "explanation ": "Inflation refers to the overall increase in prices; demand-pull inflation occurs when demand exceeds supply, while cost-push inflation is driven by rising costs of production." 
+      }
+    ]
+  }

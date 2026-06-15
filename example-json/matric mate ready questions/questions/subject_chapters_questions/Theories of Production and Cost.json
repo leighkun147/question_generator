@@ -1,0 +1,106 @@
+{
+    "title": "Theories of Production and Cost",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 14,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is a factor of production?",
+        "options": ["Land.", "Labor.", "Capital.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options listed (land, labor, and capital) are factors of production."
+      },
+      {
+        "id": "q2",
+        "text": "In the third stage of production:",
+        "options": ["Marginal product is negative.", "Marginal product is positive.", "A rational firm prefers to operate.", "All of the above."],
+        "correctOptionIndex": 0,
+        "explanation": "In the third stage of production, marginal product is negative."
+      },
+      {
+        "id": "q3",
+        "text": "Technological progress:",
+        "options": ["Shifts the isoquants inward.", "Shifts the production function outward.", "Reduces the cost of production.", "All of the above."],
+        "correctOptionIndex": 3,
+        "explanation": "Technological progress can shift isoquants inward, shift the production function outward, and reduce production costs."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following is true?",
+        "options": ["Total cost is the sum of total fixed cost and total variable cost.", "Total cost is the product of total fixed cost and total variable cost.", "Fixed cost increases as output increases.", "All of the above."],
+        "correctOptionIndex": 0,
+        "explanation": "Total cost is indeed the sum of total fixed cost and total variable cost."
+      },
+      {
+        "id": "q5",
+        "text": "All of the following curves are 'U' shaped except:",
+        "options": ["The AVC curve.", "The AFC curve.", "The ATC curve.", "The MC curve."],
+        "correctOptionIndex": 1,
+        "explanation": "The Average Fixed Cost (AFC) curve is not U-shaped; it continuously declines as output increases."
+      },
+      {
+        "id": "q6",
+        "text": "What is the shape of the total product curve? Why?",
+        "options": ["A straight line upward.", "An upward-sloping curve with an increasing slope.", "An upward-sloping curve with a decreasing slope.", "A U-shaped curve."],
+        "correctOptionIndex": 2,
+        "explanation": "The total product curve is typically an upward-sloping curve with a decreasing slope due to diminishing returns."
+      },
+      {
+        "id": "q7",
+        "text": "What is the relationship between the Average Product (AP) and Marginal Product (MP)?",
+        "options": ["When MP > AP, AP is increasing.", "When AP > MP, AP is increasing.", "AP and MP are always equal.", "AP and MP do not affect each other."],
+        "correctOptionIndex": 0,
+        "explanation": "When marginal product exceeds average product, the average product is increasing."
+      },
+      {
+        "id": "q8",
+        "text": "What is the law of diminishing returns? How is it reflected in the shape of the TP curve?",
+        "options": ["As more of a variable input is added to a fixed input, total product will continue to increase at an increasing rate.", "As more of a variable input is added to a fixed input, total product will increase at a decreasing rate.", "As more of a variable input is added to a fixed input, total product will eventually decrease.", "Total product will always remain constant."],
+        "correctOptionIndex": 1,
+        "explanation": "The law of diminishing returns states that as more of a variable input is added to a fixed input, total product will increase at a decreasing rate."
+      },
+      {
+        "id": "q9",
+        "text": "How is the law of diminishing returns reflected in the shape of the TP curve?",
+        "options": ["Initially rises at an increasing rate, then at a decreasing rate, and finally decreases.", "Always rises at a constant rate.", "Rises in a straight line.", "Remains flat throughout production."],
+        "correctOptionIndex": 0,
+        "explanation": "The TP curve typically rises at an increasing rate initially, then at a decreasing rate, and may eventually decline."
+      },
+      {
+        "id": "q10",
+        "text": "How is the law of diminishing returns reflected in the shape of the MP curve?",
+        "options": ["Initially rises, then falls, and eventually becomes negative.", "Always rises.", "Falls and then levels off.", "Remains constant."],
+        "correctOptionIndex": 0,
+        "explanation": "The MP curve typically rises initially, then falls, and can become negative as diminishing returns set in."
+      },
+      {
+        "id": "q11",
+        "text": "What is the relationship between the stages of production and the law of diminishing returns?",
+        "options": ["Increasing returns, diminishing returns, and negative returns.", "Increasing returns, constant returns, and negative returns.", "Only diminishing returns.", "Only increasing returns."],
+        "correctOptionIndex": 0,
+        "explanation": "The stages of production are classified as increasing returns, diminishing returns, and negative returns."
+      },
+      {
+        "id": "q12",
+        "text": "What does an isoquant refer to? What are its characteristics?",
+   "options": ["A curve showing different combinations of inputs that result in the same level of output.", "A curve showing different outputs produced by a single combination of inputs.", "A straight line that shows the relationship between price and quantity.", "A curve showing the increase in total product as inputs increase."],
+        "correctOptionIndex": 0,
+        "explanation": "An isoquant represents different combinations of inputs that yield the same level of output."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following is a characteristic of an isoquant?",
+        "options": ["Isoquants slope upwards from left to right.", "Isoquants never intersect.", "Isoquants are always straight lines.", "Isoquants always lie below the origin."],
+        "correctOptionIndex": 1,
+        "explanation": "Isoquants never intersect, as each represents a different level of output."
+      },
+      {
+        "id": "q14",
+        "text": "If the marginal cost of production is greater than the average variable cost, do you know whether the average variable cost is increasing or decreasing? Explain.",
+        "options": ["The AVC is increasing.", "The AVC is decreasing.", "The AVC is constant.", "The AVC is at its minimum."],
+        "correctOptionIndex": 0,
+        "explanation": "When marginal cost exceeds average variable cost, it indicates that the average variable cost is increasing."
+      }
+    ]
+  }

@@ -1,0 +1,99 @@
+{
+    "title": "Theory of Consumer behaviour",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 13,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is false about utility?",
+        "options": ["The utility of a product can be different at different places and times.", "Utility means usefulness.", "Utility is pleasure derived from the consumption of a good or service.", "The same commodity gives different utilities to different consumers."],
+        "correctOptionIndex": 1,
+        "explanation": "Utility does not simply mean usefulness; it refers to the satisfaction or pleasure derived from consumption."
+      },
+      {
+        "id": "q2",
+        "text": "When we rank the utility gained from the consumption of different commodities as 1st, 2nd, and 3rd, etc., we are measuring utility:",
+        "options": ["Cardinally", "Ordinally", "Both Cardinally and Ordinally", "Using Traditional theory"],
+        "correctOptionIndex": 1,
+        "explanation": "Ranking utility in this manner is known as ordinal measurement."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following assumptions is common in Cardinal and Ordinal approaches?",
+        "options": ["Constant marginal utility", "Diminishing marginal utility", "Considering the consumer as rational", "Measuring the utility of each commodity in number"],
+        "correctOptionIndex": 2,
+        "explanation": "Both approaches assume that consumers are rational in their decision-making."
+      },
+      {
+        "id": "q4",
+        "text": "Which one is true if total utility is increasing at a decreasing rate?",
+        "options": ["Marginal utility is increasing.", "Marginal utility is zero.", "Marginal utility is decreasing.", "MU will be negative."],
+        "correctOptionIndex": 2,
+        "explanation": "If total utility is increasing at a decreasing rate, it indicates that marginal utility is decreasing."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is true?",
+        "options": ["The consumer is in equilibrium when TUX = PX.", "If MUX > PX", "If MUX < PX, the consumer can increase his/her utility by purchasing more units of a good.", "When the total utility curve reaches its maximum point, marginal utility becomes zero."],
+        "correctOptionIndex": 3,
+        "explanation": "When the total utility curve reaches its maximum, marginal utility becomes zero."
+      },
+      {
+        "id": "q6",
+        "text": "What is the formula to calculate marginal utility (MU)?",
+        "options": ["MU = Total Utility / Price of the good", "MU = Change in Total Utility / Change in Quantity", "MU = Price of the good / Change in Total Utility", "MU = Quantity / Total Utility"],
+        "correctOptionIndex": 1,
+        "explanation": "Marginal utility is calculated as the change in total utility divided by the change in quantity."
+      },
+      {
+        "id": "q7",
+        "text": "If the consumer consumes more units of good X and the total utility increases from 10 to 15, and the quantity increases from 1 to 2, what is the marginal utility for good X?",
+        "options": ["5", "10", "15", "25"],
+        "correctOptionIndex": 0,
+        "explanation": "The marginal utility for good X is calculated as 15 - 10 = 5."
+      },
+      {
+        "id": "q8",
+        "text": "If the consumer consumes more units of good Y and the total utility increases from 12 to 18, and the quantity increases from 1 to 2, what is the marginal utility for good Y?",
+        "options": ["6", "12", "18", "36"],
+        "correctOptionIndex": 0,
+        "explanation": "The marginal utility for good Y is calculated as 18 - 12 = 6."
+      },
+      {
+        "id": "q9",
+        "text": "To maximize total utility, the consumer should allocate their budget such that the marginal utility per birr spent on each good is equal. Which of the following conditions should hold true for the consumer to maximize utility?",
+        "options": ["MUx / Px = MUy / Py", "MUx / Px ≠ MUy / Py", "MUx / Py = MUy / Px", "MUx / Px = Py / MUy"],
+        "correctOptionIndex": 0,
+        "explanation": "To maximize utility, the condition MUx / Px = MUy / Py must hold true."
+      },
+      {
+        "id": "q10",
+        "text": "If the price of good X is 1 birr, the price of good Y is 3 birrs, and the marginal utility of good X is 5 while the marginal utility of good Y is 15, which good should the consumer buy more of to maximize utility?",
+        "options": ["Buy more of good X", "Buy more of good Y", "The consumer should buy equal quantities of both goods", "The consumer should not buy either good"],
+        "correctOptionIndex": 0,
+        "explanation": "The consumer should buy more of good X since the marginal utility per birr spent is higher for good X."
+      },
+      {
+        "id": "q11",
+        "text": "What is meant by the marginal rate of substitution?",
+        "options": ["The amount of good Y a consumer is willing to give up to obtain more of good X, without changing total utility", "The amount of money a consumer is willing to pay to acquire more of a good", "The change in total utility divided by the price of the good", "The price of good X divided by the price of good Y"],
+        "correctOptionIndex": 0,
+        "explanation": "The marginal rate of substitution reflects the trade-off between two goods while maintaining the same level of utility."
+      },
+      {
+        "id": "q12",
+        "text": "According to the principle of diminishing marginal rate of substitution, as a consumer continues to consume more of one good, they are willing to give up _______ of the other good to obtain additional units.",
+        "options": ["More", "Less", "The same amount", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "As consumption of one good increases, the consumer is willing to give up less of the other good to obtain additional units."
+      },
+      {
+        "id": "q13",
+        "text": "If a consumer has 10 units of good X and 5 units of good Y, and they are willing to trade 2 units of Y for 1 unit of X, and later with 15 units of good X and 2 units of good Y, they are willing to trade only 0.5 units of Y for 1 more unit of X, what principle is being illustrated here?",
+        "options": ["The principle of increasing marginal utility", "The principle of diminishing marginal rate of substitution", "The principle of diminishing returns", "The principle of constant marginal utility"],
+        "correctOptionIndex": 1,
+        "explanation": "This scenario illustrates the principle of diminishing marginal rate of substitution, where the willingness to trade decreases as more of one good is consumed."
+      }
+    ]
+  }

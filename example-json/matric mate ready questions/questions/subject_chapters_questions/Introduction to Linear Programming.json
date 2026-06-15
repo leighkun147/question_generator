@@ -1,0 +1,204 @@
+{
+  "title": "Introduction to Linear Programing",
+  "duration": 60,
+  "constants": {},
+  "numberOfQuestions": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Region represented by x ≥ 0, y ≥ 0 is:",
+      "options": ["first quadrant", "second quadrant", "third quadrant", "fourth quadrant"],
+      "correctOptionIndex": 0,
+      "explanation": "All the positive values of x and y will lie in the first quadrant."
+    },
+    {
+      "id": "q2",
+      "text": "The objective function of a linear programming problem is:",
+      "options": ["a constraint", "function to be optimised", "A relation between the variables", "None of these"],
+      "correctOptionIndex": 1,
+      "explanation": "The objective function in a linear programming problem is the function that needs to be maximized or minimized, subject to certain constraints. It represents the goal of the optimization problem, such as maximizing profit or minimizing cost. The objective function is typically a linear function of the decision variables and is used to determine the optimal solution within the feasible region defined by the constraints:refs[2-0]."
+    },
+    {
+      "id": "q3",
+      "text": "The linear inequalities or equations or restrictions on the variables of a linear programming problem are called:",
+      "options": ["a constraint", "Decision variables", "Objective function", "None of the above"],
+      "correctOptionIndex": 0,
+      "explanation": "Constraints in a linear programming problem are the linear inequalities or equations that restrict the values of the decision variables. They define the feasible region within which the optimal solution must be found. Constraints represent limitations on resources, time, or other factors that must be considered when optimizing the objective function:refs[4-0]."
+    },
+    {
+      "id": "q4",
+      "text": "A set of values of decision variables that satisfies the linear constraints and non-negativity conditions of an L.P.P. is called its:",
+      "options": ["Unbounded solution", "Optimum solution", "Feasible solution", "None of these"],
+      "correctOptionIndex": 2,
+      "explanation": "A feasible solution in a linear programming problem is a set of values for the decision variables that satisfies all the constraints and non-negativity conditions. It represents a point within the feasible region where all the constraints are met. The optimal solution is the best feasible solution that maximizes or minimizes the objective function:refs[6-0]."
+    },
+    {
+      "id": "q5",
+      "text": "The maximum value of Z = 3x + 4y subjected to constraints x + y ≤ 4, x ≥ 0 and y ≥ 0 is:",
+      "options": ["12", "14", "16", "None of the above"],
+      "correctOptionIndex": 2,
+      "explanation": "The feasible region determined by the constraints, x + y ≤ 4, x ≥ 0, y ≥ 0, is given below. O (0, 0), A (4, 0), and B (0, 4) are the corner points of the feasible region. The values of Z at these points are given below: Hence, the maximum value of Z is 16 at point B (0, 4)."
+    },
+    {
+      "id": "q6",
+      "text": "The minimum value of Z = 3x + 5y subjected to constraints x + 3y ≥ 3, x + y ≥ 2, x, y ≥ 0 is:",
+      "options": ["5", "7", "10", "11"],
+      "correctOptionIndex": 1,
+      "explanation": "To find the minimum value of Z = 3x + 5y subject to the constraints x + 3y ≥ 3 and x + y ≥ 2, with x, y ≥ 0, we first identify the feasible region defined by these inequalities. The corner points of this region are (0, 1), (1, 0), and (0, 2). Evaluating Z at these points: Z(0, 1) = 3(0) + 5(1) = 5, Z(1, 0) = 3(1) + 5(0) = 3, Z(0, 2) = 3(0) + 5(2) = 10. The minimum value of Z within the feasible region is 5 at the point (0, 1):refs[8-0]."
+    },
+    {
+      "id": "q7",
+      "text": "Maximize Z = 3x + 5y, subject to constraints: x + 4y ≤ 24, 3x + y ≤ 21, x + y ≤ 9, x ≥ 0, y ≥ 0",
+      "options": ["20 at (1, 0)", "30 at (0, 6)", "37 at (4, 5)", "33 at (6, 3)"],
+      "correctOptionIndex": 2,
+      "explanation": "Find the maximum value of Z = 3x + 5y referring to the explanation of Q.5."
+    },
+    {
+      "id": "q8",
+      "text": "The point which does not lie in the half-plane 2x + 3y -12 < 0 is:",
+      "options": ["(2,1)", "(1,2)", "(-2,3)", "(2,3)"],
+      "correctOptionIndex": 3,
+      "explanation": "By putting the value of point (2,3) in 2x + 3y – 12, we get; 2(2) + 3(3) – 12 = 4 + 9 – 12 = 13 – 12 = 1 which is greater than 0."
+    },
+    {
+      "id": "q9",
+      "text": "The optimal value of the objective function is attained at the points:",
+      "options": ["on X-axis", "on Y-axis", "corner points of the feasible region", "none of these"],
+      "correctOptionIndex": 2,
+      "explanation": "Any point in the feasible region that gives the optimal value (maximum or minimum) of the objective function is called an optimal solution. The optimal value is typically attained at the corner points (vertices) of the feasible region, where the constraints intersect:refs[10-0]."
+    },
+    {
+      "id": "q10",
+      "text": "Which of the following is a type of Linear programming problem?",
+      "options": ["Manufacturing problem", "Diet problem", "Transportation problems", "All of the above"],
+      "correctOptionIndex": 3,
+      "explanation": "Linear programming problems can be applied to various types of optimization problems, including manufacturing problems, diet problems, and transportation problems. These problems involve maximizing or minimizing an objective function subject to linear constraints, making them suitable for linear programming techniques:refs[12-0]."
+    },
+    {
+      "id": "q11",
+      "text": "A company produces two products A and B. Each unit of product A requires 2 hours of labor and 3 units of raw material. Each unit of product B requires 4 hours of labor and 2 units of raw material. The company has 16 hours of labor and 12 units of raw material available. How many units of each product should the company produce to maximize the total profit, if the profit from product A is $3 and from product B is $4?",
+      "options": ["2 units of A, 2 units of B", "3 units of A, 2 units of B ", "4 units of A, 2 units of B", "2 units of A, 3 units of B"],
+      "correctOptionIndex": 1,
+      "explanation": "To maximize the total profit, we need to determine the number of units of products A and B to produce, given the constraints on labor and raw material. Let x be the number of units of product A and y be the number of units of product B. The constraints are 2x + 4y ≤ 16 (labor) and 3x + 2y ≤ 12 (raw material). The objective function is to maximize Z = 3x + 4y. Solving this linear programming problem, we find that producing 3 units of A and 2 units of B maximizes the profit:refs[14-0]."
+    },
+    {
+      "id": "q12",
+      "text": "A farmer has 100 meters of fencing and wants to build a rectangular enclosure for his animals. One side of the enclosure will be against a river, so he only needs to fence three sides. What should the dimensions of the rectangle be to maximize the area enclosed?",
+      "options": ["25 meters by 25 meters", "30 meters by 40 meters", "20 meters by 50 meters", "50 meters by 25 meters"],
+      "correctOptionIndex": 1,
+      "explanation": "To maximize the area of the rectangular enclosure with one side against a river, let the length of the sides perpendicular to the river be x meters. The total length of the fencing used is 2x + 100 = 100, so x = 50/2 = 25 meters. The area of the rectangle is A = x * (100 - 2x) = 25 * (100 - 50) = 2500 square meters. The dimensions that maximize the area are 25 meters by 50 meters:refs[16-0]."
+    },
+    {
+      "id": "q13",
+      "text": "A company produces two types of chairs. Type 1 requires 3 hours of labor and 4 units of wood, while Type 2 requires 4 hours of labor and 2 units of wood. If the company has 30 hours of labor and 20 units of wood, how many of each type of chair should be produced to maximize profit, if the profit from each chair of Type 1 is $20 and from Type 2 is $15?",
+      "options": ["4 chairs of Type 1, 4 chairs of Type 2", "5 chairs of Type 1, 2 chairs of Type 2", "6 chairs of Type 1, 3 chairs of Type 2", "3 chairs of Type 1, 4 chairs of Type 2"],
+      "correctOptionIndex": 1,
+      "explanation": "To maximize profit, we need to determine the number of chairs of Type 1 and Type 2 to produce, given the constraints on labor and wood. Let x be the number of Type 1 chairs and y be the number of Type 2 chairs. The constraints are 3x + 4y ≤ 30 (labor) and 4x + 2y ≤ 20 (wood). The objective function is to maximize Z = 20x + 15y. Solving this linear programming problem, we find that producing 5 chairs of Type 1 and 2 chairs of Type 2 maximizes the profit:refs[18-0]."
+    },
+    {
+      "id": "q14",
+      "text": "A construction company has to build two types of houses: Type A and Type B. Type A requires 4 hours of labor and 3 units of cement, while Type B requires 5 hours of labor and 2 units of cement. If the company has 40 hours of labor and 30 units of cement available, how many of each type of house can they build to maximize profit, if the profit from Type A is $1000 and from Type B is $1200?",
+      "options": ["5 houses of Type A, 4 houses of Type B", "6 houses of Type A, 4 houses of Type B", "7 houses of Type A, 3 houses of Type B", "4 houses of Type A, 5 houses of Type B"],
+      "correctOptionIndex": 2,
+      "explanation": "To maximize profit, we need to determine the number of houses of Type A and Type B to build, given the constraints on labor and cement. Let x be the number of Type A houses and y be the number of Type B houses. The constraints are 4x + 5y ≤ 40 (labor) and 3x + 2y ≤ 30 (cement). The objective function is to maximize Z = 1000x + 1200y. Solving this linear programming problem, we find that building 7 houses of Type A and 3 houses of Type B maximizes the profit:refs[20-0]."
+    },
+    {
+      "id": "q15",
+      "text": "A dietician is preparing a meal plan that consists of two foods: Food A and Food B. Each serving of Food A contains 10 grams of protein and 5 grams of fat, while each serving of Food B contains 5 grams of protein and 10 grams of fat. The dietician wants to prepare a meal that contains at least 40 grams of protein and at most 30 grams of fat. How many servings of each food should be used to minimize the cost, given that Food A costs $2 per serving and Food B costs $3 per serving?",
+      "options": ["3 servings of A, 2 servings of B", "4 servings of A, 2 servings of B", "5 servings of A, 1 serving of B", "2 servings of A, 3 servings of B"],
+      "correctOptionIndex": 0,
+      "explanation": "To minimize the cost, we need to determine the number of servings of Food A and Food B to use, given the constraints on protein and fat. Let x be the number of servings of Food A and y be the number of servings of Food B. The constraints are 10x + 5y ≥ 40 (protein) and 5x + 10y ≤ 30 (fat). The objective function is to minimize Z = 2x + 3y. Solving this linear programming problem, we find that using 3 servings of Food A and 2 servings of Food B minimizes the cost:refs[22-0]."
+    },
+    {
+      "id": "q16",
+      "text": "A factory produces two products: Product X and Product Y. Each unit of Product X requires 3 hours of labor and 2 units of raw material, while each unit of Product Y requires 2 hours of labor and 3 units of raw material. The factory has 24 hours of labor and 18 units of raw material available. If the profit from Product X is $6 and from Product Y is $5, how many units of each product should be produced to maximize profit?",
+      "options": ["4 units of X, 5 units of Y", "6 units of X, 4 units of Y", "5 units of X, 6 units of Y", "3 units of X, 6 units of Y"],
+      "correctOptionIndex": 1,
+      "explanation": "To maximize profit, we need to determine the number of units of Product X and Product Y to produce, given the constraints on labor and raw material. Let x be the number of units of Product X and y be the number of units of Product Y. The constraints are 3x + 2y ≤ 24 (labor) and 2x + 3y ≤ 18 (raw material). The objective function is to maximize Z = 6x + 5y. Solving this linear programming problem, we find that producing 6 units of Product X and 4 units of Product Y maximizes the profit:refs[24-0]."
+    },
+    {
+      "id": "q17",
+      "text": "A manufacturer has 50 meters of wire and needs to make two types of fences. The first type of fence requires 2 meters of wire, and the second type requires 4 meters of wire. The manufacturer needs at least 6 fences of the first type and at least 3 fences of the second type. What is the maximum number of fences that can be made?",
+      "options": ["10 fences ", "12 fences", "15 fences", "18 fences"],
+      "correctOptionIndex": 0,
+      "explanation": "To determine the maximum number of fences that can be made, we need to consider the constraints on the wire and the minimum number of each type of fence. Let x be the number of the first type of fences and y be the number of the second type of fences. The constraints are 2x + 4y ≤ 50 (wire), x ≥ 6, and y ≥ 3. Solving this linear programming problem, we find that the maximum number of fences that can be made is 10:refs[26-0]."
+    },
+    {
+      "id": "q18",
+      "text": "A company produces two products, A and B. Each unit of A requires 2 hours of labor and 3 units of raw material, while each unit of B requires 3 hours of labor and 2 units of raw material. The company has 12 hours of labor and 12 units of raw material available. How many units of each product should the company produce to maximize profit, given that the profit from A is $3 and the profit from B is $4?",
+      "options": ["2 units of A, 2 units of B", "3 units of A, 2 units of B", "4 units of A, 3 units of B", "4 units of A, 2 units of B"],
+      "correctOptionIndex": 3,
+      "explanation": "To maximize profit, we need to determine the number of units of Product A and Product B to produce, given the constraints on labor and raw material. Let x be the number of units of Product A and y be the number of units of Product B. The constraints are 2x + 3y ≤ 12 (labor) and 3x + 2y ≤ 12 (raw material). The objective function is to maximize Z = 3x + 4y. Solving this linear programming problem, we find that producing 4 units of Product A and 2 units of Product B maximizes the profit:refs[28-0]."
+    },
+    {
+      "id": "q19",
+      "text": "A landscaper is planting two types of trees: Type A and Type B. Type A requires 1 hour of labor and 2 square meters of space, while Type B requires 2 hours of labor and 1 square meter of space. If the landscaper has 10 hours of labor and 12 square meters of space, how many trees of each type should be planted to maximize the number of trees?",
+      "options": ["4 trees of Type A, 6 trees of Type B", "5 trees of Type A, 4 trees of Type B", "6 trees of Type A, 4 trees of Type B", "7 trees of Type A, 3 trees of Type B"],
+      "correctOptionIndex": 1,
+      "explanation": "To maximize the number of trees, we need to determine the number of trees of Type A and Type B to plant, given the constraints on labor and space. Let x be the number of Type A trees and y be the number of Type B trees. The constraints are x + 2y ≤ 10 (labor) and 2x + y ≤ 12 (space). The objective function is to maximize Z = x + y. Solving this linear programming problem, we find that planting 5 trees of Type A and 4 trees of Type B maximizes the number of trees:refs[30-0]."
+    },
+    {
+      "id": "q20",
+      "text": "A bakery makes two types of cakes: Chocolate and Vanilla. Each chocolate cake requires 2 eggs and 4 cups of flour, while each vanilla cake requires 3 eggs and 3 cups of flour. The bakery has 12 eggs and 15 cups of flour available. How many cakes of each type can be made to maximize production, given that each chocolate cake earns $5 and each vanilla cake earns $4?",
+      "options": ["2 chocolate cakes, 3 vanilla cakes", "3 chocolate cakes, 2 vanilla cakes", "4 chocolate cakes, 3 vanilla cakes", "4 chocolate cakes, 2 vanilla cakes"],
+      "correctOptionIndex": 0,
+      "explanation": "To maximize production, we need to determine the number of chocolate and vanilla cakes to make, given the constraints on eggs and flour. Let x be the number of chocolate cakes and y be the number of vanilla cakes. The constraints are 2x + 3y ≤ 12 (eggs) and 4x + 3y ≤ 15 (flour). The objective function is to maximize Z = 5x + 4y. Solving this linear programming problem, we find that making 2 chocolate cakes and 3 vanilla cakes maximizes the production:refs[32-0]."
+    },
+    {
+      "id": "q21",
+      "text": "In a linear programming problem, the objective function is:",
+      "options": ["Always a straight line", "Always quadratic", "A linear function to maximize or minimize", "Non-linear in form"],
+      "correctOptionIndex": 2,
+      "explanation": "The objective function in a linear programming problem is a linear function that needs to be maximized or minimized. It represents the goal of the optimization problem, such as maximizing profit or minimizing cost, and is subject to linear constraints:refs[34-0]."
+    },
+    {
+      "id": "q22",
+      "text": "The feasible region of a linear programming problem is:",
+      "options": ["Always a single point", "A line segment", "A polygon in 2D or polyhedron in 3D", "The entire plane"],
+      "correctOptionIndex": 2,
+      "explanation": "The feasible region of a linear programming problem is the set of all possible solutions that satisfy the constraints. It is typically a polygon in 2D or a polyhedron in 3D, representing the area or volume within which the optimal solution must be found:refs[36-0]."
+    },
+    {
+      "id": "q23",
+      "text": "In the Simplex method, the first step is to:",
+      "options": ["Identify the corner points", "Write the objective function in standard form", "Check for feasible solutions", "Determine the coefficients of the constraints"],
+      "correctOptionIndex": 1,
+      "explanation": "The first step in the Simplex method is to write the objective function and constraints in standard form. This involves expressing the objective function and constraints as linear equations and ensuring that all variables are non-negative:refs[38-0]."
+    },
+    {
+      "id": "q24",
+      "text": "The constraints in a linear programming problem must:",
+      "options": ["Be quadratic equations", "Involve non-negative values only", "Always intersect at one point", "Be linear inequalities or equations"],
+      "correctOptionIndex": 3,
+      "explanation": "The constraints in a linear programming problem must be linear inequalities or equations. They define the feasible region within which the optimal solution must be found and represent limitations on resources, time, or other factors that must be considered when optimizing the objective function:refs[40-0]."
+    },
+    {
+      "id": "q25",
+      "text": "The corner-point method of solving linear programming problems involves:",
+      "options": ["Identifying the maximum and minimum of the objective function", "Checking the value of the objective function at the corner points of the feasible region", "Calculating the average of the corner points", "Solving the system of equations formed by the constraints"],
+      "correctOptionIndex": 1,
+      "explanation": "The corner-point method involves evaluating the objective function at the corner points (vertices) of the feasible region. These corner points are where the constraints intersect, and the optimal solution is typically found at one of these points:refs[42-0]."
+    },
+    {
+      "id": "q26",
+      "text": "If a linear programming problem has no feasible region, it means:",
+      "options": ["The problem has an optimal solution", "The constraints contradict each other", "The problem has infinite solutions", "The objective function cannot be maximized or minimized"],
+      "correctOptionIndex": 1,
+      "explanation": "If a linear programming problem has no feasible region, it means that the constraints are inconsistent and there is no solution that satisfies all the constraints. This typically occurs when the constraints contradict each other:refs[44-0]."
+    },
+    {
+      "id": "q27",
+      "text": "In a linear programming problem, if the objective function is maximized at a corner point, this point is:",
+      "options": ["Inside the feasible region", "On the boundary of the feasible region", "Outside the feasible region", "At the midpoint of the region"],
+      "correctOptionIndex": 1,
+      "explanation": "If the objective function is maximized at a corner point, this point is on the boundary of the feasible region. The optimal solution is typically found at one of the corner points where the constraints intersect:refs[46-0]."
+    },
+    {
+      "id": "q28",
+      "text": "Which of the following is NOT a method used to solve linear programming problems?",
+      "options": ["Graphical method", "Simplex method", "Substitution method", "Corner-point method"],
+      "correctOptionIndex": 2,
+      "explanation": "The substitution method is not typically used to solve linear programming problems. Common methods include the graphical method, simplex method, and corner-point method, which involve evaluating the objective function at the corner points of the feasible region:refs[48-0]."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+    "title": "Physics Quiz",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 7,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The Greek word 'physis' means nature, which appropriately describes the field of physics. Which of the following best explains this?",
+        "options": [
+          "A. Physics is a natural science that studies life and living organisms on habitable planets like Earth.",
+          "B. Physics is a natural science that studies the laws and principles of our universe.",
+          "C. Physics is a physical science that studies the composition, structure, and changes of matter in our universe.",
+          "D. Physics is a social science that studies the social behavior of living beings on habitable planets like Earth."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Physics is a natural science that studies the laws and principles of our universe."
+      },
+      {
+        "id": "q2",
+        "text": "A moving car suddenly comes to rest after applying brakes. Which branch of physics best explains this phenomenon?",
+        "options": [
+          "A. Mechanics",
+          "B. Acoustics",
+          "C. Electromagnetism",
+          "D. Nuclear Physics",
+          "E. None of the above"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Mechanics is the branch of physics that best explains the phenomenon of a moving car coming to rest after applying brakes."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is not a branch of physics?",
+        "options": [
+          "A. Thermodynamics",
+          "B. Optics",
+          "C. Classical Physics",
+          "D. Evolution"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Evolution is not a branch of physics."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following individuals is not a historical contributor to physics?",
+        "options": [
+          "A. Willebrord Snell",
+          "B. Daniel Bernoulli",
+          "C. Thomas Young",
+          "D. Charles Darwin"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Charles Darwin is not a historical contributor to physics."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following institutions or projects does not apply the principles of physics?",
+        "options": [
+          "A. Ethiopian Aviation Industry",
+          "B. Grand Ethiopian Renaissance Dam (GERD)",
+          "C. Quality and Standard Authority of Ethiopia",
+          "D. Ethiopian Radiation Protection Authority",
+          "E. None of the above"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "None of the above institutions or projects do not apply the principles of physics."
+      },
+      {
+        "id": "q6",
+        "text": "Which branch of physics is most important when studying the nature and behavior of light?",
+        "options": [
+          "A. Quantum Mechanics",
+          "B. Nuclear Physics",
+          "C. Optics",
+          "D. Thermodynamics"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Optics is the branch of physics most important when studying the nature and behavior of light."
+      },
+      {
+        "id": "q7",
+        "text": "Galileo’s famous experiment at the Leaning Tower of Pisa demonstrated that:",
+        "options": [
+          "A. What goes up must come down",
+          "B. All objects fall to Earth at the same rate, regardless of their mass",
+          "C. A heavier object falls faster than a lighter object of the same size",
+          "D. Gravity does not act on a falling object"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Galileo’s famous experiment at the Leaning Tower of Pisa demonstrated that all objects fall to Earth at the same rate, regardless of their mass."
+      }
+    ]
+  }
+  

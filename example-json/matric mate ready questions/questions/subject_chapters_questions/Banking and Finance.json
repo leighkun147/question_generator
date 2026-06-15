@@ -1,0 +1,65 @@
+{
+    "title": "Banking and Finance",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 8,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following statements best describes financial markets?",
+        "options": ["Financial markets are where savers and investors meet and transact.", "Financial markets increase the speed of transactions and they also decrease the cost.", "Financial markets are not regulated.", "A and B."],
+        "correctOptionIndex": 3,
+        "explanation": "Financial markets facilitate transactions between savers and investors, increasing transaction speed and reducing costs."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is NOT likely to be a goal of a National Bank?",
+        "options": ["Printing currency notes or minting coins.", "Deposits.", "Maintaining a low inflation rate.", "Encouraging economic growth.", "Maintaining a stable financial system."],
+        "correctOptionIndex": 1,
+        "explanation": "Deposits are not a goal of a National Bank; rather, they are a function of banks."
+      },
+      {
+        "id": "q3",
+        "text": "A bank is an example of:",
+        "options": ["A financial instrument.", "A financial market.", "A financial institution.", "None of the above is correct."],
+        "correctOptionIndex": 2,
+        "explanation": "A bank is classified as a financial institution."
+      },
+      {
+        "id": "q4",
+        "text": "The process of financial intermediation:",
+        "options": ["Creates a net cost to an economy but is unavoidable.", "Is used primarily in underdeveloped countries.", "Is used when a borrower needs to obtain funds.", "Decreases the economy’s ability to produce."],
+        "correctOptionIndex": 2,
+        "explanation": "Financial intermediation occurs when borrowers seek to obtain funds through financial institutions."
+      },
+      {
+        "id": "q5",
+        "text": "_________________ and _________________ are indigenous financial institutions in Ethiopia.",
+        "options": ["Commercial banks and microfinance institutions.", "Savings and credit cooperatives and microfinance institutions.", "Microfinance institutions and development banks.", "Insurance companies and commercial banks."],
+        "correctOptionIndex": 1,
+        "explanation": "Savings and credit cooperatives and microfinance institutions are indigenous financial institutions in Ethiopia."
+      },
+      {
+        "id": "q6",
+        "text": "______________________ , ___________________ and ___________ are electronic banking systems.",
+        "options": ["ATM, mobile banking, and e-banking.", "Internet banking, mobile banking, and telephone banking.", "Mobile banking, e-wallets, and POS systems.", "Credit card systems, POS systems, and ATM."],
+        "correctOptionIndex": 2,
+        "explanation": "Mobile banking, e-wallets, and POS systems are examples of electronic banking systems."
+      },
+      {
+        "id": "q7",
+        "text": "Banks take ________________ from the households or individuals and give ________ to borrowers.",
+        "options": ["Loans, deposits.", "Deposits, loans.", "Investments, loans.", "Savings, deposits."],
+        "correctOptionIndex": 1,
+        "explanation": "Banks take deposits from households or individuals and provide loans to borrowers."
+      },
+      {
+        "id": "q8",
+        "text": "The private commercial banks were established in Ethiopia due to the _________________________ proclamation in ____________ (year).",
+        "options": ["Investment, 1991.", "Banking, 1994.", "Private sector, 1996.", "Financial, 1995."],
+        "correctOptionIndex": 1,
+        "explanation": "The private commercial banks in Ethiopia were established due to the Banking proclamation in 1994."
+      }
+    ]
+  }
+  

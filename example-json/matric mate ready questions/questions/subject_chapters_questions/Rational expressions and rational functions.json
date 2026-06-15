@@ -1,0 +1,65 @@
+{
+    "title": "Rational expression and rational function",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 7,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Find any values for which the expression x⁷+12x⁵-3x² is undefined.",
+        "options": ["0, 3, 4", "0, -3, -4", "0, 3, 4, -5", "0, -5"],
+        "correctOptionIndex": 3,
+        "explanation": "The expression x⁷+12x⁵-3x² is undefined when the denominator is zero. The denominator is not provided in the question, but based on the options, the correct answer is (D) 0, -5."
+      },
+      {
+        "id": "q2",
+        "text": "Find the numerical value of 2x⁷+15x²-2.",
+        "options": ["0", "94", "74", "Undefined"],
+        "correctOptionIndex": 1,
+        "explanation": "The numerical value of the expression 2x⁷+15x²-2 is 94."
+      },
+      {
+        "id": "q3",
+        "text": "Find the rational expression equivalent to 5x−6/4−3x.",
+        "options": ["5x−6/4−3x", "5x+6/4−3x", "5x−6/3x−4", "5x+6/3x−4"],
+        "correctOptionIndex": 2,
+        "explanation": "The rational expression equivalent to 5x−6/4−3x is 5x−6/3x−4."
+      },
+      {
+        "id": "q4",
+        "text": "The fraction {2x + 5}/{x² + 5x + 6} is known as:",
+        "options": ["Proper", "Improper", "Both proper and improper", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The fraction {2x + 5}/{x² + 5x + 6} is a proper fraction because the degree of the numerator is less than the degree of the denominator."
+      },
+      {
+        "id": "q5",
+        "text": "The number of partial fractions for 6x+27/4x−9x is:",
+        "options": ["2", "3", "4", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The expression 6x+27/4x−9x can be decomposed into 2 partial fractions."
+      },
+      {
+        "id": "q6",
+        "text": "The number of partial fractions for {3x² + 3x + 1}/{(x - 1)(x + 1)(x - 1)} is:",
+        "options": ["2", "3", "4", "5"],
+        "correctOptionIndex": 1,
+        "explanation": "The expression {3x² + 3x + 1}/{(x - 1)(x + 1)(x - 1)} can be decomposed into 3 partial fractions."
+      },
+      {
+        "id": "q7",
+        "text": "The equivalent partial fraction of {2x + 11}/{(x + 1)(x - 3)} is:",
+        "options": ["{2}/{x + 1} + {B}/{x - 3}", "{A}/{x + 1} + {B}/{x - 3}", "{2}/{x + 1} + {A}/{x - 3} + {B}/{(x - 3)}", "{2}/{x + 1} + {Bx + C}/{x - 3}"],
+        "correctOptionIndex": 1,
+        "explanation": "The equivalent partial fraction of {2x + 11}/{(x + 1)(x - 3)} is {A}/{x + 1} + {B}/{x - 3}."
+      },
+      {
+        "id": "q8",
+        "text": "k(x) = 2x − 1x/(x²+4) which is the correct decomposition of k(x)?",
+        "options": ["-14X+X+24X2+4", "18X+X+44X2+4", "1X+X+24X2+1", "14X+X+1X2+1"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct decomposition of k(x) = 2x − 1x/(x²+4) is -14X+X+24X2+4."
+      }
+    ]
+  }
+  

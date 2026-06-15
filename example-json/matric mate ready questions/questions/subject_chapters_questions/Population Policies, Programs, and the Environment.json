@@ -1,0 +1,250 @@
+{
+    "title": "Population Policies Programs and the Environment",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 23,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following is the most popular population control method in the world?",
+        "options": [
+          "Contraception",
+          "Child Tax",
+          "One-child policy",
+          "None of the above"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Contraception is the most popular population control method in the world."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following diseases is more related to the African continent?",
+        "options": [
+          "Zika",
+          "Ebola",
+          "MERS",
+          "SARS",
+          "Marburg"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Ebola is more related to the African continent."
+      },
+      {
+        "id": "q3",
+        "text": "The environmental health model which deals with addressing environmental problems from human activities and natural processes is:",
+        "options": [
+          "Clinical Model",
+          "Environmental Stewardship",
+          "Public Health Model",
+          "None of these"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Environmental Stewardship deals with addressing environmental problems from human activities and natural processes."
+      },
+      {
+        "id": "q4",
+        "text": "A condition that occurs when certain groups of people are put at higher risk for environmental hazards and water pollution due to marginalization, economic, and political processes is ______________.",
+        "options": [
+          "Environmental racism",
+          "Biosafety",
+          "Radiological health",
+          "None of the above"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Environmental racism is the condition that occurs when certain groups of people are put at higher risk for environmental hazards and water pollution."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following is not an environmental health concern?",
+        "options": [
+          "Food safety",
+          "Housing",
+          "Hazardous materials management",
+          "None of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "None of the above is not an environmental health concern."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following best describes the primary focus of the theory of demographic transition?",
+        "options": [
+          "The role of economic policies in shaping fertility rates",
+          "The shift from high birth and death rates to low birth and death rates over time",
+          "The biological determinants of population growth",
+          "The influence of war and conflict on population size"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The theory of demographic transition focuses on the shift from high birth and death rates to low birth and death rates over time."
+      },
+      {
+        "id": "q7",
+        "text": "What is the main difference between Malthusian and Neo-Malthusian perspectives?",
+        "options": [
+          "Neo-Malthusians argue that positive checks are more effective in controlling population growth",
+          "Neo-Malthusians emphasize birth control as a means of population regulation",
+          "Malthus believed industrialization would control population growth, while Neo-Malthusians did not",
+          "Malthus supported government intervention, whereas Neo-Malthusians opposed it"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Neo-Malthusians emphasize birth control as a means of population regulation."
+      },
+      {
+        "id": "q8",
+        "text": "According to Malthus, what is the function of 'preventive checks' in population control?",
+        "options": [
+          "To reduce fertility rates through war and disease",
+          "To encourage agricultural innovations that increase food supply",
+          "To regulate population through delayed marriages and moral restraint",
+          "To promote large families for economic stability"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Preventive checks regulate population through delayed marriages and moral restraint."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following would be an example of a pro-natalist population policy?",
+        "options": [
+          "Promoting widespread contraceptive use",
+          "Providing incentives for families to have more children",
+          "Enforcing one-child policies",
+          "Increasing taxes for large families"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Providing incentives for families to have more children is an example of a pro-natalist population policy."
+      },
+      {
+        "id": "q10",
+        "text": "According to Boserup, what is the primary effect of population growth on agriculture?",
+        "options": [
+          "It leads to starvation and famine",
+          "It forces innovation and increased food production",
+          "It reduces the availability of land",
+          "It results in a shift from agriculture to industrialization"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Population growth forces innovation and increased food production."
+      },
+      {
+        "id": "q11",
+        "text": "How does Marx's perspective on population differ from Malthus's?",
+        "options": [
+          "Marx believes that poverty is caused by lack of access to resources, not overpopulation",
+          "Marx argues that population growth is necessary for social stability",
+          "Malthus supports government intervention, while Marx does not",
+          "Marx views population growth as irrelevant to economic development"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Marx believes that poverty is caused by lack of access to resources, not overpopulation."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is an anti-natalist policy measure?",
+        "options": [
+          "Government incentives for larger families",
+          "Reduced parental leave benefits",
+          "Free access to family planning and contraception",
+          "Tax exemptions for families with three or more children"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Free access to family planning and contraception is an anti-natalist policy measure."
+      },
+      {
+        "id": "q13",
+        "text": "What distinguishes the demographic transition model from earlier theories of population growth?",
+        "options": [
+          "It incorporates economic and social factors rather than purely biological ones",
+          "It argues that population growth is entirely predictable",
+          "It suggests that population growth remains constant over time",
+          "It asserts that mortality rates remain unchanged regardless of economic development"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The demographic transition model incorporates economic and social factors rather than purely biological ones."
+      },
+      {
+        "id": "q14",
+        "text": "Why have some developed countries expressed concern about low population growth rates?",
+        "options": [
+          "They fear a decline in cultural diversity",
+          "They worry about economic stagnation due to an aging population",
+          "They believe low growth rates lead to increased crime rates",
+          "They want to encourage rural migration"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Some developed countries worry about economic stagnation due to an aging population."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following is NOT a reason for governments to implement population policies?",
+        "options": [
+          "Economic growth and stability",
+          "Political control over population movement",
+          "Religious opposition to demographic shifts",
+          "Environmental sustainability"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Religious opposition to demographic shifts is not a reason for governments to implement population policies."
+      },
+      {
+        "id": "q16",
+        "text": "What assumption underlies Malthusian theory?",
+        "options": [
+          "Agricultural production increases exponentially",
+          "Population growth tends to outpace food supply",
+          "Government intervention is unnecessary for population control",
+          "Population decline is a greater threat than population growth"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Malthusian theory assumes that population growth tends to outpace food supply."
+      },
+      {
+        "id": "q17",
+        "text": "How does the demographic transition model explain the eventual decline in birth rates?",
+        "options": [
+          "Industrialization leads to fewer children being needed for labor",
+          "Government policies strictly regulate reproduction",
+          "High mortality rates lead to lower birth rates",
+          "Overpopulation results in mass migration"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Industrialization leads to fewer children being needed for labor, explaining the eventual decline in birth rates."
+      },
+      {
+        "id": "q18",
+        "text": "What would be a likely consequence of an aging population in a developed country?",
+        "options": [
+          "Increased demand for labor migration",
+          "A surge in birth rates",
+          "A decrease in economic growth due to workforce shortages",
+          "A shift towards agricultural production"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "An aging population in a developed country may lead to a decrease in economic growth due to workforce shortages."
+      },
+      {
+        "id": "q19",
+        "text": "How do Neo-Malthusians propose to manage population growth?",
+        "options": [
+          "By restricting immigration",
+          "By increasing agricultural productivity",
+          "By promoting birth control and family planning",
+          "By enforcing government-imposed fertility limits"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Neo-Malthusians propose to manage population growth by promoting birth control and family planning."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following statements best describes the primary focus of population policies?",
+        "options": [
+          "They seek to manage population growth based on economic and social needs",
+          "They are exclusively concerned with limiting fertility rates",
+          "They are only implemented in countries experiencing overpopulation",
+          "They focus solely on migration patterns"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Population policies seek to manage population growth based on economic and social needs."
+      }
+    ]
+  }
+  

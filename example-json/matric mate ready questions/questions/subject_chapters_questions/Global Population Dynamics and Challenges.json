@@ -1,0 +1,117 @@
+{
+    "title": "Global Population Dynamics and Challenges",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 9,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is correct about the first stage of the demographic transition model?",
+        "options": [
+          "Death rates move downwards, particularly in the age group ranging from 0 to 5, but birth rates remain high thereby indicating a rapid population increase.",
+          "The declining birth rate is due mainly to the widespread use of contraceptives.",
+          "Birth rates descend to levels low enough to match death rates thereby bringing population growth to an end.",
+          "Countries exhibit a population growth with a high level of fertility and mortality."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Countries exhibit a population growth with a high level of fertility and mortality."
+      },
+      {
+        "id": "q2",
+        "text": "In the less developed world, the death rate among young people marked a substantial decline since the Second World War. What causes this low death rate in less developed countries?",
+        "options": [
+          "The provision of medical facilities",
+          "Provision of piped water, improved housing, and the spread of education",
+          "Controlling diseases",
+          "All"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above factors contribute to the low death rate in less developed countries."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following decisions and actions of the government have an indirect demographic effect?",
+        "options": [
+          "Provide free family planning",
+          "Increase taxes for each additional child",
+          "Promoting female education and raising the status of women",
+          "Raising the age of marriage"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Promoting female education and raising the status of women have an indirect demographic effect."
+      },
+      {
+        "id": "q4",
+        "text": "Why does the death rate decline before the birth rate in the second stage of the demographic transition model?",
+        "options": [
+          "Improvements in healthcare and sanitation",
+          "Increased birth control methods",
+          "Economic stagnation",
+          "Government-imposed birth policies"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Improvements in healthcare and sanitation cause the death rate to decline before the birth rate."
+      },
+      {
+        "id": "q5",
+        "text": "Why is Sub-Saharan Africa projected to account for more than half of the world's population growth between 2019 and 2050?",
+        "options": [
+          "High fertility rates and declining mortality rates",
+          "Increased migration into the region",
+          "Government-imposed population policies",
+          "Decreased life expectancy"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "High fertility rates and declining mortality rates contribute to the projected population growth in Sub-Saharan Africa."
+      },
+      {
+        "id": "q6",
+        "text": "How could rising population growth be a challenge for less developed countries?",
+        "options": [
+          "Increased demand for resources and services",
+          "Improved economic stability",
+          "Decreased urbanization",
+          "Decreased labor force"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Increased demand for resources and services could be a challenge for less developed countries."
+      },
+      {
+        "id": "q7",
+        "text": "How could the growth of the working-age population create opportunities for economic growth in less developed countries?",
+        "options": [
+          "Increased labor force and productivity",
+          "Reduced workforce participation",
+          "Higher dependency ratio",
+          "Increased aging population"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Increased labor force and productivity could create opportunities for economic growth."
+      },
+      {
+        "id": "q8",
+        "text": "Which countries are the most important destinations for migrants in the world?",
+        "options": [
+          "United States, Germany, Canada, Australia",
+          "Ethiopia, Nigeria, Kenya, South Africa",
+          "Brazil, Argentina, Chile, Peru",
+          "India, Pakistan, Bangladesh, Nepal"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "United States, Germany, Canada, and Australia are the most important destinations for migrants."
+      },
+      {
+        "id": "q9",
+        "text": "What was the dependency ratio of Ethiopia in 2020, and what impact does it have on the country's economic development?",
+        "options": [
+          "43.45% dependency ratio, leading to economic pressure on the working population",
+          "43.45% dependency ratio, resulting in economic growth",
+          "43.45% dependency ratio, causing decreased labor force participation",
+          "43.45% dependency ratio, leading to reduced public expenditure"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A 43.45% dependency ratio leads to economic pressure on the working population in Ethiopia."
+      }
+    ]
+  }
+  

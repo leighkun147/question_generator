@@ -1,0 +1,105 @@
+{
+    "title": "Economic Growth",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 8,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "One of the following is not a macroeconomic variable, which one?",
+        "options": [
+          "Export",
+          "Unemployment",
+          "Inflation",
+          "Utility"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Utility is not a macroeconomic variable."
+      },
+      {
+        "id": "q2",
+        "text": "Goals of governments include all of the following, except one.",
+        "options": [
+          "Decreasing unemployment",
+          "Increasing economic growth",
+          "Increasing utility",
+          "Controlling inflation"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Increasing utility is not a goal of governments."
+      },
+      {
+        "id": "q3",
+        "text": "Economic growth is calculated by",
+        "options": [
+          "RGDP divided by Population",
+          "RGDP this year minus RGDP last year divided by RGDP last year times 100%",
+          "Total population divided by RGDP",
+          "None"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Economic growth is calculated by RGDP this year minus RGDP last year divided by RGDP last year times 100%."
+      },
+      {
+        "id": "q4",
+        "text": "The requirements for long-run economic growth are",
+        "options": [
+          "Continued increase in RGDP for many years",
+          "Increase in population for many years",
+          "Structural transformation from less productive agriculture to a more productive industrial sector",
+          "A and C"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The requirements for long-run economic growth are a continued increase in RGDP for many years and structural transformation from less productive agriculture to a more productive industrial sector."
+      },
+      {
+        "id": "q5",
+        "text": "GDP of a country is a _____________ value of all ____________ goods and services produced _________________ in the ______________ year.",
+        "options": [
+          "Nominal, intermediate, in a future",
+          "Real, final, within, given",
+          "Nominal, final, within, previous",
+          "Real, intermediate, in a current year"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "GDP of a country is a real value of all final goods and services produced within the given year."
+      },
+      {
+        "id": "q6",
+        "text": "Current account surplus is when __________________ exceeds ____________ of a country.",
+        "options": [
+          "Exports, imports",
+          "Imports, exports",
+          "Savings, investment",
+          "Investment, savings"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Current account surplus is when exports exceed imports of a country."
+      },
+      {
+        "id": "q7",
+        "text": "There are _____________ number of LDCs in the world; out of which is _______ in Africa, ____________ in Asia, and _____________ according to the 2010 UN classifications of low-income countries.",
+        "options": [
+          "48, 20, 15, 13",
+          "54, 30, 10, 14",
+          "50, 25, 12, 13",
+          "42, 18, 12, 10"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "There are 48 LDCs in the world; out of which 20 are in Africa, 15 in Asia, and 13 according to the 2010 UN classifications of low-income countries."
+      },
+      {
+        "id": "q8",
+        "text": "A business cycle reaches its _____________________________ during expansion and ___________________________ during recession.",
+        "options": [
+          "Peak, trough",
+          "Trough, peak",
+          "Growth, depression",
+          "Recession, growth"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A business cycle reaches its peak during expansion and trough during recession."
+      }
+    ]
+  }
+  

@@ -1,0 +1,194 @@
+{
+    "title": "Measurements and Scientific Methods",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which SI unit is used to measure mass?",
+        "options": ["Gram", "Kilogram", "Milligram", "Ton"],
+        "correctOptionIndex": 1,
+        "explanation": "The SI unit for mass is the kilogram."
+      },
+      {
+        "id": "q2",
+        "text": "The unit of length in the metric system is:",
+        "options": ["Inch", "Foot", "Meter", "Mile"],
+        "correctOptionIndex": 2,
+        "explanation": "The unit of length in the metric system is the meter."
+      },
+      {
+        "id": "q3",
+        "text": "What is the SI unit of temperature?",
+        "options": ["Fahrenheit", "Celsius", "Kelvin", "Rankine"],
+        "correctOptionIndex": 2,
+        "explanation": "The SI unit of temperature is Kelvin."
+      },
+      {
+        "id": "q4",
+        "text": "The derived SI unit for volume is:",
+        "options": ["Liter", "Gallon", "Cubic meter", "Milliliter"],
+        "correctOptionIndex": 2,
+        "explanation": "The derived SI unit for volume is the cubic meter."
+      },
+      {
+        "id": "q5",
+        "text": "Which instrument is commonly used to measure liquid volume in a laboratory?",
+        "options": ["Balance", "Barometer", "Graduated cylinder", "Voltmeter"],
+        "correctOptionIndex": 2,
+        "explanation": "A graduated cylinder is commonly used to measure liquid volume in a laboratory."
+      },
+      {
+        "id": "q6",
+        "text": "The amount of space occupied by a substance is called:",
+        "options": ["Mass", "Density", "Volume", "Weight"],
+        "correctOptionIndex": 2,
+        "explanation": "The amount of space occupied by a substance is called volume."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is a fundamental SI unit?",
+        "options": ["Joule", "Newton", "Second", "Pascal"],
+        "correctOptionIndex": 2,
+        "explanation": "Second is a fundamental SI unit."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is a non-SI unit of pressure?",
+        "options": ["Pascal", "Bar", "Atmosphere", "Newton per square meter"],
+        "correctOptionIndex": 1,
+        "explanation": "Bar is a non-SI unit of pressure."
+      },
+      {
+        "id": "q9",
+        "text": "The correct scientific notation for 0.00045 is:",
+        "options": ["4.5 × 10³", "4.5 × 10⁻³", "4.5 × 10⁻⁴", "4.5 × 10²"],
+        "correctOptionIndex": 2,
+        "explanation": "The correct scientific notation for 0.00045 is 4.5 × 10⁻⁴."
+      },
+      {
+        "id": "q10",
+        "text": "The correct prefix for 1,000,000 is:",
+        "options": ["Kilo-", "Mega-", "Micro-", "Giga-"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct prefix for 1,000,000 is Mega-."
+      },
+      {
+        "id": "q11",
+        "text": "The first step of the scientific method is usually:",
+        "options": ["Conducting experiments", "Drawing conclusions", "Making an observation", "Formulating a law"],
+        "correctOptionIndex": 2,
+        "explanation": "The first step of the scientific method is usually making an observation."
+      },
+      {
+        "id": "q12",
+        "text": "A hypothesis is:",
+        "options": ["A proven fact", "An educated guess", "A scientific law", "A final conclusion"],
+        "correctOptionIndex": 1,
+        "explanation": "A hypothesis is an educated guess."
+      },
+      {
+        "id": "q13",
+        "text": "A scientific theory:",
+        "options": ["Is a wild guess", "Can never be disproven", "Is a well-tested explanation", "Becomes a law after many experiments"],
+        "correctOptionIndex": 2,
+        "explanation": "A scientific theory is a well-tested explanation."
+      },
+      {
+        "id": "q14",
+        "text": "What is a dependent variable in an experiment?",
+        "options": [
+          "A factor that is changed by the scientist",
+          "A factor that stays constant",
+          "A factor that changes as a result of the independent variable",
+          "A factor that is kept under control"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A dependent variable is a factor that changes as a result of the independent variable."
+      },
+      {
+        "id": "q15",
+        "text": "The purpose of a control group in an experiment is to:",
+        "options": ["Introduce new variables", "Provide a standard for comparison", "Speed up the experiment", "Prove a hypothesis correct"],
+        "correctOptionIndex": 1,
+        "explanation": "The purpose of a control group is to provide a standard for comparison."
+      },
+      {
+        "id": "q16",
+        "text": "A well-tested statement that explains how nature behaves under certain conditions is called:",
+        "options": ["A hypothesis", "A scientific law", "A theory", "A prediction"],
+        "correctOptionIndex": 1,
+        "explanation": "A well-tested statement that explains how nature behaves under certain conditions is called a scientific law."
+      },
+      {
+        "id": "q17",
+        "text": "In an experiment, the variable that is deliberately changed is called:",
+        "options": ["The dependent variable", "The control", "The independent variable", "The constant"],
+        "correctOptionIndex": 2,
+        "explanation": "The variable that is deliberately changed is called the independent variable."
+      },
+      {
+        "id": "q18",
+        "text": "What do scientists use to analyze experimental data?",
+        "options": ["Assumptions", "The scientific method", "Graphs and tables", "Predictions"],
+        "correctOptionIndex": 2,
+        "explanation": "Scientists use graphs and tables to analyze experimental data."
+      },
+      {
+        "id": "q19",
+        "text": "A measurement that is close to the true value is said to be:",
+        "options": ["Precise", "Accurate", "Reproducible", "Significant"],
+        "correctOptionIndex": 1,
+        "explanation": "A measurement that is close to the true value is said to be accurate."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following is a qualitative observation?",
+        "options": ["The temperature is 32°C", "The liquid is blue", "The mass is 5 grams", "The length is 10 cm"],
+        "correctOptionIndex": 1,
+        "explanation": "The liquid is blue is a qualitative observation."
+      },
+      {
+        "id": "q21",
+        "text": "Which of these measurements is the most precise?",
+        "options": ["1.5 cm", "1.52 cm", "1.525 cm", "1.53 cm"],
+        "correctOptionIndex": 2,
+        "explanation": "The measurement 1.525 cm is the most precise."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following statements about significant figures is true?",
+        "options": [
+          "Zeros before a nonzero digit are significant",
+          "All nonzero digits are significant",
+          "A final zero in a number with no decimal is significant",
+          "Zeros in between nonzero digits are not significant"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "All nonzero digits are significant."
+      },
+      {
+        "id": "q23",
+        "text": "The density of a substance is calculated as:",
+        "options": ["Mass × Volume", "Mass ÷ Volume", "Volume ÷ Mass", "Weight ÷ Volume"],
+        "correctOptionIndex": 1,
+        "explanation": "The density of a substance is calculated as Mass ÷ Volume."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following is an example of a physical quantity?",
+        "options": ["Love", "Energy", "Happiness", "Knowledge"],
+        "correctOptionIndex": 1,
+        "explanation": "Energy is an example of a physical quantity."
+      },
+      {
+        "id": "q25",
+        "text": "When measuring the mass of a substance, which instrument should be used?",
+        "options": ["Thermometer", "Graduated cylinder", "Balance", "Burette"],
+        "correctOptionIndex": 2,
+        "explanation": "A balance is used to measure the mass of a substance."
+      }
+    ]
+  }
+  

@@ -1,0 +1,373 @@
+{
+    "title": "Chemical Equilibrium",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 52,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "For the reaction NH4Cl (s)⇌NH3(g)+HCl (g), what is the value of Δn?",
+        "options": ["1", "0.5", "1.5", "2"],
+        "correctOptionIndex": 0,
+        "explanation": "Δn = number of moles of gaseous products - number of moles of gaseous reactants = 2 - 0 = 2 - 1 = 1."
+      },
+      {
+        "id": "q2",
+        "text": "For the reaction H2(g)+I2(g)⇌2HI (g), if the standard free energy is ΔG>0, what will the equilibrium constant (K) be?",
+        "options": ["K = 0", "K > 1", "K = 1", "K < 1"],
+        "correctOptionIndex": 3,
+        "explanation": "If ΔG > 0, the reaction is not spontaneous, and the equilibrium favors the reactants, so K < 1."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is not a general characteristic of equilibria involving physical processes?",
+        "options": ["Equilibrium is possible only in a closed system at a given temperature.", "All measurable properties of the system remain constant.", "All the physical processes stop at equilibrium.", "The opposing processes occur at the same rate, and there is a dynamic but stable condition."],
+        "correctOptionIndex": 2,
+        "explanation": "Physical processes do not stop at equilibrium; they continue but at the same rate."
+      },
+      {
+        "id": "q4",
+        "text": "For the equilibrium reaction PCl5⇌PCl3+Cl2 at 500 K, the concentrations are [PCl5]=0.8×10−3 mol/L, [PCl3]=1.2×10−3 mol/L, [Cl2]=1.2×10−3 mol/L. What is the value of Kc?",
+        "options": ["1.8×103 mol/L", "1.8×10−3", "1.8×10−3 L/mol", "0.55×104"],
+        "correctOptionIndex": 1,
+        "explanation": "Kc = [PCl3][Cl2] / [PCl5] = (1.2×10−3)×(1.2×10−3) / (0.8×10−3) = 1.8×10−3."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following statements is incorrect?",
+        "options": ["In an equilibrium mixture of ice and water kept in a perfectly insulated flask, the mass of ice and water does not change with time.", "The intensity of red color increases when oxalic acid is added to a solution containing iron (III) nitrate and potassium thiocyanate.", "In addition to a catalyst, the equilibrium constant value is not affected.", "The equilibrium constant for a reaction with a negative ΔH value decreases as the temperature increases."],
+        "correctOptionIndex": 3,
+        "explanation": "The equilibrium constant for a reaction with a negative ΔH value increases as the temperature decreases."
+      },
+      {
+        "id": "q6",
+        "text": "When hydrochloric acid is added to cobalt nitrate solution at room temperature, the reaction mixture becomes blue. On cooling, the mixture becomes pink. Based on this information, what is the correct answer about ΔH?",
+        "options": ["ΔH>0 for the reaction", "ΔH<0 for the reaction", "ΔH=0 for the reaction", "The sign of ΔH cannot be predicted based on this information."],
+        "correctOptionIndex": 1,
+        "explanation": "The reaction is exothermic (releases heat), so ΔH < 0."
+      },
+      {
+        "id": "q7",
+        "text": "The pH of neutral water at 25°C is 7.0. As the temperature increases, ionization of water increases. However, the concentration of H+ ions and OH- ions are equal. What will be the pH of pure water at 60°C?",
+        "options": ["Equal to 7.0", "Greater than 7.0", "Less than 7.0", "Equal to zero"],
+        "correctOptionIndex": 1,
+        "explanation": "As temperature increases, the ionization of water increases, leading to a higher concentration of H+ ions, thus pH decreases."
+      },
+      {
+        "id": "q8",
+        "text": "The ionization constant of an acid, Ka, measures the strength of an acid. The Ka values of acetic acid, hypochlorous acid, and formic acid are 1.74×10−5, 3.0×10−8, and 1.8×10−4, respectively. Which of the following orders of pH of 0.1 mol/dm³ solutions of these acids is correct?",
+        "options": ["acetic acid > hypochlorous acid > formic acid", "hypochlorous acid > acetic acid > formic acid", "formic acid > hypochlorous acid > acetic acid", "formic acid > acetic acid > hypochlorous acid"],
+        "correctOptionIndex": 2,
+        "explanation": "The lower the Ka value, the weaker the acid, and the higher the pH. So, formic acid > hypochlorous acid > acetic acid."
+      },
+      {
+        "id": "q9",
+        "text": "For the following reactions: H2S⇌H++S, HS−⇌H++S2, H2S⇌2H++S2. The correct relationship between K1, K2, and K3 is:",
+        "options": ["K3=K1×K2", "K3=K1+K2", "K3=K1−K2", "K3=K1K2"],
+        "correctOptionIndex": 0,
+        "explanation": "K3 = K1 × K2 for consecutive reactions."
+      },
+      {
+        "id": "q10",
+        "text": "The acidity of BF3 can be explained on the basis of which of the following concepts?",
+        "options": ["Arrhenius concept", "Bronsted-Lowry concept", "Lewis concept", "Bronsted-Lowry as well as Lewis concept"],
+        "correctOptionIndex": 2,
+        "explanation": "BF3 acts as a Lewis acid by accepting an electron pair."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following will produce a buffer solution when mixed in equal volumes?",
+        "options": ["0.1 mol/dm³ NH₄OH and 0.1 mol/dm³ HCl", "0.05 mol/dm³ NH₄OH and 0.1 mol/dm³ HCl", "0.1 mol/dm³ NH₄OH and 0.05 mol/dm³ HCl", "0.1 mol/dm³ CH₃COONa and 0.1 mol/dm³ NaOH"],
+        "correctOptionIndex": 0,
+        "explanation": "Equal volumes of a weak base and its conjugate acid form a buffer solution."
+      },
+      {
+        "id": "q12",
+        "text": "In which of the following solvents is silver chloride most soluble?",
+        "options": ["0.1 mol/dm³ AgNO₃ solution", "0.1 mol/dm³ HCl solution", "H₂O", "Aqueous ammonia"],
+        "correctOptionIndex": 3,
+        "explanation": "Silver chloride is more soluble in aqueous ammonia due to the formation of a complex ion."
+      },
+      {
+        "id": "q13",
+        "text": "What will be the value of pH of 0.01 mol/dm³ CH₃COOH (Ka = 1.74×10−5)?",
+        "options": ["3.4", "3.6", "3.9", "3.0"],
+        "correctOptionIndex": 0,
+        "explanation": "pH = -log[H+] = -log(√(Ka × C)) = -log(√(1.74×10−5 × 0.01)) = 3.4."
+      },
+      {
+        "id": "q14",
+        "text": "Ka for CH₃COOH is 1.8×10−5 and Kb for NH₄OH is 1.8×10−5. The pH of ammonium acetate will be:",
+        "options": ["7.005", "4.75", "7.0", "Between 6 and 7"],
+        "correctOptionIndex": 3,
+        "explanation": "Ammonium acetate is a buffer solution with pH between 6 and 7."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following options will be correct for the stage of half completion of the reaction A⇌B?",
+        "options": ["ΔG=0", "ΔG>0", "ΔG<0", "ΔG=−RTln⁡2"],
+        "correctOptionIndex": 0,
+        "explanation": "At half completion, the free energy change ΔG = 0."
+      },
+      {
+        "id": "q16",
+        "text": "On increasing the pressure, in which direction will the gas-phase reaction proceed to re-establish equilibrium? Consider the reaction: N2(g)+3H2(g)⇌2NH3(g)",
+        "options": ["K will remain the same", "K will decrease", "K will increase", "K will increase initially and decrease when pressure is very high"],
+        "correctOptionIndex": 0,
+        "explanation": "The equilibrium constant K is independent of pressure for a gas-phase reaction."
+      },
+      {
+        "id": "q17",
+        "text": "What will be the correct order of vapor pressure of water, acetone, and ether at 30°C? Given that among these compounds, water has the maximum boiling point and ether has the minimum boiling point:",
+        "options": ["Water < ether < acetone", "Water < acetone < ether", "Ether < acetone < water", "Acetone < ether < water"],
+        "correctOptionIndex": 2,
+        "explanation": "The compound with the lowest boiling point has the highest vapor pressure at a given temperature."
+      },
+      {
+        "id": "q18",
+        "text": "At 500 K, equilibrium constant Kc for the reaction: 12H2(g)+12I2(g)⇌HI (g) is 5. What would be the equilibrium constant Kc for the reaction: 2HI (g)⇌H2(g)+I2(g)?",
+        "options": ["0.04", "0.4", "25", "2.5"],
+        "correctOptionIndex": 2,
+        "explanation": "Kc for the reverse reaction is the reciprocal of the forward reaction divided by the stoichiometric coefficients."
+      },
+      {
+        "id": "q19",
+        "text": "In which of the following reactions will the equilibrium remain unaffected on the addition of a small amount of argon at constant volume?",
+        "options": ["H2(g)+I2(g)⇌2HI (g)", "PCl5(g)⇌PCl3(g)+Cl2(g)", "N2(g)+3H2(g)⇌2NH3(g)", "The equilibrium will remain unaffected in all three cases."],
+        "correctOptionIndex": 0,
+        "explanation": "Adding argon does not affect the equilibrium of reactions that do not involve a change in the number of gas molecules."
+      },
+      {
+        "id": "q20",
+        "text": "A reaction is reversible because:",
+        "options": ["reactants are reactive", "products are reactive", "products are stable", "reactants are stable"],
+        "correctOptionIndex": 3,
+        "explanation": "A reaction is reversible if the reactants can reform from the products."
+      },
+      {
+        "id": "q21",
+        "text": "A large value of Kc means that at equilibrium:",
+        "options": ["less reactants and more products", "more reactants and less product", "same amount", "none"],
+        "correctOptionIndex": 0,
+        "explanation": "A large Kc indicates that the reaction favors the products."
+      },
+      {
+        "id": "q22",
+        "text": "The extent to which H2+I2⇌2HI can be increased by:",
+        "options": ["increasing pressure", "increasing product", "increasing temperature", "adding a catalyst"],
+        "correctOptionIndex": 0,
+        "explanation": "Increasing pressure favors the side with fewer gas molecules."
+      },
+      {
+        "id": "q23",
+        "text": "The strength of an acid can be determined by:",
+        "options": ["pKa", "pKp", "pOH", "pKw"],
+        "correctOptionIndex": 0,
+        "explanation": "The pKa value indicates the strength of an acid."
+      },
+      {
+        "id": "q24",
+        "text": "In an exothermic reversible reaction, an increase in temperature shifts the equilibrium to:",
+        "options": ["reactant side", "product side", "remains unchanged", "none"],
+        "correctOptionIndex": 0,
+        "explanation": "Increasing temperature favors the endothermic direction, which is the reactant side for an exothermic reaction."
+      },
+      {
+        "id": "q25",
+        "text": "Units of Kw are:",
+        "options": ["mole/dm³", "mole²/dm³", "mole²/dm⁶", "mole²/dm³"],
+        "correctOptionIndex": 1,
+        "explanation": "The units of the ionic product of water (Kw) are mole²/dm³."
+      },
+      {
+        "id": "q26",
+        "text": "A basic buffer solution can be prepared by mixing:",
+        "options": ["weak acid and its salt with a strong base", "strong acid and its salt with a weak base", "weak base and its salt with a strong acid", "strong base and its salt with a weak acid"],
+        "correctOptionIndex": 2,
+        "explanation": "A basic buffer is prepared by mixing a weak base and its salt with a strong acid."
+      },
+      {
+        "id": "q27",
+        "text": "An excess of aqueous silver nitrate is added to aqueous barium chloride, and the precipitate is removed by filtration. What are the main ions in the filtrate?",
+        "options": ["Ag+ and NO3−", "Ag+ and Ba2+ and NO3−", "Ba2+ and NO3−", "Ba2+ and NO3− and Cl−"],
+        "correctOptionIndex": 2,
+        "explanation": "The main ions in the filtrate are Ba2+ and NO3− after the precipitation of AgCl."
+      },
+      {
+        "id": "q28",
+        "text": "For N2+3H2⇌2NH3, which of the following is correct?",
+        "options": ["Kc=Kp", "Kp=KcRT", "Kp=Kc(RT)−2", "Kp=Kc(RT)−1"],
+        "correctOptionIndex": 2,
+        "explanation": "For the given reaction, Δn = 2 moles of gas, so Kp = Kc(RT)−2."
+      },
+      {
+        "id": "q29",
+        "text": "For H2+I2⇌2HI, if the concentration of reactants at 25°C is increased, the value of Kc will:",
+        "options": ["increase", "decrease", "remain constant", "depend upon the nature of reactants"],
+        "correctOptionIndex": 2,
+        "explanation": "The equilibrium constant Kc is independent of concentration changes."
+      },
+      {
+        "id": "q30",
+        "text": "In a chemical reaction, equilibrium is said to have established when:",
+        "options": ["opposing reactions stop", "concentrations of reactants and products are equal", "rate constants of opposing reactions are equal", "none"],
+        "correctOptionIndex": 2,
+        "explanation": "At equilibrium, the rates of the forward and reverse reactions are equal."
+      },
+      {
+        "id": "q31",
+        "text": "The relation between Kc and Kp is:",
+        "options": ["Kc=Kp(RT)n", "Kp=Kc(RT)n", "Kp=Kc(RT)n", "Kp=Kc"],
+        "correctOptionIndex": 1,
+        "explanation": "Kp = Kc(RT)Δn, where Δn is the change in the number of moles of gas."
+      },
+      {
+        "id": "q32",
+        "text": "Precipitation occurs if the ionic concentration is:",
+        "options": ["less than Ksp", "more than Ksp", "equal to Ksp", "present at any moment"],
+        "correctOptionIndex": 1,
+        "explanation": "Precipitation occurs when the ionic product exceeds the solubility product constant (Ksp)."
+      },
+      {
+        "id": "q33",
+        "text": "The pH of oranges is:",
+        "options": ["3.5", "3.1", "4.6", "4.2"],
+        "correctOptionIndex": 1,
+        "explanation": "The pH of oranges is typically around 3.1."
+      },
+      {
+        "id": "q34",
+        "text": "Which one of the following solutions has zero pH?",
+        "options": ["1M HCl", "0.5M H₂SO₄", "0.1M HNO₃", "1M CH₃COOH"],
+        "correctOptionIndex": 0,
+        "explanation": "A solution of 1M HCl has a pH close to 0."
+      },
+      {
+        "id": "q35",
+        "text": "The solubility product expression for BaF₂ can be written as:",
+        "options": ["[Ba2+][F−]", "[Ba2+][2F]", "[Ba2+][F−]2", "[Ba+][F−]2"],
+        "correctOptionIndex": 2,
+        "explanation": "The solubility product expression for BaF₂ is [Ba2+][F−]2."
+      },
+      {
+        "id": "q36",
+        "text": "To prepare a buffer with pH close to 9.0, you could use a mixture of:",
+        "options": ["NH₄OH and NH₄Cl", "CH₃COOH and CH₃COONa", "HNO₂ + NaNO₂", "NaHCO₃ + H₂CO₃"],
+        "correctOptionIndex": 0,
+        "explanation": "A mixture of NH₄OH and NH₄Cl can prepare a buffer with pH close to 9.0."
+      },
+      {
+        "id": "q37",
+        "text": "For which reaction are the numerical values of Kc and Kp the same?",
+        "options": ["N2+3H2⇌2NH3", "2SO2+O2⇌2SO3", "H2+Cl2⇌2HCl", "N2O4⇌2NO2"],
+        "correctOptionIndex": 2,
+        "explanation": "For the reaction H2+Cl2⇌2HCl, Δn = 0, so Kc = Kp."
+      },
+      {
+        "id": "q38",
+        "text": "For which system does the equilibrium constant Kc have units of mol/dm³?",
+        "options": ["H2+I2⇌2HI", "N2+3H2⇌2NH3", "2NO2⇌N2O4", "CH3COOH+C2H5OH⇌CH3COOC2H5+H2O"],
+        "correctOptionIndex": 0,
+        "explanation": "For the reaction H2+I2⇌2HI, Δn = -1, so Kc has units of mol/dm³."
+      },
+      {
+        "id": "q39",
+        "text": "What can affect the magnitude of the equilibrium constant Kp of a reversible gaseous reaction?",
+        "options": ["temperature", "pressure", "catalyst", "none of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The equilibrium constant Kp is affected by temperature."
+      },
+      {
+        "id": "q40",
+        "text": "Which gas can change the pH towards acidic?",
+        "options": ["argon", "carbon dioxide", "nitrogen", "oxygen"],
+        "correctOptionIndex": 1,
+        "explanation": "Carbon dioxide can dissolve in water to form carbonic acid, lowering the pH."
+      },
+      {
+        "id": "q41",
+        "text": "The solution having zero pH will be:",
+        "options": ["basic", "highly basic", "neutral", "highly acidic"],
+        "correctOptionIndex": 3,
+        "explanation": "A solution with zero pH is highly acidic."
+      },
+      {
+        "id": "q42",
+        "text": "A solution has [H+] ion concentration 1×10−7, its pH will be:",
+        "options": ["acidic", "basic", "neutral", "zero"],
+        "correctOptionIndex": 2,
+        "explanation": "A solution with [H+] = 1×10−7 is neutral, with a pH of 7."
+      },
+      {
+        "id": "q43",
+        "text": "Which one of the following has the highest pH?",
+        "options": ["0.1 M HCl", "1.0 M HCl", "gastric juice", "lemons"],
+        "correctOptionIndex": 1,
+        "explanation": "1.0 M HCl has the highest pH among the options, though it is still acidic."
+      },
+      {
+        "id": "q44",
+        "text": "Which pH is considered basic?",
+        "options": ["1", "7", "2", "11"],
+        "correctOptionIndex": 3,
+        "explanation": "A pH greater than 7 is considered basic."
+      },
+      {
+        "id": "q45",
+        "text": "The sum of pH and pOH is:",
+        "options": ["2", "7", "14", "13.5"],
+        "correctOptionIndex": 2,
+        "explanation": "The sum of pH and pOH is 14 at 25°C."
+      },
+      {
+        "id": "q46",
+        "text": "A buffer solution can be prepared by mixing:",
+        "options": ["a strong acid and weak base", "a weak acid and weak base", "a strong acid and its salt", "a weak base and its salt with strong acid"],
+        "correctOptionIndex": 3,
+        "explanation": "A buffer solution can be prepared by mixing a weak base and its salt with a strong acid."
+      },
+      {
+        "id": "q47",
+        "text": "The law of mass action was presented by:",
+        "options": ["Henderson", "Lewis", "Guldberg and Waage", "Arrhenius"],
+        "correctOptionIndex": 2,
+        "explanation": "The law of mass action was presented by Guldberg and Waage."
+      },
+      {
+        "id": "q48",
+        "text": "The unit of Kc for the reaction N2+O2⇌2NO is:",
+        "options": ["mol/dm³", "mol⁻¹/dm³", "mol⁻²/dm⁶", "no units"],
+        "correctOptionIndex": 2,
+        "explanation": "The unit of Kc for the reaction N2+O2⇌2NO is mol⁻²/dm⁶."
+      },
+      {
+        "id": "q49",
+        "text": "The pH of pure water is:",
+        "options": ["3.2", "4.2", "7.0", "0"],
+        "correctOptionIndex": 2,
+        "explanation": "The pH of pure water at 25°C is 7.0."
+      },
+      {
+        "id": "q50",
+        "text": "Which of the following changes will favor the formation of more SO₃ at equilibrium 2SO2+O2⇌2SO3+heat?",
+        "options": ["by adding SO₃ at equilibrium", "by increasing temperature", "by decreasing temperature", "by decreasing pressure"],
+        "correctOptionIndex": 2,
+        "explanation": "Decreasing temperature favors the exothermic reaction, forming more SO₃."
+      },
+      {
+        "id": "q51",
+        "text": "When pressure is applied to the given equilibrium (ice ⇌ water), which of the following will happen?",
+        "options": ["more ice will be formed", "more water will be formed", "equilibrium will not be disturbed", "water will be formed"],
+        "correctOptionIndex": 1,
+        "explanation": "Increasing pressure favors the side with the smaller volume, which is water."
+      },
+      {
+        "id": "q52",
+        "text": "Which of the following changes will favor the formation of more HI in the given reaction H2+I2⇌2HI?",
+        "options": ["increasing pressure", "decreasing pressure", "by adding more HI"],
+        "correctOptionIndex": 0,
+        "explanation": "Increasing pressure favors the side with fewer gas molecules, which is 2HI."
+      }
+    ]
+  }
+  

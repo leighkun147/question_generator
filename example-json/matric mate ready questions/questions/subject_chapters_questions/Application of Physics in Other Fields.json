@@ -1,0 +1,184 @@
+{
+    "title": "Application of Physics in Other Fields",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 25,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which type of wave is commonly used in satellite communication?",
+        "options": ["Sound waves", "Radio waves", "Infrared waves", "Ultrasonic waves"],
+        "correctOptionIndex": 1,
+        "explanation": "Radio waves are commonly used in satellite communication due to their ability to travel long distances and penetrate the atmosphere."
+      },
+      {
+        "id": "q2",
+        "text": "What is the primary advantage of fiber-optic communication over traditional copper wires?",
+        "options": ["Lower speed", "Higher signal loss", "Greater bandwidth and less interference", "More susceptibility to noise"],
+        "correctOptionIndex": 2,
+        "explanation": "Fiber-optic communication offers greater bandwidth and less interference compared to traditional copper wires."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is used to amplify weak signals in communication systems?",
+        "options": ["Capacitor", "Transistor", "Resistor", "Inductor"],
+        "correctOptionIndex": 1,
+        "explanation": "Transistors are used to amplify weak signals in communication systems."
+      },
+      {
+        "id": "q4",
+        "text": "The modulation technique commonly used for radio broadcasting is:",
+        "options": ["Amplitude Modulation (AM)", "Frequency Modulation (FM)", "Pulse Code Modulation (PCM)", "Phase Modulation (PM)"],
+        "correctOptionIndex": 0,
+        "explanation": "Amplitude Modulation (AM) is commonly used for radio broadcasting."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is NOT a component of a communication system?",
+        "options": ["Transmitter", "Receiver", "Modulator", "Spectrometer"],
+        "correctOptionIndex": 3,
+        "explanation": "A spectrometer is not a component of a communication system."
+      },
+      {
+        "id": "q6",
+        "text": "What is the role of a repeater in communication networks?",
+        "options": ["To weaken signals", "To generate noise", "To amplify and retransmit signals", "To change the frequency of signals"],
+        "correctOptionIndex": 2,
+        "explanation": "A repeater amplifies and retransmits signals in communication networks."
+      },
+      {
+        "id": "q7",
+        "text": "Which technology is used in mobile communication to improve bandwidth efficiency?",
+        "options": ["Frequency Division Multiplexing (FDM)", "Time Division Multiplexing (TDM)", "Code Division Multiple Access (CDMA)", "Amplitude Modulation (AM)"],
+        "correctOptionIndex": 2,
+        "explanation": "Code Division Multiple Access (CDMA) is used to improve bandwidth efficiency in mobile communication."
+      },
+      {
+        "id": "q8",
+        "text": "Which type of radiation is commonly used in X-ray imaging?",
+        "options": ["Infrared radiation", "Ultraviolet radiation", "Gamma radiation", "Electromagnetic radiation"],
+        "correctOptionIndex": 3,
+        "explanation": "Electromagnetic radiation, specifically X-rays, is used in X-ray imaging."
+      },
+      {
+        "id": "q9",
+        "text": "MRI (Magnetic Resonance Imaging) primarily relies on which physical principle?",
+        "options": ["Electromagnetic induction", "Nuclear magnetic resonance", "Photoelectric effect", "Thermionic emission"],
+        "correctOptionIndex": 1,
+        "explanation": "MRI relies on the principle of nuclear magnetic resonance."
+      },
+      {
+        "id": "q10",
+        "text": "What is the purpose of a pacemaker?",
+        "options": ["To monitor blood pressure", "To regulate heartbeats", "To scan brain activity", "To improve oxygen supply"],
+        "correctOptionIndex": 1,
+        "explanation": "A pacemaker is used to regulate heartbeats."
+      },
+      {
+        "id": "q11",
+        "text": "Ultrasound waves are primarily used in medical imaging because they:",
+        "options": ["Have very short wavelengths", "Can penetrate metal easily", "Are non-ionizing and safe for tissues", "Travel faster than light"],
+        "correctOptionIndex": 2,
+        "explanation": "Ultrasound waves are non-ionizing and safe for tissues, making them suitable for medical imaging."
+      },
+      {
+        "id": "q12",
+        "text": "Which radioactive isotope is commonly used in cancer treatment?",
+        "options": ["Carbon-14", "Iodine-131", "Uranium-238", "Cobalt-60"],
+        "correctOptionIndex": 3,
+        "explanation": "Cobalt-60 is commonly used in cancer treatment."
+      },
+      {
+        "id": "q13",
+        "text": "Which diagnostic tool is used to detect electrical activity in the brain?",
+        "options": ["ECG", "EEG", "CT scan", "MRI"],
+        "correctOptionIndex": 1,
+        "explanation": "An EEG (Electroencephalogram) is used to detect electrical activity in the brain."
+      },
+      {
+        "id": "q14",
+        "text": "The principle behind the working of a CT (Computed Tomography) scan is based on:",
+        "options": ["Nuclear fusion", "X-ray absorption at different angles", "Magnetic field variations", "Electrical conductivity of tissues"],
+        "correctOptionIndex": 1,
+        "explanation": "CT scans work based on X-ray absorption at different angles."
+      },
+      {
+        "id": "q15",
+        "text": "Which of the following is a primary application of radar in defense?",
+        "options": ["Detecting underground minerals", "Tracking enemy aircraft and missiles", "Measuring seismic waves", "Enhancing voice communication"],
+        "correctOptionIndex": 1,
+        "explanation": "Radar is primarily used to track enemy aircraft and missiles in defense applications."
+      },
+      {
+        "id": "q16",
+        "text": "Night vision devices mainly use which type of electromagnetic waves?",
+        "options": ["Microwaves", "Infrared waves", "X-rays", "Gamma rays"],
+        "correctOptionIndex": 1,
+        "explanation": "Night vision devices use infrared waves to enhance visibility in low light conditions."
+      },
+      {
+        "id": "q17",
+        "text": "Stealth technology in military aircraft is primarily designed to:",
+        "options": ["Improve maneuverability", "Evade radar detection", "Increase payload capacity", "Reduce fuel consumption"],
+        "correctOptionIndex": 1,
+        "explanation": "Stealth technology helps military aircraft evade radar detection."
+      },
+      {
+        "id": "q18",
+        "text": "Which physical principle is used in guided missile navigation?",
+        "options": ["Newton’s first law", "Doppler effect", "Conservation of momentum", "Gyroscopic stabilization"],
+        "correctOptionIndex": 1,
+        "explanation": "The Doppler effect is used in guided missile navigation."
+      },
+      {
+        "id": "q19",
+        "text": "The main function of sonar technology in naval defense is to:",
+        "options": ["Communicate with satellites", "Detect submarines underwater", "Measure ocean temperatures", "Improve radio communication"],
+        "correctOptionIndex": 1,
+        "explanation": "Sonar technology is used to detect submarines underwater."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following is a crucial component of a laser-guided weapon system?",
+        "options": ["Electromagnets", "Optical sensors", "Radio transmitters", "Nuclear reactors"],
+        "correctOptionIndex": 1,
+        "explanation": "Optical sensors are crucial components of laser-guided weapon systems."
+      },
+      {
+        "id": "q21",
+        "text": "The ballistic missile follows which type of trajectory?",
+        "options": ["Circular", "Elliptical", "Parabolic", "Rectilinear"],
+        "correctOptionIndex": 2,
+        "explanation": "Ballistic missiles follow a parabolic trajectory."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following engineering principles is used in the working of a hydraulic lift?",
+        "options": ["Pascal’s law", "Newton’s third law", "Bernoulli’s principle", "Ohm’s law"],
+        "correctOptionIndex": 0,
+        "explanation": "Pascal’s law is used in the working of a hydraulic lift."
+      },
+      {
+        "id": "q23",
+        "text": "Which material is commonly used in semiconductor devices?",
+        "options": ["Copper", "Silicon", "Aluminum", "Iron"],
+        "correctOptionIndex": 1,
+        "explanation": "Silicon is commonly used in semiconductor devices."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following factors affects the efficiency of a solar panel?",
+        "options": ["The intensity of sunlight", "The weight of the panel", "The thickness of the wires", "The height of the panel"],
+        "correctOptionIndex": 0,
+        "explanation": "The intensity of sunlight affects the efficiency of a solar panel."
+      },
+      {
+        "id": "q25",
+        "text": "Superconductors exhibit which of the following properties at very low temperatures?",
+        "options": ["Zero electrical resistance", "High thermal expansion", "Increased magnetic permeability", "Increased electrical resistance"],
+        "correctOptionIndex": 0,
+        "explanation": "Superconductors exhibit zero electrical resistance at very low temperatures."
+      }
+    ]
+  }
+  

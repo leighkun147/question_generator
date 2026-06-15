@@ -1,0 +1,294 @@
+{
+    "title": "Cell Reproduction",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "During which phase of the cell cycle does DNA replication occur?",
+        "options": ["G0 phase", "G1 phase", "S phase", "G2 phase"],
+        "correctOptionIndex": 2,
+        "explanation": "DNA replication occurs during the S phase of the cell cycle."
+      },
+      {
+        "id": "q2",
+        "text": "The G1 checkpoint primarily checks for:",
+        "options": [
+          "Proper chromosome alignment",
+          "DNA damage and cell size",
+          "Attachment of spindle fibers",
+          "Chromosome condensation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The G1 checkpoint checks for DNA damage and cell size."
+      },
+      {
+        "id": "q3",
+        "text": "Cyclin-dependent kinases (CDKs) are enzymes that:",
+        "options": [
+          "Control the rate of glycolysis",
+          "Regulate the progression of the cell cycle",
+          "Synthesize spindle fibers",
+          "Break down the nuclear membrane"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "CDKs regulate the progression of the cell cycle."
+      },
+      {
+        "id": "q4",
+        "text": "If a plant cell enters the G0 phase, it means that:",
+        "options": [
+          "It has completed mitosis",
+          "It is actively dividing",
+          "It has exited the cell cycle and stopped dividing",
+          "It is preparing for cytokinesis"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "G0 phase indicates the cell has exited the cell cycle and stopped dividing."
+      },
+      {
+        "id": "q5",
+        "text": "What happens during the G2 phase of the cell cycle?",
+        "options": [
+          "Chromosomes condense",
+          "DNA is replicated",
+          "The cell prepares for mitosis",
+          "The nuclear membrane breaks down"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The cell prepares for mitosis during the G2 phase."
+      },
+      {
+        "id": "q6",
+        "text": "The enzyme that breaks down the nuclear envelope during prophase is:",
+        "options": ["DNA helicase", "Laminase", "RNA polymerase", "Topoisomerase"],
+        "correctOptionIndex": 1,
+        "explanation": "Laminase breaks down the nuclear envelope during prophase."
+      },
+      {
+        "id": "q7",
+        "text": "At which stage of mitosis do sister chromatids separate?",
+        "options": ["Prophase", "Metaphase", "Anaphase", "Telophase"],
+        "correctOptionIndex": 2,
+        "explanation": "Sister chromatids separate during anaphase."
+      },
+      {
+        "id": "q8",
+        "text": "What structure forms in plant cells during cytokinesis?",
+        "options": ["Cleavage furrow", "Cell plate", "Contractile ring", "Spindle fiber"],
+        "correctOptionIndex": 1,
+        "explanation": "The cell plate forms in plant cells during cytokinesis."
+      },
+      {
+        "id": "q9",
+        "text": "In which phase of mitosis do chromosomes align along the equatorial plate?",
+        "options": ["Prophase", "Metaphase", "Anaphase", "Telophase"],
+        "correctOptionIndex": 1,
+        "explanation": "Chromosomes align along the equatorial plate during metaphase."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following does not occur in mitosis?",
+        "options": [
+          "DNA replication",
+          "Chromosome condensation",
+          "Nuclear membrane breakdown",
+          "Sister chromatid separation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "DNA replication occurs before mitosis, during the S phase."
+      },
+      {
+        "id": "q11",
+        "text": "The main purpose of meiosis is to:",
+        "options": [
+          "Increase the size of a cell",
+          "Produce genetically identical cells",
+          "Reduce chromosome number by half",
+          "Repair DNA mutations"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Meiosis reduces the chromosome number by half."
+      },
+      {
+        "id": "q12",
+        "text": "Crossing over occurs during:",
+        "options": ["Prophase I", "Metaphase II", "Anaphase I", "Telophase II"],
+        "correctOptionIndex": 0,
+        "explanation": "Crossing over occurs during prophase I of meiosis."
+      },
+      {
+        "id": "q13",
+        "text": "Independent assortment occurs in:",
+        "options": ["Metaphase I", "Anaphase II", "Prophase II", "Telophase I"],
+        "correctOptionIndex": 0,
+        "explanation": "Independent assortment occurs during metaphase I."
+      },
+      {
+        "id": "q14",
+        "text": "A plant cell undergoing meiosis starts with 40 chromosomes. How many chromosomes will each gamete contain?",
+        "options": ["20", "40", "10", "80"],
+        "correctOptionIndex": 0,
+        "explanation": "Each gamete will contain 20 chromosomes after meiosis."
+      },
+      {
+        "id": "q15",
+        "text": "If a mutation occurs in a plant's germ cell during meiosis, what is the most likely consequence?",
+        "options": [
+          "It will affect the plant's somatic cells",
+          "It may be passed to the next generation",
+          "It will be repaired during mitosis",
+          "The plant will die immediately"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Mutations in germ cells may be passed to the next generation."
+      },
+      {
+        "id": "q16",
+        "text": "Nondisjunction during meiosis can lead to:",
+        "options": [
+          "Aneuploidy",
+          "Increased ATP production",
+          "Normal chromosome distribution",
+          "Crossing over inhibition"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Nondisjunction can lead to aneuploidy, an abnormal number of chromosomes."
+      },
+      {
+        "id": "q17",
+        "text": "If a plant has three sets of chromosomes instead of two, it is called:",
+        "options": ["Haploid", "Diploid", "Triploid", "Monoploid"],
+        "correctOptionIndex": 2,
+        "explanation": "A plant with three sets of chromosomes is called triploid."
+      },
+      {
+        "id": "q18",
+        "text": "What happens when crossing over fails to occur in prophase I?",
+        "options": [
+          "Reduced genetic variation",
+          "Increased mitotic rate",
+          "Chromosome duplication",
+          "More mutations in DNA"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Failure of crossing over reduces genetic variation."
+      },
+      {
+        "id": "q19",
+        "text": "A tetraploid (4n) plant undergoes meiosis. How many chromosomes will be in each gamete?",
+        "options": ["2n", "3n", "1n", "4n"],
+        "correctOptionIndex": 0,
+        "explanation": "Each gamete will contain 2n chromosomes after meiosis."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following statements is true about polyploidy in plants?",
+        "options": [
+          "It reduces plant vigor and productivity",
+          "It is a common cause of genetic disorders in plants",
+          "It can increase fruit size and disease resistance",
+          "It only occurs in genetically modified organisms"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Polyploidy can increase fruit size and disease resistance in plants."
+      },
+      {
+        "id": "q21",
+        "text": "Gebisa Ejeta is best known for his research on:",
+        "options": [
+          "Drought-resistant maize",
+          "Virus-resistant bananas",
+          "Striga-resistant sorghum",
+          "Polyploidy in wheat"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Gebisa Ejeta is known for his research on Striga-resistant sorghum."
+      },
+      {
+        "id": "q22",
+        "text": "Aklilu Lemma made major contributions to genetics by studying:",
+        "options": [
+          "DNA replication in plants",
+          "The genetic basis of malaria resistance",
+          "Endod plant extracts for disease control",
+          "The evolution of polyploidy"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Aklilu Lemma studied Endod plant extracts for disease control."
+      },
+      {
+        "id": "q23",
+        "text": "Which Ethiopian scientist was a key figure in plant genetic diversity and conservation?",
+        "options": ["Ensermu Kelbessa", "Sebsebe Demissew", "Melaku Worede", "Aklilu Lemma"],
+        "correctOptionIndex": 2,
+        "explanation": "Melaku Worede is recognized for his work in plant genetic diversity and conservation."
+      },
+      {
+        "id": "q24",
+        "text": "Tefera Tolera is known for research in:",
+        "options": [
+          "Plant genome sequencing",
+          "Crop resistance to drought",
+          "Genetic modification of coffee plants",
+          "Evolutionary genetics in indigenous plants"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Tefera Tolera is known for his research on crop resistance to drought."
+      },
+      {
+        "id": "q25",
+        "text": "The Ethiopian geneticist Melaku Worede is internationally recognized for his work on:",
+        "options": [
+          "Agricultural biotechnology",
+          "Seed banks and genetic resource conservation",
+          "Human genetics and DNA fingerprinting",
+          "The genetics of invasive species"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Melaku Worede is recognized for his work on seed banks and genetic resource conservation."
+      },
+      {
+        "id": "q26",
+        "text": "What is the function of telomerase in plant cells?",
+        "options": [
+          "Preventing chromosome shortening",
+          "Enhancing DNA repair",
+          "Controlling spindle fiber formation",
+          "Breaking down the nuclear membrane"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Telomerase prevents chromosome shortening during cell division."
+      },
+      {
+        "id": "q27",
+        "text": "In mitosis, microtubules attach to chromosomes at the:",
+        "options": ["Centromere", "Chromatin", "Nucleosome", "Telomere"],
+        "correctOptionIndex": 0,
+        "explanation": "Microtubules attach to chromosomes at the centromere."
+      },
+      {
+        "id": "q28",
+        "text": "The stage at which homologous chromosomes separate in meiosis is:",
+        "options": ["Anaphase I", "Anaphase II", "Metaphase I", "Metaphase II"],
+        "correctOptionIndex": 0,
+        "explanation": "Homologous chromosomes separate during anaphase I."
+      },
+      {
+        "id": "q29",
+        "text": "What protein complex holds sister chromatids together?",
+        "options": ["Cohesin", "Tubulin", "Actin", "Histone"],
+        "correctOptionIndex": 0,
+        "explanation": "Cohesin holds sister chromatids together."
+      },
+      {
+        "id": "q30",
+        "text": "Which plant hormone affects cell cycle progression?",
+        "options": ["Cytokinin", "Auxin", "Gibberellin", "Abscisic acid"],
+        "correctOptionIndex": 0,
+        "explanation": "Cytokinin affects cell cycle progression in plants."
+      }
+    ]
+  }
+  

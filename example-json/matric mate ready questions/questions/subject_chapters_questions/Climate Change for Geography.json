@@ -1,0 +1,381 @@
+{
+    "title": "Climate Change Quiz",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 34,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is an important greenhouse gas?",
+        "options": [
+          "Carbon dioxide (CO2)",
+          "Methane (CH4)",
+          "Nitrous oxide (N2O)",
+          "All"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options are important greenhouse gases."
+      },
+      {
+        "id": "q2",
+        "text": "According to the Third Assessment Report of IPCC, which decade had been the warmest decade worldwide?",
+        "options": [
+          "1990s",
+          "1950s",
+          "1920s",
+          "1970s"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The 1990s had been the warmest decade worldwide according to the Third Assessment Report of IPCC."
+      },
+      {
+        "id": "q3",
+        "text": "What is a feasible method to reduce the release of greenhouse gases without decreasing the production of these gases?",
+        "options": [
+          "Mitigation",
+          "Adaptation",
+          "Resilience",
+          "Exposure"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Mitigation is a feasible method to reduce the release of greenhouse gases without decreasing their production."
+      },
+      {
+        "id": "q4",
+        "text": "The type of adaptation that takes place after the initial impacts of climate change has occurred is:",
+        "options": [
+          "Anticipatory",
+          "Reactive",
+          "Planned",
+          "Autonomous"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Reactive adaptation takes place after the initial impacts of climate change have occurred."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following countries had an intention to withdraw from the Paris Agreement in mid-2017?",
+        "options": [
+          "United States of America",
+          "Russia",
+          "China",
+          "France"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The United States of America had an intention to withdraw from the Paris Agreement in mid-2017."
+      },
+      {
+        "id": "q6",
+        "text": "How does today’s average global temperature compare to the past 1000 years?",
+        "options": [
+          "Higher than most of the past 1000 years",
+          "Lower than most of the past 1000 years",
+          "The same as the past 1000 years",
+          "No reliable data exists"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Today’s average global temperature is higher than most of the past 1000 years."
+      },
+      {
+        "id": "q7",
+        "text": "What does the Milankovitch theory suggest about climatic change?",
+        "options": [
+          "Changes in Earth’s orbit and tilt influence solar energy received",
+          "Climate change is only caused by volcanic eruptions",
+          "Human activities are the sole reason for climate change",
+          "Ocean currents have no effect on climate change"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Milankovitch theory suggests that changes in Earth’s orbit and tilt influence solar energy received."
+      },
+      {
+        "id": "q8",
+        "text": "Which Milankovitch cycle alters the shape of Earth’s orbit?",
+        "options": [
+          "Eccentricity",
+          "Obliquity",
+          "Precession",
+          "Albedo"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Eccentricity alters the shape of Earth’s orbit."
+      },
+      {
+        "id": "q9",
+        "text": "How does the obliquity cycle impact Earth’s climate?",
+        "options": [
+          "Alters the tilt of Earth’s axis, changing seasonal contrasts",
+          "Changes the Sun’s distance from Earth",
+          "Causes greenhouse gas fluctuations",
+          "Affects ocean salinity levels"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The obliquity cycle alters the tilt of Earth’s axis, changing seasonal contrasts."
+      },
+      {
+        "id": "q10",
+        "text": "What effect do sulfur-rich volcanic eruptions have on Earth's climate?",
+        "options": [
+          "Cooling effect due to sunlight reflection",
+          "Warming effect due to trapped heat",
+          "No impact on climate",
+          "Causes ozone depletion without temperature change"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Sulfur-rich volcanic eruptions have a cooling effect due to sunlight reflection."
+      },
+      {
+        "id": "q11",
+        "text": "How can solar energy variations impact global climate?",
+        "options": [
+          "Fluctuations in solar output can cause warming or cooling",
+          "Solar output has no effect on climate",
+          "Solar energy only affects ocean temperatures",
+          "Variations in solar output increase CO2 levels"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fluctuations in solar output can cause warming or cooling."
+      },
+      {
+        "id": "q12",
+        "text": "What is a possible consequence of increased solar activity?",
+        "options": [
+          "Warmer global temperatures",
+          "Increased volcanic activity",
+          "Less atmospheric water vapor",
+          "Decreased greenhouse gases"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A possible consequence of increased solar activity is warmer global temperatures."
+      },
+      {
+        "id": "q13",
+        "text": "What do climate models predict about increasing CO2 levels?",
+        "options": [
+          "Rising CO2 causes higher global surface temperatures",
+          "CO2 has no effect on global temperature",
+          "Higher CO2 levels reduce sea levels",
+          "Increasing CO2 cools the atmosphere"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Climate models predict that rising CO2 causes higher global surface temperatures."
+      },
+      {
+        "id": "q14",
+        "text": "Why do climate models predict CO2 will increase global temperatures?",
+        "options": [
+          "CO2 traps heat in the atmosphere",
+          "CO2 reflects sunlight away from Earth",
+          "CO2 blocks radiation from the Sun",
+          "CO2 changes the Earth’s orbit"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "CO2 traps heat in the atmosphere, leading to increased global temperatures."
+      },
+      {
+        "id": "q15",
+        "text": "What is a key component of climate models used for predictions?",
+        "options": [
+          "Greenhouse gas emissions",
+          "Astrological readings",
+          "Volcanic eruption cycles",
+          "Lunar phases"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Greenhouse gas emissions are a key component of climate models used for predictions."
+      },
+      {
+        "id": "q16",
+        "text": "What are the three external causes of climate change mentioned in the passage?",
+        "options": [
+          "Changes in solar radiation, atmospheric composition, and Earth's surface",
+          "Ocean currents, deforestation, and industrial pollution",
+          "Agricultural activities, volcanic eruptions, and fossil fuel burning",
+          "Tectonic movements, asteroid impacts, and urbanization"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The three external causes of climate change mentioned are changes in solar radiation, atmospheric composition, and Earth's surface."
+      },
+      {
+        "id": "q17",
+        "text": "According to the Milankovitch theory, what primarily causes alternating glacial and interglacial periods?",
+        "options": [
+          "Variations in Earth's axial tilt and orbital geometry",
+          "Changes in ocean currents and ice cap melting",
+          "Greenhouse gas fluctuations",
+          "Increasing solar flares and volcanic activity"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Variations in Earth's axial tilt and orbital geometry primarily cause alternating glacial and interglacial periods."
+      },
+      {
+        "id": "q18",
+        "text": "How do volcanic eruptions rich in sulfur affect Earth's climate?",
+        "options": [
+          "They contribute to cooler periods",
+          "They increase atmospheric CO2 levels",
+          "They warm the surface by trapping heat",
+          "They enhance the ozone layer"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Volcanic eruptions rich in sulfur contribute to cooler periods."
+      },
+      {
+        "id": "q19",
+        "text": "What is the primary human activity responsible for climate change?",
+        "options": [
+          "Emission of vast quantities of greenhouse gases",
+          "Agricultural expansion",
+          "Urbanization",
+          "Overuse of freshwater resources"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The primary human activity responsible for climate change is the emission of vast quantities of greenhouse gases."
+      },
+      {
+        "id": "q20",
+        "text": "By how much have global average temperatures risen since the late nineteenth century?",
+        "options": [
+          "1°C",
+          "2°C",
+          "3°C",
+          "0.5°C"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Global average temperatures have risen by 1°C since the late nineteenth century."
+      },
+      {
+        "id": "q21",
+        "text": "What do sophisticated climate models predict about the future if CO2 levels continue rising?",
+        "options": [
+          "A substantial increase in Earth's surface temperature",
+          "A decrease in atmospheric water vapor",
+          "A reduction in extreme precipitation events",
+          "Stability in global sea levels"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Sophisticated climate models predict a substantial increase in Earth's surface temperature if CO2 levels continue rising."
+      },
+      {
+        "id": "q22",
+        "text": "What phenomenon is expected to increase as the Earth warms?",
+        "options": [
+          "Atmospheric water vapor",
+          "Decrease in precipitation",
+          "Global cooling events",
+          "Expansion of polar ice caps"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Atmospheric water vapor is expected to increase as the Earth warms."
+      },
+      {
+        "id": "q23",
+        "text": "How do human-induced greenhouse gas emissions contribute to climate change?",
+        "options": [
+          "They trap heat in the atmosphere",
+          "They cool down ocean currents",
+          "They prevent volcanic activity",
+          "They block sunlight from reaching the Earth's surface"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Human-induced greenhouse gas emissions contribute to climate change by trapping heat in the atmosphere."
+      },
+      {
+        "id": "q24",
+        "text": "What is a major consequence of rising global temperatures mentioned in the passage?",
+        "options": [
+          "More extreme precipitation events",
+          "A decrease in the number of hurricanes",
+          "Increased stability in climate patterns",
+          "A reduction in atmospheric water vapor"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A major consequence of rising global temperatures is more extreme precipitation events."
+      },
+      {
+        "id": "q25",
+        "text": "What do climate models suggest about future drought impacts?",
+        "options": [
+          "They will worsen",
+          "They will remain the same",
+          "They will improve due to increased rainfall",
+          "They will be unpredictable"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Climate models suggest that future drought impacts will worsen."
+      },
+      {
+        "id": "q26",
+        "text": "What is one major impact of warming on sea ice?",
+        "options": [
+          "More rapid melting",
+          "Expansion of ice caps",
+          "Strengthening of ocean currents",
+          "Decrease in global sea levels"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "One major impact of warming on sea ice is more rapid melting."
+      },
+      {
+        "id": "q27",
+        "text": "How does climate change affect sea levels?",
+        "options": [
+          "It causes them to rise",
+          "It causes them to fall",
+          "It has no effect on sea levels",
+          "It makes sea levels fluctuate unpredictably"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Climate change causes sea levels to rise."
+      },
+      {
+        "id": "q28",
+        "text": "What is one immediate consequence of changing one variable in the climate system?",
+        "options": [
+          "Other variables change as well",
+          "No significant effects occur",
+          "The climate system stabilizes",
+          "Greenhouse gas emissions decrease"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "One immediate consequence of changing one variable in the climate system is that other variables change as well."
+      },
+      {
+        "id": "q29",
+        "text": "What is the primary reason increasing concentrations of greenhouse gases lead to warming?",
+        "options": [
+          "They trap heat in the atmosphere",
+          "They increase solar radiation",
+          "They absorb excess moisture",
+          "They block volcanic gases"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The primary reason increasing concentrations of greenhouse gases lead to warming is that they trap heat in the atmosphere."
+      },
+      {
+        "id": "q30",
+        "text": "What role does atmospheric water vapor play in climate change?",
+        "options": [
+          "It amplifies global warming effects",
+          "It reduces greenhouse gas emissions",
+          "It stabilizes global temperatures",
+          "It absorbs excess CO2"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Atmospheric water vapor amplifies global warming effects."
+      },
+      {
+        "id": "q31",
+        "text": "What does the passage suggest about the complexity of climate change?",
+        "options": [
+          "Changes in one factor affect many others",
+          "It is primarily caused by ocean currents",
+          "It can be reversed quickly",
+          "It has little long-term impact on Earth"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The passage suggests that changes in one factor affect many others, highlighting the complexity of climate change."
+      }
+    ]
+  }
+  

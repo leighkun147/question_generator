@@ -1,0 +1,604 @@
+{
+    "title": "Uniformly Accelerated Motion",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 85,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "30 electrons are flowing through an electric wire in a time of 3 seconds. Then the amount of current flowing through the wire is",
+        "options": ["1.6 X 10^-18 A", "9 X 10^-18 A", "4.8 X 10^-19 A", "9 X 10^-19 A"],
+        "correctOptionIndex": 0,
+        "explanation": "The amount of current flowing through the wire is 1.6 X 10^-18 A."
+      },
+      {
+        "id": "q2",
+        "text": "A current of 0.5 A is drawn by a filament of an electric bulb for 10 minutes. The amount of electric charge flowing through the bulb is",
+        "options": ["400 C", "300 C", "500 C", "600 C"],
+        "correctOptionIndex": 1,
+        "explanation": "The amount of electric charge flowing through the bulb is 300 C."
+      },
+      {
+        "id": "q3",
+        "text": "Current flows through a wire only when there is ___________ between the ends of the wire",
+        "options": ["Potential difference", "Work is done in moving a charge", "Potential difference at one end is more than at the other end", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q4",
+        "text": "The SI unit of Potential difference is",
+        "options": ["Volt", "JA^-1s^-1", "JC^-1", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q5",
+        "text": "The amount of work done in moving a charge of 2 C across two points having a potential difference of 24 V is",
+        "options": ["50 J", "48 J", "24 J", "54 J"],
+        "correctOptionIndex": 1,
+        "explanation": "The amount of work done is 48 J."
+      },
+      {
+        "id": "q6",
+        "text": "The resistance of the wire when the length of the wire increases two times",
+        "options": ["Becomes 2 times", "Becomes 4 times", "Becomes 3 times", "Becomes 6 times"],
+        "correctOptionIndex": 1,
+        "explanation": "The resistance becomes 4 times."
+      },
+      {
+        "id": "q7",
+        "text": "Resistance of the wire is given by",
+        "options": ["R = V/I", "R = I/V", "R = IV", "R = I^2V"],
+        "correctOptionIndex": 0,
+        "explanation": "Resistance is given by R = V/I."
+      },
+      {
+        "id": "q8",
+        "text": "The resultant resistance when three resistances 2 ohms, 4 ohms, 5 ohms, when connected in series is",
+        "options": ["12 ohms", "11 ohms", "13 ohms", "15 ohms"],
+        "correctOptionIndex": 1,
+        "explanation": "The resultant resistance is 11 ohms."
+      },
+      {
+        "id": "q9",
+        "text": "Potential difference in a circuit in which components are connected in series",
+        "options": ["Remains the same across each component", "Gets distributed equally", "Gets divided across each component", "Potential difference does not appear"],
+        "correctOptionIndex": 2,
+        "explanation": "Potential difference gets divided across each component."
+      },
+      {
+        "id": "q10",
+        "text": "The resultant value of resistances each of value r ohms when connected in parallel is x, when these resistances are connected in series the resultant resistance is:",
+        "options": ["nx", "n^2x", "x/n", "x/n^2"],
+        "correctOptionIndex": 3,
+        "explanation": "The resultant resistance is x/n^2."
+      },
+      {
+        "id": "q11",
+        "text": "Electric fuse is connected with:",
+        "options": ["Live wire", "Neutral wire", "Earthing", "Parallel to the line wire"],
+        "correctOptionIndex": 3,
+        "explanation": "Electric fuse is connected parallel to the line wire."
+      },
+      {
+        "id": "q12",
+        "text": "To determine the equivalent resistance of two resistors, when connected in series, the correct way of connecting ammeter and voltmeter in the circuit is",
+        "options": ["Both ammeter and voltmeter in series", "Ammeter in parallel and voltmeter in series", "Both ammeter and voltmeter in parallel", "Ammeter in series and voltmeter in parallel"],
+        "correctOptionIndex": 3,
+        "explanation": "Ammeter in series and voltmeter in parallel."
+      },
+      {
+        "id": "q13",
+        "text": "While performing the experiment to study the dependence of current on potential difference, if the circuit used to measure the current and voltage is kept in on position for a longer time, then",
+        "options": ["Voltmeter reading will change", "The resistor will get heated up changing the value of 'R'", "Ammeter reading will change", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the above."
+      },
+      {
+        "id": "q14",
+        "text": "In a voltmeter there are 20 divisions between 0 to 0.5, the least count of voltmeter is",
+        "options": ["0.0020", "0.050", "0.025", "0.250"],
+        "correctOptionIndex": 2,
+        "explanation": "The least count of voltmeter is 0.025."
+      },
+      {
+        "id": "q15",
+        "text": "Student sets up an electric circuit for the verification of Ohm’s law. He observes that voltmeter reading gets in reversed direction. The student should",
+        "options": ["Get the voltmeter replaced", "Decrease resistance with the help of rheostat", "Reverse connection of voltmeter", "Connect voltmeter in series"],
+        "correctOptionIndex": 2,
+        "explanation": "Reverse connection of voltmeter."
+      },
+      {
+        "id": "q16",
+        "text": "A body gets positively charged by losing:",
+        "options": ["Neutrons", "Electrons", "Protons", "α-particles"],
+        "correctOptionIndex": 1,
+        "explanation": "A body gets positively charged by losing electrons."
+      },
+      {
+        "id": "q17",
+        "text": "A sure test of electrification is:",
+        "options": ["Attraction", "Repulsion", "Friction", "Induction"],
+        "correctOptionIndex": 1,
+        "explanation": "Repulsion."
+      },
+      {
+        "id": "q18",
+        "text": "What is not true for electric charge:",
+        "options": ["Electric charge is scalar quantity", "Charge on a body may be +ve or –ve", "S.I. unit of charge is coulomb", "One coulomb is charge of one electron"],
+        "correctOptionIndex": 3,
+        "explanation": "One coulomb is not the charge of one electron."
+      },
+      {
+        "id": "q19",
+        "text": "All the following statements are correct except:",
+        "options": ["A body is said to be negatively charged when it has got excess of electrons.", "When a body is charged positively, some electrons escape from it.", "The presence of moisture in the air reduces its conductivity", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "The presence of moisture in the air reduces its conductivity."
+      },
+      {
+        "id": "q20",
+        "text": "A neutral body has equal amount of:",
+        "options": ["Both positive and negative charges", "Only positive charge", "Only negative charge", "No charge at all"],
+        "correctOptionIndex": 0,
+        "explanation": "A neutral body has equal amount of both positive and negative charges."
+      },
+      {
+        "id": "q21",
+        "text": "Law which gives force between two charges is:",
+        "options": ["Ohm’s law", "Faraday’s Law", "Coulomb’s law", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Coulomb’s law."
+      },
+      {
+        "id": "q22",
+        "text": "A charge Q1 exerts some force on a second charge Q2. If a 3rd charge Q3 is brought near then the force of Q1 exerted on Q2.",
+        "options": ["Will increase", "Will decrease", "Will remain unchanged", "Will increase if Q3 is of the same sign as Q1 and will decrease if Q3 is of opposite sign."],
+        "correctOptionIndex": 2,
+        "explanation": "Will remain unchanged."
+      },
+      {
+        "id": "q23",
+        "text": "5 C/S is same as:",
+        "options": ["5 A", "5 mA", "5 joule", "5 volt"],
+        "correctOptionIndex": 0,
+        "explanation": "5 A."
+      },
+      {
+        "id": "q24",
+        "text": "Electric current is:",
+        "options": ["Flow of charge per unit time", "Work done per unit time", "Resistance per unit time", "All of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Flow of charge per unit time."
+      },
+      {
+        "id": "q25",
+        "text": "The space around a charge in which some other charge experiences attraction or repulsion, is called its:",
+        "options": ["Potential", "Electric field", "Electric field intensity", "Potential difference"],
+        "correctOptionIndex": 1,
+        "explanation": "Electric field."
+      },
+      {
+        "id": "q26",
+        "text": "Work done in moving a unit positive test charge from one point to another inside an electric field, is called:",
+        "options": ["Potential", "Field", "Field intensity", "Potential difference"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential."
+      },
+      {
+        "id": "q27",
+        "text": "Electricity constituted by moving electric charges, is called:",
+        "options": ["Positive electricity", "Negative electricity", "Current electricity", "Static electricity"],
+        "correctOptionIndex": 2,
+        "explanation": "Current electricity."
+      },
+      {
+        "id": "q28",
+        "text": "The condition for an electric charge to flow from one point to other is that the two points must have electric:",
+        "options": ["Circuit (closed)", "Current", "Potential difference", "(a) & (c) both are correct"],
+        "correctOptionIndex": 3,
+        "explanation": "(a) & (c) both are correct."
+      },
+      {
+        "id": "q29",
+        "text": "Unit of potential difference is:",
+        "options": ["Joule/Coulomb", "Volt", "Coulomb", "(a) and (b) are correct"],
+        "correctOptionIndex": 2,
+        "explanation": "Coulomb."
+      },
+      {
+        "id": "q30",
+        "text": "Substances whose atoms have more free electrons are called:",
+        "options": ["Conductors", "Insulators", "Electrolytes", "Semi-conductors"],
+        "correctOptionIndex": 0,
+        "explanation": "Conductors."
+      },
+      {
+        "id": "q31",
+        "text": "Electron volt is a measure of:",
+        "options": ["Charge", "Current", "Electric potential", "Energy"],
+        "correctOptionIndex": 0,
+        "explanation": "Charge."
+      },
+      {
+        "id": "q32",
+        "text": "Read the following statements: Y: The resistivity of a semiconductor decreases with rise in temperature. Z: In a conducting solid, the rate of collisions between free electrons and ions increases with rise in temperature.",
+        "options": ["Y is true but Z is false", "Y is false but Z is true", "Both Y and Z are true", "Y is true but Z is the correct reason for Y."],
+        "correctOptionIndex": 1,
+        "explanation": "Y is false but Z is true."
+      },
+      {
+        "id": "q33",
+        "text": "Commercial unit of electrical energy is:",
+        "options": ["Calorie", "Joule", "Kilowatt hour", "All of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Kilowatt hour."
+      },
+      {
+        "id": "q34",
+        "text": "A 2 KW boiler used for 1 hour everyday consumes the following electrical energy in thirty days:",
+        "options": ["60 units", "120 units", "15 units", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "15 units."
+      },
+      {
+        "id": "q35",
+        "text": "Two heater wires of same length and material but of different thickness are connected in series across a power supply. The power dissipated:",
+        "options": ["Will be same in both", "Will be more in thinner wire", "Will be more in thicker wire", "Cannot be predicted"],
+        "correctOptionIndex": 1,
+        "explanation": "Will be more in thinner wire."
+      },
+      {
+        "id": "q36",
+        "text": "Watt hour is also called:",
+        "options": ["Volt-ampere hour (VAH)", "Board of trade unit", "Horse power", "None of these"],
+        "correctOptionIndex": 3,
+        "explanation": "None of these."
+      },
+      {
+        "id": "q37",
+        "text": "Which is correct for electric power:",
+        "options": ["P = V/I", "P = I^2R", "P = I^2 / R", "P = V^2R"],
+        "correctOptionIndex": 2,
+        "explanation": "P = I^2 / R."
+      },
+      {
+        "id": "q38",
+        "text": "Two 1000 W heaters when connected in parallel across 220 V supply produced heat Qp in time t. If they are connected in series across the same power supply the heat produced in the same time is Qs. What is Qp/Qs?",
+        "options": ["4", "2", "0.5", "0.25"],
+        "correctOptionIndex": 3,
+        "explanation": "Qp/Qs = 0.25."
+      },
+      {
+        "id": "q39",
+        "text": "The slope of voltage (V) versus current (I) curve is called:",
+        "options": ["Resistance", "Conductance", "Resistivity", "Conductivity"],
+        "correctOptionIndex": 2,
+        "explanation": "Resistivity."
+      },
+      {
+        "id": "q40",
+        "text": "In parallel combination, the effective resistance of the circuit:",
+        "options": ["Decreases", "Increases", "May decrease or increase", "No particular observation"],
+        "correctOptionIndex": 3,
+        "explanation": "No particular observation."
+      },
+      {
+        "id": "q41",
+        "text": "Joule/Coulomb is same as?",
+        "options": ["Volt", "Ampere", "Ohm", "Watt"],
+        "correctOptionIndex": 0,
+        "explanation": "Volt."
+      },
+      {
+        "id": "q42",
+        "text": "Heat produced in a current carrying wire in 5s is 60J. The same current is passed through another wire of half the resistance. The heat produced in 5s will be",
+        "options": ["30 J", "60 J", "15 J", "120 J"],
+        "correctOptionIndex": 0,
+        "explanation": "30 J."
+      },
+      {
+        "id": "q43",
+        "text": "The values of mA and μA are:",
+        "options": ["10–6 and 10–9 A respectively", "10–3 and 10–6 A respectively", "10–3 and 10–9 A respectively", "10–6 and 10–3 A respectively"],
+        "correctOptionIndex": 1,
+        "explanation": "10–3 and 10–6 A respectively."
+      },
+      {
+        "id": "q44",
+        "text": "The potential at a point is 20V. The work done to bring a charge of 0.5 C from infinity to this point will be?",
+        "options": ["10J", "20J", "5J", "40J"],
+        "correctOptionIndex": 0,
+        "explanation": "10J."
+      },
+      {
+        "id": "q45",
+        "text": "The work done in moving a unit positive charge across two points in an electric circuit is a measure of?",
+        "options": ["Potential difference", "Current", "Resistance", "Power"],
+        "correctOptionIndex": 0,
+        "explanation": "Potential difference."
+      },
+      {
+        "id": "q46",
+        "text": "The device used for measuring potential difference is known as?",
+        "options": ["Voltmeter", "Potentiometer", "Ammeter", "Galvanometer"],
+        "correctOptionIndex": 0,
+        "explanation": "Voltmeter."
+      },
+      {
+        "id": "q47",
+        "text": "A current of 1 A is drawn by a filament of an electric bulb. The number of electrons passing through a cross-section of the filament in 16 seconds would be roughly:",
+        "options": ["10^20", "10^16", "10^18", "10^23"],
+        "correctOptionIndex": 0,
+        "explanation": "10^20."
+      },
+      {
+        "id": "q48",
+        "text": "The free electrons of a metal",
+        "options": ["Are free to move anywhere in the metal", "Do not collide with each other", "Do not collide with each other", "Are free to escape through the surface"],
+        "correctOptionIndex": 0,
+        "explanation": "Are free to move anywhere in the metal."
+      },
+      {
+        "id": "q49",
+        "text": "The resistivity of a certain material is 0.6 Ωm. The material is most likely to be:",
+        "options": ["An insulator", "A superconductor", "A conductor", "A semiconductor"],
+        "correctOptionIndex": 3,
+        "explanation": "A semiconductor."
+      },
+      {
+        "id": "q50",
+        "text": "Electrical resistivity of a given metallic wire depends upon:",
+        "options": ["Its length", "Its thickness", "Its shape", "Nature of the material"],
+        "correctOptionIndex": 3,
+        "explanation": "Nature of the material."
+      },
+      {
+        "id": "q51",
+        "text": "The path of a free electron in a metal is",
+        "options": ["Zig zag", "A straight line", "Circular", "Parabolic"],
+        "correctOptionIndex": 0,
+        "explanation": "Zig zag."
+      },
+      {
+        "id": "q52",
+        "text": "If the resistance of a certain copper wire is 1 Ω, then the resistance of a similar nichrome wire will be about:",
+        "options": ["25 Ω", "30 Ω", "60 Ω", "45 Ω"],
+        "correctOptionIndex": 2,
+        "explanation": "60 Ω."
+      },
+      {
+        "id": "q53",
+        "text": "The current in a wire",
+        "options": ["Depends on both resistance and potential difference", "Depends only on the potential difference applied", "Depends only on the resistance of the wire", "Does not depend on resistance and potential difference"],
+        "correctOptionIndex": 3,
+        "explanation": "Does not depend on resistance and potential difference."
+      },
+      {
+        "id": "q54",
+        "text": "When there is an electric current passing through a wire, the particles moving are",
+        "options": ["Electrons", "Protons", "Atoms", "Ions"],
+        "correctOptionIndex": 0,
+        "explanation": "Electrons."
+      },
+      {
+        "id": "q55",
+        "text": "Unit of electric power may also be expressed as:",
+        "options": ["Volt-ampere", "Kilowatt-hour", "Watt-second", "Joule-second"],
+        "correctOptionIndex": 0,
+        "explanation": "Volt-ampere."
+      },
+      {
+        "id": "q56",
+        "text": "A positive charge released from rest",
+        "options": ["Moves towards the regions of lower potential", "Moves towards the regions of higher potential", "Moves towards the regions of equal potential", "Does not move"],
+        "correctOptionIndex": 0,
+        "explanation": "Moves towards the regions of lower potential."
+      },
+      {
+        "id": "q57",
+        "text": "The resistance of a resistor is reduced to half of its initial value. In doing so, if other parameters of the circuit remain unchanged, the heating effects in the resistor will become:",
+        "options": ["Two times", "Half", "One-fourth", "Four times"],
+        "correctOptionIndex": 0,
+        "explanation": "Two times."
+      },
+      {
+        "id": "q58",
+        "text": "Three equal resistances when combined in series are equivalent to 90W. Their equivalent resistance when combined in parallel will be",
+        "options": ["10 W", "270 W", "30 W", "810 W"],
+        "correctOptionIndex": 0,
+        "explanation": "10 W."
+      },
+      {
+        "id": "q59",
+        "text": "When a 4 V battery is connected across an unknown resistor there is a current of 100 mA in the circuit. The value of the resistance of the resistor is:",
+        "options": ["4Ω", "40Ω", "400Ω", "0.4 Ω"],
+        "correctOptionIndex": 1,
+        "explanation": "40Ω."
+      },
+      {
+        "id": "q60",
+        "text": "A battery is used to",
+        "options": ["Maintain a potential difference", "Measure electric current", "Measure electric potential", "Safeguard against short-circuit"],
+        "correctOptionIndex": 0,
+        "explanation": "Maintain a potential difference."
+      },
+      {
+        "id": "q61",
+        "text": "Ohm’s law relates potential difference with",
+        "options": ["Current", "Time", "Power", "Energy"],
+        "correctOptionIndex": 0,
+        "explanation": "Current."
+      },
+      {
+        "id": "q62",
+        "text": "Which of the following is an ohmic resistor",
+        "options": ["Nichrome", "Diamond", "Germanium", "Diode"],
+        "correctOptionIndex": 0,
+        "explanation": "Nichrome."
+      },
+      {
+        "id": "q63",
+        "text": "At the time of short circuit, the electric current in the circuit:",
+        "options": ["Vary continuously", "Does not change", "Reduces substantially", "Increases heavily"],
+        "correctOptionIndex": 3,
+        "explanation": "Increases heavily."
+      },
+      {
+        "id": "q64",
+        "text": "Calculate the length of aluminium wire of area of cross-section 1 mm^2 whose resistance is 1.56 × 10^-2 Ω. Given, resistivity of aluminium is 2.6 × 10^-8 Ω m.",
+        "options": ["60 mm", "60 cm", "60 m", "6 m"],
+        "correctOptionIndex": 1,
+        "explanation": "60 cm."
+      },
+      {
+        "id": "q65",
+        "text": "Consider a simple circuit containing a battery and three identical incandescent bulbs A, B and C. Bulb A is wired in parallel with bulb B and this combination is wired in series with bulb C. What would happen to the brightness of the other two bulbs if bulb A were to burn out?",
+        "options": ["Only bulb B would get brighter.", "Both A and B would get brighter.", "Bulb B would get brighter and bulb C would get dimmer.", "There would be no change in the brightness of either bulb B or bulb C"],
+        "correctOptionIndex": 2,
+        "explanation": "Bulb B would get brighter and bulb C would get dimmer."
+      },
+      {
+        "id": "q66",
+        "text": "A piece of aluminium of finite length is drawn or stretched such that to reduce its diameter to one fourth its original value, its resistance will become",
+        "options": ["256 times", "Four times", "Eight times", "Sixteen times"],
+        "correctOptionIndex": 0,
+        "explanation": "256 times."
+      },
+      {
+        "id": "q67",
+        "text": "The normal positions of the pointers of the two ammeters A1 and A2, and two voltmeters V1 and V2 available in the laboratory are shown in figure. For verifying Ohm’s law the student should select",
+        "options": ["Ammeter A1 and voltmeter V1", "Ammeter A1 and voltmeter V2", "Ammeter A2 and voltmeter V1", "Ammeter A2 and voltmeter V2"],
+        "correctOptionIndex": 3,
+        "explanation": "Ammeter A2 and voltmeter V2."
+      },
+      {
+        "id": "q68",
+        "text": "In an electrical circuit, three incandescent bulbs A, B and C of rating 40 W, 60 W and 100 W respectively are connected in parallel to an electric source. Which of the following is likely to happen regarding their brightness?",
+        "options": ["Brightness of all the bulbs will be the same", "Brightness of bulb A will be the maximum", "Brightness of bulb B will be more than that of A", "Brightness of bulb C will be less than that of B"],
+        "correctOptionIndex": 2,
+        "explanation": "Brightness of bulb B will be more than that of A."
+      },
+      {
+        "id": "q69",
+        "text": "There are three copper wires of lengths and cross-sectional areas (L, A), (2 L, A/2), (L/2, 2 A). Resistivity is",
+        "options": ["Minimum of wire of cross-sectional area A/2", "Minimum of wire of cross-sectional area A", "Minimum of wire of cross-sectional area 2A", "Same in all the three cases."],
+        "correctOptionIndex": 3,
+        "explanation": "Same in all the three cases."
+      },
+      {
+        "id": "q70",
+        "text": "10,000 alpha-particles per minute are passing through a straight tube of radius r. The resulting electric current is approximately",
+        "options": ["0.5 × 10^-16 A", "2 × 10^12 A", "0.5 × 10^12 A", "2 × 10^-12 A"],
+        "correctOptionIndex": 0,
+        "explanation": "0.5 × 10^-16 A."
+      },
+      {
+        "id": "q71",
+        "text": "If current through a resistance is increased by 100%, simultaneously reducing resistance value to 25%, the new power dissipated will be",
+        "options": ["Same", "Increased by 100%", "Decreased by 400%", "Increased by 400%"],
+        "correctOptionIndex": 0,
+        "explanation": "Same."
+      },
+      {
+        "id": "q72",
+        "text": "The amount of heat energy produced in 5 minutes by an electric heater rated at 1000 W is",
+        "options": ["2 × 10^5 J", "3 × 10^5 J", "4 × 10^5 J", "300 J"],
+        "correctOptionIndex": 1,
+        "explanation": "3 × 10^5 J."
+      },
+      {
+        "id": "q73",
+        "text": "A current of 4.8 A is flowing in a conductor. The number of electrons passing per second through the conductor will be",
+        "options": ["3 × 10^20", "76.8 × 10^20", "7.68 × 10^-19", "3 × 10^19"],
+        "correctOptionIndex": 3,
+        "explanation": "3 × 10^19."
+      },
+      {
+        "id": "q74",
+        "text": "Two metallic wires A and B are connected in series. Wire A has length l and radius r, while wire B has length 2l and radius 2r. If both the wires are of same material then find the ratio of the total resistance of series combination to the resistance of the wire A.",
+        "options": ["3/4", "3/2", "6/2", "6/5"],
+        "correctOptionIndex": 1,
+        "explanation": "3/2."
+      },
+      {
+        "id": "q75",
+        "text": "What is immaterial for an electric fuse wire?",
+        "options": ["Its specific resistance", "Its radius", "Its length", "Current flowing through it"],
+        "correctOptionIndex": 2,
+        "explanation": "Its length."
+      },
+      {
+        "id": "q76",
+        "text": "The resistivity does not change if",
+        "options": ["The material is changed", "The temperature is changed", "The shape of the resistor is changed", "Both material and temperature are changed."],
+        "correctOptionIndex": 2,
+        "explanation": "The shape of the resistor is changed."
+      },
+      {
+        "id": "q77",
+        "text": "Choices for the correct combination of elements from column-I and column-II are given as options (a), (b), (c) and (d) out of which one is correct? Column-I Column-II (P) Current 1. ohm (Q) Potential 2. ampere (R) Resistance 3. ohm m (S) Resistivity 4. volt",
+        "options": ["P-2, Q-4, R-1, S-3", "P-3, Q-4, R-2, S-1", "P-4, Q-3, R-1, S-2", "P-2, Q-1, R-4, S-3"],
+        "correctOptionIndex": 0,
+        "explanation": "P-2, Q-4, R-1, S-3."
+      },
+      {
+        "id": "q78",
+        "text": "The resistivity of a wire depends on",
+        "options": ["Length, material and area of cross section", "Area of cross section", "Length", "Material"],
+        "correctOptionIndex": 0,
+        "explanation": "Length, material and area of cross section."
+      },
+      {
+        "id": "q79",
+        "text": "For which of the following substances, resistance decreases with temperature",
+        "options": ["Carbon", "Mercury", "Platinum", "Copper"],
+        "correctOptionIndex": 0,
+        "explanation": "Carbon."
+      },
+      {
+        "id": "q80",
+        "text": "Four cells each of e.m.f E are joined in parallel to form a battery. The equivalent e.m.f of the battery will be",
+        "options": ["E", "4 E", "E / 4", "E = 0"],
+        "correctOptionIndex": 0,
+        "explanation": "E."
+      },
+      {
+        "id": "q81",
+        "text": "A cylindrical conductor of length l and uniform area of cross section A has resistance R. Another conductor of length 2l and resistance R of the same material has area of cross-section:",
+        "options": ["A /2", "3A /2", "2A", "3A"],
+        "correctOptionIndex": 2,
+        "explanation": "2A."
+      },
+      {
+        "id": "q82",
+        "text": "Two electric bulbs have resistances in the ratio 1:2. If they are joined in series, the energy consumed in them are in the ratio",
+        "options": ["0.0840277777777778", "0.0430555555555556", "0.167361111111111", "0.0423611111111111"],
+        "correctOptionIndex": 0,
+        "explanation": "0.0840277777777778."
+      },
+      {
+        "id": "q83",
+        "text": "Two bulbs of 100 W and 40 W are connected in series. The current through the 100 W bulb is 1 A. The current through the 40 W bulb will be:",
+        "options": ["0.4 A", "0.6 A", "0.8 A", "1 A"],
+        "correctOptionIndex": 3,
+        "explanation": "1 A."
+      },
+      {
+        "id": "q84",
+        "text": "Electrical resistivity of a given metallic wire depends upon",
+        "options": ["Its length", "Its thickness", "Its shape", "Nature of the material"],
+        "correctOptionIndex": 3,
+        "explanation": "Nature of the material."
+      },
+      {
+        "id": "q85",
+        "text": "A current of 1 A is drawn by a filament of an electric bulb. Number of electrons passing through a cross section of the filament in 16 seconds would be roughly",
+        "options": ["10^20", "10^16", "10^18", "10^23"],
+        "correctOptionIndex": 0,
+        "explanation": "10^20."
+      }
+    ]
+  }
+  

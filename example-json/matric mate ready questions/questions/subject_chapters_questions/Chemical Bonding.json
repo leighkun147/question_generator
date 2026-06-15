@@ -1,0 +1,317 @@
+{
+    "title": "Chemical Bonding",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 44,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Identify the isostructural pairs (same shape and hybridization):",
+        "options": ["A) NF₃ and BF₃", "B) BF₄⁻ and NH₄⁺", "C) BCl₃ and BrCl₃", "D) NH₃ and NO₃⁻"],
+        "correctOptionIndex": 1,
+        "explanation": "BF₄⁻ and NH₄⁺ are isostructural with tetrahedral geometry and sp³ hybridization."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following has the highest dipole moment?",
+        "options": ["A) CO₂", "B) HI", "C) H₂O", "D) SO₂"],
+        "correctOptionIndex": 2,
+        "explanation": "H₂O has the highest dipole moment due to its bent shape and polar bonds."
+      },
+      {
+        "id": "q3",
+        "text": "The types of hybrid orbitals of nitrogen in NO₂⁺, NO₃⁻, and NH₄⁺ respectively are:",
+        "options": ["A) sp, sp³, and sp²", "B) sp, sp², and sp³", "C) sp², sp, and sp³", "D) sp², sp³, and sp"],
+        "correctOptionIndex": 1,
+        "explanation": "NO₂⁺ has sp hybridization, NO₃⁻ has sp² hybridization, and NH₄⁺ has sp³ hybridization."
+      },
+      {
+        "id": "q4",
+        "text": "The correct decreasing order of boiling points of H₂O, HF, and NH₃ is:",
+        "options": ["A) HF > H₂O > NH₃", "B) H₂O > HF > NH₃", "C) NH₃ > HF > H₂O", "D) NH₃ > H₂O > HF"],
+        "correctOptionIndex": 1,
+        "explanation": "H₂O has the highest boiling point due to extensive hydrogen bonding."
+      },
+      {
+        "id": "q5",
+        "text": "In PO₄³⁻ ion, the formal charge on the oxygen atom of the P–O bond is:",
+        "options": ["A) +1", "B) -1", "C) -0.75", "D) +0.75"],
+        "correctOptionIndex": 2,
+        "explanation": "The formal charge on each oxygen atom in PO₄³⁻ is -0.75."
+      },
+      {
+        "id": "q6",
+        "text": "In NO₃⁻ ion, the number of bond pairs and lone pairs of electrons on the nitrogen atom are:",
+        "options": ["A) 2, 2", "B) 3, 1", "C) 1, 3", "D) 4, 0"],
+        "correctOptionIndex": 1,
+        "explanation": "Nitrogen in NO₃⁻ has 3 bond pairs and 1 lone pair."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following species has tetrahedral geometry?",
+        "options": ["A) BH₄⁻", "B) NH₂⁻", "C) CO₃²⁻", "D) H₃O⁺"],
+        "correctOptionIndex": 0,
+        "explanation": "BH₄⁻ has tetrahedral geometry."
+      },
+      {
+        "id": "q8",
+        "text": "The number of π bonds and σ bonds in the given structure is:",
+        "options": ["A) 6, 19", "B) 4, 20", "C) 5, 19", "D) 5, 20"],
+        "correctOptionIndex": 2,
+        "explanation": "The structure has 5 π bonds and 19 σ bonds."
+      },
+      {
+        "id": "q9",
+        "text": "Which molecule/ion does not contain unpaired electrons?",
+        "options": ["A) N₂⁺", "B) O₂", "C) O₂²⁻", "D) B₂"],
+        "correctOptionIndex": 2,
+        "explanation": "O₂²⁻ does not contain unpaired electrons."
+      },
+      {
+        "id": "q10",
+        "text": "In which of the following molecule/ion all the bonds are not equal?",
+        "options": ["A) XeF₄", "B) BF₄⁻", "C) C₂H₄", "D) SiF₄"],
+        "correctOptionIndex": 2,
+        "explanation": "C₂H₄ has different types of bonds (σ and π bonds)."
+      },
+      {
+        "id": "q11",
+        "text": "In which of the following substances will the hydrogen bond be strongest?",
+        "options": ["A) HCl", "B) H₂O", "C) HI", "D) H₂S"],
+        "correctOptionIndex": 1,
+        "explanation": "H₂O has the strongest hydrogen bonds."
+      },
+      {
+        "id": "q12",
+        "text": "If the electronic configuration of an element is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s², the four electrons involved in chemical bond formation will be:",
+        "options": ["A) 3p⁶", "B) 3p⁶, 4s²", "C) 3p⁶, 3d²", "D) 3d², 4s²"],
+        "correctOptionIndex": 3,
+        "explanation": "The 3d² and 4s² electrons are involved in chemical bond formation."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following bond angles corresponds to sp² hybridization?",
+        "options": ["A) 90°", "B) 120°", "C) 180°", "D) 109°"],
+        "correctOptionIndex": 1,
+        "explanation": "sp² hybridization results in a bond angle of 120°."
+      },
+      {
+        "id": "q14",
+        "text": "The stable form of A is:",
+        "options": ["A) A", "B) A₂", "C) A₃", "D) A₄"],
+        "correctOptionIndex": 1,
+        "explanation": "The stable form of A (with electronic configuration 1s² 2s² 2p⁶) is A₂."
+      },
+      {
+        "id": "q15",
+        "text": "The stable form of C is:",
+        "options": ["A) C", "B) C₂", "C) C₃", "D) C₄"],
+        "correctOptionIndex": 1,
+        "explanation": "The stable form of C (with electronic configuration 1s² 2s² 2p⁶ 3s² 3p⁵) is C₂."
+      },
+      {
+        "id": "q16",
+        "text": "The molecular formula of the compound formed from B and C will be:",
+        "options": ["A) BC", "B) B₂C", "C) BC₂", "D) BC₃"],
+        "correctOptionIndex": 3,
+        "explanation": "The compound formed from B (1s² 2s² 2p⁶ 3s² 3p³) and C (1s² 2s² 2p⁶ 3s² 3p⁵) is BC₃."
+      },
+      {
+        "id": "q17",
+        "text": "The bond between B and C will be:",
+        "options": ["A) Ionic", "B) Covalent", "C) Hydrogen", "D) Coordinate"],
+        "correctOptionIndex": 1,
+        "explanation": "The bond between B and C is covalent."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following order of energies of molecular orbitals of N₂ is correct?",
+        "options": ["A) (π₂py) < (σ₂pz) < (π₂px) ≈ (π₂py)", "B) (π₂py) > (σ₂pz) > (π₂px) ≈ (π₂py)", "C) (π₂py) < (σ₂pz) > (π₂px) ≈ (π₂py)", "D) (π₂py) > (σ₂pz) < (π₂px) ≈ (π₂py)"],
+        "correctOptionIndex": 2,
+        "explanation": "The correct order of energies of molecular orbitals of N₂ is (π₂py) < (σ₂pz) > (π₂px) ≈ (π₂py)."
+      },
+      {
+        "id": "q19",
+        "text": "Which statement is not correct from the viewpoint of molecular orbital theory?",
+        "options": ["A) Be₂ is not a stable molecule.", "B) He₂ is not stable, but He₂⁺ is expected to exist.", "C) Bond strength of N₂ is maximum among homonuclear diatomic molecules in the second period.", "D) The order of energies of molecular orbitals in N₂ is σ₂s < σ₂s < σ₂pz < (π₂px = π₂py) < (π₂px = π₂py) < σ₂pz"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct order of energies of molecular orbitals in N₂ is different."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following options represents the correct bond order?",
+        "options": ["A) O₂⁻ > O₂ > O₂⁺", "B) O₂⁻ < O₂ < O₂⁺", "C) O₂⁻ > O₂ < O₂⁺", "D) O₂⁻ < O₂ > O₂⁺"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct bond order is O₂⁻ < O₂ < O₂⁺."
+      },
+      {
+        "id": "q21",
+        "text": "The electronic configuration of the outermost shell of the most electronegative element is:",
+        "options": ["A) 2s²2p⁵", "B) 3s²3p⁵", "C) 4s²4p⁵", "D) 5s²5p⁵"],
+        "correctOptionIndex": 0,
+        "explanation": "The most electronegative element is fluorine with the electronic configuration 2s²2p⁵."
+      },
+      {
+        "id": "q22",
+        "text": "Among the following elements, which one has the highest ionization enthalpy?",
+        "options": ["A) [Ne]3s²3p¹", "B) [Ne]3s²3p³", "C) [Ne]3s²3p²", "D) [Ar]3d¹⁰4s²4p³"],
+        "correctOptionIndex": 1,
+        "explanation": "The element with the highest ionization enthalpy is [Ne]3s²3p³ (phosphorus)."
+      },
+      {
+        "id": "q23",
+        "text": "The force that binds molecules in a crystal is:",
+        "options": ["A) hydrogen bond", "B) electrostatic attraction", "C) Van der Waal’s attraction", "D) dipole-dipole attraction"],
+        "correctOptionIndex": 2,
+        "explanation": "Van der Waal’s attraction binds molecules in a crystal."
+      },
+      {
+        "id": "q24",
+        "text": "Which one has a pyramidal shape?",
+        "options": ["A) SO₃", "B) PCl₃", "C) CO₃²⁻", "D) NO₃⁻"],
+        "correctOptionIndex": 1,
+        "explanation": "PCl₃ has a pyramidal shape."
+      },
+      {
+        "id": "q25",
+        "text": "Which of the following attain the linear structure:",
+        "options": ["A) BeCl₂", "B) NCO⁺", "C) NO₂", "D) CS₂"],
+        "correctOptionIndex": 0,
+        "explanation": "BeCl₂ has a linear structure."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following molecules has the maximum dipole moment?",
+        "options": ["A) CH₄", "B) NH₃", "C) CO₂", "D) NF₃"],
+        "correctOptionIndex": 1,
+        "explanation": "NH₃ has the maximum dipole moment."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the molecules does not have a permanent dipole moment?",
+        "options": ["A) SO₃", "B) SO₂", "C) H₂S", "D) CS₂"],
+        "correctOptionIndex": 3,
+        "explanation": "CS₂ does not have a permanent dipole moment."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following statements is not correct?",
+        "options": ["A) NaCl being an ionic compound is a good conductor of electricity in the solid state.", "B) In canonical structures there is a difference in the arrangement of atoms.", "C) Hybrid orbitals form stronger bonds than pure orbitals.", "D) VSEPR Theory can explain the square planar geometry of XeF₄."],
+        "correctOptionIndex": 0,
+        "explanation": "NaCl is not a good conductor of electricity in the solid state."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following will have the lowest boiling point?",
+        "options": ["A) 2-Methylbutane", "B) 2-Methylpropane", "C) 2,2-Dimethylpropane", "D) n-Pentane"],
+        "correctOptionIndex": 1,
+        "explanation": "2-Methylpropane has the lowest boiling point."
+      },
+      {
+        "id": "q30",
+        "text": "The number of nodal planes present in s × s antibonding orbitals is:",
+        "options": ["A) 1", "B) 2", "C) 0", "D) 3"],
+        "correctOptionIndex": 0,
+        "explanation": "s × s antibonding orbitals have 1 nodal plane."
+      },
+      {
+        "id": "q31",
+        "text": "Which one of the following does not have sp² hybridised carbon?",
+        "options": ["A) Acetone", "B) Acetic acid", "C) Acetonitrile", "D) Acetamide"],
+        "correctOptionIndex": 2,
+        "explanation": "Acetonitrile does not have sp² hybridised carbon."
+      },
+      {
+        "id": "q32",
+        "text": "Among the following mixtures, dipole-dipole as the major interaction, is present in:",
+        "options": ["A) benzene and ethanol", "B) acetonitrile and acetone", "C) KCl and water", "D) benzene and carbon tetrachloride"],
+        "correctOptionIndex": 2,
+        "explanation": "KCl and water have dipole-dipole interactions."
+      },
+      {
+        "id": "q33",
+        "text": "The maximum number of hydrogen bonds that a molecule of water can have is:",
+        "options": ["A) 1", "B) 2", "C) 3", "D) 4"],
+        "correctOptionIndex": 3,
+        "explanation": "A molecule of water can have a maximum of 4 hydrogen bonds."
+      },
+      {
+        "id": "q34",
+        "text": "The structure of IF₇ is:",
+        "options": ["A) Pentagonal bipyramid", "B) Square pyramid", "C) Trigonal bipyramid", "D) Octahedral"],
+        "correctOptionIndex": 0,
+        "explanation": "IF₇ has a pentagonal bipyramid structure."
+      },
+      {
+        "id": "q35",
+        "text": "The bond length between hybridised carbon atom and other carbon atom is minimum in:",
+        "options": ["A) Propane", "B) Butane", "C) Propene", "D) Propyne"],
+        "correctOptionIndex": 3,
+        "explanation": "Propyne has the minimum bond length between hybridised carbon atoms."
+      },
+      {
+        "id": "q36",
+        "text": "The number of types of bonds between two carbon atoms in calcium carbide is:",
+        "options": ["A) Two sigma, two pi", "B) One sigma, two pi", "C) One sigma, one pi", "D) Two sigma, one pi"],
+        "correctOptionIndex": 1,
+        "explanation": "Calcium carbide has one sigma and two pi bonds between carbon atoms."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following types of hybridisation leads to three dimensional geometry of bonds around the carbon atom?",
+        "options": ["A) sp", "B) sp²", "C) sp³", "D) None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "sp³ hybridisation leads to three-dimensional geometry of bonds around the carbon atom."
+      },
+      {
+        "id": "q38",
+        "text": "Which of the following can be calculated from the Born-Haber cycle for Al₂O₃?",
+        "options": ["A) The lattice energy of Al₂O₃", "B) Electron affinity of O-atom", "C) The ionization energy of Al", "D) All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "All of these can be calculated from the Born-Haber cycle for Al₂O₃."
+      },
+      {
+        "id": "q39",
+        "text": "The Born Haber cycle below represents the energy changes occurring at 298K when KH is formed from its elements. In terms of the letters v to z the expression for ΔHi of K is ΔHi = w/2.",
+        "options": ["A) 0", "B) 1", "C) 2", "D) 3"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct answer is 0."
+      },
+      {
+        "id": "q40",
+        "text": "The Born Haber cycle below represents the energy changes occurring at 298K when KH is formed from its elements. On complete reaction with water, 0.1g of KH gave a solution requiring 25 cm³ of 0.1M HCl for neutralization. Calculate the relative atomic mass of potassium from this information.",
+        "options": ["A) 39", "B) 40", "C) 41", "D) 42"],
+        "correctOptionIndex": 0,
+        "explanation": "The relative atomic mass of potassium is 39."
+      },
+      {
+        "id": "q41",
+        "text": "The Born Haber cycle below represents the energy changes occurring at 298K when KH is formed from its elements. Choose the correct value of ΔH.",
+        "options": ["A) 124 KJ/mol", "B) -124 KJ/mol", "C) 12 J/mol", "D) None of these"],
+        "correctOptionIndex": 1,
+        "explanation": "The correct value of ΔH is -124 KJ/mol."
+      },
+      {
+        "id": "q42",
+        "text": "The Born Haber cycle below represents the energy changes occurring at 298K when KH is formed from its elements. In terms of the letters v to z the expression for ΔHelectronaffinity of H is-",
+        "options": ["A) y", "B) y/2", "C) 2y", "D) y/3"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct expression for ΔHelectronaffinity of H is y."
+      },
+      {
+        "id": "q43",
+        "text": "Which of the following is an example of a Born-Haber cycle?",
+        "options": ["A) Formation of NaCl from Na(s) and Cl₂(g) using multiple enthalpy steps", "B) Direct combustion of methane to form CO₂ and H₂O", "C) Melting of ice into water", "D) Direct reaction of sodium metal with chlorine gas without considering intermediate steps"],
+        "correctOptionIndex": 0,
+        "explanation": "Formation of NaCl from Na(s) and Cl₂(g) using multiple enthalpy steps is an example of a Born-Haber cycle."
+      },
+      {
+        "id": "q44",
+        "text": "In the Born-Haber cycle for NaCl, which of the following is NOT a step?",
+        "options": ["A) Sublimation of sodium metal", "B) Ionization of sodium atoms", "C) Direct combination of Na⁺ and Cl₂ without energy changes", "D) Electron affinity of chlorine"],
+        "correctOptionIndex": 2,
+        "explanation": "Direct combination of Na⁺ and Cl₂ without energy changes is not a step in the Born-Haber cycle."
+      }
+    ]
+  }
+  

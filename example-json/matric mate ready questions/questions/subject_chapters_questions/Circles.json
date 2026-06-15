@@ -1,0 +1,188 @@
+{
+    "title": "circle",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 25,
+    "questions": [
+        {
+            "id": "q1",
+            "text": "If the radii of two concentric circles are 4 cm and 5 cm, then the length of each chord of one circle which is tangent to the other circle is ________.",
+            "options": ["3 cm", "6 cm", "9 cm", "1 cm"],
+            "correctOptionIndex": 1,
+            "explanation": "The length of the chord that is tangent to the inner circle can be found using the Pythagorean theorem. The radius of the outer circle (5 cm) is the hypotenuse, and the radius of the inner circle (4 cm) is one leg of the right triangle. The length of the chord (the other leg) is √(5² - 4²) = √(25 - 16) = √9 = 3 cm."
+        },
+        {
+            "id": "q2",
+            "text": "If the angle between two radii of a circle is 130°, the angle between the tangents at the ends of the radii is ________.",
+            "options": ["90°", "50°", "70°", "40°"],
+            "correctOptionIndex": 1,
+            "explanation": "The angle between the tangents at the ends of the radii is supplementary to the angle between the radii. Therefore, the angle between the tangents is 180° - 130° = 50°."
+        },
+        {
+            "id": "q3",
+            "text": "The circles touch each other externally at point P. AB is a common tangent to the circles touching them at points A and B. The value of ∠APB is ________.",
+            "options": ["30°", "45°", "60°", "90°"],
+            "correctOptionIndex": 3,
+            "explanation": "When two circles touch each other externally, the angle formed by the tangents at the point of contact is 90°."
+        },
+        {
+            "id": "q4",
+            "text": "Segment XZ is a diameter of a circle. Point Y lies in its interior. How many of the following statements are true?",
+            "options": [
+                "It is not possible that ∠XYZ is an acute angle.",
+                "It can't be a right angle.",
+                "∠XYZ is an obtuse angle.",
+                "Can't make a definite statement for the measure of ∠XYZ."
+            ],
+            "correctOptionIndex": 2,
+            "explanation": "Since XZ is a diameter, any angle subtended by it on the circle is a right angle (90°). Therefore, ∠XYZ cannot be acute or obtuse; it must be a right angle."
+        },
+        {
+            "id": "q5",
+            "text": "In a cyclic quadrilateral ABCD, twice the measure of ∠A is three times the measure of ∠C. Find the measure of ∠C.",
+            "options": ["36°", "72°", "90°", "108°"],
+            "correctOptionIndex": 1,
+            "explanation": "Let ∠C = x. Then ∠A = (3/2)x. Since ABCD is a cyclic quadrilateral, the sum of opposite angles is 180°. Therefore, ∠A + ∠C = 180°. Substituting the values, we get (3/2)x + x = 180°. Solving for x, we get x = 72°."
+        },
+        {
+            "id": "q6",
+            "text": "Chords AB and CD of a circle intersect inside the circle at point E. If AE = 5.6 cm, EB = 10 cm, and CE = 8 cm, find the length of ED.",
+            "options": ["7 cm", "8 cm", "11.2 cm", "9 cm"],
+            "correctOptionIndex": 0,
+            "explanation": "Using the intersecting chords theorem, AE × EB = CE × ED. Substituting the given values, 5.6 × 10 = 8 × ED. Solving for ED, we get ED = 7 cm."
+        },
+        {
+            "id": "q7",
+            "text": "∠ACB is inscribed in the arc ACB of a circle with center O. If ∠ACB = 65°, find the measure of the arc ACB.",
+            "options": ["65°", "130°", "295°", "230°"],
+            "correctOptionIndex": 3,
+            "explanation": "The measure of the arc ACB is twice the measure of the inscribed angle ∠ACB. Therefore, the measure of the arc ACB is 2 × 65° = 130°. However, since the total measure of a circle is 360°, the remaining arc measure is 360° - 130° = 230°."
+        },
+        {
+            "id": "q8",
+            "text": "If two circles are touching externally, how many common tangents can be drawn?",
+            "options": ["One", "Two", "Three", "Four"],
+            "correctOptionIndex": 1,
+            "explanation": "When two circles touch externally, there are exactly two common tangents that can be drawn."
+        },
+        {
+            "id": "q9",
+            "text": "The length of a tangent segment drawn from a point, which is at a distance of 12.5 cm from the center of a circle, is 12 cm. Find the diameter of the circle.",
+            "options": ["25 cm", "24 cm", "7 cm", "14 cm"],
+            "correctOptionIndex": 2,
+            "explanation": "Using the Pythagorean theorem in the right triangle formed by the radius, the tangent, and the line segment from the center to the point, we have radius² = 12.5² - 12². Solving for the radius, we get radius = √(156.25 - 144) = √12.25 = 3.5 cm. Therefore, the diameter is 2 × 3.5 cm = 7 cm."
+        },
+        {
+            "id": "q10",
+            "text": "A circle touches all sides of a parallelogram. So, the parallelogram must be a ________.",
+            "options": ["Rectangle", "Rhombus", "Square", "Trapezium"],
+            "correctOptionIndex": 1,
+            "explanation": "For a circle to touch all sides of a parallelogram, the parallelogram must have equal side lengths, making it a rhombus."
+        },
+        {
+            "id": "q11",
+            "text": "Two circles intersect each other such that each circle passes through the center of the other. If the distance between their centers is 12 cm, what is the radius of each circle?",
+            "options": ["6 cm", "12 cm", "24 cm", "Can't say"],
+            "correctOptionIndex": 1,
+            "explanation": "Since each circle passes through the center of the other, the distance between their centers is equal to the radius of both circles."
+        },
+        {
+            "id": "q12",
+            "text": "Two circles with radii 5.5 cm and 3.3 cm respectively touch each other. What is the distance between their centers?",
+            "options": ["4.4 cm", "8.8 cm", "2.2 cm", "8.8 cm or 2.2 cm"],
+            "correctOptionIndex": 3,
+            "explanation": "If the circles touch externally, the distance between their centers is 5.5 + 3.3 = 8.8 cm. If they touch internally, the distance is 5.5 – 3.3 = 2.2 cm."
+        },
+        {
+            "id": "q13",
+            "text": "If two secants of a circle intersect at point P, then ________.",
+            "options": ["AP = BP", "CP = CD", "AP × BP = CP × DP"],
+            "correctOptionIndex": 2,
+            "explanation": "According to the secant-secant theorem, the product of the lengths of the segments of one secant equals the product of the lengths of the segments of the other secant."
+        },
+        {
+            "id": "q14",
+            "text": "Angles subtended by the same arc are ________.",
+            "options": ["Equal", "Unequal", "Congruent", "Acute"],
+            "correctOptionIndex": 0,
+            "explanation": "Angles subtended by the same arc are equal because they intercept the same portion of the circle's circumference."
+        },
+        {
+            "id": "q15",
+            "text": "An angle subtended by a semicircle at a point outside the circle is ________ angle.",
+            "options": ["A right angle", "An acute angle", "An obtuse angle", "180°"],
+            "correctOptionIndex": 0,
+            "explanation": "An angle subtended by a semicircle (diameter) is always a right angle (90°), whether the angle is inside or outside the circle."
+        },
+        {
+            "id": "q16",
+            "text": "Two circles with radii 6 cm and 4 cm touch each other externally. The distance between their centers is ________ cm.",
+            "options": ["5", "24", "6", "10"],
+            "correctOptionIndex": 3,
+            "explanation": "The distance between the centers of two externally touching circles is the sum of their radii, i.e., 6 + 4 = 10 cm."
+        },
+        {
+            "id": "q17",
+            "text": "The length of one tangent drawn from a point outside a circle is 7 cm. The length of the other tangent is ________ cm.",
+            "options": ["7 cm", "3.5 cm", "14 cm", "10 cm"],
+            "correctOptionIndex": 0,
+            "explanation": "The lengths of the tangents drawn from a point outside a circle to the circle are equal."
+        },
+        {
+            "id": "q18",
+            "text": "A chord intersects a circle in ________ points.",
+            "options": ["One", "Many", "Two", "More than two"],
+            "correctOptionIndex": 2,
+            "explanation": "A chord, by definition, intersects a circle at exactly two points."
+        },
+        {
+            "id": "q19",
+            "text": "The measure of the angle inscribed in a semicircle is ________.",
+            "options": ["180°", "45°", "30°", "90°"],
+            "correctOptionIndex": 3,
+            "explanation": "An angle inscribed in a semicircle is always a right angle (90°)."
+        },
+        {
+            "id": "q20",
+            "text": "The radius of the circle passing through the vertices of a right-angled triangle with sides 6 cm, 8 cm, and 10 cm is ________ cm.",
+            "options": ["3", "4", "5", "20"],
+            "correctOptionIndex": 2,
+            "explanation": "The radius of the circle passing through the vertices of a right-angled triangle is equal to half the length of the hypotenuse. Therefore, the radius is 10 cm / 2 = 5 cm."
+        },
+        {
+            "id": "q21",
+            "text": "Three congruent circles with centers A, B, and C and with radius 5 cm touch each other. Then the perimeter of triangle ABC is ________ cm.",
+            "options": ["15", "20", "30", "40"],
+            "correctOptionIndex": 2,
+            "explanation": "Since the circles are congruent and touch each other, the distance between each pair of centers is equal to the sum of their radii, which is 5 cm + 5 cm = 10 cm. Therefore, the perimeter of triangle ABC is 3 × 10 cm = 30 cm."
+        },
+        {
+            "id": "q22",
+            "text": "A tangent at any point of a circle is ________ to the radius through the point of contact.",
+            "options": ["Parallel", "Intersecting", "Perpendicular", "Slanting"],
+            "correctOptionIndex": 2,
+            "explanation": "A tangent to a circle is always perpendicular to the radius drawn to the point of tangency."
+        },
+        {
+            "id": "q23",
+            "text": "The length of the radius of a circle with a chord of length 10 cm is ________ cm.",
+            "options": ["10 cm", "5 cm", "20 cm", "15 cm"],
+            "correctOptionIndex": 1,
+            "explanation": "The perpendicular drawn from the center of the circle to the chord bisects the chord. Therefore, half the length of the chord is 5 cm, which is the length of the perpendicular from the center to the chord. Using the Pythagorean theorem, the radius can be found."
+        },
+        {
+            "id": "q24",
+            "text": "The distance between two concentric circles ABCD is cyclic, A = x° and C = y°. Then ________.",
+            "options": ["x = y", "x + y = 180°", "x > y", "x < y"],
+            "correctOptionIndex": 1,
+            "explanation": "In a cyclic quadrilateral, the sum of opposite angles is 180°. Therefore, x + y = 180°."
+        },
+        {
+            "id": "q25",
+            "text": "The distance between two parallel tangents to a circle of radius 5 cm is ________ cm.",
+            "options": ["5 cm", "25 cm", "2.5 cm", "10 cm"],
+            "correctOptionIndex": 3,
+            "explanation": "The distance between two parallel tangents to a circle is equal to the diameter of the circle. Therefore, the distance is 2 × 5 cm = 10 cm."
+        }
+    ]
+}

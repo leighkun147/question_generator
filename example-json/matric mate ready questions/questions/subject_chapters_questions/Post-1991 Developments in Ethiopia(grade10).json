@@ -1,0 +1,72 @@
+{
+    "title": "Post -1991 Development in Ethiopia",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following political parties was not a member of the coalition known as EPRDF?",
+        "options": ["TPLF", "EPDM", "OLF", "OPDO"],
+        "correctOptionIndex": 2,
+        "explanation": "The OLF was not a member of the coalition known as EPRDF."
+      },
+      {
+        "id": "q2",
+        "text": "The May 1991 London Conference aimed at mediating between the Derg regime and the insurgents was made under the auspices of:",
+        "options": ["Great Britain", "USA", "USSR", "France"],
+        "correctOptionIndex": 0,
+        "explanation": "The May 1991 London Conference was made under the auspices of Great Britain."
+      },
+      {
+        "id": "q3",
+        "text": "The London conference of 1991 was said to have ended before it began because:",
+        "options": ["The representative of the Derg was not ready to negotiate with the insurgents", "The insurgents entered Addis on the day of the launching of the conference", "It was dictated by Isaias Afeworki of Eritrea", "The EPRDF left as soon as the conference kicked off"],
+        "correctOptionIndex": 1,
+        "explanation": "The London conference of 1991 ended before it began because the insurgents entered Addis on the day of the launching of the conference."
+      },
+      {
+        "id": "q4",
+        "text": "The 1995 Ethiopian Constitution was different from the previous Ethiopian constitution because:",
+        "options": ["The 1995 constitution was the first written constitution in the history of the country", "It was the first constitution to endorse the federal form of government", "It was the first constitution that endorsed the bicameral house of parliament", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The 1995 Ethiopian Constitution was different from previous constitutions for all of the above reasons."
+      },
+      {
+        "id": "q5",
+        "text": "The first president of the Transitional Government of Ethiopia was:",
+        "options": ["Negaso Gidada", "Meles Zenawi", "Mengistu Haile Mariam", "Girma Wolde"],
+        "correctOptionIndex": 0,
+        "explanation": "Negaso Gidada was the first president of the Transitional Government of Ethiopia."
+      },
+      {
+        "id": "q6",
+        "text": "The largest regional state of the FDRE Ethiopia is:",
+        "options": ["SNNPRS", "Afar Regional State", "Oromia Regional State", "Amhara Regional State"],
+        "correctOptionIndex": 2,
+        "explanation": "The Oromia Regional State is the largest regional state of the FDRE Ethiopia."
+      },
+      {
+        "id": "q7",
+        "text": "What is Agricultural Led Development of Industrialization (ALDI)?",
+        "options": ["A policy that prioritizes agricultural growth to drive industrialization", "A model that encourages heavy industry before agriculture", "A foreign investment-driven development strategy", "A policy focused on urban industrialization with minimal agricultural support"],
+        "correctOptionIndex": 0,
+        "explanation": "ALDI is a policy that prioritizes agricultural growth to drive industrialization."
+      },
+      {
+        "id": "q8",
+        "text": "What is one of the major challenges that the FDRE encountered in the process of democratization?",
+        "options": ["Ethnic federalism and identity politics", "Weak institutions and governance issues", "Political instability and conflicts", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The FDRE encountered all of the above challenges in the process of democratization."
+      },
+      {
+        "id": "q9",
+        "text": "Among the articles of the 1995 Ethiopian Constitution, which one is considered controversial by many Ethiopians?",
+        "options": ["Article 39 – Right to Secession", "Article 25 – Right to Equality", "Article 41 – Economic, Social, and Cultural Rights", "Article 49 – Capital City Addis Ababa"],
+        "correctOptionIndex": 0,
+        "explanation": "Article 39 – Right to Secession is considered controversial by many Ethiopians."
+      }
+    ]
+  }
+  

@@ -1,0 +1,230 @@
+{
+    "title": "Global and Regional Developments since 1945",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What was the goal of the USA during the Cold War?",
+        "options": ["To help developing countries", "To strengthen ties with non-capitalist nations", "To contain communism", "To prevent wars"],
+        "correctOptionIndex": 2,
+        "explanation": "The goal of the USA during the Cold War was to contain communism."
+      },
+      {
+        "id": "q2",
+        "text": "The first country that benefited from the Truman Doctrine was:",
+        "options": ["Greece", "Vietnam", "Germany", "Syria"],
+        "correctOptionIndex": 0,
+        "explanation": "Greece was the first country to benefit from the Truman Doctrine."
+      },
+      {
+        "id": "q3",
+        "text": "The main goal of the Soviet Union during the Cold War was:",
+        "options": ["To unite Germany", "To spread communism", "To militarize Asian nations", "To expand capitalist ideologies"],
+        "correctOptionIndex": 1,
+        "explanation": "The main goal of the Soviet Union during the Cold War was to spread communism."
+      },
+      {
+        "id": "q4",
+        "text": "The architect of the containment policy was:",
+        "options": ["George Marshall", "George Kennan", "Truman", "W. Churchill"],
+        "correctOptionIndex": 1,
+        "explanation": "George Kennan was the architect of the containment policy."
+      },
+      {
+        "id": "q5",
+        "text": "The Soviet satellite states were:",
+        "options": ["Western European countries that followed the socialist path of development", "Eastern European countries that followed the capitalist path of development", "Countries that were under the influence or aligned with the USA", "Countries that were aligned with or influenced by the Soviet Union"],
+        "correctOptionIndex": 3,
+        "explanation": "The Soviet satellite states were countries that were aligned with or influenced by the Soviet Union."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following is not the purpose of the UNO?",
+        "options": ["To maintain international peace and security", "To develop friendly relations among nations", "To cooperate in solving international economic, social, cultural, and humanitarian problems", "To protect and promote capitalism"],
+        "correctOptionIndex": 3,
+        "explanation": "The UNO does not aim to protect and promote capitalism."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following slogans best represented the motto of the Marshall Plan?",
+        "options": ["Down to Dollar Imperialism", "Stop! Apartheid Policy", "Whatsoever the weather we will move together", "Viva! Communism"],
+        "correctOptionIndex": 0,
+        "explanation": "The slogan 'Down to Dollar Imperialism' best represented the motto of the Marshall Plan."
+      },
+      {
+        "id": "q8",
+        "text": "Match the following terms with their correct descriptions:",
+        "options": [
+          "Hiroshima",
+          "Sputnik",
+          "Superpowers",
+          "Containment",
+          "Iron Curtain"
+        ],
+        "correctAnswers": {
+          "Hiroshima": "C) The first city to be hit by the atomic bomb",
+          "Sputnik": "A) First artificial satellite in history",
+          "Superpowers": "E) Name given to the US and the USSR because of their dominance",
+          "Containment": "B) The US policy to stop the spread of communism",
+          "Iron Curtain": "D) Separates Western Europe and Eastern Europe"
+        },
+        "explanation": "These terms are associated with significant events and policies during the Cold War."
+      },
+      {
+        "id": "q9",
+        "text": "The US policy of stopping the spread of communism was known as:",
+        "options": ["The Marshall Plan", "The Truman Doctrine", "Cold War", "Containment"],
+        "correctOptionIndex": 3,
+        "explanation": "The US policy of stopping the spread of communism was known as Containment."
+      },
+      {
+        "id": "q10",
+        "text": "One of the following was not a feature of the Cold War:",
+        "options": ["Espionage", "Foreign Aid", "Space Race", "Nuclear War", "Economic competition"],
+        "correctOptionIndex": 4,
+        "explanation": "Economic competition was not a defining feature of the Cold War."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following describes an action taken by the United States in response to concern about Soviet expansion after WWII?",
+        "options": ["Adopt a policy of containment", "Offer the Soviet Union financial assistance", "Launch a nuclear attack against the Soviet Union", "Negotiate with the Soviet Union about what territories they could expand into"],
+        "correctOptionIndex": 0,
+        "explanation": "The United States adopted a policy of containment in response to Soviet expansion."
+      },
+      {
+        "id": "q12",
+        "text": "One of the following factors did not contribute to the downfall of the Soviet Union:",
+        "options": ["Gorbachev’s Policies", "Anti-Communist Movement in Eastern Europe", "Economic troubles in the Soviet Union", "The Reagan Policy towards USSR"],
+        "correctOptionIndex": 3,
+   "explanation": "The Reagan Policy towards the USSR was not a direct factor contributing to the downfall of the Soviet Union."
+      },
+      {
+        "id": "q13",
+        "text": "Changes in the political borders of Eastern European countries during the 1990s were a result of the:",
+        "options": ["Failure of communism", "Expansion of the Warsaw Pact", "End of free trade", "Decline of the North Atlantic Treaty Organization (NATO)"],
+        "correctOptionIndex": 0,
+        "explanation": "The changes in political borders were primarily a result of the failure of communism."
+      },
+      {
+        "id": "q14",
+        "text": "The outcome of the Korean War is best explained by:",
+        "options": ["The increasing demand for unification of the two Koreas by its political leaders", "Korea remained divided as North and South Korea", "The North readiness to withdraw from Warsaw membership", "Little change with the border between North and South Korea after the war"],
+        "correctOptionIndex": 1,
+        "explanation": "The Korean War resulted in Korea remaining divided as North and South Korea."
+      },
+      {
+        "id": "q15",
+        "text": "What were the different policies implemented by the American presidents on Vietnam during the war from 1957-1973?",
+        "options": ["Policy of containment, bombing campaigns, and support for the South Vietnamese government", "Policy of 'Vietnamization,' supporting North Vietnam, and reducing American military presence", "Policy of full military engagement, including the use of chemical weapons", "Policy of neutrality, peace talks, and economic sanctions"],
+        "correctOptionIndex": 0,
+        "explanation": "The policies included containment, bombing campaigns, and support for the South Vietnamese government."
+      },
+      {
+        "id": "q16",
+        "text": "Why were the Americans involved in the Second Indo-China War?",
+        "options": ["To promote democracy in Southeast Asia and support the French colonial efforts", "To prevent the spread of communism during the Cold War", "To establish American military bases in Vietnam", "To stop the influence of the Soviet Union in Asia"],
+        "correctOptionIndex": 1,
+        "explanation": "The Americans were involved to prevent the spread of communism during the Cold War."
+      },
+      {
+        "id": "q17",
+        "text": "Syngman Rhee was:",
+        "options": ["A Vietnamese communist and revolutionary leader", "The first president of South Korea", "A Communist leader and founder of North Korea", "A Communist Independence movement in Vietnam"],
+        "correctOptionIndex": 1,
+        "explanation": "Syngman Rhee was the first president of South Korea."
+      },
+      {
+        "id": "q18",
+        "text": "Ho Chi Minh was:",
+        "options": ["A Communist leader and founder of North Korea", "A Vietnamese communist and revolutionary leader", "The first president of South Korea", "A Communist Independence movement in Vietnam"],
+        "correctOptionIndex": 1,
+        "explanation": "Ho Chi Minh was a Vietnamese communist and revolutionary leader."
+      },
+      {
+        "id": "q19",
+        "text": "Richard Nixon was:",
+        "options": ["The first president of South Korea", "A Vietnamese communist and revolutionary leader", "The US president known for his policy of 'Vietnamization'", "A Communist leader and founder of North Korea"],
+        "correctOptionIndex": 2,
+        "explanation": "Richard Nixon was known for his policy of 'Vietnamization'."
+      },
+      {
+        "id": "q20",
+        "text": "The Viet Minh was:",
+        "options": ["The US president known for his policy of 'Vietnamization'", "A Communist Independence movement in Vietnam", "A Vietnamese communist and revolutionary leader", "The first president of South Korea"],
+        "correctOptionIndex": 1,
+        "explanation": "The Viet Minh was a Communist Independence movement in Vietnam."
+      },
+      {
+        "id": "q21",
+        "text": "An event that marked the beginning of the space race was:",
+        "options": ["Sputnik", "The Berlin Wall", "The Apollo moon landing", "The first manned spaceflight"],
+        "correctOptionIndex": 0,
+        "explanation": "Sputnik marked the beginning of the space race."
+      },
+      {
+        "id": "q22",
+        "text": "The Russian response to the Marshall Plan was known as:",
+        "options": ["The Warsaw Pact", "The Iron Curtain", "The Soviet blockade", "The Containment policy"],
+        "correctOptionIndex": 0,
+        "explanation": "The Russian response to the Marshall Plan was the Warsaw Pact."
+      },
+      {
+        "id": "q23",
+        "text": "The European nation that most benefited from the Truman Doctrine was:",
+        "options": ["France", "Greece", "Italy", "Germany"],
+        "correctOptionIndex": 1,
+        "explanation": "Greece was the European nation that most benefited from the Truman Doctrine."
+      },
+      {
+        "id": "q24",
+        "text": "The two UN General Secretaries from Africa were:",
+        "options": ["Kofi Annan and Boutros Boutros-Ghali", "Nelson Mandela and Julius Nyerere", "Kofi Annan and Akinwumi Adesina", "Dag Hammarskjöld and Kofi Annan"],
+        "correctOptionIndex": 0,
+        "explanation": "Kofi Annan and Boutros Boutros-Ghali were the two UN General Secretaries from Africa."
+      },
+      {
+        "id": "q25",
+        "text": "The most powerful organ of the UNO is:",
+        "options": ["The International Court of Justice", "The UN Security Council", "The General Assembly", "The Economic and Social Council"],
+        "correctOptionIndex": 1,
+        "explanation": "The UN Security Council is considered the most powerful organ of the UNO."
+      },
+      {
+        "id": "q26",
+        "text": "Hiroshima was:",
+        "options": ["The US policy to stop the spread of communism", "The first artificial satellite in history", "The first city to be hit by the atomic bomb", "The name given to the US and the USSR because of their dominance"],
+        "correctOptionIndex": 2,
+        "explanation": "Hiroshima was the first city to be hit by the atomic bomb."
+      },
+      {
+        "id": "q27",
+        "text": "Sputnik was:",
+        "options": ["The first city to be hit by the atomic bomb", "The first artificial satellite in history", "The US policy to stop the spread of communism", "The name given to the US and the USSR because of their dominance"],
+        "correctOptionIndex": 1,
+        "explanation": "Sputnik was the first artificial satellite in history."
+      },
+      {
+        "id": "q28",
+        "text": "Superpowers were:",
+        "options": ["The US policy to stop the spread of communism", "The first artificial satellite in history", "The name given to the US and the USSR because of their dominance", "The first city to be hit by the atomic bomb"],
+        "correctOptionIndex": 2,
+        "explanation": "Superpowers refer to the US and the USSR because of their dominance."
+      },
+      {
+        "id": "q29",
+        "text": "Containment was:",
+        "options": ["The US policy to stop the spread of communism", "The first artificial satellite in history", "The name given to the US and the USSR because of their dominance", "The first city to be hit by the atomic bomb"],
+        "correctOptionIndex": 0,
+        "explanation": "Containment was the US policy to stop the spread of communism."
+      },
+      {
+        "id": "q30",
+        "text": "Iron Curtain was:",
+        "options": ["Separates Western Europe and Eastern Europe", "The US policy to stop the spread of communism", "The first city to be hit by the atomic bomb", "The name given to the US and the USSR because of their dominance"],
+        "correctOptionIndex": 0,
+        "explanation": "The Iron Curtain separates Western Europe and Eastern Europe."
+      }
+    ]
+  }

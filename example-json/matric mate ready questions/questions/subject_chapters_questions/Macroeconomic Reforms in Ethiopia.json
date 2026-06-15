@@ -1,0 +1,79 @@
+{
+    "title": "Macroeconomic Reforms in Ethiopia",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 10,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "To make Ethiopia an African beacon of prosperity, one of the following is not among the major development objectives:",
+        "options": ["Maintaining macroeconomic stability", "Building strong and inclusive institutions", "Ensuring structural economic transformation", "None of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All the options are major development objectives to make Ethiopia an African beacon of prosperity."
+      },
+      {
+        "id": "q2",
+        "text": "The first Growth and Transformation Plan (GTP I) was articulated through one of the following overarching objectives, except:",
+        "options": ["Maintaining at least an average real GDP growth rate of 11% per annum", "Nationalizing rural land and other productive assets", "Expanding access and ensuring the qualities of education and health services", "Establishing conditions for a sustainable nation"],
+        "correctOptionIndex": 1,
+        "explanation": "Nationalizing rural land and other productive assets is not an overarching objective of the first Growth and Transformation Plan (GTP I)."
+      },
+      {
+        "id": "q3",
+        "text": "The key strategic pillars of the ten-year (2021-2030) development plan are:",
+        "options": ["Gender and Social Inclusion", "Sustainable Development Financing", "Quality Economic Growth and Shared Prosperity", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All the options are key strategic pillars of the ten-year (2021-2030) development plan."
+      },
+      {
+        "id": "q4",
+        "text": "One of the following is not an advantage of the Decentralized System:",
+        "options": ["Loss of scale economics in the provision of public goods", "Fostering intergovernmental competition", "Tailoring output to local tastes", "Experimentation and innovation in locally provided public goods & services"],
+        "correctOptionIndex": 0,
+        "explanation": "Loss of scale economics in the provision of public goods is a disadvantage of the Decentralized System."
+      },
+      {
+        "id": "q5",
+        "text": "One of the following is not a major development challenge in Ethiopia over the last years:",
+        "options": ["External debt distress", "Rise in unemployment", "Balance between domestic savings and investment", "Challenges to stabilize inflation"],
+        "correctOptionIndex": 2,
+        "explanation": "Balance between domestic savings and investment is not a major development challenge in Ethiopia over the last years."
+      },
+      {
+        "id": "q6",
+        "text": "List the objectives and strategies of the Five-Year National Development Plans during the Monarchy (1960-1973).",
+        "options": ["Industrialization, infrastructure development, and poverty reduction.", "Economic diversification, agricultural growth, and social equity.", "Economic self-reliance, improved agricultural productivity, and rural development.", "Export-led growth, urbanization, and education reforms."],
+        "correctOptionIndex": 0,
+        "explanation": "The objectives and strategies of the Five-Year National Development Plans during the Monarchy (1960-1973) were industrialization, infrastructure development, and poverty reduction."
+      },
+      {
+        "id": "q7",
+        "text": "Summarize the economic planning and development that existed during the Derg (1974-1991).",
+        "options": ["Focus on privatization, free-market policies, and foreign trade liberalization.", "Emphasis on state ownership, central planning, and industrialization.", "Adoption of neoliberal policies and reduction of government intervention.", "Focus on democratic reforms and market-driven growth."],
+        "correctOptionIndex": 1,
+        "explanation": "The economic planning and development during the Derg (1974-1991) emphasized state ownership, central planning, and industrialization."
+      },
+      {
+        "id": "q8",
+        "text": "Discuss the goals and objectives of the Peace, Democracy, and Development Programme of the EPRDF government.",
+        "options": ["To promote human rights, democratization, and privatization of state assets.", "To ensure political stability, economic development, and social equality.", "To encourage foreign investment, economic liberalization, and poverty reduction.", "To strengthen central government control and reduce regional disparities."],
+        "correctOptionIndex": 1,
+        "explanation": "The goals and objectives of the Peace, Democracy, and Development Programme of the EPRDF government were to ensure political stability, economic development, and social equality."
+      },
+      {
+        "id": "q9",
+        "text": "What is the major objective of the homegrown economic reform?",
+        "options": ["To privatize state-owned enterprises and increase market liberalization.", "To focus on self-sufficiency, reduce external dependence, and boost inclusive growth.", "To increase foreign debt and expand global trade.", "To centralize power in the federal government and eliminate regional disparities."],
+        "correctOptionIndex": 1,
+        "explanation": "The major objective of the homegrown economic reform is to focus on self-sufficiency, reduce external dependence, and boost inclusive growth."
+      },
+      {
+        "id": "q10",
+        "text": "What are the advantages and disadvantages of decentralized government?",
+        "options": ["Advantages include increased local accountability and flexibility, while disadvantages include inefficiency and regional disparities.", "Advantages include reduced corruption and central control, while disadvantages include a lack of regional cooperation and local instability.", "Advantages include centralized economic control and higher efficiency, while disadvantages include limited local decision-making.", "Advantages include economic growth and foreign investment, while disadvantages include unequal development and national conflicts."],
+        "correctOptionIndex": 0,
+        "explanation": "The advantages of decentralized government include increased local accountability and flexibility, while the disadvantages include inefficiency and regional disparities."
+      }
+    ]
+  }
+  

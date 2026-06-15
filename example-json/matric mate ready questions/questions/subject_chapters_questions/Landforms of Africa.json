@@ -1,0 +1,159 @@
+{
+    "title": "Landforms of Africa",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "__________________ is a narrow strip of land with water on both sides connecting two larger pieces of land.",
+        "options": ["Peninsula", "Isthmus", "Strait", "Gulf"],
+        "correctOptionIndex": 1,
+        "explanation": "An isthmus is a narrow strip of land connecting two larger land masses, with water on both sides."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is not a characteristic of the tropical rainforest of Africa?",
+        "options": [
+          "Confined to areas with equatorial climates both in the north and south of the equator",
+          "Different plants exhibit different stages of growth at the same time, due to the absence of climatic seasons",
+          "Some species of trees are xerophytic forms – adapted to the dry environment with small leaves and thorns",
+          "Trees have little undergrowth, as the canopies of the tall trees prevent light penetration"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Xerophytic forms are adapted to dry environments, which is not characteristic of tropical rainforests."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is considered as the effect of landforms on ecosystem patterns and processes?",
+        "options": [
+          "Landform attributes produce different patterns which determine the ecological potential of an area",
+          "Landform regions affect the flow of organisms, energy, and material",
+          "Landform regions affect the spatial pattern of non-geomorphic disturbance by fire and wind",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All options describe how landforms influence ecosystem patterns and processes."
+      },
+      {
+        "id": "q4",
+        "text": "Which two deserts form a large part of southern Africa?",
+        "options": ["Sahara and Namib", "Kalahari and Namib", "Gobi and Kalahari", "Atacama and Namib"],
+        "correctOptionIndex": 1,
+        "explanation": "The Kalahari and Namib deserts are significant deserts in southern Africa."
+      },
+      {
+        "id": "q5",
+        "text": "What is a mixture of sand and gravel, often described as desert pavement of pebbles on top of a vast flat-surfaced sheet of sand?",
+        "options": ["Dune", "Loess", "Reg desert", "Alluvial fan"],
+        "correctOptionIndex": 2,
+        "explanation": "A reg desert is characterized by a surface of pebbles and gravel over a flat sandy base."
+      },
+      {
+        "id": "q6",
+        "text": "What are the major landforms of the world?",
+        "options": ["Mountains, Plateaus, Plains, Hills", "Volcanoes, Oceans, Rivers, Canyons", "Deserts, Rainforests, Marshes, Tundra", "Valleys, Basins, Cliffs, Deltas"],
+        "correctOptionIndex": 0,
+        "explanation": "The major landforms include mountains, plateaus, plains, and hills."
+      },
+      {
+        "id": "q7",
+        "text": "Why is it important to study landforms?",
+        "options": [
+          "To understand weather patterns",
+          "To explore human settlements",
+          "To study Earth's history and natural processes",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Studying landforms is crucial for understanding various aspects of the Earth, including weather, human activity, and geological history."
+      },
+      {
+        "id": "q8",
+        "text": "In which of the major landforms of Africa are many of the national parks found?",
+        "options": ["Mountains", "Plains", "Plateaus", "Valleys"],
+        "correctOptionIndex": 1,
+        "explanation": "Many national parks in Africa are located in plains, which provide habitats for diverse wildlife."
+      },
+      {
+        "id": "q9",
+        "text": "What important landform feature divides Ethiopia into different physiographic regions?",
+        "options": ["The Ethiopian Rift Valley", "The Sahara Desert", "The Kalahari Basin", "The Congo Basin"],
+        "correctOptionIndex": 0,
+        "explanation": "The Ethiopian Rift Valley is a significant feature that divides the country into various physiographic regions."
+      },
+      {
+        "id": "q10",
+        "text": "What is a dip or low point between two areas of higher ground?",
+        "options": ["Hill", "Saddle", "Plateau", "Mountain"],
+        "correctOptionIndex": 1,
+        "explanation": "A saddle is a dip or low point between two higher areas."
+      },
+      {
+        "id": "q11",
+        "text": "What is an area of high ground but lower than a mountain in elevation?",
+        "options": ["Valley", "Mountain", "Hill", "Plain"],
+        "correctOptionIndex": 2,
+        "explanation": "A hill is defined as a raised area of land that is lower than a mountain."
+      },
+      {
+        "id": "q12",
+        "text": "What is a high land with steep slopes and a peak that stands out from the surrounding land ?",
+        "options": ["Plateau", "Mountain", "Valley", "Plain"],
+        "correctOptionIndex": 1,
+        "explanation": "A mountain is characterized by steep slopes and a prominent peak."
+      },
+      {
+        "id": "q13",
+        "text": "What is a long, low-lying area of land, often with a river or stream running through it, surrounded by higher ground?",
+        "options": ["Hill", "Valley", "Plateau", "Mountain"],
+        "correctOptionIndex": 1,
+        "explanation": "A valley is defined as a low-lying area often containing a river or stream."
+      },
+      {
+        "id": "q14",
+        "text": "What is a large area of raised land that is flat on top?",
+        "options": ["Plain", "Plateau", "Mountain", "Hill"],
+        "correctOptionIndex": 1,
+        "explanation": "A plateau is a flat-topped elevated area of land."
+      },
+      {
+        "id": "q15",
+        "text": "What are large areas of flat lowland with no hills or mountains in them/areas of low relief with a more or less flat surface configuration?",
+        "options": ["Valley", "Plain", "Plateau", "Hill"],
+        "correctOptionIndex": 1,
+        "explanation": "Plains are extensive flat areas with minimal elevation changes."
+      },
+      {
+        "id": "q16",
+        "text": "The Himalaya fold mountains were formed when the Indian tectonic plates collided with the Eurasian plate. Which of the following statements best describes this process?",
+        "options": [
+          "The Indian plate moved away from the Eurasian plate, creating the Himalayas",
+          "The Indian plate slid under the Eurasian plate, causing volcanic eruptions",
+          "The Indian plate collided with the Eurasian plate, causing the land to fold and form mountains",
+          "The Eurasian plate moved over the Indian plate, forming deep valleys"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The collision of the Indian and Eurasian plates caused the land to fold, resulting in the formation of the Himalayas."
+      },
+      {
+        "id": "q17",
+        "text": "Africa’s largest lake, Lake Victoria, is found within which geographical feature?",
+        "options": ["The Sahara Desert", "The Great East African Rift Valley", "The Ethiopian Highlands", "The Congo Basin"],
+        "correctOptionIndex": 1,
+        "explanation": "Lake Victoria is located in the Great East African Rift Valley."
+      },
+      {
+        "id": "q18",
+        "text": "What is a peninsula?",
+        "options": [
+          "A landform surrounded by water on all sides",
+          "A piece of land with water on three sides but connected on the fourth side to the mainland",
+          "A low-lying area between two mountains",
+          "A highland with a flat top"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A peninsula is a landform that is surrounded by water on three sides and connected to the mainland on one side."
+      }
+    ]
+  }

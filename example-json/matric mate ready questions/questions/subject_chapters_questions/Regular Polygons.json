@@ -1,0 +1,165 @@
+{
+    "title": "Regular Polygons",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 13,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Find the sum of the measures of the interior angles of a convex 18-gon.",
+        "options": [
+          "a) 2880°",
+          "b) 3060°",
+          "c) 3600°",
+          "d) 3240°"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The sum of the interior angles of an n-sided polygon is (n-2) × 180°. For an 18-gon, it is (18-2) × 180° = 2880°."
+      },
+      {
+        "id": "q2",
+        "text": "The sum of the measures of the interior angles of a polygon is 720°. Classify the polygon by the number of sides.",
+        "options": [
+          "a) Hexagon",
+          "b) Quadrilateral",
+          "c) Heptagon",
+          "d) Octagon"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A quadrilateral has interior angles summing to 720°."
+      },
+      {
+        "id": "q3",
+        "text": "A pentagon has exterior angles of 51°, 23°, 78°, and 61°. What is the measure of an exterior angle at the fifth vertex?",
+        "options": [
+          "a) 148°",
+          "b) 32°",
+          "c) 147°",
+          "d) 33°"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The sum of the exterior angles of any polygon is 360°. Therefore, the fifth angle is 360° - (51° + 23° + 78° + 61°) = 33°."
+      },
+      {
+        "id": "q4",
+        "text": "The quadrilateral having only one pair of opposite sides parallel is called a:",
+        "options": [
+          "A) Square",
+          "B) Rhombus",
+          "C) Parallelogram",
+          "D) Trapezium"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A trapezium has only one pair of parallel sides."
+      },
+      {
+        "id": "q5",
+        "text": "The angle sum of a convex polygon with 9 sides is:",
+        "options": [
+          "A) 900°",
+          "B) 1080°",
+          "C) 1260°",
+          "D) 1440°"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The sum of the interior angles of a 9-sided polygon is (9-2) × 180° = 1260°."
+      },
+      {
+        "id": "q6",
+        "text": "What is the measure of each exterior angle of a regular polygon with 10 sides?",
+        "options": [
+          "A) 90°",
+          "B) 36°",
+          "C) 60°",
+          "D) 45°"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Each exterior angle of a regular 10-sided polygon is 360°/10 = 36°."
+      },
+      {
+        "id": "q7",
+        "text": "The measure of two angles of a quadrilateral are 115° and 45°, and the other two angles are equal. The measure of each of the equal angles is:",
+        "options": [
+          "A) 200°",
+          "B) 120°",
+          "C) 100°",
+          "D) 160°"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The sum of the interior angles of a quadrilateral is 360°. Therefore, the measure of each equal angle is (360° - 115° - 45°)/2 = 100°."
+      },
+      {
+        "id": "q8",
+        "text": "The sum of the measures of the exterior angles of any polygon is:",
+        "options": [
+          "A) 90°",
+          "B) 180°",
+          "C) 360°",
+          "D) 720°"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The sum of the exterior angles of any polygon is always 360°."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is not true about a rectangle?",
+        "options": [
+          "A) It is a quadrilateral",
+          "B) It has four equal sides",
+          "C) It is a parallelogram",
+          "D) It has four right angles"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A rectangle does not have four equal sides; it has opposite sides equal."
+      },
+      {
+        "id": "q10",
+        "text": "How many diagonals does a triangle have?",
+        "options": [
+          "A) 0",
+          "B) 1",
+          "C) 2",
+          "D) 3"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A triangle has no diagonals."
+      },
+      {
+        "id": "q11",
+        "text": "What is the measure of each exterior angle of a regular nonagon?",
+        "options": [
+          "A) 60°",
+          "B) 40°",
+          "C) 45°",
+          "D) 50°"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Each exterior angle of a regular 9-sided polygon is 360°/9 = 40°."
+      },
+      {
+        "id": "q12",
+        "text": "A regular polygon has an interior angle that is exactly 100°. How many sides does it have?",
+        "options": [
+          "A) 9",
+          "B) 10",
+          "C) 12",
+          "D) It is impossible"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Using the formula for the interior angle, θ = (n-2)×180°/n, we find n = 10."
+      },
+      {
+        "id": "q13",
+        "text": "A regular polygon has an exterior angle of 0.1°. How many sides does it have?",
+        "options": [
+          "A) 360",
+          "B) 720",
+          "C) 1000",
+          "D) 3600"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The number of sides is 360°/0.1° = 3600."
+      }
+    ]
+  }
+  

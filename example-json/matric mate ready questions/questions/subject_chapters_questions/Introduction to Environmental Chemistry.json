@@ -1,0 +1,506 @@
+{
+    "title": "Introduction to Environmental Chemistry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 46,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following gases is not a greenhouse gas?",
+        "options": ["CO", "O₃", "CH₄", "H₂O vapor"],
+        "correctOptionIndex": 0,
+        "explanation": "Carbon monoxide (CO) is not a greenhouse gas."
+      },
+      {
+        "id": "q2",
+        "text": "Photochemical smog occurs in warm, dry, and sunny climates. One of the following is NOT a component of photochemical smog. Identify it:",
+        "options": ["NO₂", "O₃", "SO₂", "Unsaturated hydrocarbons"],
+        "correctOptionIndex": 2,
+        "explanation": "SO₂ is not a component of photochemical smog."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following statements is NOT true about classical smog?",
+        "options": [
+          "Its main components are produced by the action of sunlight on emissions from automobiles and factories.",
+          "It is produced in cold and humid climates.",
+          "It contains compounds of reducing nature.",
+          "It contains smoke, fog, and sulfur dioxide."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Classical smog is not produced by the action of sunlight on emissions."
+      },
+      {
+        "id": "q4",
+        "text": "Biochemical Oxygen Demand (BOD) is a measure of organic material present in water. A BOD value of less than 5 ppm indicates that the water sample is:",
+        "options": [
+          "Rich in dissolved oxygen.",
+          "Poor in dissolved oxygen.",
+          "Highly polluted.",
+          "Not suitable for aquatic life."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A BOD value of less than 5 ppm indicates that the water is rich in dissolved oxygen."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following statements is incorrect?",
+        "options": [
+          "Ozone is not responsible for the greenhouse effect.",
+          "Ozone can oxidize sulfur dioxide present in the atmosphere to sulfur trioxide.",
+          "The ozone hole refers to the thinning of the ozone layer in the stratosphere.",
+          "Ozone is produced in the upper stratosphere by the action of UV rays on oxygen."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Ozone is responsible for the greenhouse effect."
+      },
+      {
+        "id": "q6",
+        "text": "Sewage containing organic waste should not be disposed of in water bodies because it causes major water pollution. Fish in such polluted water die due to:",
+        "options": [
+          "A large number of mosquitoes.",
+          "An increase in the amount of dissolved oxygen.",
+          "A decrease in the amount of dissolved oxygen.",
+          "Clogging of gills by mud."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Fish die due to a decrease in the amount of dissolved oxygen in polluted water."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following statements about photochemical smog is incorrect?",
+        "options": [
+          "It has a high concentration of oxidizing agents.",
+          "It has a low concentration of oxidizing agents.",
+          "It can be controlled by regulating the release of pollutants such as ozone.",
+          "The plantation of certain trees like Pinus helps in controlling photochemical smog."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Photochemical smog has a high concentration of oxidizing agents."
+      },
+      {
+        "id": "q8",
+        "text": "The gaseous envelope around the Earth is known as the atmosphere. The lowest layer, extending up to 10 km from sea level, is called:",
+        "options": ["Stratosphere", "Troposphere", "Mesosphere", "Hydrosphere"],
+        "correctOptionIndex": 1,
+        "explanation": "The lowest layer of the atmosphere is the troposphere."
+      },
+      {
+        "id": "q9",
+        "text": "Dinitrogen and dioxygen are the main constituents of air, but they do not react with each other to form oxides of nitrogen because:",
+        "options": [
+          "The reaction is endothermic and requires very high temperatures.",
+          "The reaction can be initiated only in the presence of a catalyst.",
+          "Oxides of nitrogen are unstable.",
+          "N₂ and O₂ are unreactive."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The reaction between N₂ and O₂ is endothermic and requires very high temperatures."
+      },
+      {
+        "id": "q10",
+        "text": "The pollutants that enter the air directly from sources are called primary pollutants. Some primary pollutants are converted into secondary pollutants. Which of the following is a secondary air pollutant?",
+        "options": ["CO", "Hydrocarbons", "Peroxyacetyl nitrate (PAN)"],
+        "correctOptionIndex": 2,
+        "explanation": "Peroxyacetyl nitrate (PAN) is a secondary air pollutant."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following statements is correct regarding the ozone hole?",
+        "options": [
+          "The ozone hole is a hole in the stratosphere from which ozone oozes out.",
+          "The ozone hole is a hole in the troposphere from which ozone oozes out.",
+          "The ozone hole refers to the thinning of the ozone layer in the stratosphere at certain places.",
+          "The ozone hole means the complete disappearance of the ozone layer around the Earth."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The ozone hole refers to the thinning of the ozone layer in the stratosphere."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following practices does NOT align with green chemistry?",
+        "options": [
+          "Using soap made of vegetable oils instead of synthetic detergents.",
+          "Using H₂O₂ for bleaching instead of chlorine-based agents.",
+          "Using bicycles for short distances instead of petrol/diesel vehicles.",
+          "Using plastic cans for storing substances neatly."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using plastic cans does not align with green chemistry."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following conditions indicates a polluted environment?",
+        "options": [
+          "pH of rainwater is 5.6.",
+          "The amount of carbon dioxide in the atmosphere is 0.03%.",
+          "Biochemical Oxygen Demand (BOD) is 10 ppm.",
+          "Eutrophication."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "A BOD of 10 ppm indicates a polluted environment."
+      },
+      {
+        "id": "q14",
+        "text": "Phosphate-containing fertilizers cause water pollution. Their addition to water bodies leads to:",
+        "options": [
+          "Enhanced growth of algae.",
+          "A decrease in the amount of dissolved oxygen in water.",
+          "Deposition of calcium phosphate.",
+          "An increase in the fish population."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Phosphate-containing fertilizers lead to enhanced growth of algae."
+      },
+      {
+        "id": "q15",
+        "text": "The acids present in acid rain include:",
+        "options": ["Peroxyacetyl nitrate", "H₂CO₃", "HNO₃", "H₂SO₄"],
+        "correctOptionIndex": [2, 3],
+        "explanation": "The acids present in acid rain are HNO₃ and H₂SO₄."
+      },
+      {
+        "id": "q16",
+        "text": "The consequences of global warming include:",
+        "options": [
+          "A decrease in the average temperature of the Earth.",
+          "Melting of Himalayan glaciers.",
+          "Increased Biochemical Oxygen Demand (BOD).",
+          "Eutrophication."
+        ],
+        "correctOptionIndex": [1],
+        "explanation": "Global warming leads to the melting of Himalayan glaciers."
+      },
+      {
+        "id": "q17",
+        "text": "Which of the following is the primary cause of acid rain?",
+        "options": [
+          "Carbon dioxide emissions",
+          "Nitrogen oxides and sulfur dioxide emissions",
+          "Ozone depletion",
+          "Radioactive waste"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Nitrogen oxides and sulfur dioxide emissions are the primary cause of acid rain."
+      },
+      {
+        "id": "q18",
+        "text": "Which of the following is a direct effect of air pollution on human health?",
+        "options": [
+          "Decreased ozone layer",
+          "Respiratory problems",
+          "Melting glaciers",
+          "Ocean acidification"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Air pollution can cause respiratory problems."
+      },
+      {
+        "id": "q19",
+        "text": "Which pollutant is most commonly associated with photochemical smog?",
+        "options": ["Methane", "Carbon monoxide", "Nitrogen oxides", "Lead"],
+        "correctOptionIndex": 2,
+        "explanation": "Nitrogen oxides are most commonly associated with photochemical smog."
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following pollutants is primarily responsible for the depletion of the ozone layer?",
+        "options": [
+          "Carbon dioxide",
+          "Chlorofluorocarbons (CFCs)",
+          "Nitrogen oxides",
+          "Sulfur dioxide"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Chlorofluorocarbons (CFCs) are primarily responsible for the depletion of the ozone layer."
+      },
+      {
+        "id": "q21",
+        "text": "What is the main source of indoor air pollution in many developing countries?",
+        "options": [
+          "Car emissions",
+          "Industrial factories",
+          "Open fires and cooking with solid fuels",
+          "Waste disposal"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Open fires and cooking with solid fuels are the main source of indoor air pollution."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following is a consequence of land pollution due to the disposal of non-biodegradable waste?",
+        "options": [
+          "Soil fertility improvement",
+          "Reduction of wildlife habitat",
+          "Increase in agricultural productivity",
+          "Air quality improvement"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Land pollution reduces wildlife habitat."
+      },
+      {
+        "id": "q23",
+        "text": "Eutrophication in water bodies is primarily caused by excess levels of which of the following?",
+        "options": ["Sulfur", "Oxygen", "Nitrogen and phosphorus", "Lead and mercury"],
+        "correctOptionIndex": 2,
+        "explanation": "Eutrophication is caused by excess levels of nitrogen and phosphorus."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following is a major contributor to water pollution?",
+        "options": [
+          "Greenhouse gases",
+          "Pesticides and fertilizers",
+          "Nitrogen oxides",
+          "Radioactive waste"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Pesticides and fertilizers are major contributors to water pollution."
+      },
+      {
+        "id": "q25",
+        "text": "Which of the following is a common effect of deforestation on the land?",
+        "options": [
+          "Increased biodiversity",
+          "Soil erosion",
+          "Reduced greenhouse gases",
+          "Improved water retention"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Deforestation leads to soil erosion."
+      },
+      {
+        "id": "q26",
+        "text": "The primary cause of global warming is the increase in which of the following gases in the atmosphere?",
+        "options": ["Nitrogen", "Oxygen", "Carbon dioxide", "Hydrogen"],
+        "correctOptionIndex": 2,
+        "explanation": "Carbon dioxide is the primary cause of global warming."
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following is a major source of water pollution in urban areas?",
+        "options": [
+          "Deforestation",
+          "Industrial waste and sewage",
+          "Greenhouse gas emissions",
+          "Noise pollution"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Industrial waste and sewage are major sources of water pollution."
+      },
+      {
+        "id": "q28",
+        "text": "What is the main consequence of plastic pollution in marine ecosystems?",
+        "options": [
+          "Oxygen production increases",
+          "Fish and other marine life ingest plastic",
+          "Coral reefs flourish",
+          "Water clarity improves"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Marine life ingests plastic due to plastic pollution."
+      },
+      {
+        "id": "q29",
+        "text": "Which of the following human activities most directly contributes to soil degradation?",
+        "options": [
+          "Conservation tillage",
+          "Overgrazing and deforestation",
+          "Urban gardening",
+          "Rainwater harvesting"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Overgrazing and deforestation contribute to soil degradation."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following is a primary air pollutant that can cause respiratory problems in humans?",
+        "options": ["Ozone", "Carbon monoxide", "Carbon dioxide", "Nitrous oxide"],
+        "correctOptionIndex": 1,
+        "explanation": "Carbon monoxide is a primary air pollutant that can cause respiratory problems."
+      },
+      {
+        "id": "q31",
+        "text": "Which of the following is the most significant threat to freshwater resources?",
+        "options": [
+          "Acid rain",
+          "Overuse and contamination",
+          "Water vapor in the atmosphere",
+          "Evaporation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Overuse and contamination are the most significant threats to freshwater resources."
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following methods is most effective in reducing the release of pollutants into the air?",
+        "options": [
+          "Increasing the use of fossil fuels",
+          "Developing renewable energy sources",
+          "Encouraging deforestation",
+          "Increasing agricultural burning"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Developing renewable energy sources reduces air pollution."
+      },
+      {
+        "id": "q33",
+        "text": "What is the largest source of land pollution in urban areas?",
+        "options": ["Industrial waste", "Agricultural runoff", "Household waste", "Mining waste"],
+        "correctOptionIndex": 2,
+        "explanation": "Household waste is the largest source of land pollution in urban areas."
+      },
+      {
+        "id": "q34",
+        "text": "Which of the following is a solution to reduce water pollution caused by agricultural runoff?",
+        "options": [
+          "Use of organic pesticides",
+          "Increasing synthetic fertilizer use",
+          "Buffer zones and sustainable farming techniques",
+          "Dumping more waste in landfills"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Buffer zones and sustainable farming techniques reduce water pollution."
+      },
+      {
+        "id": "q35",
+        "text": "Which of the following practices can help reduce the effects of land pollution?",
+        "options": [
+          "Recycling and waste management",
+          "Increased use of plastic packaging",
+          "Uncontrolled mining",
+          "Deforestation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Recycling and waste management help reduce land pollution."
+      },
+      {
+        "id": "q36",
+        "text": "The accumulation of harmful substances in the tissues of organisms through the food chain is known as what?",
+        "options": ["Biomagnification", "Biodiversity", "Biodegradation", "Bioaccumulation"],
+        "correctOptionIndex": 0,
+        "explanation": "Biomagnification is the accumulation of harmful substances in the food chain."
+      },
+      {
+        "id": "q37",
+        "text": "Which of the following is a major source of thermal pollution in water bodies?",
+        "options": [
+          "Agricultural runoff",
+          "Industrial waste and power plants",
+          "Oil spills",
+          "Household waste disposal"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Industrial waste and power plants are major sources of thermal pollution."
+      },
+      {
+        "id": "q38",
+        "text": "What is the primary effect of ozone depletion on living organisms?",
+        "options": [
+          "Increased rainfall",
+          "Greater exposure to ultraviolet radiation",
+          "Improved air quality",
+          "Decreased temperature"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Ozone depletion leads to greater exposure to ultraviolet radiation."
+      },
+      {
+        "id": "q39",
+        "text": "Which of the following is a result of global warming?",
+        "options": [
+          "Lower sea levels",
+          "Longer, colder winters",
+          "Increased frequency of extreme weather events",
+          "Decrease in forest fires"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Global warming increases the frequency of extreme weather events."
+      },
+      {
+        "id": "q40",
+        "text": "Which of the following is an example of non-point source pollution?",
+        "options": [
+          "A factory discharge",
+          "A sewage pipe",
+          "Agricultural runoff from a large area",
+          "An oil spill"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Agricultural runoff from a large area is an example of non-point source pollution."
+      },
+      {
+        "id": "q41",
+        "text": "What is the term for pollution that occurs due to human activities and affects both land and water?",
+        "options": [
+          "Groundwater pollution",
+          "Thermal pollution",
+          "Non-point source pollution",
+          "Transboundary pollution"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Non-point source pollution affects both land and water."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following is the most common type of water pollution in developing countries?",
+        "options": [
+          "Industrial waste",
+          "Heavy metals",
+          "Plastic waste",
+          "Lack of sanitation and untreated sewage"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Lack of sanitation and untreated sewage are the most common types of water pollution."
+      },
+      {
+        "id": "q43",
+        "text": "Which of the following is the most effective method to reduce air pollution caused by vehicles?",
+        "options": [
+          "Increased use of diesel fuels",
+          "Encouraging carpooling and public transport",
+          "Building more highways",
+          "Burning more fossil fuels"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Encouraging carpooling and public transport reduces air pollution."
+      },
+      {
+        "id": "q44",
+        "text": "Which of the following human activities most significantly contributes to the loss of biodiversity?",
+        "options": [
+          "Sustainable farming",
+          "Deforestation and habitat destruction",
+          "Water conservation",
+          "Soil conservation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Deforestation and habitat destruction contribute to the loss of biodiversity."
+      },
+      {
+        "id": "q45",
+        "text": "Which of the following is an example of point source water pollution?",
+        "options": [
+          "Runoff from farmland",
+          "Oil spill from a tanker",
+          "Emissions from a power plant",
+          "Urban stormwater runoff"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "An oil spill from a tanker is an example of point source water pollution."
+      },
+      {
+        "id": "q46",
+        "text": "Which of the following is a potential solution to combat land pollution from plastic waste?",
+        "options": [
+          "Increased plastic production",
+          "Biodegradable alternatives to plastic",
+          "Increased use of single-use plastic items",
+          "Reduced recycling efforts"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Biodegradable alternatives to plastic combat land pollution."
+      }
+    ]
+  }
+  

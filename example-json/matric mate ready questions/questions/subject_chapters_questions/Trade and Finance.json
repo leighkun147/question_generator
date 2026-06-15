@@ -1,0 +1,57 @@
+{
+    "title": "Trade and Finance",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 7,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A study of international trade is important because:",
+        "options": ["it is different from domestic trade.", "trade is one of the important determinants of growth.", "international trade is an important component of the world economy.", "all of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the options highlight the significance of studying international trade."
+      },
+      {
+        "id": "q2",
+        "text": "Mercantilists:",
+        "options": ["recommended free international trade for all countries.", "argue that international trade is not important for the development of a country.", "proposed that international trade should be based on the absolute advantage of economies.", "recommended international trade based on the status of the trade balance."],
+        "correctOptionIndex": 3,
+        "explanation": "Mercantilists recommended that international trade should be based on maintaining a favorable trade balance."
+      },
+      {
+        "id": "q3",
+        "text": "A trade quota is:",
+        "options": ["an explicit limit on the amount of exports of a good from a country.", "an explicit limit on the amount of imports of a good into a country.", "a tax only on exports.", "a tax only on imports."],
+        "correctOptionIndex": 1,
+        "explanation": "A trade quota is an explicit limit on the amount of imports of a good into a country."
+      },
+      {
+        "id": "q4",
+        "text": "According to the absolute advantage theory of Adam Smith:",
+        "options": ["international trade should be regulated and there should be no free trade.", "international trade should take place only when countries have absolute advantage.", "all countries should engage in international trade.", "poor countries do have a strong potential to trade with rich countries."],
+        "correctOptionIndex": 1,
+        "explanation": "Adam Smith's theory states that international trade should occur when countries have an absolute advantage."
+      },
+      {
+        "id": "q5",
+        "text": "David Ricardo’s comparative advantage is superior to Adam Smith’s theory in the sense that:",
+        "options": ["it focuses on comparative advantage rather than absolute advantage.", "his argument favors free trade.", "he proved that even countries with absolute cost disadvantage can benefit from trade.", "A and C"],
+        "correctOptionIndex": 3,
+        "explanation": "Ricardo's theory emphasizes comparative advantage, showing that countries can benefit from trade even if they have an absolute cost disadvantage."
+      },
+      {
+        "id": "q6",
+        "text": "An exchange rate measures the:",
+        "options": ["price at which one can exchange one good for another good.", "price at which one can exchange one resource for another resource.", "discounted price one receives when returning defective goods for exchange.", "price at which one can exchange one currency for another currency."],
+        "correctOptionIndex": 3,
+        "explanation": "An exchange rate indicates the price at which one currency can be exchanged for another."
+      },
+      {
+        "id": "q7",
+        "text": "If the dollar price of the Ethiopian Birr increases, then the:",
+        "options": ["Ethiopian Birr has appreciated while the USD has depreciated.", "Ethiopian Birr has depreciated while the USD has appreciated.", "Ethiopian Birr and the USD have depreciated.", "both Ethiopian Birr and USD have appreciated."],
+        "correctOptionIndex": 1,
+        "explanation": "If the dollar price of the Ethiopian Birr increases, it means the Birr has depreciated relative to the USD, which has appreciated."
+      }
+    ]
+  }

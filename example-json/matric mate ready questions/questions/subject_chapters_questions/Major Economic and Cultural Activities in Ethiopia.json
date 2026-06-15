@@ -1,0 +1,99 @@
+{
+    "title": "Major Economic and Cultural Activities in Ethiopia",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The service sector of human economic activities is designated as:",
+        "options": ["Secondary", "Quaternary", "Primary", "Tertiary"],
+        "correctOptionIndex": 3,
+        "explanation": "The service sector is referred to as the tertiary sector of the economy."
+      },
+      {
+        "id": "q2",
+        "text": "Of the following, one is a primary economic activity.",
+        "options": ["Forestry", "Trade", "Tourism", "Refineries"],
+        "correctOptionIndex": 0,
+        "explanation": "Forestry is a primary economic activity as it involves the extraction of natural resources."
+      },
+      {
+        "id": "q3",
+        "text": "Which one of the following refers to a tertiary economic activity?",
+        "options": ["Processing raw materials", "The production of services", "The provision of services", "The production of raw materials"],
+        "correctOptionIndex": 2,
+        "explanation": "The provision of services is a defining characteristic of tertiary economic activities."
+      },
+      {
+        "id": "q4",
+        "text": "The types of human activities related to the extractive sector belong to:",
+        "options": ["Secondary", "Tertiary", "Primary", "Quaternary"],
+        "correctOptionIndex": 2,
+        "explanation": "Extractive activities, such as mining and agriculture, are classified as primary economic activities."
+      },
+      {
+        "id": "q5",
+        "text": "One of the following is a characteristic of manufacturing activities.",
+        "options": ["It requires large capital investment and involves mass units of production", "Large number of employees are engaged", "They involve a high degree of division of labour", "All are correct answers"],
+        "correctOptionIndex": 3,
+        "explanation": "All of the listed options are characteristics of manufacturing activities."
+      },
+      {
+        "id": "q6",
+        "text": "The use of Ethiopian rivers for navigation is extremely limited. This is due to:",
+        "options": ["Ruggedness of the topography", "Seasonal fluctuation of the volume of water", "Presence of rapids and falls in the course of river", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All of these factors contribute to the limited navigability of Ethiopian rivers."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is not a tertiary economic activity?",
+        "options": ["Wholesale trade", "Tourism", "Transportation", "Construction"],
+        "correctOptionIndex": 3,
+        "explanation": "Construction is considered a secondary economic activity as it involves the production of goods."
+      },
+      {
+        "id": "q8",
+        "text": "One of the following involves periodic abandoning of farm plots:",
+        "options": ["Subsistence farming", "Terracing", "Shifting cultivation", "A and C are correct answers"],
+        "correctOptionIndex": 3,
+        "explanation": "Both subsistence farming and shifting cultivation can involve the periodic abandonment of farm plots."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is a cereal crop?",
+        "options": ["Sunflower", "Haricot beans", "Cotton", "Wheat"],
+        "correctOptionIndex": 3,
+        "explanation": "Wheat is classified as a cereal crop."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following is a perennial crop?",
+        "options": ["Sunflower", "Haricot beans", "Cotton", "Enset"],
+        "correctOptionIndex": 3,
+        "explanation": "Enset is a perennial crop that can grow for many years."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following is a pulse?",
+        "options": ["Sunflower", "Haricot beans", "Cotton", "Wheat"],
+        "correctOptionIndex": 1,
+        "explanation": "Haricot beans are classified as a pulse."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is an oilseed?",
+        "options": ["Sunflower", "Haricot beans", "Cotton", "Wheat"],
+        "correctOptionIndex": 0,
+        "explanation": "Sunflower is an oilseed crop used for oil production."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following is a cash crop?",
+        "options": ["Sunflower", "Haricot beans", "Cotton", "Wheat"],
+        "correctOptionIndex": 2,
+        "explanation": "Cotton is considered a cash crop as it is grown for sale rather than for subsistence."
+      }
+    ]
+  }

@@ -1,0 +1,136 @@
+{
+    "title": "Natural Resource Base of Africa",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is an example of non-renewable natural resources?",
+        "options": ["Water", "Solar energy", "Wind", "Coal and petroleum"],
+        "correctOptionIndex": 3,
+        "explanation": "Coal and petroleum are examples of non-renewable natural resources."
+      },
+      {
+        "id": "q2",
+        "text": "From the total amount of water resources available on earth, the proportion of freshwater resources amounts to _____________.",
+        "options": ["5 percent", "50 percent", "2.5 percent", "20 percent"],
+        "correctOptionIndex": 2,
+        "explanation": "Only about 2.5 percent of the Earth's water resources are freshwater."
+      },
+      {
+        "id": "q3",
+        "text": "Which of the following is not considered a key strategy for the effective utilization and sustainable management of resources?",
+        "options": [
+          "Maintaining and enhancing water resources",
+          "Conserving and recovering biodiversity",
+          "Degrading the marine and coastal environment",
+          "Enhancing skills, capacity, and engagement of people"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Degrading the marine and coastal environment is not a strategy for sustainable management."
+      },
+      {
+        "id": "q4",
+        "text": "One of the following countries is not among the Nile basin countries. Which one is it?",
+        "options": ["Democratic Republic of Congo", "Kenya", "Burundi", "Chad"],
+        "correctOptionIndex": 0,
+        "explanation": "The Democratic Republic of Congo is not a Nile basin country."
+      },
+      {
+        "id": "q5",
+        "text": "The natural vegetation type which covers the largest surface area is ___________?",
+        "options": [
+          "The tropical rainforests",
+          "The tropical desert vegetation",
+          "The subtropical steppe",
+          "The subtropical dry forest"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The subtropical steppe covers a larger surface area compared to the other vegetation types listed."
+      },
+      {
+        "id": "q6",
+        "text": "Which type of soil is strongly weathered with low nutrient-holding capacity?",
+        "options": ["Arenosols", "Leptosols", "Ferralsols", "Cambisols"],
+        "correctOptionIndex": 2,
+        "explanation": "Ferralsols are highly weathered soils with low nutrient-holding capacity."
+      },
+      {
+        "id": "q7",
+        "text": "Which type of soil consists of shallow deposits over hard rock, very gravelly material, or highly calcareous deposits?",
+        "options": ["Ferralsols", "Calcisols", "Leptosols", "Cambisols"],
+        "correctOptionIndex": 1,
+        "explanation": "Calcisols are characterized by shallow deposits over hard rock and high calcium carbonate content."
+      },
+      {
+        "id": "q8",
+        "text": "Which type of soil is easily erodible, sandy, and has low water and nutrient-holding capacity?",
+        "options": ["Arenosols", "Cambisols", "Leptosols", "Ferralsols"],
+        "correctOptionIndex": 0,
+        "explanation": "Arenosols are sandy soils that are easily erodible and have low nutrient and water retention."
+      },
+      {
+        "id": "q9",
+        "text": "Which type of soil has a significant accumulation of calcium carbonates and is generally found in dry areas?",
+        "options": ["Cambisols", "Calcisols", "Arenosols", "Ferralsols"],
+        "correctOptionIndex": 1,
+        "explanation": "Calcisols are known for their accumulation of calcium carbonates and are typically found in arid regions."
+      },
+      {
+        "id": "q10",
+        "text": "Which type of soil is young and lacks distinct horizons?",
+        "options": ["Calcisols", "Cambisols", "Ferralsols", "Leptosols"],
+        "correctOptionIndex": 3,
+        "explanation": "Leptosols are young soils that often lack distinct horizons due to their formation over hard rock."
+      },
+      {
+        "id": "q11",
+        "text": "Does natural resource utilization require ability?",
+        "options": [
+          "Yes, it requires knowledge and skills for proper management",
+          "No, natural resources are freely available to all",
+          "Only in certain cases, such as mining",
+          "It depends on the type of natural resource"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Effective utilization of natural resources requires knowledge and skills for sustainable management."
+      },
+      {
+        "id": "q12",
+        "text": "What are some natural resources commonly found in local environments?",
+        "options": [
+          "Gold, silver, and platinum",
+          "Water, forests, and minerals",
+          "Plastics, metals, and glass",
+          "Electricity, fuel, and coal"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Water, forests, and minerals are common natural resources found in many local environments."
+      },
+      {
+        "id": "q13",
+   "text": "What is the importance of freshwater?",
+        "options": [
+          "It is used only for drinking purposes",
+          "It supports agriculture, industry, and daily human needs",
+          "It has no significant impact on human survival",
+          "It is mainly used for recreation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Freshwater is essential for agriculture, industry, and meeting daily human needs."
+      },
+      {
+        "id": "q14",
+        "text": "What are the major uses of the rivers in Africa?",
+        "options": [
+          "Transportation, agriculture, hydroelectric power, and fishing",
+          "Only for hydroelectric power generation",
+          "Used mainly for swimming and recreation",
+          "They have no significant use"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Rivers in Africa are vital for transportation, agriculture, hydroelectric power, and fishing."
+      }
+    ]
+  }

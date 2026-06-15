@@ -1,0 +1,289 @@
+{
+    "title": "Cells",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 41,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "If you scrape the inside of your cheek, mount it, and examine it under a microscope, which of the following structures may not be visible?",
+        "options": ["Mitochondrion", "Cell wall", "Cell membrane", "Nucleus"],
+        "correctOptionIndex": 1,
+        "explanation": "Animal cells do not have a cell wall."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following slices would gain more water? The slice in the beaker containing:",
+        "options": ["3% salt solution", "0.5% salt solution", "0.9% salt solution", "Pure water"],
+        "correctOptionIndex": 3,
+        "explanation": "Pure water has the lowest solute concentration, allowing the slice to absorb the most water."
+      },
+      {
+        "id": "q3",
+        "text": "What is the resolution of a microscope? It is the:",
+        "options": ["Brightening of the parts of the object to show more details", "Scattering of the parts of the object to show more details", "Magnifying of small objects to make them visible", "Coloring of small objects to make them visible"],
+        "correctOptionIndex": 0,
+        "explanation": "Resolution refers to the ability to distinguish fine details."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following structures is common to both prokaryotic and eukaryotic cells?",
+        "options": ["Genetic material", "Vacuole", "Mitochondrion", "Nucleus"],
+        "correctOptionIndex": 0,
+        "explanation": "All cells contain genetic material."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following parts of the cell is made of lipoprotein?",
+        "options": ["Cell wall", "DNA", "Ribosome", "Plasma membrane"],
+        "correctOptionIndex": 3,
+        "explanation": "The plasma membrane is made of lipoproteins."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following cell structures are involved in the synthesis and transport of proteins?",
+        "options": ["Ribosomes and lysosomes", "Ribosomes and rough endoplasmic reticulum", "Lysosomes and mitochondria", "Ribosomes and centrioles"],
+        "correctOptionIndex": 1,
+        "explanation": "Ribosomes and rough endoplasmic reticulum are involved in protein synthesis and transport."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is not true of the cell theory?",
+        "options": ["Cells arose spontaneously from organic compounds", "All organisms are composed of cells", "Cells are the basic units of living things", "Cells are the structural and functional units of life"],
+        "correctOptionIndex": 0,
+        "explanation": "Cells do not arise spontaneously from organic compounds."
+      },
+      {
+        "id": "q8",
+        "text": "Plasmolysis and turgor pressure are caused by differences in the:",
+        "options": ["Temperature of the cell environment", "Amount of oxygen taken by the cell", "Concentration of the cell environment", "Amount of carbon dioxide lost by the cell"],
+        "correctOptionIndex": 2,
+        "explanation": "Plasmolysis and turgor pressure are caused by differences in solute concentration."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following organelles is common to both plant and animal cells?",
+        "options": ["Cell wall", "Nucleus", "Large Vacuole", "Chloroplast"],
+        "correctOptionIndex": 1,
+        "explanation": "Both plant and animal cells have a nucleus."
+      },
+      {
+        "id": "q10",
+        "text": "If the solute concentration of solution A is greater than solution B, then solution A is said to be:",
+        "options": ["Hypertonic to solution B", "Hypotonic to solution B", "Osmotic to solution B", "Isotonic to solution B"],
+        "correctOptionIndex": 0,
+        "explanation": "Hypertonic solutions have a higher solute concentration."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following is a similarity between bacterial and plant cells?",
+        "options": ["The presence of cytoplasm surrounded by a membrane and cell wall", "The enclosed genetic material in a nuclear membrane", "The material out of which the cell wall is made", "Their possession of flagella and capsule"],
+        "correctOptionIndex": 0,
+        "explanation": "Both bacterial and plant cells have cytoplasm surrounded by a membrane and cell wall."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is an active transport process?",
+        "options": ["Water uptake by plant roots from the soil", "Oxygen absorption by cells from the blood", "Mineral ion uptake by plant roots from the soil", "Oxygen inhalation from the atmosphere"],
+        "correctOptionIndex": 2,
+        "explanation": "Mineral ion uptake by plant roots is an active transport process."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following organelles is found in large numbers in cells that frequently perform active transport?",
+        "options": ["Ribosome", "Nucleus", "Mitochondrion", "Cytoplasm"],
+        "correctOptionIndex": 2,
+        "explanation": "Mitochondria provide the energy needed for active transport."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following structures occupies the central position in plant cells?",
+        "options": ["Chloroplast", "Cytoplasm", "Nucleus", "Vacuole"],
+        "correctOptionIndex": 3,
+        "explanation": "The vacuole occupies the central position in plant cells."
+      },
+      {
+        "id": "q15",
+        "text": "The main purpose of cell specialization in multicellular organisms is to:",
+        "options": ["Perform a particular function", "Pass genetic information", "Produce more protein", "Facilitate reproduction"],
+        "correctOptionIndex": 0,
+        "explanation": "Cell specialization allows cells to perform specific functions."
+      },
+      {
+        "id": "q16",
+        "text": "Which of the following practices is correct when a specimen is observed using a light microscope?",
+        "options": ["Use the fine focusing knob to move the stage up and down", "Switch off the light of the microscope's built-in lamp", "Set up the lowest power lens at the beginning", "Adjust the iris diaphragm to avoid the entrance of light"],
+        "correctOptionIndex": 2,
+        "explanation": "Start with the lowest power lens to locate the specimen."
+      },
+      {
+        "id": "q17",
+        "text": "Cell theory states that:",
+        "options": ["All cells have some features in common", "Cells are the basic unit of life", "Cells are smaller units to perform unspecialized jobs", "All living things are made from a single cell"],
+        "correctOptionIndex": 1,
+        "explanation": "Cells are the basic units of life."
+      },
+      {
+        "id": "q18",
+        "text": "Based on the following list of structures in cells: Chloroplast, Ribosome, Endoplasmic reticulum, Cell wall, Mitochondria, Vacuole. Which structures are found in both plant and animal cells?",
+        "options": ["2, 3, 5", "1, 3, 6", "3, 4, 5", "2, 4, 6"],
+        "correctOptionIndex": 0,
+        "explanation": "Ribosomes, endoplasmic reticulum, and mitochondria are found in both plant and animal cells."
+      },
+      {
+        "id": "q19",
+        "text": "When a plant cell undergoes plasmolysis, the:",
+        "options": ["Cell becomes hard and rigid", "Surrounding fluid of the cell is less concentrated than the inside", "Vacuole shrinks, and the cell becomes less rigid", "Inside pressure increases until no water can enter the cell"],
+        "correctOptionIndex": 2,
+        "explanation": "Plasmolysis causes the vacuole to shrink and the cell to become less rigid."
+      },
+      {
+        "id": "q20",
+        "text": "A biology student demonstrated osmosis using onion epidermal cells. After waiting for 30 minutes with a drop of concentrated sucrose solution, what did she observe?",
+        "options": ["Plasmolysed", "Turgid", "No change", "Swollen"],
+        "correctOptionIndex": 0,
+        "explanation": "The concentrated sucrose solution causes the cells to plasmolyse."
+      },
+      {
+        "id": "q21",
+        "text": "Which cellular structure is correctly matched to its function?",
+        "options": ["Nucleus → Support plant cells", "Cell wall → Carry genetic information", "Mitochondria → Carry out cellular respiration", "Ribosome → Involved in lipid synthesis"],
+        "correctOptionIndex": 2,
+        "explanation": "Mitochondria carry out cellular respiration."
+      },
+      {
+        "id": "q22",
+        "text": "The net movement of water from a higher concentration of water to a lower concentration of water through a partially permeable membrane is known as:",
+        "options": ["Facilitated diffusion", "Osmosis", "Diffusion", "Active transport"],
+        "correctOptionIndex": 1,
+        "explanation": "Osmosis is the movement of water through a partially permeable membrane."
+      },
+      {
+        "id": "q23",
+        "text": "In which part of a plant does photosynthesis take place?",
+        "options": ["Mitochondria", "Phloem", "Chromosomes", "Chloroplasts"],
+        "correctOptionIndex": 3,
+        "explanation": "Photosynthesis occurs in the chloroplasts."
+      },
+      {
+        "id": "q24",
+        "text": "Which part of the cell is responsible for releasing energy for the cell?",
+        "options": ["Mitochondria", "Cell membrane", "Nucleus", "Chloroplast"],
+        "correctOptionIndex": 0,
+        "explanation": "Mitochondria release energy for the cell through cellular respiration."
+      },
+      {
+        "id": "q25",
+        "text": "A microscope with two lens systems is called:",
+        "options": ["Compound microscope", "Simple microscope", "Ocular microscope", "High-power microscope"],
+        "correctOptionIndex": 0,
+        "explanation": "A compound microscope has two lens systems."
+      },
+      {
+        "id": "q26",
+        "text": "Which part of a cell contains enzymes used in intracellular digestion?",
+        "options": ["Ribosome", "Lysosome", "Chromosome", "Centrosome"],
+        "correctOptionIndex": 1,
+        "explanation": "Lysosomes contain digestive enzymes."
+      },
+      {
+        "id": "q27",
+        "text": "The net movement of molecules into cells is mostly dependent on the:",
+        "options": ["Selectivity of the plasma membrane", "Selectivity of the cell wall", "Number of Golgi bodies", "Number of mitochondria"],
+        "correctOptionIndex": 0,
+        "explanation": "The plasma membrane controls the movement of molecules into and out of the cell."
+      },
+      {
+        "id": "q28",
+        "text": "The Golgi apparatus is involved in:",
+        "options": ["Altering or modifying proteins", "Packaging proteins into vesicles", "Producing lysosomes", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The Golgi apparatus modifies, packages, and sorts proteins and lipids."
+      },
+      {
+        "id": "q29",
+        "text": "If you observe a cell with its nucleus and other organelles lacking membranes, the cell could be:",
+        "options": ["An egg", "An amoeba", "A bacterium", "A neuron"],
+        "correctOptionIndex": 2,
+        "explanation": "Bacteria are prokaryotic cells that lack membrane-bound organelles."
+      },
+      {
+        "id": "q30",
+        "text": "The colors of flowers are due to the presence of pigments known as:",
+        "options": ["Chloroplasts", "Chromoplasts", "Leucoplasts", "Lysosomes"],
+        "correctOptionIndex": 1,
+        "explanation": "Chromoplasts contain pigments that give flowers their colors."
+      },
+      {
+        "id": "q31",
+        "text": "Which of the following structures is common to both prokaryotes and eukaryotes?",
+        "options": ["Mitochondrial membrane", "Nuclear membrane", "Chloroplast", "DNA"],
+        "correctOptionIndex": 3,
+        "explanation": "All cells contain DNA."
+      },
+      {
+        "id": "q32",
+        "text": "The organelles in a cell concerned with protein manufacture are called:",
+        "options": ["Ribosomes", "Lysosomes", "Mitochondria", "Vacuoles"],
+        "correctOptionIndex": 0,
+        "explanation": "Ribosomes are responsible for protein synthesis."
+      },
+      {
+        "id": "q33",
+        "text": "The part of a plant cell that provides protection and support is:",
+        "options": ["Golgi body", "Cell wall", "Plastid", "Nucleus"],
+        "correctOptionIndex": 1,
+        "explanation": "The cell wall provides protection and support in plant cells."
+      },
+      {
+        "id": "q34",
+        "text": "How many lens systems do compound microscopes have?",
+        "options": ["Three", "Four", "One", "Two"],
+        "correctOptionIndex": 3,
+        "explanation": "Compound microscopes have two lens systems: the objective lens and the eyepiece."
+      },
+      {
+        "id": "q35",
+        "text": "What is the cellular structure that forms a very thin 'skin-like' barrier outside of the cell?",
+        "options": ["Cytoplasm", "Endoplasmic reticulum", "Nucleus", "Cell membrane"],
+        "correctOptionIndex": 3,
+        "explanation": "The cell membrane forms a barrier around the cell."
+      },
+      {
+        "id": "q36",
+        "text": "Why do we stain cells? To make them:",
+        "options": ["Bigger in size", "Decay faster", "Move around", "Easier to see"],
+        "correctOptionIndex": 3,
+        "explanation": "Staining cells makes them easier to see under a microscope."
+      },
+      {
+        "id": "q37",
+        "text": "Which one of the following statements is correct about the function of the electron microscope? It is used to see:",
+        "options": ["Details of objects invisible under a light microscope", "The movement of very small organisms", "How mosquitoes transmit disease", "Living materials suspended in vacuum"],
+        "correctOptionIndex": 0,
+        "explanation": "Electron microscopes can reveal details of objects that are invisible under a light microscope."
+      },
+      {
+        "id": "q38",
+        "text": "What is the function of ribosomes?",
+        "options": ["Link the nucleus", "Protein synthesis", "Carry respiration", "Food production"],
+        "correctOptionIndex": 1,
+        "explanation": "Ribosomes are responsible for protein synthesis."
+      },
+      {
+        "id": "q39",
+        "text": "Turgor pressure and plasmolysis happen in plants when:",
+        "options": ["The cell and the environment are isotonic, and the environment is hypotonic, respectively.", "Excess water enters into the cells, and excess water is lost, causing the cells to shrink, respectively.", "Excess water is lost from the cells, and excess water enters into the cells, respectively.", "The cell is hypotonic, and the environment is hypertonic, respectively."],
+        "correctOptionIndex": 1,
+        "explanation": "Turgor pressure occurs when excess water enters the cells, and plasmolysis occurs when excess water is lost."
+      },
+      {
+        "id": "q40",
+        "text": "If a plant cell is plasmolysed, the:",
+        "options": ["Cell membrane will be firmly attached to the cell wall", "Cytoplasm shrinks away from the cell wall", "Vacuole pushes the cytoplasm towards the cell wall", "Pressure inside its vacuole increases"],
+        "correctOptionIndex": 1,
+        "explanation": "During plasmolysis, the cytoplasm shrinks away from the cell wall."
+      }
+    ]
+  }
+  

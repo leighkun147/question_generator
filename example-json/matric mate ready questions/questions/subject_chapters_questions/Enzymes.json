@@ -1,0 +1,233 @@
+{
+    "title": "Enzymes",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 32,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "In the enzyme-catalyzed reaction: W + X → Y, what are W, X, and Y?",
+        "options": ["W = enzyme, X = product, Y = substrate", "X = enzyme, W = product, Y = substrate", "X = substrate, Y = enzyme, W = product", "Y = enzyme, W = substrate, X = product"],
+        "correctOptionIndex": 3,
+        "explanation": "In an enzyme-catalyzed reaction, the enzyme (Y) facilitates the conversion of the substrate (W) into the product (X)."
+      },
+      {
+        "id": "q2",
+        "text": "A food stain on a tablecloth is where meat cooked in oil has been spilled. It is washed using a biological washing powder. Which combination of enzymes should be in the washing powder to remove the stain?",
+        "options": ["Amylase and lipase", "Lipase and protease", "Pectinase and amylase", "Protease and pectinase"],
+        "correctOptionIndex": 1,
+        "explanation": "Lipase breaks down fats, and protease breaks down proteins, making them effective for removing meat and oil stains."
+      },
+      {
+        "id": "q3",
+        "text": "The protease enzyme catalyzes the breakdown of a protein molecule into smaller pieces. Which diagram has three correct labels?",
+        "options": ["Substrate, product, enzyme", "Active site, active site, product, enzyme", "Substrate, enzyme", "Active site, product, substrate"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct labels for the diagram should be substrate (protein), product (amino acids), and enzyme (protease)."
+      },
+      {
+        "id": "q4",
+        "text": "The table shows the conditions in four test tubes containing equal amounts of starch and salivary amylase. In which test tube is the starch broken down fastest?",
+        "options": ["pH 2, 27°C", "pH 2, 37°C", "pH 7, 27°C", "pH 7, 37°C"],
+        "correctOptionIndex": 3,
+        "explanation": "Enzymes typically function best at optimal pH and temperature conditions, which are pH 7 and 37°C for salivary amylase."
+      },
+      {
+        "id": "q5",
+        "text": "The effect of an enzyme working in the human digestive system is: Protein → Enzyme (at pH 1.5 and 37°C) → Amino acids. What would reduce the rate of production of amino acids?",
+        "options": ["Removing the amino acids as they are formed", "Increasing the amount of protein", "Raising the temperature to 40°C", "Raising the pH to 7.5"],
+        "correctOptionIndex": 3,
+        "explanation": "Raising the pH to 7.5 would reduce the rate of production of amino acids because the enzyme functions optimally at a lower pH."
+      },
+      {
+        "id": "q6",
+        "text": "Which group of compounds ensures that metabolic reactions take place effectively?",
+        "options": ["Carbohydrates", "Enzymes", "Fatty acids", "Hormones"],
+        "correctOptionIndex": 1,
+        "explanation": "Enzymes are biological catalysts that facilitate metabolic reactions in the body."
+      },
+      {
+        "id": "q7",
+        "text": "In which test tube will the protein in egg albumen be digested most quickly by protease from the human stomach?",
+        "options": ["Egg albumen + protease", "Egg albumen + dilute hydrochloric acid", "Egg albumen + dilute hydrochloric acid + protease", "Egg albumen + dilute hydrochloric acid + boiled protease"],
+        "correctOptionIndex": 2,
+        "explanation": "Protease from the stomach requires an acidic environment (provided by hydrochloric acid) to function optimally."
+      },
+      {
+        "id": "q8",
+        "text": "Which effect does a gradual decrease in pH from 13 to 1 have on the action of amylase?",
+        "options": ["Slows it down only", "Slows it down then speeds it up", "Speeds it up only", "Speeds it up then slows it down"],
+        "correctOptionIndex": 3,
+        "explanation": "Amylase functions optimally at a neutral pH, so decreasing the pH from 13 to 1 would first speed up the reaction and then slow it down as it moves away from the optimal pH."
+      },
+      {
+        "id": "q9",
+        "text": "An enzyme in potato cells produces oxygen from hydrogen peroxide. The number of bubbles of oxygen released per minute was counted at different temperatures. The results suggest the optimum temperature for the enzyme is between which two values?",
+        "options": ["15°C and 35°C", "35°C and 45°C", "35°C and 55°C", "45°C and 55°C"],
+        "correctOptionIndex": 1,
+        "explanation": "The optimum temperature for the enzyme is between 35°C and 45°C, as this range showed the highest number of oxygen bubbles released."
+      },
+      {
+        "id": "q10",
+        "text": "At which temperature does lactase work fastest?",
+        "options": ["0°C", "18°C", "37°C", "100°C"],
+        "correctOptionIndex": 2,
+        "explanation": "Lactase functions optimally at body temperature, which is approximately 37°C."
+      },
+      {
+        "id": "q11",
+        "text": "When is the enzyme not active?",
+        "options": ["At pH 1 and pH 13", "At pH 3 and pH 11", "At pH 5 and pH 9", "At pH 7"],
+        "correctOptionIndex": 0,
+        "explanation": "Enzymes are typically not active at extremely acidic or basic pH levels, such as pH 1 and pH 13."
+      },
+      {
+        "id": "q12",
+        "text": "What happens to most enzymes above 60°C?",
+        "options": ["They are denatured.", "They are destroyed by white blood cells.", "They are digested.", "They are made more active."],
+        "correctOptionIndex": 0,
+        "explanation": "Most enzymes are denatured (lose their structure and function) at temperatures above 60°C."
+      },
+      {
+        "id": "q13",
+        "text": "What are the correct labels for the x-axis and y-axis in a graph showing the effect of pH on enzyme action?",
+        "options": ["x-axis: pH, y-axis: rate of reaction", "x-axis: time, y-axis: pH", "x-axis: pH, y-axis: rate of reaction", "x-axis: time, y-axis: rate of reaction"],
+        "correctOptionIndex": 2,
+        "explanation": "In a graph showing the effect of pH on enzyme action, the x-axis should represent pH, and the y-axis should represent the rate of reaction."
+      },
+      {
+        "id": "q14",
+        "text": "Which pH is nearest to the optimum for the enzyme catalase found in potatoes?",
+        "options": ["pH 4", "pH 5", "pH 6", "pH 7"],
+        "correctOptionIndex": 3,
+        "explanation": "The optimum pH for catalase is typically around pH 7."
+      },
+      {
+        "id": "q15",
+        "text": "What is a characteristic of all catalysts?",
+        "options": ["They are broken down in the reaction.", "They are made of protein.", "They are not changed by the reaction.", "They do not change the rate of the reaction."],
+        "correctOptionIndex": 2,
+        "explanation": "Catalysts, including enzymes, are not consumed or changed by the reactions they catalyze."
+      },
+      {
+        "id": "q16",
+        "text": "Which statement is correct for all catalysts?",
+        "options": ["They are enzymes.", "They are proteins.", "They speed up chemical reactions.", "They work in living organisms."],
+        "correctOptionIndex": 2,
+        "explanation": "All catalysts, whether enzymes or not, speed up chemical reactions."
+      },
+      {
+        "id": "q17",
+        "text": "Two enzyme-controlled reactions are shown: Amino acids → Proteins (Enzyme 1), Proteins → Amino acids (Enzyme 2). What can be deduced about enzymes?",
+        "options": ["Enzyme 1 has been changed to enzyme 2.", "Enzyme 2 slows down the production of amino acids.", "Enzymes can build up large molecules.", "Enzymes only break down large molecules."],
+        "correctOptionIndex": 2,
+        "explanation": "Enzymes can catalyze both the synthesis and breakdown of molecules, depending on the specific enzyme and reaction conditions."
+      },
+      {
+        "id": "q18",
+        "text": "The temperature of an enzyme-controlled reaction is increased by 10°C. How does this affect the rate of reaction?",
+        "options": ["It always increases the rate.", "It always decreases the rate.", "It may increase or decrease the rate.", "It has no effect on the rate."],
+        "correctOptionIndex": 2,
+        "explanation": "Increasing the temperature can either increase the rate of reaction (up to the enzyme's optimal temperature) or decrease it (if the temperature exceeds the optimal range and denatures the enzyme)."
+      },
+      {
+        "id": "q19",
+        "text": "In an experiment, the effect of temperature on the action of amylase is investigated. Six different test tubes are set up, each containing a mixture of amylase and starch solution. Which condition should NOT be kept the same in each of the six test tubes?",
+        "options": ["Concentration of amylase", "pH", "Temperature", "Volume of starch solution"],
+        "correctOptionIndex": 2,
+        "explanation": "The temperature should be varied to investigate its effect on the enzyme's activity, while other conditions should be kept constant."
+      },
+      {
+        "id": "q20",
+        "text": "The graph shows the effect of pH on the rate of reaction of three different enzymes. What does the graph show?",
+        "options": ["Each enzyme works best at a different pH.", "Each enzyme works best over a narrow temperature range.", "Enzymes work best in acid conditions.", "Enzymes work best in alkaline conditions."],
+        "correctOptionIndex": 0,
+        "explanation": "Each enzyme has a specific optimal pH at which it functions best."
+      },
+      {
+        "id": "q21",
+        "text": "Some plants digest insects and use the nutrients for growth. What must these plants produce to digest the insects?",
+        "options": ["Acids", "Alkalis", "Enzymes", "Hormones"],
+        "correctOptionIndex": 2,
+        "explanation": "Plants that digest insects produce enzymes to break down the insects' proteins and other nutrients."
+      },
+      {
+        "id": "q22",
+        "text": "In competitive inhibition, inhibitors bear a close structural similarity with:",
+        "options": ["Coenzyme", "Co-factor", "Prosthetic group", "Substrate"],
+        "correctOptionIndex": 3,
+        "explanation": "Competitive inhibitors resemble the substrate and compete with it for binding to the enzyme's active site."
+      },
+      {
+        "id": "q23",
+        "text": "Enzyme acts best at a particular temperature called:",
+        "options": ["Catalytic Temperature", "At normal Body temperature", "Optimum temperature", "None of the above"],
+        "correctOptionIndex": 2,
+        "explanation": "The optimum temperature is the temperature at which an enzyme functions most efficiently."
+      },
+      {
+        "id": "q24",
+        "text": "'Ping Pong' reaction is the other name for:",
+        "options": ["Single-substrate reaction", "Single-displacement bi-substrate reaction", "Double-displacement bi-substrate reaction", "Lysine"],
+        "correctOptionIndex": 2,
+        "explanation": "A 'Ping Pong' reaction is a type of double-displacement bi-substrate reaction where the enzyme alternates between two forms."
+      },
+      {
+        "id": "q25",
+        "text": "Uncatalyzed reactions show ______________ activation energy:",
+        "options": ["Lower", "Higher", "Moderate", "Optimum"],
+        "correctOptionIndex": 1,
+        "explanation": "Uncatalyzed reactions require higher activation energy compared to catalyzed reactions."
+      },
+      {
+        "id": "q26",
+        "text": "Lock and Key model is also known as:",
+        "options": ["Template model", "Induced fit model", "Koshland’s Model", "Enzyme-substrate interaction model"],
+        "correctOptionIndex": 0,
+        "explanation": "The Lock and Key model is also referred to as the Template model, describing the specific binding of a substrate to an enzyme."
+      },
+      {
+        "id": "q27",
+        "text": "Which bond is NOT associated with enzyme-substrate interaction?",
+        "options": ["Hydrogen bonds", "Ionic bonds", "Di-sulfide bonds", "Van der Waal’s force of attraction"],
+        "correctOptionIndex": 2,
+        "explanation": "Di-sulfide bonds are not typically involved in enzyme-substrate interactions."
+      },
+      {
+        "id": "q28",
+        "text": "Which of the following statements is incorrect?",
+        "options": ["Enzymes are protein in nature", "Enzymes are colloidal in nature", "Enzymes are thermolabile", "Enzymes are inorganic catalysts"],
+        "correctOptionIndex": 3,
+        "explanation": "Enzymes are organic catalysts, typically made of proteins."
+      },
+      {
+        "id": "q29",
+        "text": "Apoenzymes dissociate from co-enzymes due to:",
+        "options": ["Change in pH", "Change in temperature", "Change in substrate concentration", "Change in inhibitor concentration"],
+        "correctOptionIndex": 0,
+        "explanation": "Changes in pH can cause apoenzymes to dissociate from their co-enzymes."
+      },
+      {
+        "id": "q30",
+        "text": "Which of the following enzyme inhibitions shows a decreased Km value?",
+        "options": ["Competitive inhibition", "Uncompetitive inhibition", "Non-competitive inhibition", "Feedback inhibition"],
+        "correctOptionIndex": 1,
+        "explanation": "Uncompetitive inhibition decreases the Km value, indicating a higher affinity of the enzyme for the substrate in the presence of the inhibitor."
+      },
+      {
+        "id": "q31",
+        "text": "Reversible covalent modification involves:",
+        "options": ["Activation of proenzymes", "Inhibition of proenzymes", "Denaturation of proenzymes", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "Reversible covalent modification can activate proenzymes by altering their structure."
+      },
+      {
+        "id": "q32",
+        "text": "The amount of total blood volume in an individual is approximately:",
+        "options": ["50 ml/Kg body weight", "60 ml/Kg body weight", "90 ml/Kg body weight", "80 ml/Kg body weight"],
+        "correctOptionIndex": 3,
+        "explanation": "The total blood volume in an individual is approximately 80 ml per kg of body weight."
+      }
+    ]
+  }
+  

@@ -1,0 +1,744 @@
+{
+    "title": "Metals and Nonmetals",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 105,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Aluminium is used for making cooking utensils. Which of the following properties of aluminium are responsible for this?",
+        "options": ["Good thermal conductivity", "Good electrical conductivity", "Ductility", "High melting point"],
+        "correctOptionIndex": 3,
+        "explanation": "Aluminium's high melting point and good thermal conductivity make it suitable for cooking utensils."
+      },
+      {
+        "id": "q2",
+        "text": "The most abundant metal in the earth’s crust is:",
+        "options": ["Iron", "Aluminium", "Calcium", "Sodium"],
+        "correctOptionIndex": 1,
+        "explanation": "Aluminium is the most abundant metal in the earth's crust."
+      },
+      {
+        "id": "q3",
+        "text": "The poorest conductor of heat among metals is:",
+        "options": ["Lead", "Mercury", "Calcium", "Sodium"],
+        "correctOptionIndex": 0,
+        "explanation": "Lead is the poorest conductor of heat among metals."
+      },
+      {
+        "id": "q4",
+        "text": "Which property of metals is used for making bells and strings of musical instruments like Sitar and Violin?",
+        "options": ["Sonorousness", "Malleability", "Ductility", "Conductivity"],
+        "correctOptionIndex": 0,
+        "explanation": "Sonorousness is the property used for making bells and musical instrument strings."
+      },
+      {
+        "id": "q5",
+        "text": "Complete the reaction: Al₂O₃ + 2NaOH → …… + H₂O",
+        "options": ["Al(OH)₃", "Na₂O", "NaAlO₂", "AlNaO₂"],
+        "correctOptionIndex": 2,
+        "explanation": "The reaction between aluminium oxide and sodium hydroxide produces sodium aluminate and water."
+      },
+      {
+        "id": "q6",
+        "text": "Arrange the given metals in ascending order of their reactivity: Zinc, Iron, Magnesium, Sodium.",
+        "options": ["Zinc > Iron > Magnesium > Sodium", "Sodium > Magnesium > Iron > Zinc", "Sodium > Zinc > Magnesium > Iron", "Sodium > Magnesium > Zinc > Iron"],
+        "correctOptionIndex": 3,
+        "explanation": "The correct order of reactivity is Sodium > Magnesium > Zinc > Iron."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following pairs will undergo a displacement reaction?",
+        "options": ["FeSO₄ solution and Copper metal", "AgNO₃ solution and Copper metal", "CuSO₄ solution and Silver metal", "NaCl solution and Copper metal"],
+        "correctOptionIndex": 1,
+        "explanation": "Copper will displace silver from silver nitrate solution."
+      },
+      {
+        "id": "q8",
+        "text": "Non-metals form covalent chlorides because:",
+        "options": ["They can give electrons to chlorine", "They can share electrons with chlorine", "They can give electrons to chlorine atoms to form chloride ions", "They cannot share electrons with chlorine atoms"],
+        "correctOptionIndex": 1,
+        "explanation": "Non-metals share electrons with chlorine to form covalent chlorides."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following iron oxides would be obtained on prolonged reaction of iron with steam?",
+        "options": ["FeO", "Fe₂O₃", "Fe₃O₄", "Fe₂O₃ and Fe₂O₄"],
+        "correctOptionIndex": 2,
+        "explanation": "Prolonged reaction of iron with steam produces Fe₃O₄."
+      },
+      {
+        "id": "q10",
+        "text": "Which of the following are not ionic compounds?",
+        "options": ["KCl", "HCl", "CCl₄", "NaCl"],
+        "correctOptionIndex": 1,
+        "explanation": "HCl and CCl₄ are covalent compounds."
+      },
+      {
+        "id": "q11",
+        "text": "The electronic configurations of three elements are as follows: X = 2,4; Y = 2,7; Z = 2,1. Which two elements will combine to form an ionic compound, and what is its correct formula?",
+        "options": ["X₂Y", "YZ", "XZ₃", "Y₂Z"],
+        "correctOptionIndex": 1,
+        "explanation": "Y (Chlorine) and Z (Sodium) will form the ionic compound NaCl."
+      },
+      {
+        "id": "q12",
+        "text": "The highly reactive metals like Sodium, Potassium, Magnesium, etc., are extracted by:",
+        "options": ["Electrolysis of their molten chloride", "Electrolysis of their molten oxides", "Reduction by aluminium", "Reduction by carbon"],
+        "correctOptionIndex": 0,
+        "explanation": "Highly reactive metals are extracted by electrolysis of their molten chlorides."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following non-metals is lustrous?",
+        "options": ["Sulphur", "Oxygen", "Nitrogen", "Iodine"],
+        "correctOptionIndex": 3,
+        "explanation": "Iodine is a lustrous non-metal."
+      },
+      {
+        "id": "q14",
+        "text": "Example of an amphoteric oxide is:",
+        "options": ["Na₂O", "K₂O", "Al₂O₃", "MgO"],
+        "correctOptionIndex": 2,
+        "explanation": "Aluminium oxide (Al₂O₃) is an amphoteric oxide."
+      },
+      {
+        "id": "q15",
+        "text": "Which one among the following is an acidic oxide?",
+        "options": ["Na₂O", "CO", "CO₂", "Al₂O₃"],
+        "correctOptionIndex": 2,
+        "explanation": "Carbon dioxide (CO₂) is an acidic oxide."
+      },
+      {
+        "id": "q16",
+        "text": "The atomic number of an element ‘X’ is 12. Which inert gas is nearest to X?",
+        "options": ["He", "Ar", "Ne", "Kr"],
+        "correctOptionIndex": 2,
+        "explanation": "Neon (Ne) is the inert gas nearest to element X (Magnesium)."
+      },
+      {
+        "id": "q17",
+        "text": "The process in which a carbonate ore is heated strongly in the absence of air to convert it into metal oxide is called:",
+        "options": ["Roasting", "Reduction", "Calcination", "Smelting"],
+        "correctOptionIndex": 2,
+        "explanation": "Calcination is the process of heating carbonate ores to convert them into metal oxides."
+      },
+      {
+        "id": "q18",
+        "text": "Oxides of moderately reactive metals like Zinc, Iron, Nickel, Tin, Copper, etc., are reduced using:",
+        "options": ["Aluminium as a reducing agent", "Sodium as a reducing agent", "Carbon as a reducing agent", "Calcium as a reducing agent"],
+        "correctOptionIndex": 2,
+        "explanation": "Carbon is used as a reducing agent for the oxides of moderately reactive metals."
+      },
+      {
+        "id": "q19",
+        "text": "In thermite welding, a mixture of …… and …… is ignited with a burning magnesium ribbon, producing molten iron metal as a large amount of heat is evolved.",
+        "options": ["Iron (III) oxide and aluminium powder", "Iron (II) oxide and aluminium powder", "Iron (III) chloride and aluminium powder", "Iron (III) sulphate and aluminium powder"],
+        "correctOptionIndex": 0,
+        "explanation": "Thermite welding uses a mixture of iron (III) oxide and aluminium powder."
+      },
+      {
+        "id": "q20",
+        "text": "Galvanization is a method of protecting iron from rusting by coating it with a thin layer of:",
+        "options": ["Gallium", "Aluminium", "Zinc", "Silver"],
+        "correctOptionIndex": 2,
+        "explanation": "Galvanization involves coating iron with a thin layer of zinc."
+      },
+      {
+        "id": "q21",
+        "text": "An element X is soft and can be cut with a knife. It is highly reactive with air and cannot be kept open in the air. It reacts vigorously with water. Identify the element.",
+        "options": ["Mg", "Na", "P", "Ca"],
+        "correctOptionIndex": 1,
+        "explanation": "Sodium (Na) is soft, reactive with air, and reacts vigorously with water."
+      },
+      {
+        "id": "q22",
+        "text": "Which of the following statements about metals is generally incorrect?",
+        "options": ["Metals have high melting and boiling points.", "Metals are good conductors of heat and electricity due to free electrons.", "Metals form acidic oxides when dissolved in water.", "Metals are malleable and ductile."],
+        "correctOptionIndex": 2,
+        "explanation": "Metals generally form basic oxides when dissolved in water."
+      },
+      {
+        "id": "q23",
+        "text": "Which of the following non-metals is an exception to the typical property of non-metals?",
+        "options": ["Phosphorus – Poor conductor of electricity", "Sulphur – Non-lustrous", "Graphite – Good conductor of electricity", "Oxygen – Exists in a gaseous state"],
+        "correctOptionIndex": 2,
+        "explanation": "Graphite is a non-metal but a good conductor of electricity."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following metals is the least reactive based on the reactivity series?",
+        "options": ["Sodium", "Iron", "Gold", "Aluminium"],
+        "correctOptionIndex": 2,
+        "explanation": "Gold is the least reactive metal among the given options."
+      },
+      {
+        "id": "q25",
+        "text": "A metal X reacts with cold water to form an alkali and releases hydrogen gas. Identify the metal X.",
+        "options": ["Copper", "Iron", "Potassium", "Zinc"],
+        "correctOptionIndex": 2,
+        "explanation": "Potassium reacts with cold water to form an alkali and releases hydrogen gas."
+      },
+      {
+        "id": "q26",
+        "text": "Which is the least conductor of heat?",
+        "options": ["Lead", "Gold", "Platinum", "Silver"],
+        "correctOptionIndex": 0,
+        "explanation": "Lead is the least conductor of heat among the given options."
+      },
+      {
+        "id": "q27",
+        "text": "Metals have ______ no. of electrons in their outermost shell.",
+        "options": ["1 to 3", "1 to 8", "7 to 9", "10 to 12"],
+        "correctOptionIndex": 0,
+        "explanation": "Metals typically have 1 to 3 electrons in their outermost shell."
+      },
+      {
+        "id": "q28",
+        "text": "Which oxide is neutral?",
+        "options": ["H₂O", "NO₂", "MgO", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Water (H₂O) is a neutral oxide."
+      },
+      {
+        "id": "q29",
+        "text": "Al₂O₃.2SiO₂.2H₂O is the chemical formula of:",
+        "options": ["China Clay", "Bauxite", "Haematite", "Monazite"],
+        "correctOptionIndex": 0,
+        "explanation": "The chemical formula Al₂O₃.2SiO₂.2H₂O represents China Clay."
+      },
+      {
+        "id": "q30",
+        "text": "An alloy is:",
+        "options": ["A mixture", "A metalloid", "An element", "An isomer"],
+        "correctOptionIndex": 0,
+        "explanation": "An alloy is a mixture of metals or a metal and another element."
+      },
+      {
+        "id": "q31",
+        "text": "Which non-metal is the best conductor of electricity?",
+        "options": ["Graphite", "Phosphorus", "Bromine", "Phosphorus"],
+        "correctOptionIndex": 0,
+        "explanation": "Graphite is the best conductor of electricity among non-metals."
+      },
+      {
+        "id": "q32",
+        "text": "Which compound is used in photography?",
+        "options": ["AgBr", "AgO", "AgCl", "AgNO₃"],
+        "correctOptionIndex": 0,
+        "explanation": "Silver bromide (AgBr) is used in photography."
+      },
+      {
+        "id": "q33",
+        "text": "Carnallite is the mineral of:",
+        "options": ["Mg", "Na", "Ca", "All of these"],
+        "correctOptionIndex": 1,
+        "explanation": "Carnallite is a mineral of sodium."
+      },
+      {
+        "id": "q34",
+        "text": "The magnesium is used in:",
+        "options": ["All of these", "Grignard reagent", "Flash bulb", "Electron alloy"],
+        "correctOptionIndex": 0,
+        "explanation": "Magnesium is used in Grignard reagents, flash bulbs, and electron alloys."
+      },
+      {
+        "id": "q35",
+        "text": "Cinnabar is an ore of:",
+        "options": ["Mercury", "Calcium", "Copper", "Lead"],
+        "correctOptionIndex": 0,
+        "explanation": "Cinnabar is an ore of mercury."
+      },
+      {
+        "id": "q36",
+        "text": "The constituent of hemoglobin is:",
+        "options": ["Iron", "Copper", "Sodium", "Magnesium"],
+        "correctOptionIndex": 0,
+        "explanation": "Iron is a constituent of hemoglobin."
+      },
+      {
+        "id": "q37",
+        "text": "The most abundant metal in the earth's crust is:",
+        "options": ["Al", "O", "Fe", "Cu"],
+        "correctOptionIndex": 0,
+        "explanation": "Aluminium is the most abundant metal in the earth's crust."
+      },
+      {
+        "id": "q38",
+        "text": "Because of high electropositivity, the atom of metals can easily form:",
+        "options": ["Positive ions", "Negative ions", "Neutral ions", "Covalent bonds"],
+        "correctOptionIndex": 0,
+        "explanation": "Metals can easily form positive ions due to their high electropositivity."
+      },
+      {
+        "id": "q39",
+        "text": "Volatile metals are purified by:",
+        "options": ["Distillation", "Oxidation", "Liquation", "Electrolytic refining"],
+        "correctOptionIndex": 0,
+        "explanation": "Volatile metals are purified by distillation."
+      },
+      {
+        "id": "q40",
+        "text": "Amalgam is the homogeneous mixture of:",
+        "options": ["Metal and mercury", "Metal and non-metal", "Metal and metal", "All of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Amalgam is a homogeneous mixture of metal and mercury."
+      },
+      {
+        "id": "q41",
+        "text": "Which of the following is a ferrous alloy?",
+        "options": ["Steel", "Brass", "Solder", "Magnesium"],
+        "correctOptionIndex": 0,
+        "explanation": "Steel is a ferrous alloy."
+      },
+      {
+        "id": "q42",
+        "text": "Which of the following statements is correct?",
+        "options": ["All minerals are ores", "All ores are minerals", "All ores are minerals", "None is correct"],
+        "correctOptionIndex": 2,
+        "explanation": "All ores are minerals, but not all minerals are ores."
+      },
+      {
+        "id": "q43",
+        "text": "Food cans are coated with tin and not zinc because:",
+        "options": ["Zinc is more reactive than tin", "Zinc is less reactive than tin", "Zinc has a higher melting point than tin", "Zinc is costlier than tin"],
+        "correctOptionIndex": 0,
+        "explanation": "Zinc is more reactive than tin, making tin a better choice for coating food cans."
+      },
+      {
+        "id": "q44",
+        "text": "Elements with atomic number greater than 92 are also called:",
+        "options": ["Transuranic elements", "Noble gas elements", "Alkaline earth metals", "Alkali metals"],
+        "correctOptionIndex": 0,
+        "explanation": "Elements with atomic numbers greater than 92 are called transuranic elements."
+      },
+      {
+        "id": "q45",
+        "text": "A purple-colored solid halogen is:",
+        "options": ["Iodine", "Chlorine", "Bromine", "Fluorine"],
+        "correctOptionIndex": 0,
+        "explanation": "Iodine is a purple-colored solid halogen."
+      },
+      {
+        "id": "q46",
+        "text": "Chalcogen refers to:",
+        "options": ["Ore-forming elements", "Chemically inert elements", "Salt-forming elements", "Alkali-forming elements"],
+        "correctOptionIndex": 0,
+        "explanation": "Chalcogens are ore-forming elements."
+      },
+      {
+        "id": "q47",
+        "text": "Which of the following is a solid at STP?",
+        "options": ["Iodine", "Chlorine", "Fluorine", "Bromine"],
+        "correctOptionIndex": 0,
+        "explanation": "Iodine is a solid at standard temperature and pressure (STP)."
+      },
+      {
+        "id": "q48",
+        "text": "Element M is a metal and its chloride has the formula MCl₂. The element most likely belongs to which group of the periodic table?",
+        "options": ["2", "17", "1", "15"],
+        "correctOptionIndex": 0,
+        "explanation": "Element M with chloride formula MCl₂ likely belongs to Group 2 of the periodic table."
+      },
+      {
+        "id": "q49",
+        "text": "Copper is extracted from low-grade ore by:",
+        "options": ["Hydrometallurgy", "Pyrometallurgy", "Electrometallurgy", "All of the above processes"],
+        "correctOptionIndex": 0,
+        "explanation": "Copper is extracted from low-grade ore by hydrometallurgy."
+      },
+      {
+        "id": "q50",
+        "text": "Roasting process is applied to which of the following ores?",
+        "options": ["All of these", "Iron pyrites", "Galena", "Copper glance"],
+        "correctOptionIndex": 0,
+        "explanation": "Roasting process is applied to iron pyrites, galena, and copper glance."
+      },
+      {
+        "id": "q51",
+        "text": "Purification of metals by liquation method is based on the difference in:",
+        "options": ["Melting point", "Vapour density", "Density", "Solubility"],
+        "correctOptionIndex": 0,
+        "explanation": "Liquation method is based on the difference in melting points."
+      },
+      {
+        "id": "q52",
+        "text": "Arrange the following metals in the increasing order of their reactivity towards water: Zinc, Iron, Magnesium, Sodium.",
+        "options": ["Iron < Zinc < Magnesium < Sodium", "Magnesium < Iron < Sodium < Zinc", "Sodium < Iron < Magnesium < Zinc", "Iron < Magnesium < Sodium < Zinc"],
+        "correctOptionIndex": 0,
+        "explanation": "The correct order of reactivity towards water is Iron < Zinc < Magnesium < Sodium."
+      },
+      {
+        "id": "q53",
+        "text": "Which of the following is used for making magnets?",
+        "options": ["Alnico", "Magnesium", "Duralumin", "Bronze"],
+        "correctOptionIndex": 0,
+        "explanation": "Alnico is used for making magnets."
+      },
+      {
+        "id": "q54",
+        "text": "White phosphorus is stored in:",
+        "options": ["Water", "Ether", "Alcohol", "Kerosene oil"],
+        "correctOptionIndex": 0,
+        "explanation": "White phosphorus is stored in water."
+      },
+      {
+        "id": "q55",
+        "text": "Ordinary glass is a mixture of:",
+        "options": ["Sodium silicate, calcium silicate", "Sodium silicate, calcium silicate and silica", "Sodium silicate and silica", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Ordinary glass is a mixture of sodium silicate, calcium silicate, and silica."
+      },
+      {
+        "id": "q56",
+        "text": "Annealing is done to:",
+        "options": ["Decrease brittleness", "Increase refractive index", "Increase transparency", "Increase brittleness"],
+        "correctOptionIndex": 0,
+        "explanation": "Annealing is done to decrease brittleness."
+      },
+      {
+        "id": "q57",
+        "text": "Polymer used in making floor tiles is:",
+        "options": ["Polyvinyl chloride", "Teflon", "Polypropylene", "Buna-1, 3-diene"],
+        "correctOptionIndex": 0,
+        "explanation": "Polyvinyl chloride is used in making floor tiles."
+      },
+      {
+        "id": "q58",
+        "text": "Which of the following is an example of condensation polymers?",
+        "options": ["Nylon", "Neoprene", "Polyethene", "Teflon"],
+        "correctOptionIndex": 0,
+        "explanation": "Nylon is an example of condensation polymers."
+      },
+      {
+        "id": "q59",
+        "text": "Insulation of electric wire is done by:",
+        "options": ["Vinyl chloride", "Isoprene", "Neoprene", "Buna-1, 3-diene"],
+        "correctOptionIndex": 0,
+        "explanation": "Vinyl chloride is used for insulating electric wires."
+      },
+      {
+        "id": "q60",
+        "text": "Permanent magnets can be made from:",
+        "options": ["Wrought iron", "Cobalt steel", "Ni steel", "Stainless steel"],
+        "correctOptionIndex": 1,
+        "explanation": "Cobalt steel is used to make permanent magnets."
+      },
+      {
+        "id": "q61",
+        "text": "The formula of Oleum is:",
+        "options": ["H₂S₂O₇", "H₂S₂O₆", "H₂SO₄", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The formula of Oleum is H₂S₂O₇."
+      },
+      {
+        "id": "q62",
+        "text": "The main constituents of cement are:",
+        "options": ["Calcium oxide, silicon dioxide, Aluminium oxide", "Calcium oxide, Iron oxide, Sulphur dioxide", "Magnesium oxide, Silicon dioxide, Aluminium oxide", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "The main constituents of cement are calcium oxide, silicon dioxide, and aluminium oxide."
+      },
+      {
+        "id": "q63",
+        "text": "Hard glass is prepared by:",
+        "options": ["Fusing a mixture of potassium carbonate, calcium carbonate and silica", "Fusing a mixture of potassium carbonate and any oxide", "None of the above", "Fusing a mixture of sodium carbonate, calcium carbonate and silica"],
+        "correctOptionIndex": 0,
+        "explanation": "Hard glass is prepared by fusing a mixture of potassium carbonate, calcium carbonate, and silica."
+      },
+      {
+        "id": "q64",
+        "text": "The soap can be hardened by:",
+        "options": ["Adding sodium carbonate or sodium silicate during its manufacture", "Adding sodium chloride", "Adding potassium hydroxide", "Adding animal fat and coconut oil"],
+        "correctOptionIndex": 0,
+        "explanation": "Soap can be hardened by adding sodium carbonate or sodium silicate during its manufacture."
+      },
+      {
+        "id": "q65",
+        "text": "Soda Acid for extinguishing contains:",
+        "options": ["Sodium hydrogen carbonate and sulphuric acid", "Sodium carbonate and nitric acid", "Sodium carbonate and carbonic acid", "Sodium chloride and sulphuric acid"],
+        "correctOptionIndex": 0,
+        "explanation": "Soda Acid for extinguishing contains sodium hydrogen carbonate and sulphuric acid."
+      },
+      {
+        "id": "q66",
+        "text": "The real bleaching agent present in bleaching powder is:",
+        "options": ["Chlorine", "Oxygen", "CaO", "None of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The real bleaching agent present in bleaching powder is chlorine."
+      },
+      {
+        "id": "q67",
+        "text": "Cake does not taste bitter due to the presence of:",
+        "options": ["Tartaric acid", "Citric acid", "Sodium carbonate", "Sugar"],
+        "correctOptionIndex": 0,
+        "explanation": "Tartaric acid prevents cake from tasting bitter."
+      },
+      {
+        "id": "q68",
+        "text": "What is obtained on adding lime to H₂O?",
+        "options": ["Slaked lime", "Quicklime", "Limestone", "Lime"],
+        "correctOptionIndex": 0,
+        "explanation": "Adding lime to water produces slaked lime."
+      },
+      {
+        "id": "q69",
+        "text": "The best electrical conductor is:",
+        "options": ["Silver", "Gold", "Copper", "Aluminium"],
+        "correctOptionIndex": 0,
+        "explanation": "Silver is the best electrical conductor."
+      },
+      {
+        "id": "q70",
+        "text": "\"Is malleable and ____\" This statement best describes:",
+        "options": ["A metal", "A non-metal", "A metalloid", "A compound"],
+        "correctOptionIndex": 0,
+        "explanation": "Metals are malleable."
+      },
+      {
+        "id": "q71",
+        "text": "The most reactive metal of the following is:",
+        "options": ["Sodium", "Iron", "Zinc", "Magnesium"],
+        "correctOptionIndex": 0,
+        "explanation": "Sodium is the most reactive metal among the given options."
+      },
+      {
+        "id": "q72",
+        "text": "The reaction, Zinc + Copper sulphate solution → Zinc sulphate solution + Copper, indicates that the metal which appears lower in the reactivity series is:",
+        "options": ["Zn", "Cu", "Zn²⁺", "Cu²⁺"],
+        "correctOptionIndex": 1,
+        "explanation": "Copper appears lower in the reactivity series than zinc."
+      },
+      {
+        "id": "q73",
+        "text": "Where do the metals which can displace hydrogen from water at room temperature appear in the reactivity series?",
+        "options": ["Near the top", "In the middle", "At the bottom", "Next to hydrogen"],
+        "correctOptionIndex": 0,
+        "explanation": "Metals that can displace hydrogen from water at room temperature appear near the top of the reactivity series."
+      },
+      {
+        "id": "q74",
+        "text": "Iron is galvanized by coating it with:",
+        "options": ["Zinc", "Chromium", "Nickel", "Manganese"],
+        "correctOptionIndex": 0,
+        "explanation": "Iron is galvanized by coating it with zinc."
+      },
+      {
+        "id": "q75",
+        "text": "Metalloids share the properties of:",
+        "options": ["Metals", "Non-metals", "Both", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Metalloids share the properties of both metals and non-metals."
+      },
+      {
+        "id": "q76",
+        "text": "Which one of the following is used for making pencil lead?",
+        "options": ["Graphite", "Diamond", "Sulphur", "None"],
+        "correctOptionIndex": 0,
+        "explanation": "Graphite is used for making pencil lead."
+      },
+      {
+        "id": "q77",
+        "text": "The metal that melts even when kept on the palm is:",
+        "options": ["Mercury", "Gallium", "Cobalt", "Nickel"],
+        "correctOptionIndex": 0,
+        "explanation": "Mercury melts even when kept on the palm."
+      },
+      {
+        "id": "q78",
+        "text": "Which of the following metals cannot displace hydrogen?",
+        "options": ["Silver", "Copper", "Gold", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "Silver, copper, and gold cannot displace hydrogen."
+      },
+      {
+        "id": "q79",
+        "text": "The essential condition required for rusting of iron is the presence of:",
+        "options": ["Moist oxygenated air", "Nitrogen", "Moisture", "Oxygenated air"],
+        "correctOptionIndex": 0,
+        "explanation": "The essential condition required for rusting of iron is the presence of moist oxygenated air."
+      },
+      {
+        "id": "q80",
+        "text": "Which of the following elements is a metalloid?",
+        "options": ["Silicon", "Nitrogen", "Carbon", "Calcium"],
+        "correctOptionIndex": 0,
+        "explanation": "Silicon is a metalloid."
+      },
+      {
+        "id": "q81",
+        "text": "Which of the following is the best conductor of electricity?",
+        "options": ["Copper", "Gold", "Aluminium", "Mercury"],
+        "correctOptionIndex": 0,
+        "explanation": "Copper is the best conductor of electricity among the given options."
+      },
+      {
+        "id": "q82",
+        "text": "The metal liquid at room temperature is:",
+        "options": ["Mercury", "Aluminium", "Copper", "Sodium"],
+        "correctOptionIndex": 0,
+        "explanation": "Mercury is liquid at room temperature."
+      },
+      {
+        "id": "q83",
+        "text": "The element used as the index of the wealth of a country is:",
+        "options": ["Gold", "Platinum", "Aluminium", "Mercury"],
+        "correctOptionIndex": 0,
+        "explanation": "Gold is used as the index of the wealth of a country."
+      },
+      {
+        "id": "q84",
+        "text": "The soldering wire is an alloy of:",
+        "options": ["Copper and aluminium", "Aluminium and lead", "Lead and tin", "Copper and tin"],
+        "correctOptionIndex": 2,
+        "explanation": "Soldering wire is an alloy of lead and tin."
+      },
+      {
+        "id": "q85",
+        "text": "The stainless steel is an alloy of:",
+        "options": ["Iron, nickel and chromium", "Nickel and chromium", "Iron and chromium", "Iron and nickel"],
+        "correctOptionIndex": 0,
+        "explanation": "Stainless steel is an alloy of iron, nickel, and chromium."
+      },
+      {
+        "id": "q86",
+        "text": "The best electrical conductor is:",
+        "options": ["Gold", "Copper", "Silver", "Aluminium"],
+        "correctOptionIndex": 2,
+        "explanation": "Silver is the best electrical conductor."
+      },
+      {
+        "id": "q87",
+        "text": "\"Is malleable and ......\" This statement best describes:",
+        "options": ["A metal", "A non-metal", "A metalloid", "A compound"],
+        "correctOptionIndex": 0,
+        "explanation": "Metals are malleable."
+      },
+      {
+        "id": "q88",
+        "text": "The most reactive metal of the following is:",
+        "options": ["Zinc", "Iron", "Magnesium", "Sodium"],
+        "correctOptionIndex": 3,
+        "explanation": "Sodium is the most reactive metal among the given options."
+      },
+      {
+        "id": "q89",
+        "text": "The reaction, Zinc + Copper sulphate solution → Zinc sulphate solution + Copper, indicates that the metal which appears lower in the reactivity series is:",
+        "options": ["Zn", "Cu", "Zn²⁺", "Cu²⁺"],
+        "correctOptionIndex": 1,
+        "explanation": "Copper appears lower in the reactivity series than zinc."
+      },
+      {
+        "id": "q90",
+        "text": "Where do the metals which can displace hydrogen from water at room temperature appear in the reactivity series?",
+        "options": ["Near the top", "At the bottom", "In the middle", "Next to hydrogen"],
+        "correctOptionIndex": 0,
+        "explanation": "Metals that can displace hydrogen from water at room temperature appear near the top of the reactivity series."
+      },
+      {
+        "id": "q91",
+        "text": "Iron is galvanized by coating it with:",
+        "options": ["Nickel", "Chromium", "Manganese", "Zinc"],
+        "correctOptionIndex": 3,
+        "explanation": "Iron is galvanized by coating it with zinc."
+      },
+      {
+        "id": "q92",
+        "text": "Metalloids share the properties of:",
+        "options": ["Metals", "Non-metals", "Both", "None of these"],
+        "correctOptionIndex": 2,
+        "explanation": "Metalloids share the properties of both metals and non-metals."
+      },
+      {
+        "id": "q93",
+        "text": "Which one of the following is used for making pencil lead?",
+        "options": ["Graphite", "Diamond", "Sulphur", "None"],
+        "correctOptionIndex": 0,
+        "explanation": "Graphite is used for making pencil lead."
+      },
+      {
+        "id": "q94",
+        "text": "The metal that melts even when kept on the palm is:",
+        "options": ["Cobalt", "Gallium", "Nickel", "Mercury"],
+        "correctOptionIndex": 3,
+        "explanation": "Mercury melts even when kept on the palm."
+      },
+      {
+        "id": "q95",
+        "text": "Which of the following metals cannot displace hydrogen?",
+        "options": ["Copper", "Silver", "Gold", "All of these"],
+        "correctOptionIndex": 3,
+        "explanation": "Copper, silver, and gold cannot displace hydrogen."
+      },
+      {
+        "id": "q96",
+        "text": "The essential condition required for rusting of iron is the presence of:",
+        "options": ["Oxygenated air", "Moisture", "Nitrogen", "Moist oxygenated air"],
+        "correctOptionIndex": 3,
+        "explanation": "The essential condition required for rusting of iron is the presence of moist oxygenated air."
+      },
+      {
+        "id": "q97",
+        "text": "Which of the following elements is a metalloid?",
+        "options": ["Carbon", "Nitrogen", "Calcium", "Silicon"],
+        "correctOptionIndex": 3,
+        "explanation": "Silicon is a metalloid."
+      },
+      {
+        "id": "q98",
+        "text": "Which of the following is the best conductor of electricity?",
+        "options": ["Copper", "Aluminium", "Gold", "Mercury"],
+        "correctOptionIndex": 0,
+        "explanation": "Copper is the best conductor of electricity among the given options."
+      },
+      {
+        "id": "q99",
+        "text": "The metal liquid at room temperature is:",
+        "options": ["Copper", "Aluminium", "Sodium", "Mercury"],
+        "correctOptionIndex": 3,
+        "explanation": "Mercury is liquid at room temperature."
+      },
+      {
+        "id": "q100",
+        "text": "The element used as the index of the wealth of a country is:",
+        "options": ["Platinum", "Aluminium", "Gold", "Mercury"],
+        "correctOptionIndex": 2,
+        "explanation": "Gold is used as the index of the wealth of a country."
+      },
+      {
+        "id": "q101",
+        "text": "The soldering wire is an alloy of:",
+        "options": ["Copper and tin", "Lead and tin", "Aluminium and lead", "Copper and aluminium"],
+        "correctOptionIndex": 1,
+        "explanation": "Soldering wire is an alloy of lead and tin."
+      },
+      {
+        "id": "q102",
+        "text": "The stainless steel is an alloy of:",
+        "options": ["Iron and nickel", "Iron and chromium", "Nickel and chromium", "Iron, nickel and chromium"],
+        "correctOptionIndex": 3,
+        "explanation": "Stainless steel is an alloy of iron, nickel, and chromium."
+      },
+      {
+        "id": "q103",
+        "text": "An element A is soft and can be cut with a knife. It is very reactive to air and cannot be kept open in the air. It reacts vigorously with water. Identify the element from the following:",
+        "options": ["Mg", "Na", "P", "Ca"],
+        "correctOptionIndex": 1,
+        "explanation": "Sodium (Na) is soft, reactive with air, and reacts vigorously with water."
+      },
+      {
+        "id": "q104",
+        "text": "The atomic number of an element ‘X’ is 12. Which inert gas is nearest to X?",
+        "options": ["He", "Ar", "Ne", "Kr"],
+        "correctOptionIndex": 2,
+        "explanation": "Neon (Ne) is the inert gas nearest to element X (Magnesium)."
+      },
+      {
+        "id": "q105",
+        "text": "Which property of metals is used for making bells and strings of musical instruments like Sitar and Violin?",
+        "options": ["Sonorousness", "Malleability", "Ductility", "Conductivity"],
+        "correctOptionIndex": 0,
+        "explanation": "Sonorousness is the property used for making bells and musical instrument strings."
+      }
+    ]
+  }
+  

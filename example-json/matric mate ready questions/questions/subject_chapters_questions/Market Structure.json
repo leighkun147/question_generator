@@ -1,0 +1,177 @@
+{
+    "title": "Market Structures",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 13,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "A perfectly competitive market is best characterized by:",
+        "options": [
+          "Homogeneous product.",
+          "Heterogeneous product.",
+          "Existence of blocked entry.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A perfectly competitive market is characterized by a homogeneous product."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is not a characteristic of a monopoly?",
+        "options": [
+          "Single buyer.",
+          "Single seller.",
+          "Entry barrier.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A single buyer is not a characteristic of a monopoly."
+      },
+      {
+        "id": "q3",
+        "text": "In which of the following markets is entry and exit relatively difficult?",
+        "options": [
+          "Perfectly competitive market.",
+          "Monopoly market.",
+          "Oligopoly market.",
+          "Monopolistic competition market."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Entry and exit are relatively difficult in an oligopoly market."
+      },
+      {
+        "id": "q4",
+        "text": "One of the following markets is NOT a price maker:",
+        "options": [
+          "Perfectly competitive market.",
+          "Monopoly market.",
+          "Oligopoly market.",
+          "Monopolistic competition market."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A perfectly competitive market is not a price maker."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following markets has a relatively steeper demand curve?",
+        "options": [
+          "Perfectly competitive market.",
+          "Monopoly market.",
+          "Oligopoly market.",
+          "Monopolistic competition market."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A monopoly market has a relatively steeper demand curve."
+      },
+      {
+        "id": "q6",
+        "text": "Which of the following is a characteristic of a perfectly competitive market structure?",
+        "options": [
+          "Firms have significant control over prices.",
+          "There are many sellers offering identical products.",
+          "There is one dominant firm in the market.",
+          "Barriers to entry are high."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A perfectly competitive market structure is characterized by many sellers offering identical products."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following is a characteristic of a pure monopoly market structure?",
+        "options": [
+          "Many firms produce identical products.",
+          "There is a single firm that controls the entire market supply.",
+          "Firms produce differentiated products.",
+          "Entry into the market is easy for new firms."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A pure monopoly market structure is characterized by a single firm controlling the entire market supply."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following is a potential cause of a monopoly?",
+        "options": [
+          "High competition from many firms.",
+          "A single firm owning all resources necessary for production.",
+          "Easy access to substitutes.",
+          "Multiple firms offering similar products."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "A potential cause of a monopoly is a single firm owning all resources necessary for production."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is NOT a potential source of a monopoly?",
+        "options": [
+          "Natural monopolies due to economies of scale.",
+          "Government grants exclusive rights to a firm.",
+          "High competition and low barriers to entry.",
+          "Control over a scarce resource."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "High competition and low barriers to entry are not a potential source of a monopoly."
+      },
+      {
+        "id": "q10",
+        "text": "What factors determine the amount of monopoly power an individual firm is likely to have?",
+        "options": [
+          "The number of competitors in the market.",
+          "The availability of substitute products.",
+          "The firm’s control over essential resources.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The amount of monopoly power an individual firm is likely to have depends on the number of competitors, the availability of substitute products, and the firm’s control over essential resources."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following factors is likely to increase monopoly power?",
+        "options": [
+          "Low barriers to entry.",
+          "Availability of close substitutes.",
+          "Exclusive control over critical resources.",
+          "High level of competition."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Exclusive control over critical resources is likely to increase monopoly power."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is NOT an attribute of monopolistic competition?",
+        "options": [
+          "A large number of firms in the market.",
+          "Firms sell differentiated products.",
+          "Barriers to entry are high.",
+          "Firms have some degree of market power."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Barriers to entry are not high in monopolistic competition."
+      },
+      {
+        "id": "q13",
+        "text": "How is monopolistic competition like a monopoly?",
+        "options": [
+          "Firms produce identical products.",
+          "Firms have significant control over prices.",
+          "There are high barriers to entry.",
+          "Firms operate in a market with no competition."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "In monopolistic competition, firms have some degree of control over prices, similar to a monopoly."
+      },
+      {
+        "id": "q14",
+        "text": "How is monopolistic competition like perfect competition?",
+        "options": [
+          "Firms sell differentiated products.",
+          "There are many firms in the market.",
+          "Firms have complete control over prices.",
+          "There are high barriers to entry."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "In monopolistic competition, there are many firms in the market, similar to perfect competition."
+      }
+    ]
+  }
+  

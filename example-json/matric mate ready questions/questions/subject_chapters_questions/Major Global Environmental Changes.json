@@ -1,0 +1,190 @@
+{
+    "title": "Major Global Environmental Changes",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following is incorrect?",
+        "options": [
+          "Agricultural intensification is an increase in agricultural production per unit of inputs",
+          "Agricultural intensification is most critical when there is a need to expand the food supply during periods of rapid population growth",
+          "When population pressure over land is low, the potential for 'friendship between agroecosystem productivity and natural resource' is high",
+          "A sustainable and environmentally friendly agriculture system needs to be developed to feed a growing world population only"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A sustainable and environmentally friendly agriculture system needs to be developed to feed a growing world population only."
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following is a mismatch?",
+        "options": [
+          "Overfishing – Fished down below the size that, on average, would support the long-term maximum sustainable yield",
+          "Over-logging – Logged at a rate faster than reforestation",
+          "Over-drafting – Ogallala aquifer is mined at a rate that exceeds the recharge rate",
+          "None"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "None of the options is a mismatch."
+      },
+      {
+        "id": "q3",
+        "text": "Which one of the following does not belong to aquatic invasive species?",
+        "options": [
+          "Purple loosestrife",
+          "Emergent plants",
+          "Floating weeds",
+          "Eichhornia crassipes",
+          "None"
+        ],
+        "correctOptionIndex": 4,
+        "explanation": "None of the options does not belong to aquatic invasive species."
+      },
+      {
+        "id": "q4",
+        "text": "_________ is the phase where alien species compete through fast growth and efficient resource use.",
+        "options": [
+          "Dispersal",
+          "Colonization",
+          "Naturalization",
+          "Introduction"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Colonization is the phase where alien species compete through fast growth and efficient resource use."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following is wrong about the vicious cycle between poverty and environmental degradation?",
+        "options": [
+          "Environmental destruction further exacerbates the extent and depth of poverty",
+          "Increasing poverty leads to increasing environmental degradation",
+          "Downward spiral relationship",
+          "None"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "None of the options is wrong about the vicious cycle between poverty and environmental degradation."
+      },
+      {
+        "id": "q6",
+        "text": "Which one of the following is different from the others?",
+        "options": [
+          "Respiratory problems, such as pneumonia and asthma",
+          "Loss of biodiversity",
+          "Scarcity of arable land, water, genetic resources, medicinal plants, and food crops",
+          "Deforestation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Respiratory problems, such as pneumonia and asthma, are different from the others."
+      },
+      {
+        "id": "q7",
+        "text": "How do you explain habitat loss?",
+        "options": [
+          "Destruction, fragmentation, and degradation of ecosystems",
+          "An increase in wildlife populations",
+          "Expansion of protected areas",
+          "Restoration of natural environments"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Habitat loss is explained by the destruction, fragmentation, and degradation of ecosystems."
+      },
+      {
+        "id": "q8",
+        "text": "How do you manage the habitat of a given organism?",
+        "options": [
+          "Conservation efforts, habitat restoration, and sustainable land use",
+          "Destroying natural habitats for urban expansion",
+          "Removing all predators from the environment",
+          "Introducing invasive species to the habitat"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Managing the habitat of a given organism involves conservation efforts, habitat restoration, and sustainable land use."
+      },
+      {
+        "id": "q9",
+        "text": "How do you explain the phrase 'extinction debt'?",
+        "options": [
+          "The delayed extinction of species due to past habitat destruction",
+          "The financial cost of conserving endangered species",
+          "A temporary decline in species population",
+          "The impact of climate change on marine life"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The phrase 'extinction debt' refers to the delayed extinction of species due to past habitat destruction."
+      },
+      {
+        "id": "q10",
+        "text": "How does agricultural intensification result in biodiversity loss?",
+        "options": [
+          "Habitat destruction, pesticide use, and monoculture practices",
+          "Increased forest cover and conservation efforts",
+          "Expansion of biodiversity hotspots",
+          "Reforestation and sustainable farming methods"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Agricultural intensification results in biodiversity loss through habitat destruction, pesticide use, and monoculture practices."
+      },
+      {
+        "id": "q11",
+        "text": "What are the causes and effects of the overexploitation of natural resources?",
+        "options": [
+          "Deforestation, habitat loss, and species extinction",
+          "Increase in biodiversity and natural habitats",
+          "Enhanced conservation efforts and resource sustainability",
+          "Expansion of protected areas and national parks"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The overexploitation of natural resources causes deforestation, habitat loss, and species extinction."
+      },
+      {
+        "id": "q12",
+        "text": "What are the impacts of terrestrial and aquatic invasive species expansion?",
+        "options": [
+          "Displacement of native species, habitat alteration, and ecosystem disruption",
+          "Strengthening of native species and biodiversity growth",
+          "Improvement of ecosystem services",
+          "Prevention of habitat destruction"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The impacts of terrestrial and aquatic invasive species expansion include displacement of native species, habitat alteration, and ecosystem disruption."
+      },
+      {
+        "id": "q13",
+        "text": "How do you distinguish between land degradation and environmental degradation?",
+        "options": [
+          "Land degradation affects soil and land use, while environmental degradation affects air, water, and ecosystems",
+          "Land degradation and environmental degradation are the same",
+          "Environmental degradation only affects air pollution",
+          "Land degradation only refers to desertification"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Land degradation affects soil and land use, while environmental degradation affects air, water, and ecosystems."
+      },
+      {
+        "id": "q14",
+        "text": "How do you distinguish between land degradation and environmental degradation?",
+        "options": [
+          "Land degradation affects soil and land use, while environmental degradation affects air, water, and ecosystems",
+          "Land degradation is caused by pollution, while environmental degradation is caused by climate change only",
+          "Environmental degradation only impacts forests",
+          "Land degradation has no impact on biodiversity"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Land degradation affects soil and land use, while environmental degradation affects air, water, and ecosystems."
+      },
+      {
+        "id": "q15",
+        "text": "What are the types of environmental degradation?",
+        "options": [
+          "Air pollution, water pollution, deforestation, and soil erosion",
+          "Increased agricultural productivity and reforestation",
+          "Expansion of wildlife habitats and nature reserves",
+          "Conservation of natural resources and sustainable development"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The types of environmental degradation include air pollution, water pollution, deforestation, and soil erosion."
+      }
+    ]
+  }
+  

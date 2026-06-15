@@ -1,0 +1,197 @@
+{
+  "title": "Nuclear Physics",
+  "duration": 60,
+  "constants": {},
+  "numberOfQuestions": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which of the following quantities is not conserved in a nuclear reaction?",
+      "options": ["Mass", "Charge", "Momentum", "None of the above"],
+      "correctOptionIndex": 0,
+      "explanation": "Mass is not conserved in a nuclear reaction. In nuclear reactions, mass can be converted into energy (or vice versa) according to Einstein's famous equation E=mc², where E is energy, m is mass, and c is the speed of light. This means that the total mass before and after a nuclear reaction may not be the same, as some mass is converted into energy."
+    },
+    {
+      "id": "q2",
+      "text": "A radioactive nucleus emits a beta particle, then the parent and daughter nuclei are",
+      "options": ["Isotones", "Isotopes", "Isomers", "Isobars"],
+      "correctOptionIndex": 3,
+      "explanation": "The parent and daughter nuclei are isobars. Isobars are nuclei that have the same mass number (total number of protons and neutrons) but different atomic numbers (number of protons). When a nucleus emits a beta particle, it loses an electron (or gains a positron), which changes the atomic number but not the mass number."
+    },
+    {
+      "id": "q3",
+      "text": "An electron emitted in beta radiation originates from",
+      "options": ["free electrons existing in the nuclei", "inner orbits of an atom", "photon escaping from the nucleus", "decay of a neutron in a nuclei"],
+      "correctOptionIndex": 3,
+      "explanation": "An electron emitted in beta radiation originates from the decay of a neutron in the nucleus. During beta decay, a neutron in the nucleus transforms into a proton and an electron (beta particle), which is then emitted from the nucleus."
+    },
+    {
+      "id": "q4",
+      "text": "The light energy emitted by a star is due to",
+      "options": ["Joining of nuclei", "Burning of nuclei", "Breaking of nuclei", "Reflection of solar light"],
+      "correctOptionIndex": 0,
+      "explanation": "The light energy emitted by a star is due to the joining of nuclei, also known as nuclear fusion. In stars, hydrogen nuclei combine to form helium nuclei, releasing a tremendous amount of energy in the form of light and heat."
+    },
+    {
+      "id": "q5",
+      "text": "In nuclear reactions, there is a conservation of",
+      "options": ["Energy only", "Mass only", "Mass, energy and momentum", "Momentum only"],
+      "correctOptionIndex": 2,
+      "explanation": "In nuclear reactions, there is a conservation of mass, energy, and momentum. While mass can be converted into energy (and vice versa), the total mass-energy and momentum before and after the reaction remain constant."
+    },
+    {
+      "id": "q6",
+      "text": "Which of the following are not emitted by radioactive substances?",
+      "options": ["Protons", "Electrons", "Gamma Rays", "Helium Nuclei"],
+      "correctOptionIndex": 0,
+      "explanation": "Protons are not typically emitted by radioactive substances. Radioactive substances commonly emit alpha particles (helium nuclei), beta particles (electrons or positrons), and gamma rays (high-energy photons)."
+    },
+    {
+      "id": "q7",
+      "text": "From where are the gamma rays originated?",
+      "options": ["The innermost shell of the nucleus", "The outermost shell of the nucleus", "Nucleus", "The outermost shell of the atom"],
+      "correctOptionIndex": 2,
+      "explanation": "Gamma rays are originated from the nucleus. They are high-energy photons emitted by the nucleus when it transitions from a higher energy state to a lower energy state."
+    },
+    {
+      "id": "q8",
+      "text": "Sun’s radiant energy is due to",
+      "options": ["Nuclear Fusion", "Nuclear Fission", "Photoelectric Effect", "Radioactive Decay"],
+      "correctOptionIndex": 0,
+      "explanation": "Sun’s radiant energy is due to nuclear fusion. In the core of the Sun, hydrogen nuclei combine to form helium nuclei, releasing a tremendous amount of energy in the form of light and heat."
+    },
+    {
+      "id": "q9",
+      "text": "A nucleus undergoes gamma decay due to",
+      "options": ["Excess of neutrons", "Excess of protons", "Its excited state", "Large mass"],
+      "correctOptionIndex": 2,
+      "explanation": "A nucleus undergoes gamma decay due to its excited state. Gamma decay occurs when a nucleus in an excited state transitions to a lower energy state, emitting a gamma ray (high-energy photon) in the process."
+    },
+    {
+      "id": "q10",
+      "text": "Isotones have the same number of",
+      "options": ["Protons", "Electrons", "Neutrons", "All of the above"],
+      "correctOptionIndex": 2,
+      "explanation": "Isotones have the same number of neutrons. Isotones are nuclei that have the same number of neutrons but different numbers of protons."
+    },
+    {
+      "id": "q11",
+      "text": "Particles which can be added to the nucleus of an atom without changing its chemical properties are called",
+      "options": ["neutrons", "electrons", "protons", "alpha particles"],
+      "correctOptionIndex": 0,
+      "explanation": "Neutrons can be added to the nucleus of an atom without changing its chemical properties. The chemical properties of an element are determined by the number of protons (atomic number), not the number of neutrons."
+    },
+    {
+      "id": "q12",
+      "text": "For a nuclear fusion process, suitable nuclei are",
+      "options": ["any nuclei", "heavy nuclei", "lighter nuclei", "nuclei lying in the middle of periodic table"],
+      "correctOptionIndex": 2,
+      "explanation": "For a nuclear fusion process, suitable nuclei are lighter nuclei. Nuclear fusion involves combining light nuclei, such as hydrogen isotopes, to form heavier nuclei, releasing energy in the process."
+    },
+    {
+      "id": "q13",
+      "text": "Which one of the following has the identical property for isotopes?",
+      "options": ["Physical property", "Chemical property", "Nuclear property", "Thermal property"],
+      "correctOptionIndex": 1,
+      "explanation": "Isotopes have identical chemical properties. Isotopes are atoms of the same element with different numbers of neutrons. Since they have the same number of protons and electrons, their chemical behavior is the same."
+    },
+    {
+      "id": "q14",
+      "text": "Beta rays emitted by a radioactive material are",
+      "options": ["electromagnetic radiations", "the electrons orbiting around the nucleus", "charged particles emitted by nucleus", "neutral particles"],
+      "correctOptionIndex": 2,
+      "explanation": "Beta rays emitted by a radioactive material are charged particles emitted by the nucleus. Beta particles can be electrons (β⁻) or positrons (β⁺), which are emitted during beta decay."
+    },
+    {
+      "id": "q15",
+      "text": "Nuclear forces are",
+      "options": ["spin dependent and have no non-central part", "spin dependent and have a non-central part", "spin independent and have no non-central part", "spin independent and have a non-central part"],
+      "correctOptionIndex": 1,
+      "explanation": "Nuclear forces are spin dependent and have a non-central part. The strong nuclear force, which binds protons and neutrons together in the nucleus, depends on the spin of the nucleons and has a non-central component, meaning it is not purely central."
+    },
+    {
+      "id": "q16",
+      "text": "Radioactivity is",
+      "options": ["irreversible process", "self disintegration process", "spontaneous", "all of the above"],
+      "correctOptionIndex": 3,
+      "explanation": "Radioactivity is all of the above. It is an irreversible process, a self-disintegration process, and spontaneous, meaning it occurs naturally without external influence."
+    },
+    {
+      "id": "q17",
+      "text": "γ-rays are deflected by",
+      "options": ["an electric field but not by a magnetic field", "a magnetic field but not by an electric field", "both electric and magnetic field", "neither by electric field nor by magnetic field"],
+      "correctOptionIndex": 3,
+      "explanation": "γ-rays are deflected by neither an electric field nor a magnetic field. Gamma rays are high-energy photons, which are electrically neutral and unaffected by electric or magnetic fields."
+    },
+    {
+      "id": "q18",
+      "text": "Radioactive material decays by simultaneous emission of two particles with respective half-lives 1620 and 810 years. The time, in years, after which one-fourth of the material remains?",
+      "options": ["1080", "2430", "3240", "4860"],
+      "correctOptionIndex": 0,
+      "explanation": "The effective half-life for two simultaneous decays can be calculated using the formula 1/T_eff = 1/T1 + 1/T2. Plugging in the values, 1/T_eff = 1/1620 + 1/810. Solving for T_eff gives T_eff ≈ 540 years. After two effective half-lives (2 × 540 = 1080 years), one-fourth of the material remains."
+    },
+    {
+      "id": "q19",
+      "text": "Which of the following substances cannot be emitted by radioactive substances during their decay?",
+      "options": ["Protons", "Neutrinos", "Helium nuclei", "Electrons"],
+      "correctOptionIndex": 0,
+      "explanation": "Protons are not typically emitted by radioactive substances during their decay. Radioactive substances commonly emit alpha particles (helium nuclei), beta particles (electrons or positrons), and gamma rays (high-energy photons)."
+    },
+    {
+      "id": "q20",
+      "text": "The electron emitted in β – radiation originates from where?",
+      "options": ["Inner orbits of atoms", "Free electrons existing in nuclei", "The decay of a neutron in nuclei", "Photon escaping from the nucleus"],
+      "correctOptionIndex": 2,
+      "explanation": "The electron emitted in β-radiation originates from the decay of a neutron in the nucleus. During beta decay, a neutron in the nucleus transforms into a proton and an electron (beta particle), which is then emitted from the nucleus."
+    },
+    {
+      "id": "q21",
+      "text": "Find the probability that the nucleus of 87Ra221 undergoes decay after three half-lives if it’s a radioactive substance that has a half-life of 6 days.",
+      "options": ["1/6", "5/6", "7/8", "1/2"],
+      "correctOptionIndex": 2,
+      "explanation": "After one half-life, half of the nuclei decay. After three half-lives, 1/8 of the nuclei remain undecayed, meaning 7/8 of the nuclei have decayed. Therefore, the probability that a nucleus undergoes decay after three half-lives is 7/8."
+    },
+    {
+      "id": "q22",
+      "text": "A 300-day old radioactive substance shows an activity of 5000 dps, 150 days later its activity becomes 2500 dps. What was its initial activity?",
+      "options": ["25000 dps", "20000 dps", "32000 dps", "5000 dps"],
+      "correctOptionIndex": 1,
+      "explanation": "The activity of a radioactive substance decreases exponentially with time. If the activity halves every 150 days, then in 300 days (two half-lives), the activity would be one-fourth of the initial activity. Therefore, if the activity is 5000 dps after 300 days, the initial activity was 4 times higher, which is 20,000 dps."
+    },
+    {
+      "id": "q23",
+      "text": "Emission of β-rays in radioactive decay results in the change of either mass or charge.",
+      "options": ["True", "False"],
+      "correctOptionIndex": 1,
+      "explanation": "This statement is false. The emission of β-rays results in the change of charge but not mass. During beta decay, a neutron in the nucleus transforms into a proton and an electron (beta particle), changing the atomic number (charge) but not the mass number."
+    },
+    {
+      "id": "q24",
+      "text": "Which will be the unknown nucleus formed when 22Ne10 decays into two α-particles and an unknown nucleus?",
+      "options": ["Fluorine", "Carbon", "Neon", "Oxygen"],
+      "correctOptionIndex": 1,
+      "explanation": "The reaction is 22Ne10 → 2 4He2 + X. To find the unknown nucleus X, we balance the mass and charge numbers: 22 = 2(4) + A and 10 = 2(2) + Z, where A is the mass number and Z is the atomic number of X. Solving these, A = 14 and Z = 6, which corresponds to carbon (6C14)."
+    },
+    {
+      "id": "q25",
+      "text": "What is the half-time of a radioactive sample (in minutes), if its mean life is 200 s?",
+      "options": ["0.69 min", "2 min", "2.57 min", "2.31 min"],
+      "correctOptionIndex": 3,
+      "explanation": "The half-life (T1/2) is related to the mean life (τ) by the formula T1/2 = τ × ln(2). Plugging in the values, T1/2 = 200 s × ln(2) ≈ 138.6 s. Converting to minutes, T1/2 ≈ 2.31 min."
+    },
+    {
+      "id": "q26",
+      "text": "What will happen in a time of 7 hours, if a radioactive substance has an average life of 7 hours?",
+      "options": ["Half of the active nuclei decay", "Less half of the active nuclei decay", "More than half of the active nuclei decay", "All active nuclei decay"],
+      "correctOptionIndex": 2,
+      "explanation": "In one average life (7 hours), approximately 63.2% of the active nuclei will decay. Therefore, in a time of 7 hours, more than half of the active nuclei will decay."
+    },
+    {
+      "id": "q27",
+      "text": "A freshly prepared radioactive source of half-time 2h emits radiation of intensity which is 64 times the permissible safe level. Minimum time after which it would be possible to work safely with this source is which of the following?",
+      "options": ["6 h", "12 h", "24 h", "20 h"],
+      "correctOptionIndex": 1,
+      "explanation": "The intensity of radiation decreases exponentially with time. If the initial intensity is 64 times the safe level, it will take 6 half-lives (2 hours each) for the intensity to drop to the safe level. Therefore, the minimum time after which it would be possible to work safely with the source is 12 hours."
+    }
+  ]
+}

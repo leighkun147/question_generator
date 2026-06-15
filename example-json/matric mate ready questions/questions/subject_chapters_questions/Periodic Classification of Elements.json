@@ -1,0 +1,206 @@
+{
+    "title": "Periodic Classification of Elements",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 26,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Up to which element was Newland’s law of octaves found to be applicable?",
+        "options": ["Oxygen", "Calcium", "Cobalt", "Potassium"],
+        "correctOptionIndex": 1,
+        "explanation": "Newland’s law of octaves was applicable to elements with atomic masses up to 40 u, i.e., up to calcium."
+      },
+      {
+        "id": "q2",
+        "text": "According to Mendeleev’s periodic law, elements were arranged in the periodic table in order of:",
+        "options": ["Increasing atomic number", "Decreasing atomic number", "Increasing atomic masses", "Decreasing atomic masses"],
+        "correctOptionIndex": 2,
+        "explanation": "Mendeleev arranged elements in increasing order of atomic masses."
+      },
+      {
+        "id": "q3",
+        "text": "In Mendeleev’s periodic table, gaps were left for undiscovered elements. Which of the following elements was later discovered and placed in the table?",
+        "options": ["Germanium", "Chlorine", "Oxygen", "Silicon"],
+        "correctOptionIndex": 0,
+        "explanation": "Mendeleev predicted the existence of elements like Germanium, which was later discovered."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following statements about the modern periodic table is incorrect?",
+        "options": [
+          "i) Elements are arranged based on decreasing atomic numbers.",
+          "ii) Elements are arranged based on increasing atomic masses.",
+          "iii) Isotopes are placed in adjoining groups.",
+          "iv) Elements are arranged based on increasing atomic number."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The modern periodic table follows increasing atomic number, and isotopes are placed in the same group."
+      },
+      {
+        "id": "q5",
+        "text": "Which of the following is correct about the modern periodic table?",
+        "options": [
+          "It has 18 horizontal rows known as periods.",
+          "It has 7 vertical columns known as periods.",
+          "It has 18 vertical columns known as groups.",
+          "It has 7 horizontal rows known as groups."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The modern periodic table consists of 18 vertical columns (groups) and 7 horizontal rows (periods)."
+      },
+      {
+        "id": "q6",
+        "text": "Which set of elements belong to the same period? (Element A: Atomic number 2, B: 3, C: 7, D: 10, E: 30)",
+        "options": ["A, B, C", "B, C, D", "A, D, E", "B, D, E"],
+        "correctOptionIndex": 1,
+        "explanation": "Elements with atomic numbers 3 (Li), 7 (N), and 10 (Ne) belong to the second period."
+      },
+      {
+        "id": "q7",
+        "text": "Which pair of elements belong to the same group? (Element A: Atomic number 9, B: 11, C: 17, D: 12, E: 13)",
+        "options": ["A and B", "B and D", "A and C", "D and E"],
+        "correctOptionIndex": 2,
+        "explanation": "Elements A (Fluorine, atomic number 9) and C (Chlorine, atomic number 17) belong to Group 17 (halogens)."
+      },
+      {
+        "id": "q8",
+        "text": "Where would you locate an element with an electronic configuration of 2, 8 in the modern periodic table?",
+        "options": ["Group 2", "Group 10", "Group 18", "Group B"],
+        "correctOptionIndex": 2,
+        "explanation": "An element with an electronic configuration of 2, 8 is Neon, an inert gas belonging to Group 18."
+      },
+      {
+        "id": "q9",
+        "text": "An element that is an essential constituent of all organic compounds belongs to:",
+        "options": ["Group 1", "Group 14", "Group 15", "Group 16"],
+        "correctOptionIndex": 1,
+        "explanation": "Carbon, which is essential for organic compounds, belongs to Group 14."
+      },
+      {
+        "id": "q10",
+        "text": "The outermost shell for elements in Period 2 is:",
+        "options": ["K shell", "L shell", "M shell", "N shell"],
+        "correctOptionIndex": 1,
+        "explanation": "Elements in Period 2 have electrons in two shells: K and L, making L the outermost shell."
+      },
+      {
+        "id": "q11",
+        "text": "Which element exhibits the maximum number of valence electrons?",
+        "options": ["Na", "Al", "Si", "P"],
+        "correctOptionIndex": 3,
+        "explanation": "Phosphorus (P) has 5 valence electrons, the highest among the given elements."
+      },
+      {
+        "id": "q12",
+        "text": "What is the correct increasing order of atomic radii for O, F, and N?",
+        "options": ["O, F, N", "N, F, O", "O, N, F", "F, O, N"],
+        "correctOptionIndex": 3,
+        "explanation": "Atomic radii decrease across a period from left to right, so the correct order is F < O < N."
+      },
+      {
+        "id": "q13",
+        "text": "Which element has the largest atomic radius?",
+        "options": ["Na", "Mg", "K", "Ca"],
+        "correctOptionIndex": 2,
+        "explanation": "K has the largest atomic radius as it is lower in Group 1 compared to Na, Mg, and Ca."
+      },
+      {
+        "id": "q14",
+        "text": "Which element will lose an electron most easily?",
+        "options": ["Mg", "Na", "K", "Ca"],
+        "correctOptionIndex": 2,
+        "explanation": "Potassium (K) has the largest atomic radius and weakest attraction to its valence electron, making it the easiest to lose."
+      },
+      {
+        "id": "q15",
+        "text": "Which element does not lose an electron easily?",
+        "options": ["Na", "F", "Mg", "Al"],
+        "correctOptionIndex": 1,
+        "explanation": "Fluorine has a small atomic radius and a high electronegativity, so it gains electrons rather than losing them."
+      },
+      {
+        "id": "q16",
+        "text": "Which characteristics are true for isotopes of an element?",
+        "options": [
+          "i) Same atomic masses",
+          "ii) Same atomic number",
+          "iii) Same physical properties",
+          "iv) Same chemical properties"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Isotopes have the same atomic number and chemical properties but different atomic masses."
+      },
+      {
+        "id": "q17",
+        "text": "Arrange the elements Na, Si, Cl, Mg, Al in decreasing order of metallic character.",
+        "options": ["Cl > Si > Al > Mg > Na", "Na > Mg > Al > Si > Cl", "Na > Al > Mg > Cl > Si", "Al > Na > Si > Ca > Mg"],
+        "correctOptionIndex": 1,
+        "explanation": "Metallic character decreases across a period from left to right."
+      },
+      {
+        "id": "q18",
+        "text": "Arrange the following elements in order of their increasing non-metallic character: Li, O, C, Be, F.",
+        "options": ["F < O < C < Be < Li", "Li < Be < C < O < F", "F < O < C < Be < Li", "Al > Na > Si > Ca > Mg"],
+        "correctOptionIndex": 1,
+        "explanation": "Li, O, C, Be, F belong to the same second period. On moving from left to right across a period, non-metallic character increases. Hence, the order of increasing non-metallic character is: Li < Be < C < O < F."
+      },
+      {
+        "id": "q19",
+        "text": "What type of oxide would Eka-aluminium form?",
+        "options": ["EO3", "E3O2", "E2O3", "EO"],
+        "correctOptionIndex": 2,
+        "explanation": "Gallium has a valency of 3, and it forms an oxide with the molecular formula E2O3."
+      },
+      {
+        "id": "q20",
+        "text": "Three elements B, Si, and Ge are:",
+        "options": ["Metals", "Non-metals", "Metalloids", "Metal, non-metal, and metalloid respectively"],
+        "correctOptionIndex": 2,
+        "explanation": "Elements such as boron (B), silicon (Si), and germanium (Ge) are metalloids. Metalloids are elements that exhibit properties of both metals and non-metals. Other metalloids include As, Sb, Te, and Po."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following elements will form an acidic oxide?",
+        "options": ["An element with atomic number 7", "An element with atomic number 3", "An element with atomic number 12", "An element with atomic number 19"],
+        "correctOptionIndex": 0,
+        "explanation": "Non-metals form acidic oxides. The element with atomic number 7 is nitrogen (N), which forms acidic oxides like nitrogen dioxide (NO2)."
+      },
+      {
+        "id": "q22",
+        "text": "The element with atomic number 14 is hard and forms acidic oxide and a covalent halide. To which of the following categories does the element belong?",
+        "options": ["Metal", "Metalloid", "Non-metal", "Left-hand side element"],
+        "correctOptionIndex": 2,
+        "explanation": "The element with atomic number 14 is silicon (Si), which is a non-metal. It forms an acidic oxide (SiO2) and a covalent halide (SiCl4)."
+      },
+      {
+        "id": "q23",
+        "text": "Which one of the following depicts the correct representation of atomic radius (r) of an atom?",
+        "options": ["(i) and (ii)", "(ii) and (iii)", "(iii) and (iv)", "(i) and (iv)"],
+        "correctOptionIndex": 1,
+        "explanation": "The figure (i) and (ii) represent the correct atomic radius from the nucleus to the outermost shell, as atomic radius is the distance between the center of the nucleus and the outermost shell."
+      },
+      {
+        "id": "q24",
+        "text": "Which one of the following does not increase while moving down the group of the periodic table?",
+        "options": ["Atomic radius", "Metallic character", "Valence", "Number of shells in an element"],
+        "correctOptionIndex": 2,
+        "explanation": "The number of valence electrons remains the same for all elements in a group. However, the atomic radius, metallic character, and number of shells increase down a group."
+      },
+      {
+        "id": "q25",
+        "text": "On moving from left to right in a period in the periodic table, the size of the atom:",
+        "options": ["Increases", "Decreases", "Does not change appreciably", "First decreases and then increases"],
+        "correctOptionIndex": 1,
+        "explanation": "As you move across a period, the number of protons in the nucleus increases, pulling the electrons closer, which results in a decrease in atomic size."
+      },
+      {
+        "id": "q26",
+        "text": "Which of the following set of elements is written in order of their increasing metallic character?",
+        "options": ["Be, Mg, Ca", "Na, Li, K", "Mg, Al, Si", "C, O, N"],
+        "correctOptionIndex": 0,
+        "explanation": "Metallic character increases down the group: Be < Mg < Ca."
+      }
+    ]
+  }
+  

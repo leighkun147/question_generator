@@ -1,0 +1,149 @@
+{
+    "title": "Human-Natural Environment Interactions",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 22,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following may be regarded as a hurdle for environmental sustainability in the world?",
+        "options": ["Providing food and water for humans", "Rapid rate of population increase", "Intensive use of non-renewable resources", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "All the mentioned factors are hurdles for environmental sustainability."
+      },
+      {
+        "id": "q2",
+        "text": "One of the following is correct about Agenda 2030:",
+        "options": ["It is set by African leaders to help solve problems in Africa", "It is formulated and spearheaded by the European Union", "It is an agenda for sustainable development", "It is a carbon copy of Agenda 2063"],
+        "correctOptionIndex": 2,
+        "explanation": "Agenda 2030 is a global agenda for sustainable development."
+      },
+      {
+        "id": "q3",
+        "text": "Why has Africa experienced population stagnation between 1500 and 1900?",
+        "options": ["Because of the absence of health facilities in the continent", "Because it is located in the Tropical Zone or hot climate", "Because its most fertile population were migrated to Europe and North America", "Because of the effects of the slave trade and widespread diseases"],
+        "correctOptionIndex": 3,
+        "explanation": "The slave trade and widespread diseases significantly impacted Africa's population growth during this period."
+      },
+      {
+        "id": "q4",
+        "text": "The role of the physical environment in relation to environmental determinism is:",
+        "options": ["To control human activities", "To pose limitations on human activities", "To set alternatives out of which humans can choose", "To force humans to use advanced technology"],
+        "correctOptionIndex": 1,
+        "explanation": "Environmental determinism posits that the physical environment sets limitations on human activities."
+      },
+      {
+        "id": "q5",
+        "text": "Why do humans modify the environment?",
+        "options": ["They modify the environment to avoid the negative impacts of their activities", "They modify the environment to positively change the environment", "They modify the environment since it is inevitable for their existence", "They modify the environment by cutting trees in forests for firewood"],
+        "correctOptionIndex": 2,
+        "explanation": "Humans modify the environment because it is inevitable for their existence and development."
+      },
+      {
+        "id": "q6",
+        "text": "What is one of the primary reasons for rapid population growth in sub-Saharan Africa?",
+        "options": ["High levels of industrialization", "Late adoption and poor implementation of population policies", "Decline in agricultural activities", "Strict enforcement of birth control measures"],
+        "correctOptionIndex": 1,
+        "explanation": "Late adoption and poor implementation of population policies contribute to rapid population growth in sub-Saharan Africa."
+      },
+      {
+        "id": "q7",
+        "text": "How does rapid population growth in sub-Saharan Africa impact economic development?",
+        "options": ["It accelerates technological advancements", "It reduces employment opportunities and increases income inequality", "It ensures a fair distribution of wealth", "It eliminates poverty"],
+        "correctOptionIndex": 1,
+        "explanation": "Rapid population growth can reduce employment opportunities and increase income inequality."
+      },
+      {
+        "id": "q8",
+        "text": "Which of the following social services is directly affected by rapid population growth?",
+        "options": ["Transportation networks", "Universal access to healthcare and education", "Entertainment industries", "International trade agreements"],
+        "correctOptionIndex": 1,
+        "explanation": "Rapid population growth directly affects universal access to healthcare and education."
+      },
+      {
+        "id": "q9",
+        "text": "What is a key factor in addressing societal needs in regions experiencing rapid population growth?",
+        "options": ["Increasing dependency on foreign aid", "Understanding population size, distribution, and age structure", "Reducing investments in infrastructure", "Limiting educational opportunities"],
+        "correctOptionIndex": 1,
+        "explanation": "Understanding population size, distribution, and age structure is crucial for addressing societal needs."
+      },
+      {
+        "id": "q10",
+        "text": "What role does human-environment interaction play in sustainability?",
+        "options": ["It always ensures environmental preservation", "It can lead to environmental degradation if not managed properly", "It has no significant impact on natural resources", "It prevents economic growth"],
+        "correctOptionIndex": 1,
+        "explanation": "Human-environment interaction can lead to environmental degradation if not managed properly."
+      },
+      {
+        "id": "q11",
+        "text": "What major challenge arises from the over-utilization of natural resources?",
+        "options": ["Economic prosperity for all nations", "The destruction of the perfect balance of the environment", "Increased technological dependence", "Higher urbanization rates"],
+        "correctOptionIndex": 1,
+        "explanation": "Over-utilization of natural resources can destroy the balance of the environment."
+      },
+      {
+        "id": "q12",
+        "text": "What are the two major theories explaining human impact on the environment?",
+        "options": ["Evolutionism and environmentalism", "Environmental possibilism and determinism", "Capitalism and socialism", "Renewable and non-renewable theories"],
+        "correctOptionIndex": 1,
+        "explanation": "Environmental possibilism and determinism are the two major theories explaining human impact on the environment."
+      },
+      {
+        "id": "q13",
+        "text": "How does environmental determinism explain human development?",
+        "options": ["Humans shape their environment without limitations", "The physical environment determines cultural and societal progress", "Human actions have no consequences on the environment", "The economy dictates environmental behavior"],
+        "correctOptionIndex": 1,
+        "explanation": "Environmental determinism suggests that the physical environment determines cultural and societal progress."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following is an example of environmental modification by humans?",
+        "options": ["Using solar panels to generate electricity", "Mining and deforestation", "Studying wildlife without interference", "Leaving the environment untouched"],
+        "correctOptionIndex": 1,
+        "explanation": "Mining and deforestation are examples of environmental modification by humans."
+      },
+      {
+        "id": "q15",
+        "text": "What is a key aspect of sustainable human-environment interaction?",
+        "options": ["Over-exploitation of resources for maximum benefit", "Maintaining a balance between resource use and conservation", "Completely avoiding interaction with the environment", "Prioritizing short-term economic gains over environmental health"],
+        "correctOptionIndex": 1,
+        "explanation": "Maintaining a balance between resource use and conservation is key to sustainable human-environment interaction."
+      },
+      {
+        "id": "q16",
+        "text": "How does indigenous knowledge contribute to environmental sustainability in Africa?",
+        "options": ["By promoting industrial waste production", "By preserving traditional methods of resource management", "By encouraging overuse of agricultural land", "By discouraging adaptation to new technologies"],
+        "correctOptionIndex": 1,
+        "explanation": "Indigenous knowledge contributes to environmental sustainability by preserving traditional methods of resource management."
+      },
+      {
+        "id": "q17",
+        "text": "What is the primary consequence of failing to balance human interaction with the environment?",
+        "options": ["Increased biodiversity and natural resource replenishment", "Environmental destruction and resource depletion", "Strengthening of global economic policies", "Reduced impact of climate change"],
+        "correctOptionIndex": 1,
+        "explanation": "Failing to balance human interaction with the environment can lead to environmental destruction and resource depletion."
+      },
+      {
+        "id": "q18",
+        "text": "Why is understanding demographic trends essential for policymakers?",
+        "options": ["It helps in predicting entertainment preferences", "It provides insights into population needs and planning", "It reduces the need for governmental policies", "It ensures stagnation of economic growth"],
+        "correctOptionIndex": 1,
+        "explanation": "Understanding demographic trends provides insights into population needs and planning."
+      },
+      {
+        "id": "q19",
+        "text": "Which of the following is NOT a major implication of rapid population growth in Africa?",
+        "options": ["Increased access to quality education", "Strain on healthcare and sanitation services", "Rising unemployment rates", "Food insecurity"],
+        "correctOptionIndex": 0,
+        "explanation": "Increased access to quality education is not a major implication of rapid population growth in Africa."
+      },
+      {
+        "id": "q20",
+        "text": "How can African nations best address the challenges posed by rapid population growth?",
+        "options": ["By completely banning urbanization", "By increasing reliance on unsustainable farming practices", "By implementing well-structured population policies and embracing sustainable development", "By avoiding technological advancements"],
+        "correctOptionIndex": 2,
+        "explanation": "Implementing well-structured population policies and embracing sustainable development can help address the challenges posed by rapid population growth."
+      }
+    ]
+  }
+  

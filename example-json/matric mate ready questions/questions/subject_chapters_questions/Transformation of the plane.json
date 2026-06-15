@@ -1,0 +1,282 @@
+{
+    "title": "Transformation Of The Plane",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 40,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "If the graph of y=g(x) is obtained by reflecting the graph of y=f(x) in the x-axis, the equation relating f(x) and g(x) is:",
+        "options": ["f(x)=g(x)", "f(x)=−g(x)", "f(x)=g(−x)", "f(x)=1/g(x)", "f(x)=2g(x)"],
+        "correctOptionIndex": 1,
+        "explanation": "Reflecting the graph of y=f(x) in the x-axis results in y=-f(x). Therefore, f(x)=−g(x)."
+      },
+      {
+        "id": "q2",
+        "text": "A point (4,3) undergoes a reflection in the y-axis, then a 90° counterclockwise rotation about the origin, and finally a translation by (2,−1). What is the final coordinate?",
+        "options": ["(-3, 6)", "(3, 4)", "(-2, 5)", "(5, -2)"],
+        "correctOptionIndex": 2,
+        "explanation": "Reflecting (4,3) in the y-axis gives (-4,3). Rotating (-4,3) 90° counterclockwise gives (-3,4). Translating (-3,4) by (2,−1) gives (-2,5)."
+      },
+      {
+        "id": "q3",
+        "text": "The translation that maps the graph of y = x² to the graph of y = (x - 5)² - 2 can be described as:",
+        "options": ["2 units in the negative direction of the x-axis and 5 units in the positive direction of the y-axis", "2 units in the positive direction of the x-axis and 5 units in the positive direction of the y-axis", "2 units in the negative direction of the x-axis and 5 units in the negative direction of the y-axis", "5 units in the positive direction of the x-axis and 2 units in the negative direction of the y-axis", "5 units in the negative direction of the x-axis and 2 units in the negative direction of the y-axis"],
+        "correctOptionIndex": 3,
+        "explanation": "The graph of y = (x - 5)² - 2 is obtained by translating the graph of y = x² by 5 units to the right and 2 units down."
+      },
+      {
+        "id": "q4",
+        "text": "The translation that maps the graph of f(x) = (x + 2)² + 8 to the graph of g(x) = x² is:",
+        "options": ["8 units in the negative direction of the x-axis and 2 units in the positive direction of the y-axis", "2 units in the positive direction of the x-axis and 8 units in the positive direction of the y-axis", "2 units in the negative direction of the x-axis and 8 units in the positive direction of the y-axis", "2 units in the positive direction of the x-axis and 8 units in the negative direction of the y-axis", "2 units in the negative direction of the x-axis and 8 units in the negative direction of the y-axis"],
+        "correctOptionIndex": 3,
+        "explanation": "The graph of g(x) = x² is obtained by translating the graph of f(x) = (x + 2)² + 8 by 2 units to the left and 8 units down."
+      },
+      {
+        "id": "q5",
+        "text": "The equation of the image of the graph of y=x after a reflection in the y-axis followed by a translation of 2 units in the positive direction of the x-axis and 3 units in the positive direction of the y-axis is:",
+        "options": ["y=-x-2 -3", "y=−x−2−3", "y=x+2−3", "y=x−2+3", "y=−x+2+3"],
+        "correctOptionIndex": 4,
+        "explanation": "Reflecting y=x in the y-axis gives y=-x. Translating y=-x by (2,3) gives y=−x+2+3."
+      },
+      {
+        "id": "q6",
+        "text": "The equation of the image of the graph of y=1/x² after a reflection in the x-axis followed by a dilation of factor 2 from the x-axis is:",
+        "options": ["y=-2/x²", "y=-1/2x²", "y=2/x²", "y=1/2x²", "y=2-x²"],
+        "correctOptionIndex": 0,
+        "explanation": "Reflecting y=1/x² in the x-axis gives y=-1/x². Dilating y=-1/x² by a factor of 2 from the x-axis gives y=-2/x²."
+      },
+      {
+        "id": "q7",
+        "text": "The equation of the image of the graph of y=|x| after a dilation of factor 1/3 from the y-axis followed by a translation of 5 units in the negative direction of the x-axis and 2 units in the positive direction of the y-axis is:",
+        "options": ["y=3|x−5|+2", "y=3|x+5|+2", "y=|x-5|³+2", "y=|x+5|³+2", "y=|x+15|³+2"],
+        "correctOptionIndex": 1,
+        "explanation": "Dilating y=|x| by a factor of 1/3 from the y-axis gives y=|x|/3. Translating y=|x|/3 by (-5,2) gives y=3|x+5|+2."
+      },
+      {
+        "id": "q8",
+        "text": "The value of [−4.6] + [7.2] + [8.7] is:",
+        "options": ["9", "10", "8", "13", "11"],
+        "correctOptionIndex": 1,
+        "explanation": "[−4.6] + [7.2] + [8.7] = -5 + 7 + 8 = 10."
+      },
+      {
+        "id": "q9",
+        "text": "The equation of the image of the graph of y=[x] after a reflection in the x-axis followed by a translation of 5 units in the positive direction of the x-axis and 4 units in the negative direction of the y-axis is:",
+        "options": ["y=[x]+1", "y=−[x−5]−4", "y=[x+5]−4", "y=[x]+9", "y=[x+5]+4"],
+        "correctOptionIndex": 1,
+        "explanation": "Reflecting y=[x] in the x-axis gives y=-[x]. Translating y=-[x] by (5,-4) gives y=−[x−5]−4."
+      },
+      {
+        "id": "q10",
+        "text": "A point P(3, −2) is translated by the vector (4, 5). What are the coordinates of the new point?",
+        "options": ["(7, 3)", "(7, -3)", "(-1, 7)", "(4, 2)"],
+        "correctOptionIndex": 0,
+        "explanation": "Translating P(3, −2) by (4, 5) gives (3+4, -2+5) = (7, 3)."
+      },
+      {
+        "id": "q11",
+        "text": "Which of the following remains unchanged under a translation?",
+        "options": ["Orientation", "Distance between points", "Shape of the figure", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "Translation preserves orientation, distance between points, and shape of the figure."
+      },
+      {
+        "id": "q12",
+        "text": "A point A(−4, 7) undergoes a translation by (−2, 5). What is its new coordinate?",
+        "options": ["(-2, 12)", "(-6, 12)", "(-6, 2)", "(-2, 2)"],
+        "correctOptionIndex": 1,
+        "explanation": "Translating A(−4, 7) by (−2, 5) gives (-4-2, 7+5) = (-6, 12)."
+      },
+      {
+        "id": "q13",
+        "text": "If a triangle with vertices A(1,1), B(4,3), C(2,5) is translated by (x, y) to get A′(3,2), what is (x, y)?",
+        "options": ["(2, 1)", "(-2, -1)", "(3, 1)", "(2, -1)"],
+        "correctOptionIndex": 0,
+        "explanation": "Translating A(1,1) by (x, y) to get A′(3,2) gives (x, y) = (3-1, 2-1) = (2, 1)."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following transformations is not affected by a translation?",
+        "options": ["Parallelism", "Angle measures", "Line lengths", "Reflection symmetry"],
+        "correctOptionIndex": 3,
+        "explanation": "Reflection symmetry is not affected by a translation."
+      },
+      {
+        "id": "q15",
+        "text": "What is the image of the point P(3,−4) after reflection in the x-axis?",
+        "options": ["(3, 4)", "(-3, -4)", "(-3, 4)", "(3, -4)"],
+        "correctOptionIndex": 2,
+        "explanation": "Reflecting P(3,−4) in the x-axis gives (3, 4)."
+      },
+      {
+        "id": "q16",
+        "text": "If a point A(x, y) is reflected over the line y = x, what are its new coordinates?",
+        "options": ["(−x,−y)", "(y, x)", "(x,−y)", "(−y, x)"],
+        "correctOptionIndex": 1,
+        "explanation": "Reflecting A(x, y) over the line y = x gives (y, x)."
+      },
+      {
+        "id": "q17",
+        "text": "A triangle has vertices A(1,3), B(4,5), C(3,2). After reflection in the y-axis, what are the new coordinates of vertex A′?",
+        "options": ["(-1, -3)", "(1, -3)", "(-1, 3)", "(-3, 1)"],
+        "correctOptionIndex": 2,
+        "explanation": "Reflecting A(1,3) in the y-axis gives (-1, 3)."
+      },
+      {
+        "id": "q18",
+        "text": "What happens to a shape when it is reflected across the line y = -x?",
+        "options": ["Each point swaps its x and y coordinates", "Each point swaps and negates its coordinates", "Each point negates its y-coordinate", "Each point negates its x-coordinate"],
+        "correctOptionIndex": 1,
+        "explanation": "Reflecting across the line y = -x swaps and negates the coordinates."
+      },
+      {
+        "id": "q19",
+        "text": "The reflection of the point (5, −2) in the origin is:",
+        "options": ["(5, 2)", "(-5, -2)", "(-5, 2)", "(2, -5)"],
+        "correctOptionIndex": 2,
+        "explanation": "Reflecting (5, −2) in the origin gives (-5, 2)."
+      },
+      {
+        "id": "q20",
+        "text": "A point P(4,3) is rotated 90° counterclockwise about the origin. What is its new coordinate?",
+        "options": ["(3, -4)", "(-3, 4)", "(-4, -3)", "(4, -3)"],
+        "correctOptionIndex": 1,
+        "explanation": "Rotating P(4,3) 90° counterclockwise gives (-3, 4)."
+      },
+      {
+        "id": "q21",
+        "text": "Rotating a point (x, y) by 180° about the origin results in:",
+        "options": ["(-x, y)", "(-x, -y)", "(x, -y)", "(y, x)"],
+        "correctOptionIndex": 1,
+        "explanation": "Rotating (x, y) by 180° about the origin gives (-x, -y)."
+      },
+      {
+        "id": "q22",
+        "text": "If a square is rotated 90° clockwise, what happens to its orientation?",
+        "options": ["It remains the same", "It flips upside down", "It rotates left", "It rotates right"],
+        "correctOptionIndex": 3,
+        "explanation": "Rotating a square 90° clockwise rotates it right."
+      },
+      {
+        "id": "q23",
+        "text": "The transformation that rotates a point by 270° counterclockwise is equivalent to:",
+        "options": ["90° clockwise rotation", "Reflection in the x-axis", "180° counterclockwise rotation", "None of these"],
+        "correctOptionIndex": 0,
+        "explanation": "Rotating a point by 270° counterclockwise is equivalent to a 90° clockwise rotation."
+      },
+      {
+        "id": "q24",
+        "text": "A triangle with vertices A(1,2), B(2,3), C(3,4) is dilated by a factor of 2 from the origin. What is the new coordinate of A′?",
+        "options": ["(0.5, 1)", "(2, 4)", "(3, 6)", "(4, 1)"],
+        "correctOptionIndex": 1,
+        "explanation": "Dilating A(1,2) by a factor of 2 from the origin gives (2, 4)."
+      },
+      {
+        "id": "q25",
+        "text": "What happens to the size of a figure after a dilation with scale factor less than 1?",
+        "options": ["It enlarges", "It shrinks", "It reflects", "It remains the same"],
+        "correctOptionIndex": 1,
+        "explanation": "A dilation with scale factor less than 1 shrinks the figure."
+      },
+      {
+        "id": "q26",
+        "text": "A rectangle is dilated by a factor of -1 about the origin. What happens?",
+        "options": ["It shrinks", "It enlarges", "It flips over the origin", "No change"],
+        "correctOptionIndex": 2,
+        "explanation": "A dilation by a factor of -1 flips the rectangle over the origin."
+      },
+      {
+        "id": "q27",
+        "text": "The formula for a dilation transformation centered at the origin is:",
+        "options": ["(x, y) → (x + k, y + k)", "(x, y) → (-x, -y)", "(x, y) → (kx, ky)", "(x, y) → (y, x)"],
+        "correctOptionIndex": 2,
+        "explanation": "The formula for a dilation transformation centered at the origin is (x, y) → (kx, ky)."
+      },
+      {
+        "id": "q28",
+        "text": "A square undergoes a dilation with scale factor 3. If its original area was 4 square units, what is the new area?",
+        "options": ["12", "36", "9", "4"],
+        "correctOptionIndex": 1,
+        "explanation": "Dilating a square by a factor of 3 increases its area by a factor of 3² = 9. So, the new area is 4 × 9 = 36 square units."
+      },
+      {
+        "id": "q29",
+        "text": "Which transformation does not change the orientation of a figure?",
+        "options": ["Reflection", "Rotation", "Translation", "Dilation"],
+        "correctOptionIndex": 2,
+        "explanation": "Translation does not change the orientation of a figure."
+      },
+      {
+        "id": "q30",
+        "text": "A ship at sea is at coordinates (50,30) and is moving due east at a speed of 20 km/h and north at 10 km/h. What will be its position after 3 hours?",
+        "options": ["(110,60)", "(90,60)", "(90,50)", "(70,40)"],
+        "correctOptionIndex": 1,
+        "explanation": "After 3 hours, the ship will have moved 60 km east and 30 km north, so its new coordinates will be (50+60, 30+30) = (110,60)."
+      },
+      {
+        "id": "q31",
+        "text": "A city is planned with streets aligned along the y-axis. If a house at (6,4) is to be mirrored across the main street (y-axis), what are its new coordinates?",
+        "options": ["(−6,4)", "(4,−6)", "(−4,−6)", "(6,−4)"],
+        "correctOptionIndex": 0,
+        "explanation": "Reflecting (6,4) in the y-axis gives (-6,4)."
+      },
+      {
+        "id": "q32",
+        "text": "A robotic arm at position (3,2) rotates 90° counterclockwise around the origin to pick an object. What is its new position?",
+        "options": ["(−2,3)", "(−3,−2)", "(2,−3)", "(−2,−3)"],
+        "correctOptionIndex": 0,
+        "explanation": "Rotating (3,2) 90° counterclockwise gives (-2,3)."
+      },
+      {
+        "id": "q33",
+        "text": "A photographer zooms in on a subject, increasing its size by a factor of 2. If the original image had coordinates (1,3) and (4,5), what are the new coordinates after zooming?",
+        "options": ["(2,6) and (8,10)", "(3,4) and (6,8)", "(0.5,1.5) and (2,2.5)", "(1,6) and (4,10)"],
+        "correctOptionIndex": 0,
+        "explanation": "Dilating (1,3) and (4,5) by a factor of 2 gives (2,6) and (8,10)."
+      },
+      {
+        "id": "q34",
+        "text": "A face-recognition algorithm applies a transformation where every facial point (x,y) is mapped to (−y,x). What transformation is being applied?",
+        "options": ["90° Counterclockwise Rotation", "90° Clockwise Rotation", "Reflection over x-axis", "Reflection over y-axis"],
+        "correctOptionIndex": 0,
+        "explanation": "Mapping (x,y) to (−y,x) is a 90° counterclockwise rotation."
+      },
+      {
+        "id": "q35",
+        "text": "A glass building is designed so that a pattern at (5,7) is mirrored across the line y=x. What is the new position of the pattern?",
+        "options": ["(7,5)", "(−7,−5)", "(5,−7)", "(−5,7)"],
+        "correctOptionIndex": 0,
+        "explanation": "Reflecting (5,7) across the line y=x gives (7,5)."
+      },
+      {
+        "id": "q36",
+        "text": "The rotation matrix for Earth's daily rotation can be represented as:",
+        "options": ["A11=COS()  A12=-sin A21=sin A22=COS()", "A11=sin()  A12=-sin A21=cos A22=COS()", "A11=-COS()  A12=sin A21=COS A22=sin()", "A11=sin()  A12=sin A21=-cos A22=COS()"],
+        "correctOptionIndex": 0,
+        "explanation": "The rotation matrix for Earth's daily rotation is represented as A11=COS()  A12=-sin A21=sin A22=COS()."
+      },
+      {
+        "id": "q37",
+        "text": "An X-ray image undergoes a transformation where the left side appears as the right and vice versa. Which transformation is applied?",
+        "options": ["Reflection across y-axis", "Rotation by 180°", "Dilation with factor -1", "Translation by (0, -y)"],
+        "correctOptionIndex": 0,
+        "explanation": "Reflection across the y-axis swaps the left and right sides."
+      },
+      {
+        "id": "q38",
+        "text": "A plane is at (100,200) and is moving at (50, -30) km per hour. Where will it be after 2 hours?",
+        "options": ["(200,140)", "(150,170)", "(200,260)", "(120,140)"],
+        "correctOptionIndex": 0,
+        "explanation": "After 2 hours, the plane will have moved 100 km east and 60 km south, so its new coordinates will be (100+100, 200-60) = (200,140)."
+      },
+      {
+        "id": "q39",
+        "text": "A country experiences 20% annual inflation. If a product costs $50 today, what will its price be next year if this trend continues?",
+        "options": ["$55", "$60", "$70", "$75"],
+        "correctOptionIndex": 1,
+        "explanation": "With 20% inflation, the price will increase by 20% of $50, which is $10. So, the new price will be $50 + $10 = $60."
+      }
+    ]
+  }
+  

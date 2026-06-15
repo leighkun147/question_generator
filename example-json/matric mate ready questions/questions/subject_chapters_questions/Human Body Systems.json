@@ -1,0 +1,436 @@
+{
+    "title": "Human Body Systems",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 61,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The job of the Nervous System is:",
+        "options": ["To receive stimulus as sensory input", "Integration of stimulus with reaction", "To trigger action as a motor response or motor output", "All of the above"],
+        "correctOptionIndex": 3,
+        "explanation": "The nervous system is responsible for receiving stimuli, integrating them, and triggering motor responses."
+      },
+      {
+        "id": "q2",
+        "text": "Nerve impulses are picked up by a neuron’s (nerve cell):",
+        "options": ["Dendrites", "Axon", "Neuron cell body", "Synapse", "Neurotransmitter"],
+        "correctOptionIndex": 0,
+        "explanation": "Dendrites are the branched projections of a neuron that act as the cell's primary input zone."
+      },
+      {
+        "id": "q3",
+        "text": "Nerve impulses are carried to another part of the body by a neuron’s (nerve cell):",
+        "options": ["Dendrites", "Axon", "Neuron cell body", "Synapse", "Neurotransmitter"],
+        "correctOptionIndex": 1,
+        "explanation": "The axon is a long, slender projection of a neuron that conducts electrical impulses away from the neuron's cell body."
+      },
+      {
+        "id": "q4",
+        "text": "The chemical messenger between neurons or a neuron and its target muscle is:",
+        "options": ["Dendrites", "Axon", "Neuron cell body", "Synapse", "Neurotransmitter"],
+        "correctOptionIndex": 4,
+        "explanation": "Neurotransmitters are chemicals that transmit signals across a chemical synapse from one neuron to another or from a neuron to a muscle."
+      },
+      {
+        "id": "q5",
+        "text": "The Central Nervous System is made up of the:",
+        "options": ["Brain and spinal cord", "Spinal cord and spinal nerves", "Spinal nerves and cranial nerves", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The Central Nervous System (CNS) consists of the brain and spinal cord."
+      },
+      {
+        "id": "q6",
+        "text": "The Peripheral Nervous System is made up of the:",
+        "options": ["Brain and spinal cord", "Spinal cord and spinal nerves", "Spinal nerves and brain", "All of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "The Peripheral Nervous System (PNS) consists of the spinal cord and spinal nerves."
+      },
+      {
+        "id": "q7",
+        "text": "What is the structural and functional unit of the nervous system?",
+        "options": ["Neuron", "Dendron", "Axon", "Brain"],
+        "correctOptionIndex": 0,
+        "explanation": "The neuron is the structural and functional unit of the nervous system."
+      },
+      {
+        "id": "q8",
+        "text": "Nerve cell does not divide because they do not have ___________",
+        "options": ["Nucleus", "Centrosome", "Golgi body", "Mitochondria"],
+        "correctOptionIndex": 1,
+        "explanation": "Nerve cells do not divide because they lack a centrosome, which is necessary for cell division."
+      },
+      {
+        "id": "q9",
+        "text": "Node of Ranvier is found in __________",
+        "options": ["Muscle bundles", "Dendrites", "Right auricles", "Axon"],
+        "correctOptionIndex": 3,
+        "explanation": "The Node of Ranvier is found in the axon and is a gap between the myelin sheaths."
+      },
+      {
+        "id": "q10",
+        "text": "How many types of neurons are present?",
+        "options": ["2", "1", "3", "4"],
+        "correctOptionIndex": 2,
+        "explanation": "There are three types of neurons: sensory neurons, association neurons, and motor neurons."
+      },
+      {
+        "id": "q11",
+        "text": "Neurotransmission through a synapse is always from _________ to _________",
+        "options": ["Axon, Dendron", "Dendron, Axon", "Brain, spinal cord", "Spinal cord, brain"],
+        "correctOptionIndex": 0,
+        "explanation": "Neurotransmission is the process by which signaling molecules are released by the axon terminal."
+      },
+      {
+        "id": "q12",
+        "text": "Reflex action is controlled by ____________",
+        "options": ["Spinal cord", "ANS", "PNS", "Sympathetic nervous system"],
+        "correctOptionIndex": 0,
+        "explanation": "Reflex action is controlled by the spinal cord."
+      },
+      {
+        "id": "q13",
+        "text": "Connection between axon and dendrite is called _________",
+        "options": ["Synapsis", "Synapse", "Desmosome", "Tight junction"],
+        "correctOptionIndex": 1,
+        "explanation": "A synapse is a structure that permits a neuron to pass an electrical or chemical signal to another neuron."
+      },
+      {
+        "id": "q14",
+        "text": "From where does the formation of a neural tube take place?",
+        "options": ["Ectoderm", "Endoderm", "Mesoderm", "Spinal cord"],
+        "correctOptionIndex": 0,
+        "explanation": "The neural tube is formed from the ectoderm of the embryo."
+      },
+      {
+        "id": "q15",
+        "text": "The anterior end of neural tube becomes ____________",
+        "options": ["Spinal cord", "Brain", "Axon", "Backbone"],
+        "correctOptionIndex": 1,
+        "explanation": "The anterior end of the neural tube becomes the brain."
+      },
+      {
+        "id": "q16",
+        "text": "Neuronal migration is the method by which neurons travel from their origin to their final position.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Neuronal migration is the process by which neurons travel from their origin to their final position in the brain."
+      },
+      {
+        "id": "q17",
+        "text": "Which is not true of glial cells?",
+        "options": ["Neuron support cells", "Retain ability to divide in adults", "Are not able to divide in adults", "Develop from glioblasts"],
+        "correctOptionIndex": 2,
+        "explanation": "Glial cells are support cells for neurons and retain the ability to divide in adults."
+      },
+      {
+        "id": "q18",
+        "text": "How many laminae are present in the grey matter of spinal cord?",
+        "options": ["8", "9", "7", "10"],
+        "correctOptionIndex": 3,
+        "explanation": "There are 10 laminae present in the grey matter of the spinal cord."
+      },
+      {
+        "id": "q19",
+        "text": "The brain and spinal cord together make up ________",
+        "options": ["CNS", "ANS", "PNS", "Reflux actions"],
+        "correctOptionIndex": 0,
+        "explanation": "The brain and spinal cord together make up the Central Nervous System (CNS)."
+      },
+      {
+        "id": "q20",
+        "text": "________ is protected by bony vertebrate, adipose tissue, and spinal meninges and cerebrospinal.",
+        "options": ["Spinal reflexes", "Central canal", "Spinal cord", "Epidural space"],
+        "correctOptionIndex": 2,
+        "explanation": "The spinal cord is protected by bony vertebrae, adipose tissue, and spinal meninges."
+      },
+      {
+        "id": "q21",
+        "text": "________ layer of meninges that is thin and contains many blood vessels and nerves.",
+        "options": ["Ependymal", "Dura mater", "Monosynaptic", "Pia mater"],
+        "correctOptionIndex": 3,
+        "explanation": "The pia mater is the innermost layer of the meninges, containing many blood vessels and nerves."
+      },
+      {
+        "id": "q22",
+        "text": "________ connects right and left sides of the spinal cord.",
+        "options": ["Cerebrospinal fluid barrier", "Spinal nerves", "Gray commissure", "Subarachnoid space"],
+        "correctOptionIndex": 2,
+        "explanation": "The gray commissure connects the right and left sides of the spinal cord."
+      },
+      {
+        "id": "q23",
+        "text": "Membranes that lie between bone and soft tissue ____________",
+        "options": ["Ascending", "Descending", "Reflexes", "Meninges"],
+        "correctOptionIndex": 3,
+        "explanation": "Meninges are protective tissues that lie between bone and soft tissue."
+      },
+      {
+        "id": "q24",
+        "text": "Which part of the human brain has a center for controlling breathing?",
+        "options": ["Cerebrum", "Cerebellum", "Diencephalon", "Medulla oblongata"],
+        "correctOptionIndex": 3,
+        "explanation": "The medulla oblongata has a center for controlling breathing."
+      },
+      {
+        "id": "q25",
+        "text": "Which part of the brain controls intellectual ability?",
+        "options": ["Frontal lobe", "Parietal lobe", "Temporal lobe", "Occipital lobe"],
+        "correctOptionIndex": 0,
+        "explanation": "The frontal lobe controls intellectual ability."
+      },
+      {
+        "id": "q26",
+        "text": "Which part of the brain is concerned with the muscular movement?",
+        "options": ["Cerebellum", "Thalamus", "Temporal lobe of cerebrum", "Occipital lobe"],
+        "correctOptionIndex": 0,
+        "explanation": "The cerebellum is concerned with muscular movement."
+      },
+      {
+        "id": "q27",
+        "text": "In human brain corpus callosum connects ____________",
+        "options": ["Two optic lobes", "Bone and muscle", "Two cerebral hemisphere", "Two lobes of pituitary gland"],
+        "correctOptionIndex": 2,
+        "explanation": "The corpus callosum connects the two cerebral hemispheres."
+      },
+      {
+        "id": "q28",
+        "text": "Broca’s area of speech is present in ___________",
+        "options": ["Two optic lobes", "Frontal lobe", "Parietal lobe", "Temporal lobe"],
+        "correctOptionIndex": 1,
+        "explanation": "Broca’s area is present in the frontal lobe."
+      },
+      {
+        "id": "q29",
+        "text": "Which nerve arises from the olfactory epithelium and functions solely by carrying different impulses for the sense of smell?",
+        "options": ["II optic", "IX glossopharyngeal", "IV trochlear", "I olfactory"],
+        "correctOptionIndex": 3,
+        "explanation": "The olfactory nerve (I) arises from the olfactory epithelium and functions solely by carrying different impulses for the sense of smell."
+      },
+      {
+        "id": "q30",
+        "text": "How many Cranial nerves are present?",
+        "options": ["12", "11", "10", "14"],
+        "correctOptionIndex": 0,
+        "explanation": "There are 12 pairs of cranial nerves."
+      },
+      {
+        "id": "q31",
+        "text": "Which nerve is primarily a motor nerve that directs the eyeballs?",
+        "options": ["Trigeminal V", "Vestibulocochlear VIII", "Trochlear IV", "I olfactory"],
+        "correctOptionIndex": 2,
+        "explanation": "The trochlear nerve (IV) is primarily a motor nerve that directs the eyeballs."
+      },
+      {
+        "id": "q32",
+        "text": "Which of the following nerve innervates the muscles of facial expression?",
+        "options": ["VII Facial", "II Optic", "Vestibulocochlear VIII", "Trigeminal V"],
+        "correctOptionIndex": 0,
+        "explanation": "The facial nerve (VII) innervates the muscles of facial expression."
+      },
+      {
+        "id": "q33",
+        "text": "How many pairs of the spinal nerve are found in human?",
+        "options": ["12", "13", "31", "33"],
+        "correctOptionIndex": 2,
+        "explanation": "There are 31 pairs of spinal nerves in humans."
+      },
+      {
+        "id": "q34",
+        "text": "The spinal formula in man is _______",
+        "options": ["C8 th12 L5 S5 Co1", "C7 th11 L5 S5 Co1", "C8 th12 L5 S4 Co2", "C8 th12 L5 S2 Co4"],
+        "correctOptionIndex": 0,
+        "explanation": "The spinal formula in humans is C8 th12 L5 S5 Co1."
+      },
+      {
+        "id": "q35",
+        "text": "Spinal nerve arises from ___________",
+        "options": ["Dorsal and ventral", "Anterior and ventral", "Ventral and posterior", "Posterior and dorsal"],
+        "correctOptionIndex": 0,
+        "explanation": "Spinal nerves arise from dorsal and ventral roots."
+      },
+      {
+        "id": "q36",
+        "text": "All the spinal nerves are mixed.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "All spinal nerves are mixed, containing both sensory and motor fibers."
+      },
+      {
+        "id": "q37",
+        "text": "Post ganglionic nerve fibers of sympathetic nerve system are ________",
+        "options": ["Adrenergic", "Cholinergic", "Trigeminal", "Astrocytes"],
+        "correctOptionIndex": 0,
+        "explanation": "Post ganglionic nerve fibers of the sympathetic nervous system are adrenergic."
+      },
+      {
+        "id": "q38",
+        "text": "________ response sympathetic nervous system.",
+        "options": ["Rest and restore", "Fight or flight", "Decrease respiratory rate", "Increase respiratory rate"],
+        "correctOptionIndex": 1,
+        "explanation": "The sympathetic nervous system is responsible for the 'fight or flight' response."
+      },
+      {
+        "id": "q39",
+        "text": "Sympathetic nervous system is formed of ___________ parts.",
+        "options": ["2", "3", "4", "5"],
+        "correctOptionIndex": 2,
+        "explanation": "The sympathetic nervous system is formed of 4 parts."
+      },
+      {
+        "id": "q40",
+        "text": "The nature of outflow of Sympathetic nervous system is cranio-sacral outflow.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 1,
+        "explanation": "The nature of outflow of the sympathetic nervous system is thoracico-lumbar outflow."
+      },
+      {
+        "id": "q41",
+        "text": "The receptor absent in tongue is ____________",
+        "options": ["Thermo receptors", "Gustato receptors", "Photo receptors", "Cannot be determined"],
+        "correctOptionIndex": 2,
+        "explanation": "Photo receptors are absent in the tongue."
+      },
+      {
+        "id": "q42",
+        "text": "Which taste bud is present on the lateral sides of the tongue?",
+        "options": ["Salty", "Sweet", "Bitter", "Sour"],
+        "correctOptionIndex": 3,
+        "explanation": "Sour taste buds are present on the lateral sides of the tongue."
+      },
+      {
+        "id": "q43",
+        "text": "How many types of lingual papillae are found lingual papillae?",
+        "options": ["3", "2", "1", "4"],
+        "correctOptionIndex": 0,
+        "explanation": "There are three types of lingual papillae found on the tongue."
+      },
+      {
+        "id": "q44",
+        "text": "Which membrane connects tongue to the bottom of the mouth?",
+        "options": ["Frenulum", "Septum", "Lingual wall", "Barrier reff"],
+        "correctOptionIndex": 0,
+        "explanation": "The frenulum connects the tongue to the bottom of the mouth."
+      },
+      {
+        "id": "q45",
+        "text": "Which receptor is present in the nose?",
+        "options": ["Photo receptors", "Telo receptors", "Olfacto receptors", "Phono receptors"],
+        "correctOptionIndex": 2,
+        "explanation": "Olfacto receptors are present in the nose."
+      },
+      {
+        "id": "q46",
+        "text": "What are the two holes on the nose called?",
+        "options": ["Septum", "Blow holes", "Cartilage", "Nostrils"],
+        "correctOptionIndex": 3,
+        "explanation": "The two holes on the nose are called nostrils."
+      },
+      {
+        "id": "q47",
+        "text": "Bowman’s glands are found in _________",
+        "options": ["Olfactory epithelium", "External auditory canal", "Cortical nephron", "Juxtamedullary"],
+        "correctOptionIndex": 0,
+        "explanation": "Bowman’s glands are found in the olfactory epithelium."
+      },
+      {
+        "id": "q48",
+        "text": "What is behind the nose and connects with the back of the throat?",
+        "options": ["Bone", "Nasal cavity", "Nasal passage", "Hard palate"],
+        "correctOptionIndex": 1,
+        "explanation": "The nasal cavity is behind the nose and connects with the back of the throat."
+      },
+      {
+        "id": "q49",
+        "text": "Olfaction power decreases with age.",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Olfaction power decreases with age due to the reduction in the number of olfactory cells."
+      },
+      {
+        "id": "q50",
+        "text": "Rods and cones are modified _________",
+        "options": ["Multipolar neurons", "Unipolar neurons", "Bipolar neurons", "Cannot be determined"],
+        "correctOptionIndex": 2,
+        "explanation": "Rods and cones are modified bipolar neurons."
+      },
+      {
+        "id": "q51",
+        "text": "Protein found in eye lens is __________",
+        "options": ["Crystalline", "Opsin", "Collagen", "Rhodopsin"],
+        "correctOptionIndex": 3,
+        "explanation": "Rhodopsin is a protein found in the rods of the retina."
+      },
+      {
+        "id": "q52",
+        "text": "What helps to see color?",
+        "options": ["Rods", "Cones", "Lens", "Retina"],
+        "correctOptionIndex": 1,
+        "explanation": "Cones help to see color."
+      },
+      {
+        "id": "q53",
+        "text": "Fovea in the eye is a central depression in the yellowish pigment area called?",
+        "options": ["Macula lutea", "Cornea", "Retina", "Blind spot"],
+        "correctOptionIndex": 0,
+        "explanation": "The fovea is a central depression in the macula lutea."
+      },
+      {
+        "id": "q54",
+        "text": "Which part is a colorful part of the eye?",
+        "options": ["Pupil", "Iris", "Eyeballs", "Cornea"],
+        "correctOptionIndex": 1,
+        "explanation": "The iris is the colorful part of the eye."
+      },
+      {
+        "id": "q55",
+        "text": "Aqueous humour and vitreous humor are divided by ___________",
+        "options": ["Lens", "Iris", "Retina", "Optic nerve"],
+        "correctOptionIndex": 0,
+        "explanation": "The lens divides aqueous humor and vitreous humor."
+      },
+      {
+        "id": "q56",
+        "text": "Internal ear is filled with _________",
+        "options": ["Perilymph", "Endolymph", "Lymph", "Mesolymph"],
+        "correctOptionIndex": 1,
+        "explanation": "The internal ear is filled with endolymph."
+      },
+      {
+        "id": "q57",
+        "text": "Eustachian tube is present between _________",
+        "options": ["Middle ear and larynx", "Outer ear and pharynx", "Middle ear and pharynx", "Inner ear and larynx"],
+        "correctOptionIndex": 2,
+        "explanation": "The Eustachian tube is present between the middle ear and pharynx."
+      },
+      {
+        "id": "q58",
+        "text": "Sequence of ear ossicles from outside to inside is ____________",
+        "options": ["Malleus incus stapes", "Incus stapes malleus", "Stapes incus malleus", "Malleus stapes incus"],
+        "correctOptionIndex": 0,
+        "explanation": "The sequence of ear ossicles from outside to inside is malleus, incus, stapes."
+      },
+      {
+        "id": "q59",
+        "text": "Which of the following is balancing organ?",
+        "options": ["Organ of corti", "Cochlea", "Vestibular region", "Eardrum"],
+        "correctOptionIndex": 2,
+        "explanation": "The vestibular region is responsible for balance."
+      },
+      {
+        "id": "q60",
+        "text": "What separates the outer ear from the middle ear?",
+        "options": ["Auricle", "Ear wall", "Cochlea", "Ear drum"],
+        "correctOptionIndex": 3,
+        "explanation": "The eardrum separates the outer ear from the middle ear."
+      },
+      {
+        "id": "q61",
+        "text": "Which part of the ear takes sound waves and turns them into vibrations?",
+        "options": ["Middle ear", "Ear wall", "Ear canal", "Inner ear"],
+        "correctOptionIndex": 0,
+        "explanation": "The middle ear takes sound waves and turns them into vibrations."
+      }
+    ]
+  }
+  

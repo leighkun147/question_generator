@@ -1,0 +1,191 @@
+{
+    "title": "Probability",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 26,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Suppose the test for HIV is 99% accurate in both directions, and 0.3% of the population is HIV positive. If someone tests positive, what is the probability that they are actually HIV positive?",
+        "options": ["32%", "30%", "3%", "23%"],
+        "correctOptionIndex": 3,
+        "explanation": "Using Bayes' theorem, the probability that someone who tests positive is actually HIV positive is 23%."
+      },
+      {
+        "id": "q2",
+        "text": "Suppose 36% of families own a dog, 30% of families own a cat, and 22% of the families that have a dog also have a cat. A family is chosen at random and found to have a cat. What is the probability that they also own a dog?",
+        "options": ["26.4%", "16.8%", "28.6%", "20.2%"],
+        "correctOptionIndex": 0,
+        "explanation": "Using the formula for conditional probability, P(Dog|Cat) = P(Dog ∩ Cat) / P(Cat) = (0.22 * 0.36) / 0.30 = 26.4%."
+      },
+      {
+        "id": "q3",
+        "text": "Machines I, II, and III produce, respectively, 2%, 1%, and 3% defective items. Out of the total production, machines I, II, and III produce, respectively, 35%, 25%, and 40% of all items. An item is selected at random from the factory. What is the probability that the item selected is defective?",
+        "options": ["0.0661", "0.0215", "0.0721", "0.0825"],
+        "correctOptionIndex": 1,
+        "explanation": "The overall probability of selecting a defective item is P(Defective) = P(Defective|Machine I) * P(Machine I) + P(Defective|Machine II) * P(Machine II) + P(Defective|Machine III) * P(Machine III) = 0.02 * 0.35 + 0.01 * 0.25 + 0.03 * 0.40 = 0.0215."
+      },
+      {
+        "id": "q4",
+        "text": "Given that the item is defective, what is the conditional probability that it was produced by machine III?",
+        "options": ["0.558", "0.317", "0.621", "0.325"],
+        "correctOptionIndex": 0,
+        "explanation": "Using the formula for conditional probability, P(Machine III|Defective) = P(Defective ∩ Machine III) / P(Defective) = (0.03 * 0.40) / 0.0215 = 0.558."
+      },
+      {
+        "id": "q5",
+        "text": "If E and F are two events associated with the same sample space of a random experiment, then P(E|F) is given by:",
+        "options": ["P(E∩F) / P(F), provided P(F) ≠ 0", "P(E∩F) / P(F), provided P(F) = 0", "P(E∩F) / P(F)", "P(E∩F) / P(E)"],
+        "correctOptionIndex": 0,
+        "explanation": "The formula for conditional probability is P(E|F) = P(E∩F) / P(F), provided P(F) ≠ 0."
+      },
+      {
+        "id": "q6",
+        "text": "Let E and F be events of a sample space S of an experiment. If P(S|F) = P(F|F), then the value of P(S|F) is:",
+        "options": ["0", "-1", "1", "2"],
+        "correctOptionIndex": 2,
+        "explanation": "P(S|F) = P(S∩F) / P(F) = P(F) / P(F) = 1."
+      },
+      {
+        "id": "q7",
+        "text": "Given that E and F are events such that P(E) = 0.6, P(F) = 0.3, and P(E∩F) = 0.2, then P(E|F) is:",
+        "options": ["2/3", "1/3", "3/4", "1/4"],
+        "correctOptionIndex": 0,
+        "explanation": "P(E|F) = P(E∩F) / P(F) = 0.2 / 0.3 = 2/3."
+      },
+      {
+        "id": "q8",
+        "text": "Given that E and F are events such that P(E) = 0.5, P(F) = 0.4, and P(E∩F) = 0.3, then what will be the value of P(F|E)?",
+        "options": ["2/5", "3/5", "3/4", "2/4"],
+        "correctOptionIndex": 1,
+        "explanation": "P(F|E) = P(E∩F) / P(E) = 0.3 / 0.5 = 3/5."
+      },
+      {
+        "id": "q9",
+        "text": "Let E and F be events of a sample space S of an experiment. If P(S|F) = P(F|F), then the value of P(F|F) is:",
+        "options": ["0", "-1", "1", "2"],
+        "correctOptionIndex": 2,
+        "explanation": "P(F|F) = P(F∩F) / P(F) = P(F) / P(F) = 1."
+      },
+      {
+        "id": "q10",
+        "text": "If P(A) = 7/11, P(B) = 6/11, and P(A∪B) = 8/11, then P(A|B) is:",
+        "options": ["3/5", "2/3", "1/2", "1"],
+        "correctOptionIndex": 3,
+        "explanation": "P(A∪B) = P(A) + P(B) - P(A∩B) = 8/11 = 7/11 + 6/11 - P(A∩B) => P(A∩B) = 6/11. P(A|B) = P(A∩B) / P(B) = (6/11) / (6/11) = 1."
+      },
+      {
+        "id": "q11",
+        "text": "If P(A) = 1/5 and P(B) = 0, then what will be the value of P(A|B)?",
+        "options": ["0", "1", "Not defined", "1/5"],
+        "correctOptionIndex": 2,
+        "explanation": "P(A|B) = P(A∩B) / P(B). Since P(B) = 0, P(A|B) is not defined."
+      },
+      {
+        "id": "q12",
+        "text": "If P(A) = 5/13, P(B) = 7/13, and P(A∩B) = 3/13, evaluate P(A|B).",
+        "options": ["1/7", "3/7", "3/5", "2/7"],
+        "correctOptionIndex": 1,
+        "explanation": "P(A|B) = P(A∩B) / P(B) = (3/13) / (7/13) = 3/7."
+      },
+      {
+        "id": "q13",
+        "text": "Two events A and B are said to be independent if:",
+        "options": ["P(EF)=P(E+F)", "P(EF)=P(E)", "P(EF)=P(E)P(F)", "P(EF)=P(F)"],
+        "correctOptionIndex": 2,
+        "explanation": "Two events A and B are independent if P(EF) = P(E)P(F)."
+      },
+      {
+        "id": "q14",
+        "text": "Two coins are flipped and all four outcomes are assumed to be equally likely. The events E and F are: E: the first coin gives head, F: the second coin gives tail. Here E and F are:",
+        "options": ["dependent", "mutually exclusive", "equally likely", "independent"],
+        "correctOptionIndex": 3,
+        "explanation": "P(E) = P(Heads on first coin) = 1/2, P(F) = P(Tails on second coin) = 1/2, P(EF) = P(Heads on first coin and Tails on second coin) = 1/4. Since P(EF) = P(E)P(F), E and F are independent."
+      },
+      {
+        "id": "q15",
+        "text": "Three events E, F, G are said to be independent if:",
+        "options": ["P(EFG) = P(E)P(F)P(G)", "P(EF) = P(E)P(F)", "P(EG) = P(E)P(G)", "P(EFG) = P(E)P(F)P(G), P(EF) = P(E)P(F), P(EG) = P(E)P(G), P(FG) = P(F)P(G)"],
+        "correctOptionIndex": 3,
+        "explanation": "Three events E, F, G are independent if P(EFG) = P(E)P(F)P(G), P(EF) = P(E)P(F), P(EG) = P(E)P(G), and P(FG) = P(F)P(G)."
+      },
+      {
+        "id": "q16",
+        "text": "Paul is undecided as to whether to take a French course or a Chemistry course. He estimates that his probability of receiving an A grade would be ½ in a French course and 2/3 in a Chemistry course. If Paul decides to take his decisions based on the flip of a fair coin, what is the probability he gets an A in Chemistry?",
+        "options": ["2/3", "6/8", "3/5", "1/3"],
+        "correctOptionIndex": 3,
+        "explanation": "P(A in Chemistry) = P(Chemistry) * P(A|Chemistry) = 1/2 * 2/3 = 1/3."
+      },
+      {
+        "id": "q17",
+        "text": "Suppose that a new policyholder has an accident within a year of enrolling in a policy. What is the probability that he or she is accident-prone?",
+        "options": ["6/15", "9/13", "6/13", "1"],
+        "correctOptionIndex": 2,
+        "explanation": "P(Accident-prone|Accident) = P(Accident-prone ∩ Accident) / P(Accident) = (0.3 * 0.4) / 0.26 = 6/13."
+      },
+      {
+        "id": "q18",
+        "text": "According to Bayes’s formula P(E)=P(E|F) P(F) + P(E|Fc)P(Fc).",
+        "options": ["True", "False"],
+        "correctOptionIndex": 0,
+        "explanation": "Bayes' theorem states that P(E) = P(E|F)P(F) + P(E|Fc)P(Fc)."
+      },
+      {
+        "id": "q19",
+        "text": "Let the events E and F denote the following events: E: the sum of numbers on two dice is 8, F: the number on the first die is 3. When two fair dice are rolled, then the conditional probability of E given that F has already occurred is given by:",
+        "options": ["P(E)", "P(F|E)", "P(F)", "P(E|F)"],
+        "correctOptionIndex": 3,
+        "explanation": "The conditional probability of E given that F has already occurred is P(E|F)."
+      },
+      {
+        "id": "q20",
+        "text": "For two events E and F, P(E|F)=P(EF)/P(F) holds only if:",
+        "options": ["P(F) ≠ 0", "P(F) ≥ 0", "P(F) > 0", "P(F) ≫ 0"],
+        "correctOptionIndex": 2,
+        "explanation": "The formula for conditional probability P(E|F) = P(EF)/P(F) holds only if P(F) > 0."
+      },
+      {
+        "id": "q21",
+        "text": "A shop sells three types of fruits. Apples have a 5% defect rate, bananas have a 3% defect rate, and oranges have a 2% defect rate. The shop sells 40% apples, 35% bananas, and 25% oranges. What is the overall defect rate for the shop?",
+        "options": ["3.5%", "3.2%", "3%", "4%"],
+        "correctOptionIndex": 0,
+        "explanation": "The overall defect rate is P(Defective) = P(Defective|Apples) * P(Apples) + P(Defective|Bananas) * P(Bananas) + P(Defective|Oranges) * P(Oranges) = 0.05 * 0.40 + 0.03 * 0.35 + 0.02 * 0.25 = 3.5%."
+      },
+      {
+        "id": "q22",
+        "text": "In a factory, 30% of products are made by machine A, 40% by machine B, and 30% by machine C. The defect rates are 2%, 3%, and 5% for machines A, B, and C, respectively. What is the overall defect rate for all products made in the factory?",
+        "options": ["3.4%", "3.6%", "4.1%", "4.5%"],
+        "correctOptionIndex": 1,
+        "explanation": "The overall defect rate is P(Defective) = P(Defective|Machine A) * P(Machine A) + P(Defective|Machine B) * P(Machine B) + P(Defective|Machine C) * P(Machine C) = 0.02 * 0.30 + 0.03 * 0.40 + 0.05 * 0.30 = 3.6%."
+      },
+      {
+        "id": "q23",
+        "text": "In a survey of 1000 families, the probability that a family owns a dog is 0.4, and the probability that a family owns a cat is 0.5. The probability that a family owns both a dog and a cat is 0.2. What is the probability that a randomly selected family owns either a dog or a cat?",
+        "options": ["0.5", "0.7", "0.6", "0.8"],
+        "correctOptionIndex": 1,
+        "explanation": "P(Dog or Cat) = P(Dog) + P(Cat) - P(Dog and Cat) = 0.4 + 0.5 - 0.2 = 0.7."
+      },
+      {
+        "id": "q24",
+        "text": "A company manufactures three types of machines, A, B, and C. The defect rate for each machine is 1%, 3%, and 2%, respectively. The production rates are 40%, 30%, and 30%, respectively. What is the probability that a machine randomly selected from the production line is defective?",
+        "options": ["2.4%", "2.5%", "2.2%", "3%"],
+        "correctOptionIndex": 0,
+        "explanation": "The overall defect rate is P(Defective) = P(Defective|Machine A) * P(Machine A) + P(Defective|Machine B) * P(Machine B) + P(Defective|Machine C) * P(Machine C) = 0.01 * 0.40 + 0.03 * 0.30 + 0.02 * 0.30 = 2.4%."
+      },
+      {
+        "id": "q25",
+        "text": "In a class of 100 students, 60% passed a math exam, and 40% passed a science exam. If 30% passed both exams, what is the probability that a randomly selected student passed at least one exam?",
+        "options": ["0.6", "0.7", "0.8", "0.9"],
+        "correctOptionIndex": 1,
+        "explanation": "P(Math or Science) = P(Math) + P(Science) - P(Math and Science) = 0.6 + 0.4 - 0.3 = 0.7."
+      },
+      {
+        "id": "q26",
+        "text": "A factory produces items at three production lines: Line A, Line B, and Line C. The defect rates for these lines are 4%, 3%, and 5%, respectively. The production rates are 50%, 30%, and 20%, respectively. What is the overall defect rate of the factory?",
+        "options": ["3.8%", "4.1%", "3.5%", "3.2%"],
+        "correctOptionIndex": 0,
+        "explanation": "The overall defect rate is P(Defective) = P(Defective|Line A) * P(Line A) + P(Defective|Line B) * P(Line B) + P(Defective|Line C) * P(Line C) = 0.04 * 0.50 + 0.03 * 0.30 + 0.05 * 0.20 = 3.8%."
+      }
+    ]
+  }
+  

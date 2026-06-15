@@ -1,0 +1,270 @@
+{
+    "title": "People, States and Historical Processes in Ethiopa",
+    "duration": 60,
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is not a Semitic language speaker?",
+        "options": ["Guraghe", "Tigre", "Amhara", "Afar"],
+        "correctOptionIndex": 3,
+        "explanation": "Afar is not a Semitic language speaker; it belongs to the Cushitic language family."
+      },
+      {
+        "id": "q2",
+        "text": "Which Egyptian Queen sent merchant ships to the land of Punt?",
+        "options": ["Nefertit", "Makida", "Hatshepsut", "Gudit"],
+        "correctOptionIndex": 2,
+        "explanation": "Hatshepsut is known for sending expeditions to the land of Punt."
+      },
+      {
+        "id": "q3",
+        "text": "Which statement is incorrect about the Bete-Israel?",
+        "options": [
+          "They were peacefully incorporated into the Christian kingdom",
+          "They staged rebellion against the Christian kingdom",
+          "They lived in self-isolation from the Christian community",
+          "Their religion combined pagan and Christian elements"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Bete-Israel staged rebellions against the Christian kingdom, so the statement about peaceful incorporation is incorrect."
+      },
+      {
+        "id": "q4",
+        "text": "Who was the first Ethiopian Abun?",
+        "options": ["Frumentius", "Paulos", "Teklehaymanot", "Iyasus Mo’a"],
+        "correctOptionIndex": 0,
+        "explanation": "Frumentius is recognized as the first Ethiopian Abun (bishop)."
+      },
+      {
+        "id": "q5",
+        "text": "Which group of saints helped spread Christianity among ordinary people?",
+        "options": ["The Stephenites", "Ewostatians", "The Nine Saints", "The Jesuits"],
+        "correctOptionIndex": 2,
+        "explanation": "The Nine Saints were instrumental in spreading Christianity in Ethiopia."
+      },
+      {
+        "id": "q6",
+        "text": "The Oromos believe in a supreme god known as ______.",
+        "options": ["Waa", "Waqa", "Mukarib", "Abba"],
+        "correctOptionIndex": 1,
+        "explanation": "The Oromos refer to their supreme god as Waqa."
+      },
+      {
+        "id": "q7",
+        "text": "Who was Ezana?",
+        "options": [
+          "Ruling family of the Sultanate of Ifat",
+          "Aksumite king who first accepted Christianity",
+          "Port of Aksum",
+          "Political center of the Zagwe dynasty"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Ezana was the Aksumite king who first accepted Christianity."
+      },
+      {
+        "id": "q8",
+        "text": "What was the significance of King Lalibela?",
+        "options": [
+          "Ruling family of the Sultanate of Shewa",
+          "Political center of the Zagwe dynasty",
+          "Aksumite king who first accepted Christianity",
+          "First historically known state in the Horn of Africa"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "King Lalibela is significant as the political center of the Zagwe dynasty."
+      },
+      {
+        "id": "q9",
+        "text": "Who were the Makhzumite?",
+        "options": [
+          "Ruling family of the Sultanate of Ifat",
+          "Aksumite king who first accepted Christianity",
+          "First locally known state in Ethiopia",
+          "Islam"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The Makhzumite refers to a group associated with Islam."
+      },
+      {
+        "id": "q10",
+        "text": "What is Walasma associated with?",
+        "options": [
+          "Port of Aksum",
+          "Ruling family of the Sultanate of Shewa",
+          "First locally known state in Ethiopia",
+          "Rock-hewn churches"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Walasma is associated with the Port of Aksum."
+      },
+      {
+        "id": "q11",
+        "text": "What was Adulis?",
+        "options": [
+          "Aksumite king who first accepted Christianity",
+          "First historically known state in the Horn of Africa",
+          "Port of Aksum",
+          "Rock-hewn churches"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Adulis was a significant port city of the Aksumite Empire."
+      },
+      {
+        "id": "q12",
+        "text": "Where was Roha located?",
+        "options": [
+          "Ruling family of the Sultanate of Ifat",
+          "Rock-hewn churches",
+          "Political center of the Zagwe dynasty",
+          "Aksumite king who first accepted Christianity"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Roha is known for its rock-hewn churches."
+      },
+      {
+        "id": "q13",
+        "text": "What is the significance of Punt in ancient history?",
+        "options": [
+          "First locally known state in Ethiopia",
+          "First historically known state in the Horn of Africa",
+          "The Prophet Muhammed",
+          "Aksumite king who first accepted Christianity"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Punt is significant as one of the earliest known trading partners of ancient Egypt."
+      },
+      {
+        "id": "q14",
+        "text": "Who was Damat?",
+        "options": [
+          "Ruling family of the Sultanate of Ifat",
+          "First locally known state in Ethiopia",
+          "The Prophet Muhammed",
+          "Ruling family of the Sultanate of Shewa"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Damat is recognized as the first locally known state in Ethiopia."
+      },
+      {
+        "id": "q15",
+        "text": "What is the role of The Prophet Muhammed in the context?",
+        "options": [
+          "Islam",
+          "Aksumite king who first accepted Christianity",
+          "First locally known state in Ethiopia",
+          "Ruling family of the Sultanate of Ifat"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Prophet Muhammed is a central figure in Islam."
+      },
+      {
+        "id": "q16",
+        "text": "How many languages are spoken in Ethiopia?",
+        "options": [
+          "Over 50",
+          "Over 80",
+          "Over 100",
+          "Over 120"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Ethiopia is home to over 80 languages."
+      },
+      {
+        "id": "q17",
+        "text": "Which language in Ethiopia has its own alphabet?",
+        "options": [
+          "Amharic",
+          "Oromo",
+          "Tigrinya",
+          "Somali"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Amharic has its own unique script known as Ge'ez."
+      },
+      {
+        "id": "q18",
+        "text": "What is the main reason for the extinction of languages?",
+        "options": [
+          "Natural disasters",
+          "Political reasons",
+          "Migration and cultural assimilation",
+          "Lack of written records"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Migration and cultural assimilation often lead to the extinction of languages."
+      },
+      {
+        "id": "q19",
+        "text": "Do indigenous religions erect well-defined structures like churches and mosques?",
+        "options": [
+          "Yes, they build permanent structures",
+          "No, they usually worship outdoors or in temporary shelters",
+          "Yes, but only in large towns",
+          "No, they only have shrines"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Indigenous religions typically worship outdoors or in temporary shelters."
+      },
+      {
+        "id": "q20",
+        "text": "What roles do the Qallu and Abba Muda play in Waqefanna religion?",
+        "options": [
+          "Ritual leaders and community counselors",
+          "Teachers of sacred texts",
+          "Healers and community builders",
+          "Political advisors"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Qallu and Abba Muda serve as ritual leaders and community counselors."
+      },
+      {
+        "id": "q21",
+        "text": "What common idea is found in all indigenous religions of Ethiopia?",
+        "options": [
+          "Worship of ancestors",
+          "Belief in multiple gods",
+          "Reverence for nature and spirits",
+          "Monotheistic beliefs"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Reverence for nature and spirits is a common theme in indigenous religions."
+      },
+      {
+        "id": "q 22",
+        "text": "Who was the Christian king who finally subdued the Bete-Israel?",
+        "options": [
+          "King Menelik II",
+          "King Ezana",
+          "King Solomon",
+          "King Amda Seyon"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "King Amda Seyon was the Christian king who subdued the Bete-Israel."
+      },
+      {
+        "id": "q23",
+        "text": "Who was the first person to accept Christianity in Ethiopia?",
+        "options": [
+          "King Kaleb",
+          "King Ezana",
+          "Queen of Sheba",
+          "King Menelik II"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "King Ezana is recognized as the first person to accept Christianity in Ethiopia."
+      },
+      {
+        "id": "q24",
+        "text": "Why did Prophet Mohammed choose Ethiopia as a refuge destination?",
+        "options": [
+          "For its peaceful society",
+          "Because of its geographical location",
+          "Due to the Christian king’s support",
+          "For its economic opportunities"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Prophet Mohammed chose Ethiopia for its peaceful society and the protection it offered to early Muslims."
+      }
+    ]
+  }

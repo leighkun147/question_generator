@@ -1,0 +1,260 @@
+{
+    "title": "Natural Resource and Conflicts over Resource",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 21,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which of the following is not correct about land resources?",
+        "options": [
+          "The imprints of past and present activities of humans form parts of the attributes of the land",
+          "Renewable resources easily replenish themselves under proper use",
+          "Non-renewable resources diminish in size and quality with excessive use",
+          "Land resources like soil are human dirt that has no significant function in the ecosystem"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Soil is a vital component of the ecosystem, providing essential functions such as nutrient cycling and habitat."
+      },
+      {
+        "id": "q2",
+        "text": "Referring to Figure 3.1 (Unit Three of your textbook), where do you observe a large proportion of damaged pasture and croplands?",
+        "options": [
+          "Europe and Australia",
+          "North America",
+          "Africa and Asia",
+          "South America"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Africa and Asia have significant areas of damaged pasture and croplands."
+      },
+      {
+        "id": "q3",
+        "text": "Among the following, which one causes an immediate depletion of forest resources?",
+        "options": [
+          "Tree planting on degraded hill-slopes",
+          "Cutting trees for clearing farmlands",
+          "Wrong government policy",
+          "Population growth"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Cutting trees for clearing farmlands leads to immediate depletion of forest resources."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following land management practices helps to replace lost nutrients from agricultural soils?",
+        "options": [
+          "Addition of irrigation water",
+          "Addition of animal manure",
+          "Construction of drainage ditches",
+          "Construction of wind barriers (shelterbelts)"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Adding animal manure helps to replenish lost nutrients in agricultural soils."
+      },
+      {
+        "id": "q5",
+        "text": "Identify the correct statement:",
+        "options": [
+          "Forests are among the common-pool land resources facing intensive human pressure",
+          "Land resources never include air and water",
+          "River-based institutions are all malfunctioning",
+          "Resource conflict cannot arise from the need for secession"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Forests are indeed common-pool resources that face significant human pressure."
+      },
+      {
+        "id": "q6",
+        "text": "From the following, identify the wrong match:",
+        "options": [
+          "Policy, tree cutting for timber, rugged terrain",
+          "Collection of fuel-wood, forest clearing for farming purposes, forest burning",
+          "Population pressure, policy, conventional tillage",
+          "Conventional tillage, erosive rivers, human culture"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The match is incorrect as policy does not directly relate to rugged terrain."
+      },
+      {
+        "id": "q7",
+        "text": "What are the forms (types) of soil depletion (degradation)?",
+        "options": [
+          "Erosion, Salinization, Acidification, and Compaction",
+          "Fertilization, Irrigation, Aeration, and Drainage",
+          "Biodiversity Increase, Water Retention, Soil Enrichment, and Mulching",
+          "Urbanization, Reforestation, Land Reclamation, and Composting"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Erosion, salinization, acidification, and compaction are recognized forms of soil degradation."
+      },
+      {
+        "id": "q8",
+        "text": "Name 20 transboundary rivers shared by two or more countries in Africa, Asia, Europe, North America, and South America.",
+        "options": [
+          "Nile, Amazon, Danube, Ganges",
+          "Mississippi, Congo, Yangtze, Mekong",
+          "Indus, Volga, Niger, Zambezi",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "All listed rivers are transboundary rivers shared by multiple countries."
+      },
+      {
+        "id": "q9",
+        "text": "What are the relations and contentions existing between Ethiopia, Sudan, and Egypt over the Nile waters?",
+        "options": [
+          "Water sharing agreements and economic cooperation",
+          "Political disputes, hydropower projects, and water rights conflicts",
+          "Military alliances and regional trade agreements",
+          "None of the above"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Nile waters have been a source of political disputes and conflicts over water rights."
+      },
+      {
+        "id": "q10",
+        "text": "Identify regional organizations working on the development and conflict resolution of trans-state waters in Africa, Asia, Europe, North America, and South America.",
+        "options": [
+          "Nile Basin Initiative (NBI), Mekong River Commission (MRC)",
+          "Zambezi River Authority (ZRA), Amazon Cooperation Treaty Organization (ACTO)",
+          "International Commission for the Protection of the Danube River (ICPDR), Great Lakes Commission",
+          "All of the above"
+        ],
+        " correctOptionIndex": 3,
+        "explanation": "All listed organizations work on the development and conflict resolution of transboundary waters."
+      },
+      {
+        "id": "q11",
+        "text": "Does resource scarcity alone cause resource conflict? From availability and scarcity, which one causes conflict among people and nations?",
+        "options": [
+          "Scarcity causes more conflicts than availability",
+          "Availability leads to more disputes due to mismanagement",
+          "Both factors contribute equally to resource conflicts",
+          "Neither scarcity nor availability directly causes conflicts"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Scarcity is often a more significant driver of conflict compared to availability."
+      },
+      {
+        "id": "q12",
+        "text": "Bair-Al-Jabal is part of which basin?",
+        "options": [
+          "Nile Basin",
+          "Amazon Basin",
+          "Ganges Basin",
+          "Mississippi Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Bair-Al-Jabal is located within the Nile Basin."
+      },
+      {
+        "id": "q13",
+        "text": "Inga Falls is part of which basin?",
+        "options": [
+          "Amazon Basin",
+          "Congo Basin",
+          "Danube Basin",
+          "Indus Basin"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Inga Falls is situated in the Congo Basin."
+      },
+      {
+        "id": "q14",
+        "text": "The Bay of Bengal is part of which basin?",
+        "options": [
+          "Ganges Basin",
+          "Nile Basin",
+          "Zambezi Basin",
+          "Yangtze Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Bay of Bengal is associated with the Ganges Basin."
+      },
+      {
+        "id": "q15",
+        "text": "Which river is the largest in the world?",
+        "options": [
+          "Nile River",
+          "Amazon River",
+          "Yangtze River",
+          "Congo River"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The Amazon River is considered the largest river in the world by volume."
+      },
+      {
+        "id": "q16",
+        "text": "The Himalayas are part of which basin?",
+        "options": [
+          "Indus Basin",
+          "Zambezi Basin",
+          "Amazon Basin",
+          "Mississippi Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Himalayas are primarily associated with the Indus Basin."
+      },
+      {
+        "id": "q17",
+        "text": "Victoria Falls is part of which basin?",
+        "options": [
+          "Zambezi Basin",
+          "Mekong Basin",
+          "Nile Basin",
+          "Danube Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Victoria Falls is located in the Zambezi Basin."
+      },
+      {
+        "id": "q18",
+        "text": "The Andes Mountains are part of which basin?",
+        "options": [
+          "Amazon Basin",
+          "Nile Basin",
+          "Indus Basin",
+          "Mississippi Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Andes Mountains are primarily associated with the Amazon Basin."
+      },
+      {
+        "id": "q19",
+        "text": "GERD (Grand Ethiopian Renaissance Dam) is located in which basin?",
+        "options": [
+          "Nile Basin",
+          "Indus Basin",
+          "Amazon Basin",
+          "Mekong Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Grand Ethiopian Renaissance Dam is situated in the Nile Basin."
+      },
+      {
+        "id": "q20",
+        "text": "ZRA (Zambezi River Authority) is associated with which basin?",
+        "options": [
+          "Zambezi Basin",
+          "Congo Basin",
+          "Ganges Basin",
+          "Amazon Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Zambezi River Authority is associated with the Zambezi Basin."
+      },
+      {
+        "id": "q21",
+        "text": "NBI is associated with which basin?",
+        "options": [
+          "Nile Basin",
+          "Danube Basin",
+          "Mekong Basin",
+          "Indus Basin"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Nile Basin Initiative is focused on the Nile Basin."
+      }
+    ]
+  }

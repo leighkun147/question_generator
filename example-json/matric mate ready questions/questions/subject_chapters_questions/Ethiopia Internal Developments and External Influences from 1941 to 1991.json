@@ -1,0 +1,142 @@
+{
+    "title": "Ethiopia Internal Developments and External",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 18,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The radio station in Eritrea was renamed Kagnew to commemorate the Ethiopian Battalion that fought on the American side during:",
+        "options": ["World War I", "World War II", "The Korean War", "The Vietnam War"],
+        "correctOptionIndex": 2,
+        "explanation": "The radio station in Eritrea was renamed Kagnew to commemorate the Ethiopian Battalion that fought on the American side during the Korean War."
+      },
+      {
+        "id": "q2",
+        "text": "The UN General Assembly, through its resolution called '______________', adopted the federation of Eritrea with Ethiopia on 2 December 1950.",
+        "options": ["Resolution 181", "Resolution 290", "Resolution 390A(V)", "Resolution 405"],
+        "correctOptionIndex": 1,
+        "explanation": "The UN General Assembly, through its resolution called Resolution 290, adopted the federation of Eritrea with Ethiopia on 2 December 1950."
+      },
+      {
+        "id": "q3",
+        "text": "The type of land tenure system in which owners collected tribute from the peasantry and also exacted labor service as payment in kind from the peasants was:",
+        "options": ["Gult system", "Rist system", "Feudal system", "Serfdom"],
+        "correctOptionIndex": 0,
+        "explanation": "The Gult system is a type of land tenure system in which owners collected tribute from the peasantry and also exacted labor service as payment in kind from the peasants."
+      },
+      {
+        "id": "q4",
+        "text": "Since the late 19th century, ___ has become one of Ethiopia’s more important cash crops.",
+        "options": ["Wheat", "Coffee", "Maize", "Cotton"],
+        "correctOptionIndex": 1,
+        "explanation": "Since the late 19th century, coffee has become one of Ethiopia’s more important cash crops."
+      },
+      {
+        "id": "q5",
+        "text": "In the post-liberation period, the imperial government developed a gold mine which provided the government with nearly one-fifth of its total revenue:",
+        "options": ["Lege Dembi", "Adola", "Gambella", "Tulu Kapi"],
+        "correctOptionIndex": 0,
+        "explanation": "In the post-liberation period, the imperial government developed the Lege Dembi gold mine which provided the government with nearly one-fifth of its total revenue."
+      },
+      {
+        "id": "q6",
+        "text": "The largest of the administrative units after the emperor had revised the administrative divisions were:",
+        "options": ["Woreda", "Awraja", "Kebele", "Teklay Gizat"],
+        "correctOptionIndex": 1,
+        "explanation": "The largest of the administrative units after the emperor had revised the administrative divisions were Awraja."
+      },
+      {
+        "id": "q7",
+        "text": "The prime minister of Ethiopia between 1943 to 1957 was:",
+        "options": ["Endelkachew Makonnen", "Aklilu Habte Wold", "Mikael Imru", "Ras Abebe Aregai"],
+        "correctOptionIndex": 1,
+        "explanation": "The prime minister of Ethiopia between 1943 to 1957 was Aklilu Habte Wold."
+      },
+      {
+        "id": "q8",
+        "text": "The Bale peasant rebellion began in _________ district in 1963.",
+        "options": ["Dodola", "Goba", "Dallo Mana", "Ginir"],
+        "correctOptionIndex": 0,
+        "explanation": "The Bale peasant rebellion began in Dodola district in 1963."
+      },
+      {
+        "id": "q9",
+        "text": "In February 1965, students gathered outside the parliament building to demonstrate against the feudal land tenure system under the slogan of:",
+        "options": ["Land to the Tiller!", "Justice for Peasants!", "Freedom from Oppression!", "End Feudalism Now!"],
+        "correctOptionIndex": 0,
+        "explanation": "In February 1965, students gathered outside the parliament building to demonstrate against the feudal land tenure system under the slogan of 'Land to the Tiller!'."
+      },
+      {
+        "id": "q10",
+        "text": "The summary execution of 52 officials of the old regime and about half a dozen leaders of the military units who had opposed the Derg, known as the sixty, on 23 November 1974 is called:",
+        "options": ["The Addis Ababa Massacre", "The Red Terror", "The Mass Execution", "The November Massacre"],
+        "correctOptionIndex": 3,
+        "explanation": "The summary execution of 52 officials of the old regime and about half a dozen leaders of the military units who had opposed the Derg, known as the sixty, on 23 November 1974 is called The November Massacre."
+      },
+      {
+        "id": "q11",
+        "text": "What was the British plan for the partition of Ethiopia?",
+        "options": ["To divide Ethiopia among European powers", "To unite Ethiopia with Eritrea and Somalia", "To split Ethiopia into separate regions based on ethnic groups", "To incorporate parts of Ethiopia into neighboring British-controlled territories"],
+        "correctOptionIndex": 0,
+        "explanation": "The British plan for the partition of Ethiopia was to divide Ethiopia among European powers."
+      },
+      {
+        "id": "q12",
+        "text": "How did the Americans influence and shape the Ethiopian education system?",
+        "options": ["By promoting traditional Ethiopian education", "By introducing a curriculum modeled after the US system", "By discouraging higher education in Ethiopia", "By implementing Soviet-style technical schools"],
+        "correctOptionIndex": 1,
+        "explanation": "The Americans influenced and shaped the Ethiopian education system by introducing a curriculum modeled after the US system."
+      },
+      {
+        "id": "q13",
+        "text": "What were the major classifications of rural land according to its productivity?",
+        "options": ["Highland and Lowland", "Agricultural and Pastoral", "Fertile, Semi-fertile, and Arid", "Communal, Private, and State-owned"],
+        "correctOptionIndex": 2,
+        "explanation": "The major classifications of rural land according to its productivity were Fertile, Semi-fertile, and Arid."
+      },
+      {
+        "id": "q14",
+        "text": "What were the major factors hindering Ethiopia’s development planning during the imperial regime?",
+        "options": ["Corruption and lack of foreign aid", "Poor infrastructure and resistance from landowners", "Frequent foreign invasions", "Lack of natural resources"],
+        "correctOptionIndex": 1,
+        "explanation": "The major factors hindering Ethiopia’s development planning during the imperial regime were poor infrastructure and resistance from landowners."
+      },
+      {
+        "id": "q15",
+        "text": "State the two suggested reasons why the aging emperor increasingly left domestic issues in the care of his Prime Minister, Aklilu Habte Wold, and turned his attention to foreign affairs.",
+        "options": ["Declining health and disinterest in politics", "Political instability and external pressures", "His confidence in Aklilu and desire to strengthen Ethiopia’s international presence", "Fear of internal rebellion and military threats"],
+        "correctOptionIndex": 0,
+        "explanation": "The two suggested reasons why the aging emperor increasingly left domestic issues in the care of his Prime Minister, Aklilu Habte Wold, and turned his attention to foreign affairs were declining health and disinterest in politics."
+      },
+      {
+        "id": "q16",
+        "text": "What was the proclaimed intent of the 1960 coup leaders?",
+        "options": ["To overthrow the emperor and establish democracy", "To introduce socialism", "To modernize Ethiopia and introduce reforms", "To replace the monarchy with military rule"],
+        "correctOptionIndex": 2,
+        "explanation": "The proclaimed intent of the 1960 coup leaders was to modernize Ethiopia and introduce reforms."
+      },
+      {
+        "id": "q17",
+        "text": "What was the grave mistake of the 1960 coup’s leaders?",
+        "options": ["They failed to capture the emperor", "They did not gain support from the military", "They underestimated public opposition", "They did not plan a transition government"],
+        "correctOptionIndex": 0,
+        "explanation": "The grave mistake of the 1960 coup’s leaders was that they failed to capture the emperor."
+      },
+      {
+        "id": "q18",
+        "text": "The crucial factors that transformed the Ethiopian student movement from one of relative passivity to one of active opposition.",
+        "options": ["Government oppression and foreign influence", "Economic crisis and land reform debates", "Influence from international socialist movements", "Education reforms and media exposure"],
+        "correctOptionIndex": 1,
+        "explanation": "The crucial factors that transformed the Ethiopian student movement from one of relative passivity to one of active opposition were economic crisis and land reform debates."
+      },
+      {
+        "id": "q19",
+        "text": "What was the global change that affected Mengistu’s regime at the end of the 1980s?",
+        "options": ["The collapse of the Soviet Union", "Increased US support for Ethiopia", "Economic prosperity in Ethiopia", "Strengthening of the Derg regime"],
+        "correctOptionIndex": 0,
+        "explanation": "The global change that affected Mengistu’s regime at the end of the 1980s was the collapse of the Soviet Union."
+      }
+    ]
+  }
+  

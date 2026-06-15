@@ -1,0 +1,1209 @@
+{
+    "title": "English Proficiency Quiz",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 100,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Arrange the words to form a correct sentence: 'Covid /some /doesn’t/think/exist/people'",
+        "options": [
+          "A. People think some covid doesn’t exist.",
+          "B. Some people doesn’t think covid exist.",
+          "C. Some doesn’t think covid people exist.",
+          "D. Some people think covid doesn’t exist."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'Some people think covid doesn’t exist.'"
+      },
+      {
+        "id": "q2",
+        "text": "Arrange the words to form a correct sentence: 'rather/than/die/would/marry/I/you'",
+        "options": [
+          "A. I die you would rather than marry.",
+          "B. I would rather die than marry you.",
+          "C. I would rather marry than die you.",
+          "D. Marry I would rather die than you."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'I would rather die than marry you.'"
+      },
+      {
+        "id": "q3",
+        "text": "Arrange the words to form a correct sentence: 'up/is/something/to/she'",
+        "options": [
+          "A. She is up to something.",
+          "B. She is up something to.",
+          "C. Something she is up to.",
+          "D. She up to something is."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'She is up to something.'"
+      },
+      {
+        "id": "q4",
+        "text": "Arrange the words to form a correct sentence: 'pass/I/should/think/I'",
+        "options": [
+          "A. I pass I think I should.",
+          "B. I think I should pass.",
+          "C. Pass I think I should.",
+          "D. I pass think I should."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'I think I should pass.'"
+      },
+      {
+        "id": "q5",
+        "text": "Arrange the words to form a correct sentence: 'competition/but for/laziness/ her /would /she/ win/ the'",
+        "options": [
+          "A. She would win the competition but for her laziness.",
+          "B. But for the competition she would win her laziness.",
+          "C. She would win the competition but for her laziness.",
+          "D. But for her laziness she would win the competition."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'She would win the competition but for her laziness.'"
+      },
+      {
+        "id": "q6",
+        "text": "Arrange the words to form a correct sentence: 'the young honest person teacher is an'",
+        "options": [
+          "A. An honest person is the young teacher.",
+          "B. The young teacher is an honest person.",
+          "C. Young teacher is an honest the person.",
+          "D. The young an honest teacher is person."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'The young teacher is an honest person.'"
+      },
+      {
+        "id": "q7",
+        "text": "Arrange the words to form a correct sentence: 'playing feel is a waste of we time that'",
+        "options": [
+          "A. We feel that playing is a waste of time.",
+          "B. That we feel a waste of time.",
+          "C. Playing is a waste of time that feel we.",
+          "D. Time that is a waste of playing we feel."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'We feel that playing is a waste of time.'"
+      },
+      {
+        "id": "q8",
+        "text": "Arrange the words to form a correct sentence: 'had traveled far was tired and the old man'",
+        "options": [
+          "A. The old man was traveled and had tired.",
+          "B. The old man was tired and had traveled far.",
+          "C. The old man had tired and was traveled far.",
+          "D. The old man had traveled far and was tired."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'The old man had traveled far and was tired.'"
+      },
+      {
+        "id": "q9",
+        "text": "Arrange the words to form a correct sentence: 'only has he one in book written years the five last'",
+        "options": [
+          "A. He only has written in the last five years one book.",
+          "B. He has written only one book in the last five years.",
+          "C. He has written book in the last five years one only.",
+          "D. Only one book in the last five years he has written."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'He has written only one book in the last five years.'"
+      },
+      {
+        "id": "q10",
+        "text": "Arrange the words to form a correct sentence: 'The students asked if their homework had done the teacher they'",
+        "options": [
+          "A. The students had done their homework if the teacher asked.",
+          "B. The students asked the teacher if they had done their homework.",
+          "C. If the teacher asked the students, they had done their homework.",
+          "D. The teacher asked the students if they had done their homework."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'The students asked the teacher if they had done their homework.'"
+      },
+      {
+        "id": "q11",
+        "text": "Choose the correct synonym for the given word: 'The world has become small and a country can no longer live in isolation.'",
+        "options": [
+          "A. Agreement",
+          "B. Dispute",
+          "C. Solitude",
+          "D. Harmony"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct synonym for 'isolation' is 'solitude.'"
+      },
+      {
+        "id": "q12",
+        "text": "Choose the correct synonym for the given word: 'In most advanced countries the legal apparatus for controlling crimes are many and highly specialized.'",
+        "options": [
+          "A. Machineries",
+          "B. Departments",
+          "C. Authorities",
+          "D. Ministries"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct synonym for 'apparatus' is 'machineries.'"
+      },
+      {
+        "id": "q13",
+        "text": "Choose the correct synonym for the given word: 'They were ecstatic at the birth of their baby. They couldn't stop smiling for days.'",
+        "options": [
+          "A. Nervous",
+          "B. Unhappy",
+          "C. Excited",
+          "D. Relieved"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct synonym for 'ecstatic' is 'excited.'"
+      },
+      {
+        "id": "q14",
+        "text": "Choose the correct synonym for the given word: 'It has been an extremely brutal summer with very hot temperatures.'",
+        "options": [
+          "A. Harsh",
+          "B. Windy",
+          "C. Gentle",
+          "D. Pleasant"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct synonym for 'brutal' is 'harsh.'"
+      },
+      {
+        "id": "q15",
+        "text": "Choose the correct synonym for the given word: 'I was furious when I found out my friend hadn't told me the truth.'",
+        "options": [
+          "A. Afraid",
+          "B. Happy",
+          "C. Very angry",
+          "D. Brave"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct synonym for 'furious' is 'very angry.'"
+      },
+      {
+        "id": "q16",
+        "text": "Arrange the sentences in the correct order: 'A. Somewhere in the 90s, women were encouraged to join the office cadre in the Indian Army, which can be considered a major breakthrough in women’s empowerment. B. Though workplace evils such as harassment and gender bias continue to create obstacles, today’s working woman does not fear to voice her opinion or seek resolution with calculated sensibility. C. Kalpana Chawla and Sunita Williams marked the foray of Indian women into space. D. Other unconventional careers, which have opened their doors to the Indian woman, include pilots, cab drivers, and bus conductors.'",
+        "options": [
+          "A. CDAB",
+          "B. BCDA",
+          "C. CBAD",
+          "D. ACDB"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct order is 'CBAD'."
+      },
+      {
+        "id": "q17",
+        "text": "Arrange the sentences in the correct order: 'A. The strength of a company’s ethical culture lies in the extent to which the organization makes doing the right thing a priority. B. Hence, it is imperative to continually share expectations and policies to create a clear understanding of acceptable and unacceptable behaviour at the workplace. C. This creates a culture where employees independently behave in an ethical manner. D. And, if a zero-tolerance policy towards unethical practices is adhered to, the myth of nice guys finishing last will be shattered.'",
+        "options": [
+          "A. ACDB",
+          "B. ABCD",
+          "C. ADCB",
+          "D. ADBC"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct order is 'ABCD'."
+      },
+      {
+        "id": "q18",
+        "text": "Arrange the sentences in the correct order: 'a. Speaking in English every day is also proven effective. b. Another way is watching English movies and TV shows, particularly with English subtitles. c. Reading articles in books, newspapers, and magazines is just among the helpful ways. d. There are many ways to improve and develop English proficiency.'",
+        "options": [
+          "A. dcba",
+          "B. dacb",
+          "C. dabc",
+          "D. dcab"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct order is 'dabc'."
+      },
+      {
+        "id": "q19",
+        "text": "Arrange the sentences in the correct order: 'a. One effective way is to diversify his funds into different investments like real estate, stocks, and money instruments like bonds and trust funds. b. So, it is always best to expand money into different investment wheels. c. A wise investor must not put all his eggs in one basket. d. He should always consider the risks involved in investing his money.'",
+        "options": [
+          "A. cbad",
+          "B. cdab",
+          "C. cbda",
+          "D. cdba"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct order is 'cdab'."
+      },
+      {
+        "id": "q20",
+        "text": "Arrange the sentences in the correct order: 'a. They fled to the higher ground. b. Soon the floods retired and the villagers were able to return. c. The river overflowed its banks. d. The rain fell steadily for several days. e. The terrified villagers abandoned their homes.'",
+        "options": [
+          "A. cebad",
+          "B. debca",
+          "C. dceab",
+          "D. edabc"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct order is 'dceab'."
+      },
+      {
+        "id": "q21",
+        "text": "Choose the correct synonym for the given word: 'Some pictures of the Loch Ness monster were not real and proved to be hoaxes.'",
+        "options": [
+          "A. gifts",
+          "B. tricks",
+          "C. real",
+          "D. evidence"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct synonym for 'hoaxes' is 'tricks.'"
+      },
+      {
+        "id": "q22",
+        "text": "Choose the correct synonym for the given word: 'The police are trying to trace the prisoners that have escaped the prison.'",
+        "options": [
+          "A. locate",
+          "B. stop",
+          "C. punish",
+          "D. shoot"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct synonym for 'trace' is 'locate.'"
+      },
+      {
+        "id": "q23",
+        "text": "Choose the correct synonym for the given word: 'Let us round up our discussion for today.'",
+        "options": [
+          "A. conclude",
+          "B. reconsider",
+          "C. paraphrase",
+          "D. examine in detail"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct synonym for 'round up' is 'conclude.'"
+      },
+      {
+        "id": "q24",
+        "text": "Choose the correct synonym for the given word: 'The inspector arrived out of the blue.'",
+        "options": [
+          "A. according to schedule",
+          "B. punctually",
+          "C. without prior notice",
+          "D. long overdue"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct synonym for 'out of the blue' is 'without prior notice.'"
+      },
+      {
+        "id": "q25",
+        "text": "Choose the correct synonym for the given word: 'The opposition party dismissed the report as whitewash.'",
+        "options": [
+          "A. cover-up",
+          "B. groundless",
+          "C. opportunistic",
+          "D. trivial"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct synonym for 'whitewash' is 'cover-up.'"
+      },
+      {
+        "id": "q26",
+        "text": "Choose the correct sentence: 'Tewodros turned off the light, then he went to bed.'",
+        "options": [
+          "A. Before Tewodros went to bed, he had turned off the light.",
+          "B. Before Tewodros turned off the light, he had gone to bed.",
+          "C. After Tewodros had gone to bed, he turned off the light.",
+          "D. Tewodros turned off the light as soon as he had gone to bed."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'Before Tewodros went to bed, he had turned off the light.'"
+      },
+      {
+        "id": "q27",
+        "text": "Choose the correct sentence: 'You should get some professional advice if you're thinking about changing the system radically.'",
+        "options": [
+          "A. My professional advice to you is to avoid any major changes in the system.",
+          "B. Don't make any radical changes in the scheme; that's my advice to you.",
+          "C. If you're considering major alterations in procedures, I suggest you consult an expert.",
+          "D. It would be very unprofessional behavior if you were to make any major changes in the system."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'If you're considering major alterations in procedures, I suggest you consult an expert.'"
+      },
+      {
+        "id": "q28",
+        "text": "Choose the correct sentence: 'We must remember what happened in the past so that it will never happen again.'",
+        "options": [
+          "A. If we could remember the past, it would not happen again.",
+          "B. Since we all tend to forget what happened in the past, we do the same mistakes again.",
+          "C. We couldn't remember what happened in the past, so we did it again.",
+          "D. In order not to repeat the past, we should certainly not forget what happened then."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'In order not to repeat the past, we should certainly not forget what happened then.'"
+      },
+      {
+        "id": "q29",
+        "text": "Choose the correct sentence: 'When she got her test back, she was so disappointed that she threw it away.'",
+        "options": [
+          "A. searched",
+          "B. poured",
+          "C. roared",
+          "D. tossed"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'When she got her test back, she was so disappointed that she tossed it away.'"
+      },
+      {
+        "id": "q30",
+        "text": "Choose the correct sentence: 'People like that company. This is because all the employees strive to make the customers feel right.'",
+        "options": [
+          "A. complain",
+          "B. try",
+          "C. fail",
+          "D. clean"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'People like that company. This is because all the employees try to make the customers feel right.'"
+      },
+      {
+        "id": "q31",
+        "text": "Choose the correct sentence: 'He couldn't secure good marks as he was not a ponderous student.'",
+        "options": [
+          "A. sharp-minded",
+          "B. studious",
+          "C. laborious",
+          "D. intelligent"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'He couldn't secure good marks as he was not a studious student.'"
+      },
+      {
+        "id": "q32",
+        "text": "Choose the correct sentence: 'The coming decades will likely see more intense clustering of jobs, innovation, and productivity in bigger cities.'",
+        "options": [
+          "A. forceful",
+          "B. concentrated",
+          "C. energetic",
+          "D. passionate"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'The coming decades will likely see more intense concentration of jobs, innovation, and productivity in bigger cities.'"
+      },
+      {
+        "id": "q33",
+        "text": "Choose the correct sentence: 'The robbers looked through the whole house for money.'",
+        "options": [
+          "A. searched",
+          "B. glanced",
+          "C. hunted",
+          "D. sobbed"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'The robbers searched the whole house for money.'"
+      },
+      {
+        "id": "q34",
+        "text": "Choose the correct sentence: 'To deal with frustrated and disappointed customers, you need an affable manager.'",
+        "options": [
+          "A. smart",
+          "B. witty",
+          "C. sharp",
+          "D. friendly"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'To deal with frustrated and disappointed customers, you need a friendly manager.'"
+      },
+      {
+        "id": "q35",
+        "text": "Choose the correct sentence: 'He was sacked from his job for being caught red-handed stealing a confidential document.'",
+        "options": [
+          "A. released",
+          "B. sacked",
+          "C. promoted",
+          "D. defamed"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'He was sacked from his job for being caught red-handed stealing a confidential document.'"
+      },
+      {
+        "id": "q36",
+        "text": "Choose the correct sentence: 'We heard the bomb go off last night.'",
+        "options": [
+          "A. go on",
+          "B. go over",
+          "C. go off",
+          "D. go without"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'We heard the bomb go off last night.'"
+      },
+      {
+        "id": "q37",
+        "text": "Choose the correct sentence: 'She dropped out of school.'",
+        "options": [
+          "A. dropped out",
+          "B. dropped in",
+          "C. go out of",
+          "D. checked out"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'She dropped out of school.'"
+      },
+      {
+        "id": "q38",
+        "text": "Choose the correct sentence: 'The criminal made a statement to the police last week.'",
+        "options": [
+          "A. judgment",
+          "B. imprisonment",
+          "C. statement",
+          "D. triumph"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'The criminal made a statement to the police last week.'"
+      },
+      {
+        "id": "q39",
+        "text": "Choose the correct sentence: 'A new custom duty was imposed on the imported textiles.'",
+        "options": [
+          "A. exposed",
+          "B. imposed",
+          "C. disposed",
+          "D. transposed"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'A new custom duty was imposed on the imported textiles.'"
+      },
+      {
+        "id": "q40",
+        "text": "Choose the correct sentence: 'She usually wakes up at dawn and goes to bed late at night.'",
+        "options": [
+          "A. dusk",
+          "B. dawn",
+          "C. night",
+          "D. midnight"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'She usually wakes up at dawn and goes to bed late at night.'"
+      },
+      {
+        "id": "q41",
+        "text": "Choose the correct sentence: 'All my clothes are worn out and I need a new one.'",
+        "options": [
+          "A. carried out",
+          "B. set out",
+          "C. dropped out",
+          "D. worn out"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'All my clothes are worn out and I need a new one.'"
+      },
+      {
+        "id": "q42",
+        "text": "Choose the correct sentence: 'Take the same route as him, and you will end up in Addis.'",
+        "options": [
+          "A. root",
+          "B. route",
+          "C. rout",
+          "D. routine"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Take the same route as him, and you will end up in Addis.'"
+      },
+      {
+        "id": "q43",
+        "text": "Choose the correct sentence: 'Aging research has advanced dramatically in the last several years, with much now known of the biochemical and genetic components of aging.'",
+        "options": [
+          "A. volunteered",
+          "B. rejected",
+          "C. prevented",
+          "D. advanced"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct sentence is 'Aging research has advanced dramatically in the last several years, with much now known of the biochemical and genetic components of aging.'"
+      },
+      {
+        "id": "q44",
+        "text": "Choose the correct sentence: 'For any healthy business, there comes a point when the owners must decide to take the risk of a new growth strategy.'",
+        "options": [
+          "A. conscience",
+          "B. risk",
+          "C. immunity",
+          "D. misunderstanding"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'For any healthy business, there comes a point when the owners must decide to take the risk of a new growth strategy.'"
+      },
+      {
+        "id": "q45",
+        "text": "Choose the correct sentence: 'It is unlikely that their team will beat us.'",
+        "options": [
+          "A. We don’t like to be beaten by their team.",
+          "B. Their team is expected to win.",
+          "C. Their team is not expected to win.",
+          "D. Their team would like to beat us."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct sentence is 'Their team is not expected to win.'"
+      },
+      {
+        "id": "q46",
+        "text": "Choose the correct sentence: 'She is expecting another child and hopes it will be a boy.'",
+        "options": [
+          "A. She is pregnant and would prefer a boy to a girl.",
+          "B. She is waiting for her son.",
+          "C. She is waiting for another child who may be a boy.",
+          "D. She suspects that another child, a boy, will come to her."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct sentence is 'She is pregnant and would prefer a boy to a girl.'"
+      },
+      {
+        "id": "q47",
+        "text": "Choose the correct sentence: 'I will mail the books in plenty of time for them to reach you before the examination.'",
+        "options": [
+          "A. I have plenty of time to mail the books.",
+          "B. The books will be mailed well in advance before the examination.",
+          "C. It will take a long time for the books to reach you.",
+          "D. The books will reach you just before you sit for the examination."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'The books will be mailed well in advance before the examination.'"
+      },
+      {
+        "id": "q48",
+        "text": "Choose the correct sentence: 'What he had told me proved false.'",
+        "options": [
+          "A. I had no proof to justify whether what he told me was correct or incorrect.",
+          "B. What he had told me turned out to be false.",
+          "C. He was aware that what he gave me was wrong information.",
+          "D. He unknowingly gave me wrong information."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'What he had told me turned out to be false.'"
+      },
+      {
+        "id": "q49",
+        "text": "Choose the correct sentence: 'Hot weather does not suit me.'",
+        "options": [
+          "A. I easily disagree with people during hot seasons.",
+          "B. Hot weather does not suit me.",
+          "C. I don’t dislike hot weather.",
+          "D. Hot weather does not upset me."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct sentence is 'Hot weather does not suit me.'"
+      },
+      {
+        "id": "q50",
+        "text": "Choose the correct response: 'Abenezer: I suggest that we raise some money for famine victims. Emmanuel: ________________'",
+        "options": [
+          "A. Drought is a periodic phenomenon.",
+          "B. Has anybody been displaced?",
+          "C. That is a noble idea.",
+          "D. Who suffers like children?"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct response is 'That is a noble idea.'"
+      },
+      {
+        "id": "q51",
+        "text": "Choose the correct response: 'Dave: I am finished with my girlfriend. Ermiyas: ________________'",
+        "options": [
+          "A. Having a girl is not a great idea in the very first place.",
+          "B. I’d rather you talk to her one more time.",
+          "C. I’m meeting mine this afternoon.",
+          "D. I wonder how you came together this long."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'I’d rather you talk to her one more time.'"
+      },
+      {
+        "id": "q52",
+        "text": "Choose the correct response: 'Caller: May I speak to Ato Tesema, please? Secretary: ________________'",
+        "options": [
+          "A. He is not in at the moment. Would you like to leave a message?",
+          "B. He’s busy right now. You shouldn’t have called.",
+          "C. Speaking. Hold on, please.",
+          "D. I am sorry. You got the wrong number."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'He is not in at the moment. Would you like to leave a message?'"
+      },
+      {
+        "id": "q53",
+        "text": "Choose the correct response: 'Jerry: Using social media has a more damaging side than a useful one. Hawi: ________________'",
+        "options": [
+          "A. I can’t agree less. It turned me into a useless person myself.",
+          "B. I can’t agree more. I haven’t seen anyone benefiting from it.",
+          "C. I agree up to a point. It is totally a waste of time.",
+          "D. I agree. It helps you improve your social interaction."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'I can’t agree more. I haven’t seen anyone benefiting from it.'"
+      },
+      {
+        "id": "q54",
+        "text": "Choose the correct response: 'Kalkidan: Are you revising for the Entrance Exam? Mekdes: Yes, I am. ________________'",
+        "options": [
+          "A. Speaking of the Entrance Exam, have you heard that it is postponed for next month?",
+          "B. As I was saying, it’s postponed for next month.",
+          "C. As far as I am concerned, it is postponed for next month. Have you heard?",
+          "D. What about you? You have been studying hard, haven’t you?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'Speaking of the Entrance Exam, have you heard that it is postponed for next month?'"
+      },
+      {
+        "id": "q55",
+        "text": "Choose the correct response: 'Mary: Yared ran over a poor old man as he was driving back home yesterday. Bethelhem: ________________'",
+        "options": [
+          "A. No wonder he did that; he always drives drunk.",
+          "B. That is terrible news; I am sorry for him.",
+          "C. I never knew he actually could drive.",
+          "D. Is he going to be imprisoned then?"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'That is terrible news; I am sorry for him.'"
+      },
+      {
+        "id": "q56",
+        "text": "Choose the correct response: 'Lidya: What do you do in your spare time? Ribka: ________________'",
+        "options": [
+          "A. I don’t spare any time.",
+          "B. I generally go out for a movie.",
+          "C. Why did you ask me?",
+          "D. Learning is my main job."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'I generally go out for a movie.'"
+      },
+      {
+        "id": "q57",
+        "text": "Choose the correct response: 'Eleni: ________________ Selam: You are almost there. That long building next to the supermarket is the clinic.'",
+        "options": [
+          "A. Where is the clinic?",
+          "B. I wonder if they have a clinic around here.",
+          "C. Can you show me the nearby supermarket, please?",
+          "D. Would you tell me how far the nearby clinic is from here?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'Where is the clinic?'"
+      },
+      {
+        "id": "q58",
+        "text": "Choose the correct response: 'Etsegenet: Here is the money you asked me for. Hellen: ________________'",
+        "options": [
+          "A. Did you not tell me you didn’t have it? Where did you bring it from now?",
+          "B. You are late; I don’t need it now.",
+          "C. I really am grateful; I will give you back as soon as I collect my pay.",
+          "D. I don’t even remember asking for it."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct response is 'I really am grateful; I will give you back as soon as I collect my pay.'"
+      },
+      {
+        "id": "q59",
+        "text": "This statement is most likely taken from: 'I have been Kalkidan’s English teacher for the past four years, and based on his grades, attendance, and class participation, I’d rate Kalkidan’s academic performance in my class as superior.'",
+        "options": [
+          "A. A letter of adjustment",
+          "B. A letter of recommendation",
+          "C. An apology letter",
+          "D. A letter of acknowledgment"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The statement is most likely taken from a letter of recommendation."
+      },
+      {
+        "id": "q60",
+        "text": "This statement is most likely taken from: 'I like failure because it’s easy to achieve.'",
+        "options": [
+          "A. A friendly letter",
+          "B. A reference letter",
+          "C. A school notice board",
+          "D. Graffiti posters"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The statement is most likely taken from graffiti posters."
+      },
+      {
+        "id": "q61",
+        "text": "This statement is most likely taken from: 'With a BS degree in Computer Programming, I have a comprehensive understanding of the full lifecycle for software development projects. I also have experience in learning new technologies as appropriate. Please see my resume for additional information on my experience.'",
+        "options": [
+          "A. An order letter",
+          "B. A letter of testimony",
+          "C. A follow-up letter",
+          "D. A job application"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The statement is most likely taken from a job application."
+      },
+      {
+        "id": "q62",
+        "text": "This statement is most likely taken from: 'You must have a thorough understanding of and ability to apply Generally Accepted Accounting Principles and provide proof that you possess a minimum of 20 semester or 30 quarter hours of college credit accounting coursework.'",
+        "options": [
+          "A. A letter of inquiry",
+          "B. A vacancy announcement",
+          "C. A reference letter",
+          "D. A response to an inquiry"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The statement is most likely taken from a vacancy announcement."
+      },
+      {
+        "id": "q63",
+        "text": "This statement is most likely taken from: 'However, it would be a serious mistake to replace libraries with tablets. First, digital books and resources are associated with less learning and more problems than print resources. A study done on tablet vs. book reading found that people read 20-30% slower on tablets…'",
+        "options": [
+          "A. A narrative",
+          "B. A descriptive",
+          "C. An expository",
+          "D. An argumentative"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The statement is most likely taken from an argumentative text."
+      },
+      {
+        "id": "q64",
+        "text": "This statement is most likely taken from: 'You are hereby called upon to furnish material particulars of the allegations raised in the same news item within three days of the service of this notice and clarify the factual position in categorical terms. Otherwise, I have clear instructions from my client to initiate appropriate legal proceedings against you and the concerned officials of…'",
+        "options": [
+          "A. A warning letter",
+          "B. A letter of complaint",
+          "C. A follow-up letter",
+          "D. Minutes of a meeting"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The statement is most likely taken from a warning letter."
+      },
+      {
+        "id": "q65",
+        "text": "This statement is most likely taken from: 'Teenagers constantly look for the place they belong. Isn’t it everyone’s dream to belong to a certain group of people, to find like-minded individuals, and feel accepted? Unfortunately, a vast majority of teenagers take a wrong turn and get lost on their path to acceptance.'",
+        "options": [
+          "A. A narrative",
+          "B. A descriptive",
+          "C. An expository",
+          "D. An argumentative"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The statement is most likely taken from an expository text."
+      },
+      {
+        "id": "q66",
+        "text": "This statement is most likely taken from: 'The more common side effects are nausea, vomiting, diarrhea, rash, and yeast infection.'",
+        "options": [
+          "A. A packet of cigarettes",
+          "B. A fast food carton",
+          "C. A medical leaflet",
+          "D. A bottle of soda"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The statement is most likely taken from a medical leaflet."
+      },
+      {
+        "id": "q67",
+        "text": "This statement is most likely taken from: 'The villagers had lost a few goats and poultry to a mystery. The mystery of the missing farm animals spread like wildfire in the village. Many speculated there were thieves in the village, while others suggested a wild beast was on the run. Despite several speculations, the mystery of the disappearances remained unsolved. The whole village was in a state of dismay when the tiger appeared and launched another attack on the village.'",
+        "options": [
+          "A. A narrative",
+          "B. A descriptive",
+          "C. An expository",
+          "D. An argumentative"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The statement is most likely taken from a narrative text."
+      },
+      {
+        "id": "q68",
+        "text": "The most appropriate closing for a business letter is:",
+        "options": [
+          "A. Stay safe",
+          "B. See you soon",
+          "C. Don’t be a stranger",
+          "D. With regards"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The most appropriate closing for a business letter is 'With regards.'"
+      },
+      {
+        "id": "q69",
+        "text": "This statement is most likely taken from: 'Bali is probably the most famous island in Indonesia. Also known as the ‘Land of Gods,’ it blends spectacular sheer natural beauty with looming volcanoes, beautiful beaches, lush terraced rice fields that exude peace and serenity, and warm and friendly people. Visitors will be amazed by its dramatic dances, colorful ceremonies, amazing arts and crafts, luxurious beach resorts, and exciting nightlife.'",
+        "options": [
+          "A. A narrative",
+          "B. A descriptive",
+          "C. An expository",
+          "D. An argumentative"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The statement is most likely taken from a descriptive text."
+      },
+      {
+        "id": "q70",
+        "text": "Which one of the following is the most appropriate opening for a job application letter?",
+        "options": [
+          "A. Hello Sir",
+          "B. Greetings",
+          "C. Dear Sir",
+          "D. Dear Mr. Manager"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The most appropriate opening for a job application letter is 'Dear Sir.'"
+      },
+      {
+        "id": "q71",
+        "text": "Which word is wrongly spelled?",
+        "options": [
+          "A. Liquefy",
+          "B. Indict",
+          "C. Wednesday",
+          "D. Sherbert"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct spelling is 'Sherbet.'"
+      },
+      {
+        "id": "q72",
+        "text": "This statement is most likely taken from: 'School uniforms are good for the development of children. First of all, everyone is dressed uniformly, so no one has ‘better’ clothes than others, and no one can threaten others only because of their clothes. In many schools, ganging up on others because of what they are wearing is already normal, and uniforms are a way to protect the children from such acts. School uniforms also keep everyone from having to buy expensive brands of clothes to be part of society, which relieves especially the parents and takes the pressure of being ‘cool’ away from the children.'",
+        "options": [
+          "A. A narrative",
+          "B. A descriptive",
+          "C. An expository",
+          "D. An argumentative"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The statement is most likely taken from an argumentative text."
+      },
+      {
+        "id": "q73",
+        "text": "Speaker: What's the weather like? Responder: _____________. Put on your coat. Speaker: Is it snowing? Responder: No, it's not, but it is going to rain.",
+        "options": [
+          "A. It’s warm",
+          "B. It’s fine",
+          "C. It’s cold",
+          "D. It’s moderate"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct response is 'It’s cold.'"
+      },
+      {
+        "id": "q74",
+        "text": "Speaker A: Hello! ________________________ Speaker B: Not bad, thank you.",
+        "options": [
+          "A. Glad to see you!",
+          "B. How are you?",
+          "C. How do you do?",
+          "D. I haven't seen you for ages."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'How are you?'"
+      },
+      {
+        "id": "q75",
+        "text": "Kedija: Using social media has a damaging side rather than a benefit. Nardos: ________________________________",
+        "options": [
+          "A. I agree up to a point. It is totally a waste of time.",
+          "B. I can’t agree more. I haven’t seen anyone benefiting from it.",
+          "C. I can’t agree less. It turned me into a useless person myself.",
+          "D. I agree. It helps you improve your social interaction."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'I agree up to a point. It is totally a waste of time.'"
+      },
+      {
+        "id": "q76",
+        "text": "Woman: 'Do you think she is better, doctor?' Doctor: __________________________ Woman: I am very glad to hear that. Thank you.",
+        "options": [
+          "A. She has been good.",
+          "B. She'll be all right in a day or two.",
+          "C. She was all right.",
+          "D. She has a bad illness."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'She'll be all right in a day or two.'"
+      },
+      {
+        "id": "q77",
+        "text": "Mohammed: How long have you been living in Harar? Solomon: ____________________________________. Mohammed: No wonder, Harar is one of the beautiful cities in the world.",
+        "options": [
+          "A. I stay for 2 months.",
+          "B. For eight months, and I like it very much.",
+          "C. I don't know.",
+          "D. I was two months ago."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'For eight months, and I like it very much.'"
+      },
+      {
+        "id": "q78",
+        "text": "Brother: Why did you give money to that beggar? Sister: ______________________ I can't walk past, ignoring him.",
+        "options": [
+          "A. Why shouldn't I?",
+          "B. He's always there.",
+          "C. I dislike beggars.",
+          "D. I feel sorry for him."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct response is 'I feel sorry for him.'"
+      },
+      {
+        "id": "q79",
+        "text": "Speaker A: Do you know the men standing over there? Speaker B: Yes, of course. Speaker A: What are they? Speaker B: ___________________",
+        "options": [
+          "A. They are Biniam and Jemal.",
+          "B. They are famous sportsmen.",
+          "C. The man is a famous writer.",
+          "D. They are kind."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'They are famous sportsmen.'"
+      },
+      {
+        "id": "q80",
+        "text": "Student A: _______________________________ Student B: Because I need it for my job.",
+        "options": [
+          "A. Why have you come here?",
+          "B. Why are you learning English?",
+          "C. Why are these books on your table?",
+          "D. Who made you buy this book?"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'Why are you learning English?'"
+      },
+      {
+        "id": "q81",
+        "text": "Father: No dinner ready! I'm going to a restaurant. Mother: ____________________________ Father: Will it be ready then? Mother: No, it won't. But I'll be ready myself to come with you.",
+        "options": [
+          "A. O.K. I'll be ready.",
+          "B. Couldn't you wait a few minutes?",
+          "C. I don't mind your cooking.",
+          "D. Give me some cakes."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'Couldn't you wait a few minutes?'"
+      },
+      {
+        "id": "q82",
+        "text": "Regassa: John is going to buy an expensive car. Jemila:________________________________",
+        "options": [
+          "A. He told me that himself.",
+          "B. How do you know?",
+          "C. Where did you take it?",
+          "D. Why are you speaking?"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'How do you know?'"
+      },
+      {
+        "id": "q83",
+        "text": "Speaker A: Why didn't you answer my letter? Speaker B: __________________________",
+        "options": [
+          "A. I don't like them.",
+          "B. His letter is written.",
+          "C. I'll write soon.",
+          "D. You didn't answer her."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct response is 'I'll write soon.'"
+      },
+      {
+        "id": "q84",
+        "text": "Parent: 'How well does your classmate speak English?' Child:_____________________________________",
+        "options": [
+          "A. She speaks it very well.",
+          "B. She speaks French well.",
+          "C. She doesn't tell English stories.",
+          "D. We understand English."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'She speaks it very well.'"
+      },
+      {
+        "id": "q85",
+        "text": "Mother: Could you lay the table for me? Daughter: Of course. __________________________________ Mother: That's all. Everything else has been done.",
+        "options": [
+          "A. Is that all?",
+          "B. May I help you?",
+          "C. It's a pleasure to help.",
+          "D. Is there anything else I can do?"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct response is 'Is there anything else I can do?'"
+      },
+      {
+        "id": "q86",
+        "text": "Wife: If you don't hurry, we'll be late for the show. Husband: There's plenty of time. ______________________________",
+        "options": [
+          "A. Why are you in a hurry?",
+          "B. It's only six o'clock.",
+          "C. I won't take long.",
+          "D. You are always so impatient."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'It's only six o'clock.'"
+      },
+      {
+        "id": "q87",
+        "text": "Boss: Why are you so tired? Worker: ____________________",
+        "options": [
+          "A. I've been working hard.",
+          "B. I shall not be tired.",
+          "C. I worked much.",
+          "D. So I am tired."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'I've been working hard.'"
+      },
+      {
+        "id": "q88",
+        "text": "Master: I think school head teachers should expel students who cheat. Guest: _________________________",
+        "options": [
+          "A. I don't think so. Everybody cheats.",
+          "B. In my opinion, head teachers should suspend them.",
+          "C. You are right. Students who cheat always intimidate younger students.",
+          "D. I agree with you, but many students don't know what they are doing wrong."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct response is 'I agree with you, but many students don't know what they are doing wrong.'"
+      },
+      {
+        "id": "q89",
+        "text": "Tegenu: Shall we lend him some money, please? Partnership: __________________________________________",
+        "options": [
+          "A. How much did they pay him for the painting?",
+          "B. That is silly! He didn’t pay back the last one.",
+          "C. He can’t be serious. He should be teasing.",
+          "D. A cooker would cost her no less than $100."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'That is silly! He didn’t pay back the last one.'"
+      },
+      {
+        "id": "q90",
+        "text": "Eskindir: Have you heard that Melaku was free? Kefale: __________________________________________",
+        "options": [
+          "A. What good news! When was that?",
+          "B. Is Melaku a rich man by teaching?",
+          "C. Everybody likes Melaku, I suppose.",
+          "D. I know. He harshly criticizes the system."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'What good news! When was that?'"
+      },
+      {
+        "id": "q91",
+        "text": "Wagaw: What he has? I received my laptop back. Reshid: ____________________________________________",
+        "options": [
+          "A. He has also taken my laptop.",
+          "B. You want it for his thesis.",
+          "C. No! You know he wants it.",
+          "D. Laptops are very necessary to anything."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'He has also taken my laptop.'"
+      },
+      {
+        "id": "q92",
+        "text": "Ephrem: I won two million birr in a lottery. Zimam: ________________________________________",
+        "options": [
+          "A. Did you also win one last year?",
+          "B. Ephrem! I also bought the ticket.",
+          "C. Lottery is for lucky people.",
+          "D. Two million! Are you kidding?"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct response is 'Two million! Are you kidding?'"
+      },
+      {
+        "id": "q93",
+        "text": "Damitew: The roof is leaking. What shall we do? Shewareged: _____________________________",
+        "options": [
+          "A. No doubt. This is a very old house.",
+          "B. Maybe; find someone who can fix it.",
+          "C. I know. It will be raining soon.",
+          "D. I thought it was also leaking last year."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'Maybe; find someone who can fix it.'"
+      },
+      {
+        "id": "q94",
+        "text": "Teacher: Haven’t you submitted your essay? Have you? Student: ___________________________________",
+        "options": [
+          "A. No, I haven’t.",
+          "B. When? I didn’t know.",
+          "C. No, I have. I gave you in the morning.",
+          "D. Yes, I haven’t. I’m sorry."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The correct response is 'No, I haven’t.'"
+      },
+      {
+        "id": "q95",
+        "text": "Shopkeeper: May I help you? Customer: I want a coat. Shopkeeper: What color? All are nice coats and they are washable. Customer: ______________________________________________ Shopkeeper: Eight hundred birr.",
+        "options": [
+          "A. Can I try it on?",
+          "B. Oh, it is excellent. It fits you.",
+          "C. But it seems very expensive.",
+          "D. How much is the black one?"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct response is 'How much is the black one?'"
+      },
+      {
+        "id": "q96",
+        "text": "Receptionist: Welcome, sir! May I help you? Customer: ____________________",
+        "options": [
+          "A. My room is on the first floor.",
+          "B. There is no water in my room.",
+          "C. All the rooms are occupied.",
+          "D. I am in room 433."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'There is no water in my room.'"
+      },
+      {
+        "id": "q97",
+        "text": "Fitsum: I think we’ve met before. Haven’t we? Gelila: ___________________________________",
+        "options": [
+          "A. Have we? Alright, nice to meet you.",
+          "B. Glad met you. Of course, at Hailu’s party.",
+          "C. Yes, we have. How do you do these days?",
+          "D. At Hailu’s party? You are right."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The correct response is 'At Hailu’s party? You are right.'"
+      },
+      {
+        "id": "q98",
+        "text": "Abdu: I can play a drum. Can you play it perfectly? Gobena: __________________________________",
+        "options": [
+          "A. No, I wish I couldn’t.",
+          "B. No, I wish I could.",
+          "C. Yes, I wish I could.",
+          "D. Yes, I wish I couldn’t."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'No, I wish I could.'"
+      },
+      {
+        "id": "q99",
+        "text": "Tewodros: Excuse me; can you lend me a pencil? Bitul: ________________________________",
+        "options": [
+          "A. I’ve a pen.",
+          "B. Which one?",
+          "C. Here you are.",
+          "D. Can you borrow?"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The correct response is 'Here you are.'"
+      },
+      {
+        "id": "q100",
+        "text": "Elsa: _______________________________? Rahmet: Delicious! The cook must be great.",
+        "options": [
+          "A. Was the cook so good?",
+          "B. What was the dinner like?",
+          "C. Did you enjoy the dinner?",
+          "D. What does the dinner like?"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The correct response is 'What was the dinner like?'"
+      }
+    ]
+  }
+  

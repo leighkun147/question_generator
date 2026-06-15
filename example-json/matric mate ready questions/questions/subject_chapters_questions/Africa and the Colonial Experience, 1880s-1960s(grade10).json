@@ -1,0 +1,114 @@
+{
+    "title": "Africa and the Colonial Experience",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 16,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The concept of colonialism is inseparably tied to that of:",
+        "options": ["Communism", "Socialism", "Feudalism", "Imperialism"],
+        "correctOptionIndex": 3,
+        "explanation": "The concept of colonialism is inseparably tied to imperialism."
+      },
+      {
+        "id": "q2",
+        "text": "One of the following factors facilitated the expansion of colonialism in the 16th century:",
+        "options": ["Advances in navigational technology", "Reformation", "Bartering", "Industrial Revolution"],
+        "correctOptionIndex": 0,
+        "explanation": "Advances in navigational technology facilitated the expansion of colonialism in the 16th century."
+      },
+      {
+        "id": "q3",
+        "text": "The 'legitimate trade' in the 19th century was a trade:",
+        "options": ["Based on an equal exchange of goods among Africans", "Made between the Americans and European businessmen", "In which African raw materials were exchanged for European goods", "A business that supported the slave trade"],
+        "correctOptionIndex": 2,
+        "explanation": "The 'legitimate trade' in the 19th century involved the exchange of African raw materials for European goods."
+      },
+      {
+        "id": "q4",
+        "text": "What was the main reason for European countries to colonize Africa?",
+        "options": ["The desire to establish democratic regimes in Africa", "Maintain power and promote mutual trade relations", "To exploit rich African resources", "To stop the slave trade"],
+        "correctOptionIndex": 2,
+        "explanation": "The main reason for European countries to colonize Africa was to exploit rich African resources."
+      },
+      {
+        "id": "q5",
+        "text": "One of the following cannot be a cause for the failure of early African resistance movements against European colonial administration:",
+        "options": ["The Africans' inclination to colonial administration more than their indigenous system", "Absence of effective organization", "Lack of unity among Africans", "Africans were poorly armed"],
+        "correctOptionIndex": 0,
+        "explanation": "The Africans' inclination to colonial administration more than their indigenous system cannot be a cause for the failure of early African resistance movements."
+      },
+      {
+        "id": "q6",
+        "text": "All forms of colonial rule share commonly:",
+        "options": ["Assimilation policy", "Divide and Rule policy", "Association policy", "Democracy"],
+        "correctOptionIndex": 1,
+        "explanation": "All forms of colonial rule share the Divide and Rule policy."
+      },
+      {
+        "id": "q7",
+        "text": "Rudyard Kipling’s poem, 'The White Man’s Burden,' reflected the idea that:",
+        "options": ["The white race had become a burden on other races", "The white man had a responsibility to civilize other races", "Colonialism was a burden brought by a white man on others", "The white man should not carry the burden of colonialism"],
+        "correctOptionIndex": 1,
+        "explanation": "Rudyard Kipling’s poem, 'The White Man’s Burden,' reflected the idea that the white man had a responsibility to civilize other races."
+      },
+      {
+        "id": "q8",
+        "text": "Civilizing mission as a justification for European colonization of other lands:",
+        "options": ["Considers other peoples as agents of historical change", "Considers Europe as less civilized compared to other peoples", "Considers colonialism as the enslavement of other peoples"],
+        "correctOptionIndex": 2,
+        "explanation": "Civilizing mission as a justification for European colonization of other lands considers colonialism as the enslavement of other peoples."
+      },
+      {
+        "id": "q9",
+        "text": "Why were early African resistance movements not successful?",
+        "options": ["Lack of unity among African leaders", "Superior military technology of colonial powers", "Strong support from neighboring countries", "The cooperation of African chiefs with colonizers"],
+        "correctOptionIndex": 1,
+        "explanation": "Early African resistance movements were not successful due to the superior military technology of colonial powers."
+      },
+      {
+        "id": "q10",
+        "text": "Explain briefly the economic consequences of colonialism in Africa:",
+        "options": ["Increased agricultural productivity for local farmers", "Development of independent local industries", "Exploitation of natural resources for European benefit", "Decreased dependence on trade with Europe"],
+        "correctOptionIndex": 2,
+        "explanation": "The economic consequences of colonialism in Africa included the exploitation of natural resources for European benefit."
+      },
+      {
+        "id": "q11",
+        "text": "Kinjikitle Ngwale:",
+        "options": ["Resisted the French rule in the Mandika Empire", "Rebelled against German colonial rule in South West Africa", "Led the Egyptian resistance against the Anglo-Egyptian rule", "Led an armed rebellion of Africans against German colonial rule in German East Africa"],
+        "correctOptionIndex": 3,
+        "explanation": "Kinjikitle Ngwale led an armed rebellion of Africans against German colonial rule in German East Africa."
+      },
+      {
+        "id": "q12",
+        "text": "Urabi Pasha:",
+        "options": ["Resisted the French rule in the Mandika Empire", "Rebelled against German colonial rule in South West Africa", "Led the Egyptian resistance against the Anglo-Egyptian rule", "Led an armed rebellion of Africans against German colonial rule in German East Africa"],
+        "correctOptionIndex": 2,
+        "explanation": "Urabi Pasha led the Egyptian resistance against the Anglo-Egyptian rule."
+      },
+      {
+        "id": "q13",
+        "text": "Asantehene Prempe:",
+        "options": ["Resisted the French rule in the Mandika Empire", "Rebelled against German colonial rule in South West Africa", "Led the Egyptian resistance against the Anglo-Egyptian rule", "Leader of the anti-British struggle in the Gold Coast"],
+        "correctOptionIndex": 3,
+        "explanation": "Asantehene Prempe was the leader of the anti-British struggle in the Gold Coast."
+      },
+      {
+        "id": "q14",
+        "text": "Samouri Toure:",
+        "options": ["Resisted the French rule in the Mandika Empire", "Rebelled against German colonial rule in South West Africa", "Led the Egyptian resistance against the Anglo-Egyptian rule", "Led an armed rebellion of Africans against German colonial rule in German East Africa"],
+        "correctOptionIndex": 0,
+        "explanation": "Samouri Toure resisted the French rule in the Mandika Empire."
+      },
+      {
+        "id": "q15",
+        "text": "Ahmadu Seku:",
+        "options": ["Resisted the French rule in the Mandika Empire", "Rebelled against German colonial rule in South West Africa", "Led the Egyptian resistance against the Anglo-Egyptian rule", "A prominent leader of the Tukulor Empire in West Africa"],
+        "correctOptionIndex": 3,
+        "explanation": "Ahmadu Seku was a prominent leader of the Tukulor Empire in West Africa."
+      }
+    ]
+  }
+  

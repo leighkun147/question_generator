@@ -1,0 +1,309 @@
+{
+    "title": "Solution to Environmental and Sustainability",
+    "duration": 60,
+    "constants": {"gravity": 9.81, "pi": 3.14159},
+    "numberOfQuestions": 30,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which one of the following is not considered one of the world’s major environmental problems?",
+        "options": [
+          "Ozone depletion",
+          "The quality of fresh water",
+          "Environmental movement",
+          "Waste management"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Environmental movement is not considered one of the world’s major environmental problems."
+      },
+      {
+        "id": "q2",
+        "text": "Which of the following is true about nitrogen dioxide?",
+        "options": [
+          "It is colorless",
+          "It is odorless",
+          "It is formed by thunderstorms",
+          "It is an example of particulates"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Nitrogen dioxide is formed by thunderstorms."
+      },
+      {
+        "id": "q3",
+        "text": "All of the following are primary air pollution agents except:",
+        "options": [
+          "Ground-level ozone",
+          "Volatile organic compounds",
+          "Carbon monoxide",
+          "Sulfur dioxide"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Sulfur dioxide is not a primary air pollution agent."
+      },
+      {
+        "id": "q4",
+        "text": "Ocean 'dead zones' refers to:",
+        "options": [
+          "A water body containing a large amount of oxygen",
+          "The ocean part polluted by dead plants and animals",
+          "The ocean part where oxygen is severely or entirely depleted",
+          "All oceanic bodies having a high concentration of salt"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Ocean 'dead zones' refer to the ocean part where oxygen is severely or entirely depleted."
+      },
+      {
+        "id": "q5",
+        "text": "Which one is not a sustainability challenge?",
+        "options": [
+          "Population growth",
+          "Environmental education",
+          "Urbanization",
+          "Water scarcity"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Environmental education is not a sustainability challenge."
+      },
+      {
+        "id": "q6",
+        "text": "All are examples of sustainability solutions except:",
+        "options": [
+          "Waste pollution",
+          "Combating climate change",
+          "Sustainable agriculture",
+          "Renewable energy"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Waste pollution is not an example of a sustainability solution."
+      },
+      {
+        "id": "q7",
+        "text": "The objective of environmental education is:",
+        "options": [
+          "To raise consciousness about environmental education",
+          "To teach environmentally appropriate behavior",
+          "To create an environmental ethic that fosters awareness about the ecological inter-dependence of economics, society, and politics",
+          "All of the above"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The objective of environmental education is all of the above."
+      },
+      {
+        "id": "q8",
+        "text": "Which environmental movement is concerned less about the problems and limitations to overcome environmental problems and more about the 'tools, models, and ideas' that already exist for overcoming them?",
+        "options": [
+          "Free market environmentalism",
+          "Bright Green environmentalism",
+          "Light and Dark environmentalism",
+          "Popular environmentalism"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Free market environmentalism is concerned less about the problems and limitations to overcome environmental problems and more about the 'tools, models, and ideas' that already exist for overcoming them."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following environmental concerns may not be solved using indigenous knowledge?",
+        "options": [
+          "Ecosystem management",
+          "Water management",
+          "Industrial emission control",
+          "Soil conservation"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Industrial emission control may not be solved using indigenous knowledge."
+      },
+      {
+        "id": "q10",
+        "text": "The traditional belief system that helps the Gumuz people to control their environment as their communal property is:",
+        "options": [
+          "Yamba",
+          "Paleta",
+          "Maccaa",
+          "Gumm"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Yamba is the traditional belief system that helps the Gumuz people to control their environment as their communal property."
+      },
+      {
+        "id": "q11",
+        "text": "What is a primary cause of environmental problems according to the passage?",
+        "options": [
+          "The natural evolution of the Earth's ecosystems",
+          "The overuse of scientific methods in ecological management",
+          "Human activity's harmful impact on the biophysical environment",
+          "The lack of technological advancements in environmental science"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Human activity's harmful impact on the biophysical environment is a primary cause of environmental problems."
+      },
+      {
+        "id": "q12",
+        "text": "What is the main goal of environmental protection?",
+        "options": [
+          "To eliminate all human influence on the environment",
+          "To protect the natural environment for both humans and nature",
+          "To develop policies that allow unrestricted industrial growth",
+          "To prevent scientific involvement in ecological conservation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The main goal of environmental protection is to protect the natural environment for both humans and nature."
+      },
+      {
+        "id": "q13",
+        "text": "What has been a major challenge in achieving environmental sustainability?",
+        "options": [
+          "The excessive influence of environmental activists",
+          "The lack of scientific understanding of ecosystems",
+          "Human actions that continue to damage the environment",
+          "Overreliance on indigenous environmental knowledge"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Human actions that continue to damage the environment have been a major challenge in achieving environmental sustainability."
+      },
+      {
+        "id": "q14",
+        "text": "What distinguishes environmental education from general scientific studies?",
+        "options": [
+          "It focuses exclusively on biology and chemistry",
+          "It teaches how human behavior impacts sustainability",
+          "It excludes disciplines such as geography and mathematics",
+          "It promotes industrial development over conservation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Environmental education teaches how human behavior impacts sustainability."
+      },
+      {
+        "id": "q15",
+        "text": "How does the environmental movement aim to solve environmental problems?",
+        "options": [
+          "Through lobbying, education, and activism",
+          "By eliminating the need for government policies",
+          "By restricting public participation in conservation efforts",
+          "Through scientific advancements alone"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The environmental movement aims to solve environmental problems through lobbying, education, and activism."
+      },
+      {
+        "id": "q16",
+        "text": "What is one major focus of environmentalists?",
+        "options": [
+          "Increasing government control over natural resources",
+          "Promoting just and sustainable resource management",
+          "Replacing all industrial activities with traditional methods",
+          "Eliminating all forms of political influence in conservation"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "One major focus of environmentalists is promoting just and sustainable resource management."
+      },
+      {
+        "id": "q17",
+        "text": "Why is indigenous environmental knowledge considered location-specific?",
+        "options": [
+          "It is based on traditions that vary by region and culture",
+          "It is universally applicable across all ecosystems",
+          "It is primarily influenced by modern scientific discoveries",
+          "It is independent of environmental conditions"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Indigenous environmental knowledge is considered location-specific because it is based on traditions that vary by region and culture."
+      },
+      {
+        "id": "q18",
+        "text": "In what situation might indigenous knowledge be used as a substitute for scientific methods?",
+        "options": [
+          "When there is little recorded scientific environmental data",
+          "When it provides identical results to modern scientific research",
+          "When it is more technologically advanced than scientific methods",
+          "When government policies strictly prohibit scientific research"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Indigenous knowledge might be used as a substitute for scientific methods when there is little recorded scientific environmental data."
+      },
+      {
+        "id": "q19",
+        "text": "How does the environmental movement differ from environmental education?",
+        "options": [
+          "The movement focuses on activism, while education focuses on learning",
+          "The movement supports industrial expansion, while education opposes it",
+          "The movement applies only to developed countries",
+          "The movement excludes political engagement in environmental issues"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The environmental movement focuses on activism, while environmental education focuses on learning."
+      },
+      {
+        "id": "q20",
+        "text": "What is a key characteristic of environmentally friendly indigenous practices?",
+        "options": [
+          "They involve knowledge that is passed down within specific communities",
+          "They rely entirely on modern scientific theories for validation",
+          "They reject all forms of technological innovation",
+          "They are universally applicable to all global ecosystems"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A key characteristic of environmentally friendly indigenous practices is that they involve knowledge that is passed down within specific communities."
+      },
+      {
+        "id": "q21",
+        "text": "Which of the following best describes environmental stewardship?",
+        "options": [
+          "The active management of natural resources for sustainability",
+          "The privatization of natural resources for economic growth",
+          "The avoidance of all human interaction with ecosystems",
+          "The elimination of all environmental movements"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Environmental stewardship best describes the active management of natural resources for sustainability."
+      },
+      {
+        "id": "q22",
+        "text": "What role does public policy play in environmentalism?",
+        "options": [
+          "It helps enforce regulations that promote sustainability",
+          "It seeks to eliminate all government involvement in conservation",
+          "It restricts individuals from participating in environmental efforts",
+          "It encourages uncontrolled industrial exploitation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Public policy helps enforce regulations that promote sustainability."
+      },
+      {
+        "id": "q23",
+        "text": "How do indigenous environmental practices complement scientific methods?",
+        "options": [
+          "By providing alternative knowledge in resource management",
+          "By rejecting scientific principles in ecological studies",
+          "By promoting global standardization of environmental solutions",
+          "By preventing government policies from influencing conservation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Indigenous environmental practices complement scientific methods by providing alternative knowledge in resource management."
+      },
+      {
+        "id": "q24",
+        "text": "Which of the following is NOT mentioned as a component of environmental education?",
+        "options": [
+          "Atmospheric science",
+          "Political science",
+          "Earth science",
+          "Ecology"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Political science is not mentioned as a component of environmental education."
+      },
+      {
+        "id": "q25",
+        "text": "What is the significance of indigenous environmental knowledge in conservation?",
+        "options": [
+          "It offers valuable insights where scientific data is limited",
+          "It seeks to replace all modern ecological research",
+          "It discourages human interaction with the environment",
+          "It applies only to developed nations"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Indigenous environmental knowledge offers valuable insights where scientific data is limited."
+      }
+    ]
+  }
+  

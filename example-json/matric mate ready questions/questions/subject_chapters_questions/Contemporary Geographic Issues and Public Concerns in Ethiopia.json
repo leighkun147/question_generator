@@ -1,0 +1,106 @@
+{
+    "title": "Contemporary Geographic Issues In Ethiopia",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 15,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is the process of planting trees to replace those destroyed by deforestation called?",
+        "options": ["Reforestation", "Afforestation", "Agroforestry", "Terracing"],
+        "correctOptionIndex": 0,
+        "explanation": "Reforestation is the process of planting trees to restore forests that have been depleted."
+      },
+      {
+        "id": "q2",
+        "text": "What is the practice of planting different crops in alternating strips to conserve water and soil known as?",
+        "options": ["Intercropping", "Strip cultivation", "Agroforestry", "Reforestation"],
+        "correctOptionIndex": 0,
+        "explanation": "Intercropping involves planting different crops in alternating strips to improve soil health and conserve resources."
+      },
+      {
+        "id": "q3",
+        "text": "What is the method of building level surfaces at right angles to the slope to reduce erosion and conserve water called?",
+        "options": ["Terracing", "Agroforestry", "Afforestation", "Strip cultivation"],
+        "correctOptionIndex": 0,
+        "explanation": "Terracing is a technique used to create flat areas on sloped land to reduce soil erosion and conserve water."
+      },
+      {
+        "id": "q4",
+        "text": "What is the major problem with the soils in Ethiopia?",
+        "options": ["Pollution", "Erosion", "Depletion", "Over-farming"],
+        "correctOptionIndex": 1,
+        "explanation": "Erosion is a significant issue affecting soil quality and productivity in Ethiopia."
+      },
+      {
+        "id": "q5",
+        "text": "What is the primary goal of the 'Green Legacy' movement in Ethiopia?",
+        "options": ["Building irrigation dams to enhance agricultural productivity", "Enhancing soil fertility", "Building climate resilience through tree planting", "Ensuring industrial development"],
+        "correctOptionIndex": 2,
+        "explanation": "The 'Green Legacy' movement aims to build climate resilience by planting trees."
+      },
+      {
+        "id": "q6",
+        "text": "What is the primary focus of Ethiopia's environmental policy?",
+        "options": ["Lowering the level of water pollutants", "Decreasing the level of air pollutants", "Promoting industrialization", "Minimizing soil erosion"],
+        "correctOptionIndex": 3,
+        "explanation": "Ethiopia's environmental policy primarily focuses on minimizing soil erosion."
+      },
+      {
+        "id": "q7",
+        "text": "What is the term for the extensive planting of trees to increase forest cover?",
+        "options": ["Afforestation", "Agroforestry", "Intercropping", "Terracing"],
+        "correctOptionIndex": 0,
+        "explanation": "Afforestation refers to the process of planting trees in areas that were not previously forested."
+      },
+      {
+        "id": "q8",
+        "text": "What is the primary goal of Ethiopia's soil conservation strategies?",
+        "options": ["Strip cultivation", "Planting of shelter belts", "Afforestation and reforestation", "Fallowing"],
+        "correctOptionIndex": 2,
+        "explanation": "Ethiopia's soil conservation strategies focus on afforestation and reforestation to restore soil health."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following is an example of a poor cultivation practice?",
+        "options": ["Reforestation", "Over cropping", "Strip cultivation", "Overgrazing"],
+        "correctOptionIndex": 1,
+        "explanation": "Over cropping can lead to soil depletion and is considered a poor agricultural practice."
+      },
+      {
+        "id": "q10",
+        "text": "What is the primary aim of Ethiopia’s 'Green Legacy' movement?",
+        "options": ["Building climate resilience and a green economy", "Improving food security", "Ensuring gender equality", "All of the above"],
+        "correctOptionIndex": 0,
+        "explanation": "The 'Green Legacy' movement aims to build climate resilience and promote a green economy."
+      },
+      {
+        "id": "q11",
+        "text": "Which two natural factors accelerate soil erosion in Ethiopia?",
+        "options": ["Deforestation and drought", "Flooding and soil infertility", "Deforestation and overgrazing", "Wind and water"],
+        "correctOptionIndex": 0,
+        "explanation": "Deforestation and drought are significant natural factors that contribute to soil erosion."
+      },
+      {
+        "id": "q12",
+        "text": "Which of the following is one of the attainable measures to reduce soil erosion?",
+        "options": ["Planting different crops in strips", "Planting trees to replace destroyed trees", "Building terraces", "None of the above"],
+        "correctOptionIndex": 1,
+        "explanation": "Planting trees to replace those that have been destroyed is an effective measure to combat soil erosion."
+      },
+      {
+        "id": "q13",
+        "text": "Which of the following lakes in Ethiopia has disappeared?",
+        "options": ["Lake Tana and Lake Shala", "Lake Zeway and Lake Hayq", "Lake Abaya and Lake Shala", "Lake Tana and Lake Hawassa"],
+        "correctOptionIndex": 2,
+        "explanation": "Lake Abaya and Lake Shala have significantly diminished in size or disappeared due to various environmental factors."
+      },
+      {
+        "id": "q14",
+        "text": "What is the name of the movement launched in 2019 by Ethiopian Prime Minister Abiy Ahmed aimed at tree planting to mitigate climate change and soil erosion?",
+        "options": ["Green Legacy", "Green Revolution", "Climate Action Movement", "Tree Planting Initiative"],
+        "correctOptionIndex": 0,
+        "explanation": "The 'Green Legacy' movement was initiated to promote tree planting as a strategy to combat climate change and soil erosion."
+      }
+    ]
+  }

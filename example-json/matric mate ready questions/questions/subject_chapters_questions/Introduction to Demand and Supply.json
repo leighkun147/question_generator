@@ -1,0 +1,213 @@
+{
+    "title": "Introduction Demand and Supply",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 17,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Demand reflects the quantity of a commodity that consumers want.",
+        "options": [
+          "Want to buy it at a different price.",
+          "Need to buy at alternative prices.",
+          "Are willing and able to buy at alternative prices.",
+          "Can be bought at alternative prices."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Demand reflects the quantity of a commodity that consumers are willing and able to buy at alternative prices."
+      },
+      {
+        "id": "q2",
+        "text": "A demand schedule shows the relationship between the quantity demanded of a commodity over a given period of time and the",
+        "options": [
+          "Price of the commodity.",
+          "Taste of the consumers.",
+          "Income of the consumers.",
+          "Price of related commodities."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A demand schedule shows the relationship between the quantity demanded of a commodity and the price of the commodity."
+      },
+      {
+        "id": "q3",
+        "text": "More of a commodity will be purchased at lower prices because",
+        "options": [
+          "Consumers substitute this commodity for others whose price has not changed.",
+          "At lower prices, consumers can buy more of this commodity with a given money income.",
+          "More consumers will buy the commodity at lower prices than at higher prices.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "More of a commodity will be purchased at lower prices due to substitution, increased purchasing power, and more consumers buying the commodity."
+      },
+      {
+        "id": "q4",
+        "text": "A change in the price of a commodity",
+        "options": [
+          "Affects the consumer’s ability to buy the good.",
+          "Affects the consumer’s willingness to buy the good.",
+          "Changes the tastes of consumers.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A change in the price of a commodity affects the consumer’s ability and willingness to buy the good and can change their preferences."
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following is not held constant in defining the demand schedule?",
+        "options": [
+          "Income of a consumer.",
+          "Prices of the good in question.",
+          "Prices of other goods.",
+          "Number of consumers."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The prices of the good in question are not held constant in defining the demand schedule."
+      },
+      {
+        "id": "q6",
+        "text": "A movement along a demand curve can be caused by a change in",
+        "options": [
+          "Income of a consumer.",
+          "The price of other goods.",
+          "Expectation about future prices.",
+          "The price of the good in question."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "A movement along a demand curve can be caused by a change in the price of the good in question."
+      },
+      {
+        "id": "q7",
+        "text": "A movement along a supply curve can be caused by a change in",
+        "options": [
+          "The price of the good in question.",
+          "The price of related goods.",
+          "Expectation about future income.",
+          "Taste of a consumer."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A movement along a supply curve can be caused by a change in the price of the good in question."
+      },
+      {
+        "id": "q8",
+        "text": "The intersection of a market demand curve and a market supply curve for a commodity determines",
+        "options": [
+          "The equilibrium price for the commodity.",
+          "The equilibrium quantity for the commodity.",
+          "The point of neither surplus nor shortage for the commodity.",
+          "All of the above."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "The intersection of a market demand curve and a market supply curve determines the equilibrium price, quantity, and the point of neither surplus nor shortage for the commodity."
+      },
+      {
+        "id": "q9",
+        "text": "Which of the following statements is not true when price is above the equilibrium price?",
+        "options": [
+          "The quantity supplied exceeds the quantity demanded of the commodity.",
+          "There is a shortage of the commodity.",
+          "The pressure on the commodity price is downward.",
+          "There is a surplus of the commodity."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "When the price is above the equilibrium price, there is a surplus of the commodity, not a shortage."
+      },
+      {
+        "id": "q10",
+        "text": "Excess demand for a commodity means that the consumers want to buy",
+        "options": [
+          "More than its supply.",
+          "Less than its supply.",
+          "Equal to its supply.",
+          "None of the above."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Excess demand for a commodity means that consumers want to buy more than its supply."
+      },
+      {
+        "id": "q11",
+        "text": "Individual demand and market demand",
+        "options": [
+          "Individual demand refers to the demand of a single consumer, while market demand is the total demand of all consumers in the market.",
+          "Individual demand and market demand are the same concepts.",
+          "Market demand is based on supply, while individual demand is based on price.",
+          "Market demand is only relevant for businesses, while individual demand applies to households."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Individual demand refers to the demand of a single consumer, while market demand is the total demand of all consumers in the market."
+      },
+      {
+        "id": "q12",
+        "text": "Individual supply and market supply",
+        "options": [
+          "Individual supply refers to the supply from a single producer, while market supply is the total supply from all producers.",
+          "Individual supply is more important than market supply.",
+          "Market supply only considers international producers.",
+          "Individual and market supply always remain constant."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Individual supply refers to the supply from a single producer, while market supply is the total supply from all producers."
+      },
+      {
+        "id": "q13",
+        "text": "Excess demand and excess supply",
+        "options": [
+          "Excess demand occurs when demand exceeds supply, while excess supply occurs when supply exceeds demand.",
+          "Excess demand and excess supply mean the same thing.",
+          "Excess supply happens when consumers buy more, and excess demand happens when producers increase production.",
+          "Excess demand only occurs in financial markets."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Excess demand occurs when demand exceeds supply, while excess supply occurs when supply exceeds demand."
+      },
+      {
+        "id": "q14",
+        "text": "What is the difference between demand and the quantity demanded for a commodity?",
+        "options": [
+          "Demand refers to the overall desire for a product, while quantity demanded is the specific amount consumers are willing to buy at a given price.",
+          "Demand and quantity demanded are identical.",
+          "Demand is only influenced by supply, while quantity demanded is influenced by income.",
+          "Quantity demanded is always constant regardless of price changes."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Demand refers to the overall desire for a product, while quantity demanded is the specific amount consumers are willing to buy at a given price."
+      },
+      {
+        "id": "q15",
+        "text": "Why does the quantity of salt demanded tend to be unresponsive to changes in its price?",
+        "options": [
+          "Because salt is a necessity and has no close substitutes.",
+          "Because consumers can easily replace salt with other goods.",
+          "Because salt is a luxury good.",
+          "Because the supply of salt is highly variable."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The quantity of salt demanded tends to be unresponsive to changes in its price because salt is a necessity and has no close substitutes."
+      },
+      {
+        "id": "q16",
+        "text": "Why do we add individual demand curves for a product?",
+        "options": [
+          "To determine the total market demand for the product.",
+          "To identify the total supply available in the market.",
+          "To increase the price of the product.",
+          "To decrease the demand for the product."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "We add individual demand curves for a product to determine the total market demand for the product."
+      },
+      {
+        "id": "q17",
+        "text": "When is the market said to be in a state of equilibrium?",
+        "options": [
+          "When the quantity demanded equals the quantity supplied at a given price.",
+          "When demand is greater than supply.",
+          "When supply exceeds demand.",
+          "When the price of a product fluctuates continuously."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The market is said to be in a state of equilibrium when the quantity demanded equals the quantity supplied at a given price."
+      }
+    ]
+  }
+  

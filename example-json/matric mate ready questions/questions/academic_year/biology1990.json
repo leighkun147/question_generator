@@ -1,0 +1,1137 @@
+{
+    "title": "Biology EUEE (ሙከራ)",
+    "duration": 60,
+    "constants": null,
+    "numberOfQuestions": 100,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Gene flow is a movement of genetic material.",
+        "options": [
+          "without altering the allele frequencies",
+          "that drive a population towards perfection",
+          "without affecting the balance of gene pool of population",
+          "where is organism is enjoying or leave a population"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q2",
+        "text": "Which one of the following option is a constituent of a peripheral nervous system?",
+        "options": [
+          "afferent nerves, brain and automatic motor nerve",
+          "somatic sensory nerve spinal cord and efferent nerve",
+          "afferent nerve, efferent nerve and somatic motor nerve",
+          "spinal cord, afferent nerve and somatic sensory nerve"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q3",
+        "text": "Which one is the following structure of neurons is correctly paired with its function?",
+        "options": [
+          "axon - received a signal from muscle",
+          "cell body - maintain structure and supply energy",
+          "dendrites - protect the neuron and insulate it",
+          "myelin sheath - reduce nerve impulse transmission"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q4",
+        "text": "Which one of the following statement explain how nerve impulse is occurred? It occurs a result of",
+        "options": [
+          "charge difference across the membrane of axon",
+          "The movement of neurotransmitter molecules into myelin sheath",
+          "balanced charge across the membrane of dendrites",
+          "the movement of neurotransmitters molecule out of cell body"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q5",
+        "text": "Which one of the following statement is an acceptable justification of importance of synapse? Synapse is",
+        "options": [
+          "the mechanism of protecting the axon from external damage",
+          "a connection between the appendages of consecutive neurons",
+          "a conductor of action potential towards the end of dendrite",
+          "the facilitator of the reverse flow of transmitter chemical in neurons"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q6",
+        "text": "Assume your friend has a blood type that has no antigen on his Red blood cell but produce antibodies A and B Lose blood due to a car accident if blood transfusion is necessary to save his life your friend can receive blood from someone with",
+        "options": [
+          "Blood type AB",
+          "blood type O",
+          "blood type B",
+          "blood type A"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q7",
+        "text": "The binomial system of naming developed by Linnaeus compromise two names which hierarchical groups are used?",
+        "options": [
+          "Order and family",
+          "genus and species",
+          "Kingdom and species",
+          "kingdom and phylum"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q8",
+        "text": "Which one of the following is the father of Kingdom Monera? Its members are",
+        "options": [
+          "unicellular without separated nucleus",
+          "multiplier with sales",
+          "Mailing Autotrophic and saprophytic",
+          "reproduced by Hypha formation"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q9",
+        "text": "Which one alternative given below is compromised of harmful groups from the kingdom Monera, protista and fungi respectively.",
+        "options": [
+          "Trypanosoma plasmodium falciparum and haemophilus ducreyi",
+          "candidaaiblcans mycobacterium tuberculosis in the trypanosoma",
+          "Haemophilus dtucrevi Cream trypanosoma and tinea pedis",
+          "trypanosoma plasmodium falciparum and penicillium"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q10",
+        "text": "Which one was the following is a feature of octopi and Squid they behave",
+        "options": [
+          "segmented body with head and Thorax",
+          "well developed brain",
+          "lungs as a breathing structure",
+          "had muscular food with hardy body"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q11",
+        "text": "What mechanism was used by George Mendel to protect the garden piece from self-pollination? He",
+        "options": [
+          "opened the flower bud before Poland matured",
+          "sterilized the male part of flower using chemicals",
+          "cover the flower and protect it from pollinating agent",
+          "selected pure dominant rates for breeding"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q12",
+        "text": "Kreiger Mendel crossed two pure breeding traits of pea plants in his experiment and found only one of the traits expressed in the first generation these shows that the",
+        "options": [
+          "Expressed trade must be determined by the recessive allele",
+          "two traits in the F1 generation were equally expressed",
+          "alleles muscular in the F1 generation were lost due to maturation",
+          "Express trade must be determined by the dominant alleles"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q13",
+        "text": "Which one of the following statements correctly describe the chromosome structure?",
+        "options": [
+          "the pair of chromosomes in Hetrogenous in nature",
+          "chromosome are similar to Gene in a structure",
+          "the DNA is wrapped with Rivals sugar to form a chromosome",
+          "chromosome are made up of Histone bounded DNA"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q14",
+        "text": "The breeding mechanisms that improve the performance of animals or plants using particular traits is",
+        "options": [
+          "self breeding",
+          "test cross",
+          "selective breeding",
+          "combination of traits"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q15",
+        "text": "Which one of the following birth control methods is correctly matched with its function",
+        "options": [
+          "hormonal method prevent for lies development and ovulation",
+          "Physical method reduce the lining of uterus",
+          "surgical method avoid carly embryo Plantation",
+          "natural method prevents of from reaching to the uterus"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q16",
+        "text": "The ability of carnivorous to survive in an ecosystem is dependent on the availability of Prey this can be considered as",
+        "options": [
+          "abiotic factor",
+          "either Factor",
+          "catastrophic Factor",
+          "biotic factor"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q17",
+        "text": "The two reverse processes at a place significant role in absorbing and releasing a carbon dioxide respectively are",
+        "options": [
+          "Combustion and photosynthesis",
+          "Decomposition and respiration",
+          "Respiration and assimilation",
+          "Photosynthesis And respiration"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q18",
+        "text": "Which one was the following adaptation is important for survival of polar people in varying cold environment? Having",
+        "options": [
+          "Smaller size",
+          "Fine silky fur",
+          "Blubbers under skin",
+          "Thick wrinkled ears"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q19",
+        "text": "A student concluded that the stage of meiosis on a pair prepared slide of planting tissue in observant was anaphase 2 what do you think of the reason to come to this conclusion? Observation of",
+        "options": [
+          "divided Centromere and separated sister chromatids",
+          "reformed nuclear envelope and reappearance of nucleous",
+          "one chromosomes from each homologous pairs at the poles",
+          "Crossing over between and sister chromatids of homologous pairs"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q20",
+        "text": "Which of the following plant species is endemic to Ethiopia",
+        "options": [
+          "percia papaya",
+          "eucalyptus globulus",
+          "Araucaria baramuleta",
+          "Guizota abyssinica"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q21",
+        "text": "Which one was a following national parks of Ethiopia is declared as the world's Heritage side and compromise endemic animals like Walia ibex?",
+        "options": [
+          "yangudi raissa national park",
+          "simen mountain park",
+          "rift valley national park",
+          "bale mountain national park"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q22",
+        "text": "A mother mixed alcohol every morning in the week usually forms curd after three days what is the first step to investigate my why this changes happens",
+        "options": [
+          "Take action to prevent the milk from curdling",
+          "Read scientific articles about the reason for curdling of milk",
+          "Formulate hypothesis about the reason for the milk curdling",
+          "Ask a question why the milk forms curd"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q23",
+        "text": "If you can see paste it was conducted under similar setup on two groups of Impacted mice and B through a wish control was good beware experimental group. A student gave a placebo to the control group and the drug to the experimental group. At the end the experimental group got better. Which one of the following is true about the result?",
+        "options": [
+          "conclusion can not be reached",
+          "placebo has better effect",
+          "the drug has an effect",
+          "the experiment wa wrong"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q24",
+        "text": "Suppose you an experiment in a biology laboratory and need to report your biology teacher. Which one the following steps is correct to report the finding?",
+        "options": [
+          "title procedure result hypothesis prediction evaluation",
+          "title hypothesis procedure prediction conclusion result",
+          "Title hypothesis prediction procedure result conclusion",
+          "title prediction procedure hypothesis result conclusion"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q25",
+        "text": "Which one was the following statement experience how the allosteric inhibitor affect enzyme activity?",
+        "options": [
+          "substrate and preventing it from binding to the active site",
+          "site other than the active site and altering the shaping of the active site",
+          "active site of an enzyme and blocking the substrate",
+          "active site and altering the shape of the enzyme."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q26",
+        "text": "Why are enzymes considered special molecules in metabolism because",
+        "options": [
+          "metabolic process can produce special products in the presence of enzyme",
+          "enzyme facilitate metabolic reaction under control physiological condition",
+          "enzymes are protein molecules that act as a source of energy",
+          "reaction cannot totally takes place in the absence of enzyme"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q27",
+        "text": "Which of the following is the most advanced recent event in the history of cell biology",
+        "options": [
+          "Discovery of the double helix structure of DNA",
+          "innovation of the first scanning electron microscope",
+          "description of Golgi apparatus",
+          "sequence of human genome"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q28",
+        "text": "A student focused a slide of onion epidermal cells estimated with of 2 millimeter field of view under microscope what will be the width of each individual cell if you count a sales that feed to the field of view during you observation?",
+        "options": [
+          "16",
+          "0.25",
+          "0.40",
+          "4"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q29",
+        "text": "Which one of the following statement is correct about the difference between eukaryotic and prokaryotic cells? Prokaryotic cells have",
+        "options": [
+          "Membrane bound organelles whereas eukaryotic cell do not have it",
+          "Small ribosomes whereas eukaryotic cell have large ribosome",
+          "cell wall whereas eukaryotic cell do not have a cell wall",
+          "division of labor awareness eukaryotic cell do not have it"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q30",
+        "text": "Which biology is correctly matched with its function",
+        "options": [
+          "Petri dish to culture microorganism",
+          "burette to measure mass of a substance",
+          "Centrifuge to collect insect",
+          "Theodolite to measure the rate of water flow"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q31",
+        "text": "A student's centrifuge a solution containing plant material in order to separate them based on their Mass after 10 minutes of centrifugation some of components move to bottom other two middle near me and some remaining ones to the top players scene which alternative shows the shows mass of the components in decreasing order?",
+        "options": [
+          "c > a > b",
+          "b > a > c",
+          "a > b > c",
+          "a = b = c"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q32",
+        "text": "Which one was the following statement shows the future promise of biological science?",
+        "options": [
+          "finding of alternative living space for human population",
+          "using steam sales to repair a damage organs in the grow new organ",
+          "finding the adaptation of mechanism plant in new condition",
+          "Advising the government on how to conserve environment"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q33",
+        "text": "Which one of the following alternative contains only organic molecules?",
+        "options": [
+          "glucose carbon dioxide Glycine and linoleic acid",
+          "methane calcium carbonate linoleic acid and glucose",
+          "methane glycine linoleic acid and glucose",
+          "linoleic acid glucose calcium carbonate and methane"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q34",
+        "text": "Which one of the following properties permit insect of really work on water/ it's high",
+        "options": [
+          "specific heat capacity",
+          "land heat of operation",
+          "adhesive Force",
+          "surface tension"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q35",
+        "text": "Which one of the following properties of enzyme shows their catalytic nature",
+        "options": [
+          "Being a specific to substrate",
+          "reducing the activation energy",
+          "being altered in chemical reaction",
+          "changing the nature of products"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q36",
+        "text": "If an enzyme is named as easy 3.4.11.1 in systematic naming what does the number 3 represents? It represents",
+        "options": [
+          "subclass of enzyme in relation to its protein nature",
+          "ultrason Class of an enzyme that is related to the place where they act",
+          "subclass of an enzyme in relation to Source from where it's discovered",
+          "the main class of an enzyme which indicates the type of reaction it catalyzes"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q37",
+        "text": "In the lock and the key model of enzymatic activation the activation energy is lowered through",
+        "options": [
+          "provision of alternative pathway for the reaction",
+          "training of substrate molecules bonds to the active site",
+          "conformational change of substrate molecule",
+          "permanent modification of the active site of the enzyme"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q38",
+        "text": "Which one of the following minerals are used as a factor of the enzyme alcohol dehydrogenase?",
+        "options": [
+          "cobaltions",
+          "ferrous ions",
+          "magnesium ions",
+          "zinc ions"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q39",
+        "text": "Which one of the following organic molecule has ester bond in its molecular structure?",
+        "options": [
+          "triglyceride",
+          "amino acid",
+          "glycogen",
+          "cellulose"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q40",
+        "text": "Which one was the following statement is correct about the structure organization of hemoglobin? It is formed",
+        "options": [
+          "When polypeptide chain fold itself during protein synthesis",
+          "through the association of two or more polypeptide chain",
+          "through falling of secondary structure of polypeptide chain",
+          "buy hydrogen bonding between quaternary and territory structure"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q41",
+        "text": "The presence of large amount of lipids reduce the density of an animal which of function of triglyceride is related to this fact?",
+        "options": [
+          "terminal insulation",
+          "waterproofing",
+          "buoyancy",
+          "substrate"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q42",
+        "text": "The missing number represented by the letter ‘n’ in the formula of maltose[ C12 H:10 O 11]",
+        "options": [
+          "12",
+          "11",
+          "24",
+          "22"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q43",
+        "text": "According to biological scenario structure is related to function which one of the following is correctly described?",
+        "options": [
+          "in truck here millions of air sacs for diffusion of O2 and CO2",
+          "alveoli supported by cartilage for swallowing food",
+          "Nassal passage large surface area with the hair of filtration of air",
+          "larynx hair like structure for mucus production"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q44",
+        "text": "As a compared to Exhale air the inhale air contain",
+        "options": [
+          "70% oxygen 0.03% carbon dioxide and 30% of nitrogen",
+          "60% of oxygen 4% of carbon dioxide 80% of nitrogen",
+          "80% of oxygen 20% of carbon dioxide and 0.04 of nitrogen",
+          "21% of oxygen 0.04 of carbon dioxide 80% of nitrogen"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q45",
+        "text": "What is the scientific reason behind the preference of High attitude areas for training by Ethiopian athlete because",
+        "options": [
+          "the RBC produced are more efficient than those at low altitude",
+          "It holds them to adapt to high atmospheric pressure of mountains",
+          "the oxygen density is higher than the low attitude",
+          "it helps them to increase your lung capacities"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q46",
+        "text": "How does oxygen is transported in human body it is transported",
+        "options": [
+          "simple diffusion Along concentration gradient from the lung to the heart",
+          "from the red blood cell to actively respiring tissue by facilitated",
+          "from the lungs to actively respiring tissue by a hemoglobin RBC",
+          "By the blood plasma from low concentration to high concentration"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q47",
+        "text": "Which one is the following statement is well justified why is the left ventricle is tough in nature because it",
+        "options": [
+          "forces oxygenated blood out of the heart",
+          "be returns deoxygenated blood to the heart",
+          "returns oxygenator below to the heart",
+          "the forces deoxygenated blood out of the heart"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q48",
+        "text": "Which one of the following statement is true about female genital mutilation? It",
+        "options": [
+          "give acceptance for marriage",
+          "help to deliver baby easily",
+          "improve risk of infection",
+          "improve garnish pure and honest"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q49",
+        "text": "Assume that you have a friend who is HIV positive and you are familiar about the case how can you support your friend if she is injured and needs your help",
+        "options": [
+          "help your friend with precautions",
+          "ignore your friend because of the virus",
+          "call to other people to protect you from the virus",
+          "help your friend without any fear of the virus"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q50",
+        "text": "Why are root hairs efficient in uptake of water from the soil because they",
+        "options": [
+          "anchors the plant to the ground",
+          "show positive hydrotropism",
+          "keep turgidity of the cell",
+          "the high surface area to volume ratio"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q51",
+        "text": "What will happen to a plant if the apical dominance is removed through repeated pruning? The",
+        "options": [
+          "plant Shades its leaves to withstand the condition",
+          "plant elongates and bends to One Direction",
+          "side shoots grow quickly in the plant become bushy",
+          "grows of the laterals shoots will be inhibited"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q52",
+        "text": "A farmer sowed cotton seeds in a Farmland which will feel the optimum condition for germination after a few days he observed the new growing seedling which of the following statement is correct about the farmers observation? The",
+        "options": [
+          "growth of plumule above the soil surface",
+          "remaining of the cotyledon down below the ground",
+          "He told you in germination of hippocotyl",
+          "growth plumule without forming a hook"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q53",
+        "text": "Which one is the following is the main function of bone man's capsule of human kidney?",
+        "options": [
+          "a mineral re-absorption",
+          "prevent backflow of urine",
+          "Ultrification of blood",
+          "water preservation"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q54",
+        "text": "What is the justification for feeling warm-while waiting a lot in very humid condition?",
+        "options": [
+          "The Lord rate of evaporation of water from the skin surface",
+          "closure of gland in epidermal layers of skin",
+          "increase in metabolic rate as a temperature increase",
+          "equal distribution of ions on the number of cells"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q55",
+        "text": "As result of human activity huge amount of carbon dioxide has been accumulated in the atmosphere what is the consequence of this phenomenal",
+        "options": [
+          "drop in temperature of the earth and days of aquatic organism",
+          "increase rate of uptake of carbon dioxide by green plants",
+          "preventing certain amount of heat escaping back to space",
+          "reduction in sea level in the death of aquatic animals"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q56",
+        "text": "Among the following statements, one briefly describe the concept of concept of climates changes. It is the",
+        "options": [
+          "sudden change in an average rain fall of a limited area",
+          "radical change of local weather condition hat sustain for less than a year",
+          "gradual change of atmospheric temperature over a short period of time",
+          "global change in the temperature ,precipitation and wind conditions."
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q57",
+        "text": "What was the main objective of the United Nations Framework convention on climate change(UNFCCC)",
+        "options": [
+          "reduction of the monopole utilization of border crossing rivers to prevent climate change",
+          "prevention of dangerous man -made interference with the eliminate system",
+          "donation of high carbon projects related to climate change by the developed countries",
+          "prohibition of developing countries from setting up big industries that could affect the climate"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q58",
+        "text": "Which one is the following research activities has been conducted at armauer hansen Research Institute?",
+        "options": [
+          "improving group Productions through genetic engineering",
+          "conservation of the gene plants and animals",
+          "assessing the nutritional status of mother and babies",
+          "developing drugs for leshmanisis and tuberculosis"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q59",
+        "text": "Which one of the folding alternative content only protein Rich cereals?",
+        "options": [
+          "red kidney peace Maze and white pea",
+          "white kidney peas,red kidney peas and chickpea",
+          "barely chickpea and groundnut",
+          "wheat,red kidney peas and sesame"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q60",
+        "text": "Which one was reporting statement is equal to the position of decision in stomach?",
+        "options": [
+          "pepsin hydrolyze protein molecules in to amino acids",
+          "lipase hydrolyze fat molecules in to fatty acids and glycerol",
+          "amylase hydrolase starch molecules into maltose",
+          "bile hydrolyze bigger fat molecules into smaller droplets"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q61",
+        "text": "Which one the following statements is correct about the roles of tyrpsin in digestion? It acts on",
+        "options": [
+          "lipids in the small intestine",
+          "maltose in the mouth",
+          "starch in the stomach",
+          "protein inthe small intestine"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q62",
+        "text": "Which one of the following description about absorption of nutrients inthe digestive system is correct?",
+        "options": [
+          "A nice little molecule are first absorbed into hepatic portal vein them to lacteal",
+          "amino acid molecules are directly absorbed from small in the intestine to blood",
+          "Glucose molecules are first absorbed into lacteals in the inter to blood",
+          "Port acid molecules are absorbed from small in this time directly into the blood"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q63",
+        "text": "What is the main function of dermis of skin?",
+        "options": [
+          "the production of skin skin pigment",
+          "prevention of Entry of pathogen",
+          "synthesis of hand and nail proteins",
+          "Temperature regulation in homeostasis"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q64",
+        "text": "A man observed Elementary School student is responding around in real life that none of them could probably work upright after sudden interpretation of spinning which one of the following the correct reason for this condition",
+        "options": [
+          "circular Canal stopping immediately when the body stop spinning",
+          "the sensory sales will unable to detect stimulus after the spine was quitted",
+          "the fluid in the semicircular Canal cut moving after the spinning was interrupted",
+          "the nerve impulse was transmitted after the spinning was stopped"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q65",
+        "text": "Which one which of the following is correct the description of hormones there are chemical Messengers that",
+        "options": [
+          "transmit message faster than the nervous system",
+          "regulates many physiological process",
+          "targets only the site of secretion",
+          "are produced in the lungs of that contains ducts"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q66",
+        "text": "Homeostasis is a mechanism of",
+        "options": [
+          "keeping internal body environment constant",
+          "adjusting the environment relative to body condition",
+          "keeping external environment stable",
+          "protecting the body from pathogens"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q67",
+        "text": "Which one was the following arrangement of molecule is a full mosaic model of the cell membrane is correct",
+        "options": [
+          "phospholipid the protein like sandwich to retain the rigidity",
+          "molecular preferably attached to proteins",
+          "postpone it are interested into bilayer of protein molecule",
+          "protein molecules are stand between the phospholipid bilayer"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q68",
+        "text": "What is the role of cholesterol in cell membrane? It",
+        "options": [
+          "anchor integral protein to the cytoskeleton",
+          "to reduce the fluidity of the cell membrane",
+          "act as a receptor site for hormones in other signaling molecule",
+          "transport hydrophilic molecule into the cell"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q69",
+        "text": "Potato slice of equal weight where imMersed in four different concentration of cell solution the solution where 1.5 1.0 0.5 and 0.1 molars after a day is a 42 slice where every weighted which potato slice with the least the one form",
+        "options": [
+          "0.1 molar",
+          "1.5 molar",
+          "0.5 molar",
+          "1.0 molar"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q70",
+        "text": "Suppose you took a container and divided into two halves a membrane which is permeable to water and label the two halves us hey and finally you added hypertonic solution what will be the expected result of this experiment? The water level of",
+        "options": [
+          "a remain constant",
+          "both A and B rise up",
+          "b the decrease",
+          "B rise up"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q71",
+        "text": "During oxidative phosphorylation ATP is produced by combining ADP and inorganic phosphate using energy released from",
+        "options": [
+          "of electrons from complex 4 to complex one",
+          "dehydrogenation of pyruvate to acetylCoA",
+          "decarboxylation of citrate to oxalo acetate",
+          "transfer of electron from NADH/FADH to O2"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q72",
+        "text": "In Fox population foxes with sticker for survived better in cold climate compared to those within your food however foxes will stay in a full survive with a better win the climate was older what type of natural resolution described in the scenario",
+        "options": [
+          "diversifying the selection",
+          "extreme selection",
+          "stabilizing solution",
+          "directional selection"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q73",
+        "text": "Which one of the following the following comparison between the substrate level and oxidative phosphorylation is correct during the during the substrate level phosphorylation",
+        "options": [
+          "34 ATP molecule are produced but in oxidative phosphorylation for ATP molecules are produced for glucose",
+          "ATP is made in the seat also in The Matrix but in oxidative phosphorylation it is made on the inner of mitochondria",
+          "photos are pumped into the inter membrane space button in oxidative phosphorylation they are pumped into cytosol",
+          "Oxygen is the final electron acceptor but in oxidative phosphorylation NAD is electron acceptor"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q74",
+        "text": "Which one of the following determines the cause and effect lactate production during physical exercise a demand for",
+        "options": [
+          "a substrate that can easily release energy that leads to production of lactate with results in a muscle fatigue",
+          "and easily absorbable molecule leads to the production of lactate lotto results for you",
+          "Lower in PH in muscle tissue needs to fermentation of respiratory it's leaning of muscle fatigue",
+          "more energy cause muscle cells to fermentary spirit leaving to muscle fatigue"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q75",
+        "text": "The view of biochemical origin of life hypothesized that the first life form appeared in Warren primitive ocean and we're head of traffic which one was the following statement can support this idea?",
+        "options": [
+          "life is the inherent property of universe which permits unlimited existence through a usage of resource in it",
+          "the appearance of list of unknown source with microbial organic molecules",
+          "is the formation of abundant organic molecule radiation and the absence of oxygen lead to the Primitive living organism",
+          "resistant Sports from Metroid switched to the Earth and used organic molecule to survive in the environment"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q76",
+        "text": "Which statement shows the correct comparison between the landmark and Darwin theory of evolution",
+        "options": [
+          "Landmark believed in the development of new traits due to variation while driving believe in the occurs due to use in disuse of organs",
+          "Darwin recognize the Origin of Species Was it true situation why not Mark believed it was through effect of the environment",
+          "Landmark believed that the gradual occurrence of change while Darwin believe in immediate change of species",
+          "Darwin claims of the variations heritable while laMark considers the violation as acquired traits"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q77",
+        "text": "Which of the following is true concerning the evidence of evolution",
+        "options": [
+          "organism which have a little genetic relation show similar Behavior",
+          "organisms which live in the same area have similar evolutionary theory",
+          "species that are closely related here is the most similarity in the sequence",
+          "species that have lived in same with geographic area has the same genetic makeup"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q78",
+        "text": "In human evolution brain size increased over the course of evolution which alternative content how many need are rented in increasing order of brain size?",
+        "options": [
+          "homo neandrelatus Homo erectus Homo habilis homosapien",
+          "Homo erectus Homo habilis homo neanderrtalensis homosappines",
+          "Homo erectus Homo acandertalensis homo habilis homo sapiens",
+          "homo habilis Homo erectus Homo neanderthalences homo sapiens"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q79",
+        "text": "The type of Gene nutrition that result in change of triplet GAG normal hemoglobin to another GTG physical cell hemoglobin is",
+        "options": [
+          "deletion mutation",
+          "substitution",
+          "Insertion mutation",
+          "Non disjunction"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q80",
+        "text": "Which one of the following statement correctly explain in genetic drift it is change in allele frequency due to",
+        "options": [
+          "independent assortment of chromosome",
+          "chromos then random meeting of individual in a population",
+          "chance based sampling error",
+          "relocation of species into other areas"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q81",
+        "text": "Identify the correct mechanism of bacterial reproduction by conjunction",
+        "options": [
+          "meiotic spindles are produced to support bacterial DNA into two equal parts",
+          "The recipient bacteria use your pillow to pull the donor bacteria using plasma transfer",
+          "bacteria take up in genetic material of the Dead organism and integrate into their DNA",
+          "pair of bacteria come together and exchange their plasmid"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q82",
+        "text": "Which of the following feather is not the characteristic feature of fungi? They",
+        "options": [
+          "have haploid new try and multinucleate hypha",
+          "reproduce asexually through spore production",
+          "Are either autotrophic, parasitic or Saprophytic",
+          "exhibit appeal growth of networked hypha"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q83",
+        "text": "What is arrangement behind is in need of appropriate host cell for the virus to replicate themselves because viruses",
+        "options": [
+          "obligate sacrificed that can only replicate inside cell",
+          "have cell service antigen specific to a given cell type",
+          "lack metabolic capacity to produce energy outside cell",
+          "lack of double standard DNA to duplicate themselves"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q84",
+        "text": "Which one of the following this is and their mode of transmission is correctly matched?",
+        "options": [
+          "salmoneliosis contaminated food",
+          "candiasis droplet infection",
+          "chicken pox fecal oral route",
+          "common cold direct contact"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q85",
+        "text": "What is the difference between anabolism and catabolism",
+        "options": [
+          "anabolism is related to respiration while catabolism is to photosynthesis",
+          "catabolism is condensation while anabolism is hydrolysis reaction",
+          "anabolism is energy absorbing while catabolism is energy releasing process",
+          "catabolism is a constructive one anabolism is a destructive reaction"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q86",
+        "text": "Transgenic organism is an organism that",
+        "options": [
+          "replicates its name without control",
+          "can undergo chromosome and destruction",
+          "has received genetic material of another organism",
+          "is artificially cultured and harvested"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      },
+      {
+        "id": "q87",
+        "text": "Which one of the following explain how biology takes place in biosensory technology using microorganisms",
+        "options": [
+          "monitor pollutants",
+          "extract metals from ores",
+          "develop vaccines",
+          "produce and antibiotic"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q88",
+        "text": "And textile industry micro organisms commercial product please significant Road in removing stains like grease by changing",
+        "options": [
+          "cuz acidic or basic nature of the stain molecules",
+          "The temperature of insoluble large extent molecules",
+          "the color of stain molecules to another color",
+          "large insoluble stain kills into small and soluble ones"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q89",
+        "text": "Which one of the following statement is correct about application of Bio pesticide in agriculture",
+        "options": [
+          "is bacteria in fungi or their metabolites to kill insect",
+          "breakdowns dry so far it by onions and produced into plant cell culture",
+          "produce insert resistant cross modification of the plant Gene using bacterial plasmid",
+          "produce toxic chemicals by crops through modification of their genes"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q90",
+        "text": "Which one of the following statement correctly describe bacteria? They are",
+        "options": [
+          "multicellular eukaryotic organism",
+          "single cell prokaryotic organism",
+          "single cell eukaryotic organism",
+          "multicellular prokaryotic organism"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": ""
+      },
+      {
+        "id": "q91",
+        "text": "Which of the following process occurs during the light independent phase of photosynthesis?",
+        "options": [
+          "cyclic photophosphorylation of ADP in the thylakoid",
+          "excitation of electrons from chlorophyll molecules",
+          "splitting of water molecules in to its components",
+          "reduction of triose molecules by hydrogen from NADPH"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": ""
+      },
+      {
+        "id": "q92",
+        "text": "As a compared to non-cyclic photophosphorylation cyclic Photophosphorylation use the",
+        "options": [
+          "photosystem one as the last electron acceptor",
+          "photosystem want to produce ATP in the reduced NADP in the storm",
+          "I realizes of water too replace electrons lost from photosystem two",
+          "photo system too as the first electron donor to NADP"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q93",
+        "text": "Which of the following statement properly describe the structure of ATP it made up of",
+        "options": [
+          "one adenine base attached to pentose sugar and three phosphate group",
+          "two adenine piece attached to hexose sugar and three phosphate group",
+          "two adenine base attached to deoxyribose Sugar into phosphate group",
+          "one adenine base attached to ribose sugar and two phosphate groups"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": ""
+      },
+      {
+        "id": "q94",
+        "text": "Which one the following descriptions about glycolysis is correct? It is process",
+        "options": [
+          "of producing acetyl CoA from pyruvate by releasing CO2",
+          "that produces a net of 4ATP though substrate level phosphorylation",
+          "of breaking down of glucose molecule to two pyruvate",
+          "that takes place inthe cytosol with high demand of oxygen"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": ""
+      }
+    ]
+  }
+  

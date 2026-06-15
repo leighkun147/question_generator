@@ -1,0 +1,105 @@
+{
+    "title": "Introduction to Trigonometry",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 8,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What will be the distance of the foot of ladder from the building, if the ladder of 12 m high reaches the top of a building 35 m high from the ground?",
+        "options": [
+          "a) 32.65 m",
+          "b) 32.87 m",
+          "c) 31.87 m",
+          "d) 32.85 m"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Using the Pythagorean Theorem, we find BC = √(35² - 12²) = √1081 = 32.87 m."
+      },
+      {
+        "id": "q2",
+        "text": "The heights of two vertical lamp posts are 33 m and 24 m high. If the distance between them is 40 m, then what will be the distance between their tops?",
+        "options": [
+          "a) 47.89 m",
+          "b) 56.56 m",
+          "c) 32.81 m",
+          "d) 41 m"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using the Pythagorean Theorem, we find AD = √(40² + 9²) = √1681 = 41 m."
+      },
+      {
+        "id": "q3",
+        "text": "∆ABC is a right-angled triangle, right angled at B and BD ⊥ AC. If BD = 10 cm, AB = 5 cm and BC = 5 cm then AC will be?",
+        "options": [
+          "a) 44.72 cm",
+          "b) 5.59 cm",
+          "c) 18.11 cm",
+          "d) 22.36 cm"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using the Pythagorean Theorem, we find AD = √(5² + 10²) = √125 = 11.18 cm. Since ∆ABD ≅ ∆CBD, AC = 2 × AD = 22.36 cm."
+      },
+      {
+        "id": "q4",
+        "text": "Which of triangle whose sides are given below are right angled?",
+        "options": [
+          "a) AB = 89, AC = 80, BC = 39",
+          "b) AB = 57, AC = 50, BC = 45",
+          "c) AC = 34, AB = 20, BC = 21",
+          "d) AC = 50, AB = 32, BC = 20"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Using the Pythagorean Theorem, only option (a) satisfies AC² + BC² = AB²."
+      },
+      {
+        "id": "q5",
+        "text": "The lengths of diagonals of a rhombus are 10 cm and 8 cm. What will be the length of the sides of rhombus?",
+        "options": [
+          "a) 6.40 cm",
+          "b) 5.25 cm",
+          "c) 2.44 cm",
+          "d) 3.29 cm"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Using the Pythagorean Theorem, we find AD = √(4² + 5²) = √41 = 6.40 cm."
+      },
+      {
+        "id": "q6",
+        "text": "If the side of rhombus is 13 cm and one of its diagonals is 24 cm, then what will be length of the other diagonal?",
+        "options": [
+          "a) 8.4 cm",
+          "b) 4 cm",
+          "c) 11 cm",
+          "d) 10 cm"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Using the Pythagorean Theorem, we find x = √(13² - 12²) = √25 = 5 cm. Thus, AC = 2 × 5 = 10 cm."
+      },
+      {
+        "id": "q7",
+        "text": "What will be the length of the altitude of an equilateral triangle whose side is 9 cm?",
+        "options": [
+          "a) 4.567 cm",
+          "b) 7.794 cm",
+          "c) 8.765 cm",
+          "d) 4.567 cm"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Using the Pythagorean Theorem, we find AD = √(9² - 4.5²) = √60.75 = 7.794 cm."
+      },
+      {
+        "id": "q8",
+        "text": "What will be the length of the square inscribed in a circle of radius 5 cm?",
+        "options": [
+          "a) 2.34 cm",
+          "b) 3.45 cm",
+          "c) 5√2 cm",
+          "d) 2.45 cm"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Using the Pythagorean Theorem, we find AD = √(2 × 5²) = √50 = 5√2 cm."
+      }
+    ]
+  }
+  

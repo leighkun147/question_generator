@@ -1,0 +1,149 @@
+{
+    "title": "The Age of Revolution 1750 to 1815",
+    "duration": 60,
+    "constants": {},
+    "numberOfQuestions": 20,
+    "questions": [
+      {
+        "id": "q1",
+        "text": "The two privileged classes in France before the revolution were:",
+        "options": ["Nobility and peasants", "Nobility and bourgeoisie", "Nobility and clergy", "Clergy and bourgeoisie"],
+        "correctOptionIndex": 2,
+        "explanation": "The two privileged classes in France before the revolution were the nobility and the clergy."
+      },
+      {
+        "id": "q2",
+        "text": "What was the fundamental cause of the French Revolution of 1789?",
+        "options": ["The American War of Independence", "Food shortage caused by poor harvest", "The Enlightenment", "Injustices under the old feudal order"],
+        "correctOptionIndex": 3,
+        "explanation": "The fundamental cause of the French Revolution of 1789 was the injustices under the old feudal order."
+      },
+      {
+        "id": "q3",
+        "text": "The battle that marked Napoleon's final defeat was:",
+        "options": ["Leipzig", "Jena", "Waterloo", "Trafalgar"],
+        "correctOptionIndex": 2,
+        "explanation": "The battle that marked Napoleon's final defeat was the Battle of Waterloo."
+      },
+      {
+        "id": "q4",
+        "text": "Which of the following was not the effect of the American War of Independence?",
+        "options": ["It liberated the American people from British rule", "It influenced the French and Latin Americans", "It abolished slavery", "It created the USA"],
+        "correctOptionIndex": 2,
+        "explanation": "The American War of Independence did not abolish slavery."
+      },
+      {
+        "id": "q5",
+        "text": "The action which marked the outbreak of the French Revolution in 1789 was related to the:",
+        "options": ["French bourgeoisie", "Poor people in Paris", "Peasantry", "Merchants of Paris"],
+        "correctOptionIndex": 1,
+        "explanation": "The action which marked the outbreak of the French Revolution in 1789 was related to the poor people in Paris."
+      },
+      {
+        "id": "q6",
+        "text": "Napoleon Bonaparte met the strongest and most challenging resistance of all in:",
+        "options": ["Prussia", "Austria", "Russia", "Egypt"],
+        "correctOptionIndex": 2,
+        "explanation": "Napoleon Bonaparte met the strongest and most challenging resistance in Russia."
+      },
+      {
+        "id": "q7",
+        "text": "Which of the following events was the earliest to contribute to the growth of capitalism before the Industrial Revolution?",
+        "options": ["The French Revolution", "The English Revolution", "The American Revolution", "The Napoleonic Wars"],
+        "correctOptionIndex": 1,
+        "explanation": "The English Revolution was the earliest event to contribute to the growth of capitalism before the Industrial Revolution."
+      },
+      {
+        "id": "q8",
+        "text": "What was the primary result of the English Revolution in the 17th century?",
+        "options": ["The establishment of a communist society", "The destruction of feudal autocracy and the growth of capitalism", "The expansion of colonial territories", "The overthrow of monarchy in England"],
+        "correctOptionIndex": 1,
+        "explanation": "The primary result of the English Revolution in the 17th century was the destruction of feudal autocracy and the growth of capitalism."
+      },
+      {
+        "id": "q9",
+        "text": "Which type of revolution was the English Revolution described as?",
+        "options": ["A proletarian revolution", "A bourgeois revolution", "A socialist revolution", "A monarchist revolution"],
+        "correctOptionIndex": 1,
+        "explanation": "The English Revolution was described as a bourgeois revolution."
+      },
+      {
+        "id": "q10",
+        "text": "What was the main objective of the American Revolution?",
+        "options": ["To liberate the 13 colonies from British rule", "To promote capitalist growth in Europe", "To spread enlightenment ideas", "To create a socialist government"],
+        "correctOptionIndex": 0,
+        "explanation": "The main objective of the American Revolution was to liberate the 13 colonies from British rule."
+      },
+      {
+        "id": "q11",
+        "text": "What significant outcome did the American War of Independence have, beyond the liberation of the 13 colonies?",
+        "options": ["It created a new capitalist nation, the USA", "It destroyed the capitalist economy", "It led to the establishment of monarchies in North America", "It initiated the French Revolution"],
+        "correctOptionIndex": 0,
+        "explanation": "The American War of Independence created a new capitalist nation, the USA."
+      },
+      {
+        "id": "q12",
+        "text": "What was the immediate cause of the French Revolution of 1789?",
+        "options": ["The rise of Napoleon", "The economic collapse of France", "The intellectual movement of the Enlightenment", "The fall of the Napoleonic Empire"],
+        "correctOptionIndex": 1,
+        "explanation": "The immediate cause of the French Revolution of 1789 was the economic collapse of France."
+      },
+      {
+        "id": "q13",
+        "text": "Which movement in France created a revolutionary situation before the French Revolution?",
+        "options": ["The Industrial Revolution", "The Enlightenment", "The Protestant Reformation", "The Romantic movement"],
+        "correctOptionIndex": 1,
+        "explanation": "The Enlightenment created a revolutionary situation before the French Revolution."
+      },
+      {
+        "id": "q14",
+        "text": "Which of the following was a direct result of the French Revolution?",
+        "options": ["The establishment of a socialist system in France", "The rapid growth of capitalism in France", "The defeat of Napoleon", "The creation of the United States of America"],
+        "correctOptionIndex": 1,
+        "explanation": "A direct result of the French Revolution was the rapid growth of capitalism in France."
+      },
+      {
+        "id": "q15",
+        "text": "How did Napoleon’s conquests affect Europe?",
+        "options": ["They led to the spread of feudalism", "They spread the ideas of liberty and equality", "They resulted in the downfall of capitalism", "They caused the rise of monarchies"],
+        "correctOptionIndex": 1,
+        "explanation": "Napoleon’s conquests spread the ideas of liberty and equality across Europe."
+      },
+      {
+        "id": "q16",
+        "text": "What was one of the new principles that the French Revolution introduced?",
+        "options": ["Autocracy", "Nationalism", "Liberty and equality", "Imperialism"],
+        "correctOptionIndex": 2,
+        "explanation": "The French Revolution introduced the principles of liberty and equality."
+      },
+      {
+        "id": "q17",
+        "text": "How did Napoleon’s rule influence nationalism in Europe?",
+        "options": ["It led to the unification of European nations under one ruler", "It encouraged nationalist feelings and contributed to the downfall of his empire", "It destroyed nationalist sentiments throughout Europe", "It promoted the spread of communism"],
+        "correctOptionIndex": 1,
+        "explanation": "Napoleon’s rule encouraged nationalist feelings and contributed to the downfall of his empire."
+      },
+      {
+        "id": "q18",
+        "text": "In what way did the French Revolution impact the world beyond France?",
+        "options": ["It created a global empire", "It spread new ideas of liberty and equality", "It established a global communist movement", "It resulted in the global collapse of feudal systems"],
+        "correctOptionIndex": 1,
+        "explanation": "The French Revolution spread new ideas of liberty and equality beyond France."
+      },
+      {
+        "id": "q19",
+        "text": "What effect did the English Revolution have on capitalism in England?",
+        "options": ["It suppressed the growth of capitalism", "It cleared the way for the rapid growth of capitalism", "It promoted the rise of socialism", "It resulted in economic stagnation"],
+        "correctOptionIndex": 1,
+        "explanation": "The English Revolution cleared the way for the rapid growth of capitalism in England."
+      },
+      {
+        "id": "q20",
+        "text": "How did the Enlightenment contribute to the French Revolution?",
+        "options": ["By promoting the idea of absolute monarchy", "By fostering the ideals of liberty, equality, and fraternity", "By calling for the abolition of capitalism", "By supporting the feudal system"],
+        "correctOptionIndex": 1,
+        "explanation": "The Enlightenment contributed to the French Revolution by fostering the ideals of liberty, equality, and fraternity."
+      }
+    ]
+  }
+  
